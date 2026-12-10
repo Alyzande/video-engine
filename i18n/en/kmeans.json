@@ -1,38 +1,276 @@
 {
-  "_meta": { "language": "en-GB", "status": "draft", "reviewedBy": null },
-  "lesson.title": "K-Means Clustering",
-  "lesson.titleHighlight": "Clustering",
-  "category": "Unsupervised learning",
-  "stage.hook": "The question",
-  "stage.definition": "The idea",
-  "stage.principle": "The goal",
-  "stage.mechanism": "How it works",
-  "stage.configuration": "Choosing K",
-  "stage.application": "In practice",
-  "stage.limitations": "Limitations",
-  "stage.summary": "Recap",
-  "hud.iteration": "ITERATION",
-  "hud.wcss": "Σd²",
-  "hud.points": "POINTS",
-  "step.assign": "Assign",
-  "step.update": "Update",
-  "badge.converged": "Converged",
-  "sf.intro.caption": "Can an algorithm find groups that nobody has labelled?",
-  "sf.intro.emphasis": ["groups"],
-  "sf.assign.label": "Assign",
-  "sf.assign.title": "Nearest centroid wins",
-  "sf.assign.highlight": "centroid",
-  "sf.assign.caption": "Each point joins the centroid it is closest to.",
-  "sf.assign.emphasis": ["closest"],
-  "sf.converged.label": "Repeat",
-  "sf.converged.title": "Until nothing changes",
-  "sf.converged.highlight": "nothing changes",
-  "sf.converged.caption": "No point changed cluster, so the algorithm has converged.",
-  "sf.converged.emphasis": ["converged"],
-  "ms.c1": "Sixty points. No labels.",
-  "ms.c2": "Start with three centroids in random positions.",
-  "ms.c3": "Each point joins its nearest centroid.",
-  "ms.c4": "Each centroid moves to the mean of its points.",
-  "ms.c5": "Assign, update, repeat.",
-  "ms.c6": "Nothing changed, so it has converged."
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "K-Means Clustering",
+ "lesson.titleHighlight": "Clustering",
+ "category": "Unsupervised learning",
+ "thumb.title": "How K-means finds groups",
+ "obj.1": "Explain what K-means optimises.",
+ "obj.2": "Trace the assign and update steps to convergence.",
+ "obj.3": "Choose K with the elbow method and recognise K-means' limitations.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "The goal",
+ "stage.mechanism": "How it works",
+ "stage.configuration": "Choosing K",
+ "stage.application": "In practice",
+ "stage.limitations": "Limitations",
+ "stage.summary": "Recap",
+ "hud.points": "POINTS",
+ "hud.labels": "LABELS",
+ "hud.none": "NONE",
+ "hud.iteration": "ITERATION",
+ "hud.wcss": "Σd²",
+ "step.assign": "Assign",
+ "step.update": "Update",
+ "badge.converged": "Converged",
+ "eq.minimise": "minimise",
+ "axis.k": "K (number of clusters)",
+ "axis.visits": "Visits per month",
+ "axis.spend": "Spend per visit (£)",
+ "seg.occasional": "Occasional visitors",
+ "seg.loyal": "Loyal regulars",
+ "seg.highSpender": "High spenders",
+ "s2.label": "The goal",
+ "s2.title": "Group data into K clusters",
+ "s2.highlight": "K clusters",
+ "s3.label": "Initialise",
+ "s3.title": "Place K centroids",
+ "s3.highlight": "K centroids",
+ "s4.label": "Assign",
+ "s4.title": "Nearest centroid wins",
+ "s4.highlight": "centroid",
+ "s5.label": "Update",
+ "s5.title": "Move to the mean",
+ "s5.highlight": "mean",
+ "s6.label": "Repeat",
+ "s6.title": "Until nothing changes",
+ "s6.highlight": "nothing changes",
+ "s7.label": "Choosing K",
+ "s7.title": "How many clusters?",
+ "s7.highlight": "How many",
+ "s8.label": "Choosing K",
+ "s8.title": "The elbow method",
+ "s8.highlight": "elbow",
+ "s8.elbowLabel": "elbow",
+ "s9.label": "In practice",
+ "s9.title": "Customer segmentation",
+ "s9.highlight": "segmentation",
+ "s10.label": "Limitations",
+ "s10.title": "Scale your features",
+ "s10.highlight": "Scale",
+ "s10.unscaled": "UNSCALED",
+ "s10.scaled": "SCALED",
+ "s11.label": "Recap",
+ "s11.title": "K-means in short",
+ "s11.highlight": "in short",
+ "s11.i1": "Choose K and place K centroids",
+ "s11.i2": "Assign each point to its nearest centroid",
+ "s11.i3": "Move each centroid to the mean of its points",
+ "s11.i4": "Repeat until no point changes cluster",
+ "s11.i5": "Scale features first; treat the elbow as a guide",
+ "linkedin.post": "K-means clustering, visualised step by step.\n\nThe algorithm alternates two simple steps:\n1. Assign each point to its nearest centroid\n2. Move each centroid to the mean of its points\n\nIt repeats until no point changes cluster. Every number in this video comes from a real run of the algorithm.\n\nTwo things to remember: scale your features first, and treat the elbow method as a guide, not a rule.\n\n#MachineLearning #DataScience #Clustering #KMeans #Apprenticeships",
+ "sf.intro.caption": "Can an algorithm find groups that nobody has labelled?",
+ "sf.intro.emphasis": [
+  "groups"
+ ],
+ "sf.assign.label": "Assign",
+ "sf.assign.title": "Nearest centroid wins",
+ "sf.assign.highlight": "centroid",
+ "sf.assign.caption": "Each point joins the centroid it is closest to.",
+ "sf.assign.emphasis": [
+  "closest"
+ ],
+ "sf.converged.label": "Repeat",
+ "sf.converged.title": "Until nothing changes",
+ "sf.converged.highlight": "nothing changes",
+ "sf.converged.caption": "No point changed cluster, so the algorithm has converged.",
+ "sf.converged.emphasis": [
+  "converged"
+ ],
+ "s1.c1": {
+  "say": "Here are {n} data points. None of them has a label.",
+  "emphasis": [
+   "label"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can an algorithm find the groups on its own?",
+  "emphasis": [
+   "groups"
+  ]
+ },
+ "s2.c1": {
+  "say": "K-means splits data into K clusters, each with a centre, called a centroid.",
+  "emphasis": [
+   "centroid"
+  ]
+ },
+ "s2.c3": {
+  "say": "The goal: keep every point close to its centroid, by minimising the total squared distance.",
+  "caption": "The goal: keep every point close to its centroid, by minimising the total squared distance, Σd².",
+  "emphasis": [
+   "Σd²"
+  ]
+ },
+ "s3.c1": {
+  "say": "First, choose K. Here, it's {k}.",
+  "emphasis": [
+   "choose K"
+  ]
+ },
+ "s3.c2": {
+  "say": "Then place {k} centroids at random.",
+  "emphasis": [
+   "random"
+  ]
+ },
+ "s3.c3": {
+  "say": "Libraries use a smarter start, k-means plus plus, but random shows the idea.",
+  "caption": "Libraries use a smarter start, k-means++, but random shows the idea.",
+  "emphasis": [
+   "k-means++"
+  ]
+ },
+ "s4.c1": {
+  "say": "Step one, assign: each point joins its nearest centroid.",
+  "emphasis": [
+   "nearest"
+  ]
+ },
+ "s4.c2": {
+  "say": "Dashed lines mark each centroid's territory.",
+  "emphasis": [
+   "territory"
+  ]
+ },
+ "s5.c1": {
+  "say": "Step two, update: each centroid moves to the mean of its points.",
+  "emphasis": [
+   "mean"
+  ]
+ },
+ "s5.c2": {
+  "say": "The total squared distance drops from {a} to {b}.",
+  "caption": "Σd² drops from {a} to {b}.",
+  "emphasis": [
+   "{b}"
+  ]
+ },
+ "s6.c1": {
+  "say": "Then repeat: points switch clusters, and the centroids follow.",
+  "emphasis": [
+   "switch clusters"
+  ]
+ },
+ "s6.c2": {
+  "say": "Each round, fewer points move.",
+  "emphasis": [
+   "fewer"
+  ]
+ },
+ "s6.c3": {
+  "say": "In round {r}, nothing changes: the algorithm has converged.",
+  "emphasis": [
+   "converged"
+  ]
+ },
+ "s7.c1": {
+  "say": "But how do we choose K?",
+  "emphasis": [
+   "choose K"
+  ]
+ },
+ "s7.c2": {
+  "say": "Here's the same data with K from one to six.",
+  "emphasis": [
+   "one to six"
+  ]
+ },
+ "s7.c3": {
+  "say": "More clusters always fit tighter, so the lowest distance isn't the answer.",
+  "emphasis": [
+   "isn't the answer"
+  ]
+ },
+ "s8.c1": {
+  "say": "Plot the total squared distance for each K.",
+  "caption": "Plot Σd² for each K.",
+  "emphasis": [
+   "each K"
+  ]
+ },
+ "s8.c2": {
+  "say": "It falls steeply, then levels off.",
+  "emphasis": [
+   "levels off"
+  ]
+ },
+ "s8.c3": {
+  "say": "The bend, or elbow, at K equals {k}, is a good choice.",
+  "caption": "The bend, or elbow, at K = {k}, is a good choice.",
+  "emphasis": [
+   "elbow"
+  ]
+ },
+ "s8.c4": {
+  "say": "Real data is rarely this tidy: treat the elbow as a guide, not a rule.",
+  "emphasis": [
+   "a guide, not a rule"
+  ]
+ },
+ "s9.c1": {
+  "say": "In practice, cluster customers by visits per month and spend per visit,",
+  "emphasis": [
+   "customers"
+  ]
+ },
+ "s9.c2": {
+  "say": "and three segments emerge: occasional visitors, loyal regulars and high spenders.",
+  "emphasis": [
+   "three segments"
+  ]
+ },
+ "s10.c1": {
+  "say": "One catch: K-means compares raw distances.",
+  "emphasis": [
+   "raw distances"
+  ]
+ },
+ "s10.c2": {
+  "say": "Unscaled, spend in pounds swamps visits, and the segments come out wrong. Standardise first, and they're found.",
+  "emphasis": [
+   "come out wrong",
+   "Standardise"
+  ]
+ },
+ "s10.c4": {
+  "say": "It's also pulled by outliers, and expects round clusters of similar size.",
+  "emphasis": [
+   "outliers",
+   "round clusters"
+  ]
+ },
+ "s11.c1": {
+  "say": "Recap: choose K, assign, update, and repeat until nothing changes.",
+  "emphasis": [
+   "repeat"
+  ]
+ },
+ "s11.c2": {
+  "say": "Scale your features, and choose K with care.",
+  "emphasis": [
+   "Scale"
+  ]
+ },
+ "s11.c3": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ }
 }

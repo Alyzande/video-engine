@@ -3,7 +3,7 @@
 A programmatic engine for short, faceless, mathematically accurate technical explainer videos
 (portrait 1080×1920, 30 fps), built with Remotion (React + SVG), with calculations done in Python and NumPy.
 
-Status: **Phase 2 (design system) and Phase 3 (K-means maths) complete.** See `docs/ARCHITECTURE.md`.
+Status: **Phases 2–5 complete**: design system, K-means maths, component library, lesson engine, full English preview (estimated timings, no audio yet). See `docs/ARCHITECTURE.md`.
 
 ## Requirements
 
@@ -29,9 +29,16 @@ npm run test:math              # mathematical correctness tests (pytest, incl. s
 npm test                       # TypeScript tests (geometry, accessibility tokens, determinism rules)
 npm run typecheck
 
-# Style frames (PNG) and the motion sample (MP4)
-npx remotion still StyleFrame-assign out/stills/assign.png
-npx remotion render MotionSample out/motion-sample.mp4
+npm run check                  # everything: types, TS tests, maths tests, data freshness
+
+# Review before rendering
+npm run script -- kmeans en    # narration script + timing + caption checks → review/kmeans/en/script.md
+npm run storyboard -- kmeans en  # one frame per cue → review/kmeans/en/contact-sheet.png
+npm run preview                # half-resolution draft MP4
+
+# Final outputs
+npx remotion render kmeans-en out/kmeans-en.mp4   # full 1080×1920
+npm run srt -- kmeans en       # subtitles → out/subtitles/kmeans-en.srt
 ```
 
 If Chrome cannot be downloaded (restricted networks), point Remotion at a local Chromium build with
@@ -54,7 +61,14 @@ src/
   engine/geometry/ Voronoi cells via half-plane clipping
   components/      chrome (Background, Branding, LessonRail, CategoryLabel, Title, Panel, Caption),
                    charts (ScatterPlot), markers, ui (Metric, Badge, StepCycle)
-  compositions/    StyleFrame + MotionSample (Phase 2 sign-off); LessonVideo comes in Phase 5
+  engine/          schema.ts (zod lesson schema), refs.ts ($data/$t references, locale numbers),
+                   timeline.ts (cue → frame timing, caption chunks, SRT), animate.ts (set/tween/macros),
+                   registry.tsx (element type → component, ComparisonGrid)
+  compositions/    LessonVideo (the one generic composition), StyleFrame, BrandingOptions
+  lessons.ts       lesson index (lesson + data + language files)
+lessons/<id>/      language-neutral lesson definitions (scenes, cues, elements, actions)
+scripts/           script report, storyboard, SRT export
+review/            generated review material (script, contact sheet)
 tests/             vitest
 docs/              architecture and decisions
 ```
@@ -71,3 +85,16 @@ docs/              architecture and decisions
 
 Remotion is free for individuals and organisations of up to 3 people (https://www.remotion.dev/docs/license).
 Fonts: SIL Open Font License 1.1 (see `public/fonts/OFL-*.txt`). NumPy and scikit-learn: BSD-3.
+
+## How a lesson is defined
+
+`lessons/kmeans/kmeans.lesson.json` lists scenes. Each scene has:
+
+* **cues**: narration units (the text lives in `i18n/<lang>/kmeans.json`, so every language times itself)
+* **elements**: visuals placed in slots (`sub`, `panel`, `panelHeaderLeft/Right`, `overlay`), with props that
+  reference data (`"$data:kmeans.demo.iterations[0].assignments"`) or text (`"$t:axis.visits"`)
+* **actions**: animations anchored to a cue (`"at": "s4.c1", "offset": 0.6, "dur": 1.8`) using `set`, `tween`
+  or a macro (`recolour`, `moveCentroids`, `spawnCentroids`, `fadeIn`, `fadeOut`)
+
+Spoken numbers use placeholders bound to data (`"vars": {"w": {"ref": "$data:…wcss", "format": "int"}}`),
+so narration can never disagree with the maths, and numbers are formatted for each language (89.3 / 89,3).

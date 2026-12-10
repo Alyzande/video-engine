@@ -56,9 +56,12 @@ def make_blobs(rng, centres, std, counts):
 
 
 def run_state_dict(run, points):
+    prev = [None] + [s.assignments for s in run.iterations[:-1]]
     return [
         {
             "iteration": s.iteration,
+            "step": s.iteration + 1,
+            "changedIndices": [] if p is None else np.flatnonzero(s.assignments != p),
             "centroids": s.centroids,
             "assignments": s.assignments,
             "wcss": s.wcss,
@@ -69,7 +72,7 @@ def run_state_dict(run, points):
             "centroidShift": s.centroid_shift,
             "emptyClusters": s.empty_clusters,
         }
-        for s in run.iterations
+        for s, p in zip(run.iterations, prev)
     ]
 
 
@@ -136,6 +139,8 @@ def build(config: dict = CONFIG) -> dict:
     wc = [s["wcss"] for s in sweep]
     elbow = elbow_kneedle(ks, wc)
     elbow["series"] = [{"k": a, "wcss": b} for a, b in zip(ks, wc)]
+    elbow["points"] = [[a, b] for a, b in zip(ks, wc)]
+    elbow["yDomain"] = [0.0, float(np.ceil(max(wc) * 1.08 / 50.0) * 50.0)]
     elbow["relativeDrop"] = [None] + [(wc[i - 1] - wc[i]) / wc[i - 1] for i in range(1, len(wc))]
 
     # Outlier sensitivity: same data plus one extreme point, same initial centroids.
@@ -158,6 +163,7 @@ def build(config: dict = CONFIG) -> dict:
             "k": k,
             "init": {"method": config["demoInit"]["method"], "seedAttempt": attempt, "centroids": init},
             "iterations": run_state_dict(run, points),
+            "centroidHistory": [run.iterations[0].centroids] + [s.updated_centroids for s in run.iterations],
             "converged": run.converged,
             "assignmentSteps": len(run.iterations),
             "finalCentroids": run.final_centroids,

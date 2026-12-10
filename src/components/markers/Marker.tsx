@@ -2,7 +2,7 @@ import React from "react";
 import { MarkerShape } from "../../design/tokens";
 
 /** Shapes are sized for roughly equal visual weight at the same `r`. */
-export function shapePath(shape: MarkerShape, r: number): string {
+export function shapePath(shape: MarkerShape | "person", r: number): string {
   switch (shape) {
     case "triangle": {
       const s = r * 1.32;
@@ -37,6 +37,11 @@ export function shapePath(shape: MarkerShape, r: number): string {
         return `${i ? "L" : "M"} ${rr * Math.cos(t)} ${rr * Math.sin(t)}`;
       }).join(" ") + " Z";
     }
+    case "person": {
+      const h = r * 0.52;
+      return `M 0 ${-r * 1.55} m ${-h} 0 a ${h} ${h} 0 1 0 ${2 * h} 0 a ${h} ${h} 0 1 0 ${-2 * h} 0 Z ` +
+        `M ${-r * 1.05} ${r * 1.2} C ${-r * 1.05} ${-r * 0.55}, ${r * 1.05} ${-r * 0.55}, ${r * 1.05} ${r * 1.2} Z`;
+    }
     case "ring":
     case "circle":
     default:
@@ -48,7 +53,7 @@ export const Marker: React.FC<{
   x: number;
   y: number;
   r: number;
-  shape: MarkerShape;
+  shape: MarkerShape | "person";
   fill: string;
   opacity?: number;
   scale?: number;

@@ -1,0 +1,76 @@
+/**
+ * Visual registry: element `type` names used in lesson JSON → React components.
+ * Adding a component to the library = one entry here. No topic-specific code.
+ */
+import React from "react";
+import { LineChart } from "../components/charts/LineChart";
+import { ScatterPlot } from "../components/charts/ScatterPlot";
+import { Equation, SummaryCard } from "../components/ui/Cards";
+import { Badge, Metric, StepCycle } from "../components/ui/Hud";
+import { colours, fonts, radius, series, type } from "../design/tokens";
+import { formatNumber } from "./refs";
+
+export type RenderCtx = { width: number; height: number; lang: string; idPrefix: string };
+type Renderer = (props: Record<string, any>, ctx: RenderCtx) => React.ReactNode;
+
+const seriesColour = (name?: string) => series.find((s) => s.name === name)?.colour ?? name;
+const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
+
+export const REGISTRY: Record<string, Renderer> = {
+  ScatterPlot: (p, c) => <ScatterPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
+  LineChart: (p, c) => <LineChart {...(p as any)} width={c.width} height={c.height} />,
+  SummaryCard: (p, c) => <SummaryCard items={p.items} reveal={p.reveal} width={c.width} height={c.height} />,
+  Equation: (p) => <Equation parts={p.parts} size={p.size} />,
+  Badge: (p) => <Badge text={p.text} icon={p.icon} colour={seriesColour(p.colour) ?? colours.accent.success} scale={p.scale ?? 1} />,
+  StepCycle: (p) => <StepCycle steps={p.steps} active={p.active === 0 || p.active === 1 ? p.active : null} />,
+  Metric: (p, c) => (
+    <Metric
+      label={p.label}
+      value={typeof p.value === "number" ? formatNumber(p.value, p.format ?? "fixed1", c.lang) : String(p.value ?? "")}
+      colour={seriesColour(p.colour) ?? colours.text.warm}
+    />
+  ),
+  ComparisonGrid: (p, c) => <ComparisonGrid {...(p as any)} ctx={c} />,
+};
+
+/**
+ * Grid of small multiples. Each cell holds any registered visual with a heading.
+ * `reveal` 0..1 reveals cells sequentially (stagger) or all at once (stagger 0).
+ */
+export const ComparisonGrid: React.FC<{
+  rows: number;
+  cols: number;
+  cells: { heading: string; type: string; props: Record<string, any>; badge?: string }[];
+  reveal?: number;
+  stagger?: number;
+  gap?: number;
+  top?: number;
+  ctx: RenderCtx;
+}> = ({ rows, cols, cells, reveal = 1, stagger = 0.7, gap = 22, top = 92, ctx }) => {
+  const side = 30;
+  const cw = (ctx.width - side * 2 - gap * (cols - 1)) / cols;
+  const ch = (ctx.height - top - side - gap * (rows - 1)) / rows;
+  const headH = 48;
+  const n = cells.length;
+  return (
+    <div style={{ position: "absolute", inset: 0 }}>
+      {cells.map((cell, i) => {
+        const r = Math.floor(i / cols);
+        const col = i % cols;
+        const t = stagger <= 0 || n <= 1 ? clamp01(reveal) : clamp01((reveal - (stagger * i) / (n - 1)) / (1 - stagger));
+        const render = REGISTRY[cell.type];
+        return (
+          <div key={i} style={{ position: "absolute", left: side + col * (cw + gap), top: top + r * (ch + gap), width: cw, height: ch, opacity: t, transform: `scale(${0.94 + 0.06 * t})` }}>
+            <div style={{ height: headH, display: "flex", justifyContent: "center", alignItems: "center", gap: 14, fontFamily: fonts.mono, fontWeight: 600, fontSize: type.hud, color: colours.text.warm, letterSpacing: "0.08em" }}>
+              {cell.heading}
+              {cell.badge && <span style={{ color: colours.text.muted, fontWeight: 400 }}>{cell.badge}</span>}
+            </div>
+            <div style={{ position: "absolute", top: headH, left: 0, width: cw, height: ch - headH, borderRadius: radius.chip, background: "rgba(230,246,245,0.03)", border: "1.5px solid rgba(127,216,214,0.14)", overflow: "hidden" }}>
+              {render?.(cell.props, { ...ctx, width: cw, height: ch - headH, idPrefix: `${ctx.idPrefix}-g${i}` })}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+};

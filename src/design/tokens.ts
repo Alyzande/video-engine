@@ -73,6 +73,15 @@ export const fonts = {
   mono: "JetBrains Mono",
 } as const;
 
+/** Watermark typeface options (Latin only: the name is "Alyzande" in every language). */
+export const brandFonts = {
+  dancing: { family: "Dancing Script", file: "dancing-script-latin-600-normal", weight: 600, style: "normal", size: 38 },
+  playfair: { family: "Playfair Display", file: "playfair-display-latin-500-italic", weight: 500, style: "italic", size: 32 },
+  cormorant: { family: "Cormorant Garamond", file: "cormorant-garamond-latin-600-italic", weight: 600, style: "italic", size: 36 },
+  parisienne: { family: "Parisienne", file: "parisienne-latin-400-normal", weight: 400, style: "normal", size: 38 },
+} as const;
+export type BrandFontKey = keyof typeof brandFonts;
+
 /** Type scale in px at 1080 width. Nothing essential may be smaller than `minimum`. */
 export const type = {
   minimum: 26,
@@ -133,6 +142,7 @@ export const motion = {
 
 export const branding = {
   name: "Alyzande",
+  font: "dancing" as BrandFontKey,
   tagline: "Machine learning, visualised",
 } as const;
 

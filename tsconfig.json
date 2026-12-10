@@ -10,7 +10,7 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "lib": ["DOM", "ES2022"],
-    "types": []
+    "types": ["node"]
   },
   "include": ["src", "tests", "scripts"]
 }

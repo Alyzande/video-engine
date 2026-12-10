@@ -1,0 +1,1378 @@
+{
+  "id": "ml.unsupervised.kmeans",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "stats.mean",
+    "maths.euclidean-distance"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    90,
+    120
+  ],
+  "data": {
+    "kmeans": "data/generated/kmeans.json"
+  },
+  "references": [
+    {
+      "title": "Lloyd, S. (1982). Least squares quantization in PCM. IEEE Trans. Information Theory 28(2).",
+      "url": "https://doi.org/10.1109/TIT.1982.1056489"
+    },
+    {
+      "title": "Arthur, D. & Vassilvitskii, S. (2007). k-means++: the advantages of careful seeding. SODA."
+    },
+    {
+      "title": "Satopaa, V. et al. (2011). Finding a 'Kneedle' in a haystack. ICDCS Workshops."
+    },
+    {
+      "title": "scikit-learn user guide: Clustering, K-means",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html#k-means"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s6",
+    "cue": "s6.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:kmeans.points.length",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2"
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.points",
+            "domain": "$data:kmeans.domain",
+            "reveal": 0,
+            "revealStagger": 0.65
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.points",
+            "value": "$data:kmeans.points.length",
+            "format": "int",
+            "opacity": 0
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.labels",
+            "value": "$t:hud.none",
+            "opacity": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s1.c1",
+          "offset": 0.1,
+          "dur": 1.8,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "anchor": "end",
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "principle",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c1",
+          "hold": 0.2
+        },
+        {
+          "id": "s2.c3"
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.points",
+            "domain": "$data:kmeans.domain",
+            "centroidVariant": "mean"
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "parts": [
+              {
+                "text": "$t:eq.minimise",
+                "colour": "#A3B3E6"
+              },
+              {
+                "text": "  Σ ‖x − μ",
+                "sub": "k"
+              },
+              {
+                "text": "‖",
+                "sup": "2"
+              }
+            ]
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "K =",
+            "value": "$data:kmeans.demo.k",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wcss",
+            "value": "$data:kmeans.demo.finalWcss",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s2.c1",
+          "offset": 0.3,
+          "dur": 1.4,
+          "macro": "recolour",
+          "args": {
+            "assignments": "$data:kmeans.demo.finalAssignments",
+            "stagger": 0.5
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s2.c1",
+          "offset": 0.6,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "plot",
+          "at": "s2.c1",
+          "offset": -0.6,
+          "dur": 0.8,
+          "ease": "outBack",
+          "set": {
+            "centroids": "$data:kmeans.demo.finalCentroids",
+            "centroidReveal": 0
+          },
+          "tween": {
+            "centroidReveal": 1
+          },
+          "anchor": "end"
+        },
+        {
+          "target": "plot",
+          "at": "s2.c3",
+          "offset": 0.1,
+          "dur": 1.6,
+          "tween": {
+            "connectors": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s2.c3",
+          "offset": -1.6,
+          "dur": 0.6,
+          "macro": "fadeIn",
+          "anchor": "end"
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c3",
+          "offset": -1.0,
+          "dur": 0.5,
+          "macro": "fadeIn",
+          "anchor": "end"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "mechanism",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c1",
+          "vars": {
+            "k": {
+              "ref": "$data:kmeans.demo.k",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s3.c2",
+          "hold": 0.4,
+          "vars": {
+            "k": {
+              "ref": "$data:kmeans.demo.k",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s3.c3"
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.points",
+            "domain": "$data:kmeans.domain"
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "K =",
+            "value": "$data:kmeans.demo.k",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s3.c1",
+          "offset": 0.8,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "plot",
+          "at": "s3.c2",
+          "offset": 0.4,
+          "dur": 1.0,
+          "ease": "outBack",
+          "macro": "spawnCentroids",
+          "args": {
+            "centroids": "$data:kmeans.demo.init.centroids"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s3.c2",
+          "offset": 1.6,
+          "dur": 0.6,
+          "tween": {
+            "centroidTicks": 0
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c1",
+          "hold": 0.4
+        },
+        {
+          "id": "s4.c2"
+        }
+      ],
+      "elements": {
+        "steps": {
+          "type": "StepCycle",
+          "slot": "sub",
+          "props": {
+            "steps": [
+              "$t:step.assign",
+              "$t:step.update"
+            ],
+            "active": 0
+          }
+        },
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.points",
+            "domain": "$data:kmeans.domain",
+            "centroids": "$data:kmeans.demo.init.centroids"
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.iteration",
+            "value": "$data:kmeans.demo.iterations[0].step",
+            "format": "int"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wcss",
+            "value": "$data:kmeans.demo.iterations[0].wcss",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s4.c1",
+          "offset": 0.6,
+          "dur": 1.8,
+          "macro": "recolour",
+          "args": {
+            "assignments": "$data:kmeans.demo.iterations[0].assignments",
+            "stagger": 0.6
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s4.c1",
+          "offset": 0.8,
+          "dur": 1.8,
+          "tween": {
+            "connectors": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s4.c2",
+          "offset": 0.2,
+          "dur": 1.0,
+          "tween": {
+            "voronoi": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c2",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeIn",
+          "anchor": "end"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c1",
+          "hold": 0.5
+        },
+        {
+          "id": "s5.c2",
+          "vars": {
+            "a": {
+              "ref": "$data:kmeans.demo.iterations[0].wcss",
+              "format": "int"
+            },
+            "b": {
+              "ref": "$data:kmeans.demo.iterations[0].wcssAfterUpdate",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "steps": {
+          "type": "StepCycle",
+          "slot": "sub",
+          "props": {
+            "steps": [
+              "$t:step.assign",
+              "$t:step.update"
+            ],
+            "active": 1
+          }
+        },
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.points",
+            "domain": "$data:kmeans.domain",
+            "assignments": "$data:kmeans.demo.iterations[0].assignments",
+            "centroids": "$data:kmeans.demo.iterations[0].centroids",
+            "connectors": 1,
+            "voronoi": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.iteration",
+            "value": "$data:kmeans.demo.iterations[0].step",
+            "format": "int"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wcss",
+            "value": "$data:kmeans.demo.iterations[0].wcss",
+            "format": "fixed1",
+            "colour": "aqua"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s5.c1",
+          "offset": 0.7,
+          "dur": 1.8,
+          "macro": "moveCentroids",
+          "args": {
+            "centroids": "$data:kmeans.demo.iterations[0].updatedCentroids"
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c1",
+          "offset": 2.5,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[0].wcssAfterUpdate",
+            "colour": "coral"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "mechanism",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c1",
+          "hold": 0.8
+        },
+        {
+          "id": "s6.c2",
+          "hold": 1.0
+        },
+        {
+          "id": "s6.c3",
+          "hold": 0.3,
+          "vars": {
+            "r": {
+              "ref": "$data:kmeans.demo.assignmentSteps",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "steps": {
+          "type": "StepCycle",
+          "slot": "sub",
+          "props": {
+            "steps": [
+              "$t:step.assign",
+              "$t:step.update"
+            ],
+            "active": 0
+          }
+        },
+        "badge": {
+          "type": "Badge",
+          "slot": "sub",
+          "props": {
+            "text": "$t:badge.converged",
+            "icon": "check",
+            "opacity": 0
+          }
+        },
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.points",
+            "domain": "$data:kmeans.domain",
+            "assignments": "$data:kmeans.demo.iterations[0].assignments",
+            "centroids": "$data:kmeans.demo.iterations[0].updatedCentroids",
+            "connectors": 1,
+            "voronoi": 1,
+            "centroidHistory": "$data:kmeans.demo.centroidHistory",
+            "trails": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.iteration",
+            "value": "$data:kmeans.demo.iterations[0].step",
+            "format": "int"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wcss",
+            "value": "$data:kmeans.demo.iterations[0].wcssAfterUpdate",
+            "format": "fixed1",
+            "colour": "coral"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "steps",
+          "at": "s6.c1",
+          "offset": 0.0,
+          "dur": 0.1,
+          "set": {
+            "active": 0
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c1",
+          "offset": 0.0,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[1].step"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c1",
+          "offset": 0.1,
+          "dur": 0.9,
+          "macro": "recolour",
+          "args": {
+            "assignments": "$data:kmeans.demo.iterations[1].assignments",
+            "stagger": 0
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c1",
+          "offset": 0.2,
+          "dur": 0.9,
+          "tween": {
+            "highlightT": 1
+          },
+          "set": {
+            "highlight": "$data:kmeans.demo.iterations[1].changedIndices"
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c1",
+          "offset": 0.6,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[1].wcss",
+            "colour": "aqua"
+          }
+        },
+        {
+          "target": "steps",
+          "at": "s6.c1",
+          "offset": 1.3,
+          "dur": 0.1,
+          "set": {
+            "active": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c1",
+          "offset": 1.3,
+          "dur": 0.6,
+          "tween": {
+            "highlightT": 0
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c1",
+          "offset": 1.3,
+          "dur": 1.1,
+          "macro": "moveCentroids",
+          "args": {
+            "centroids": "$data:kmeans.demo.iterations[1].updatedCentroids"
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c1",
+          "offset": 2.4,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[1].wcssAfterUpdate",
+            "colour": "coral"
+          }
+        },
+        {
+          "target": "steps",
+          "at": "s6.c2",
+          "offset": 0.0,
+          "dur": 0.1,
+          "set": {
+            "active": 0
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c2",
+          "offset": 0.0,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[2].step"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c2",
+          "offset": 0.1,
+          "dur": 0.9,
+          "macro": "recolour",
+          "args": {
+            "assignments": "$data:kmeans.demo.iterations[2].assignments",
+            "stagger": 0
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c2",
+          "offset": 0.2,
+          "dur": 0.7,
+          "tween": {
+            "highlightT": 1
+          },
+          "set": {
+            "highlight": "$data:kmeans.demo.iterations[2].changedIndices"
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c2",
+          "offset": 0.6,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[2].wcss",
+            "colour": "aqua"
+          }
+        },
+        {
+          "target": "steps",
+          "at": "s6.c2",
+          "offset": 1.3,
+          "dur": 0.1,
+          "set": {
+            "active": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c2",
+          "offset": 1.3,
+          "dur": 0.5,
+          "tween": {
+            "highlightT": 0
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c2",
+          "offset": 1.3,
+          "dur": 1.0,
+          "macro": "moveCentroids",
+          "args": {
+            "centroids": "$data:kmeans.demo.iterations[2].updatedCentroids"
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c2",
+          "offset": 2.3,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[2].wcssAfterUpdate",
+            "colour": "coral"
+          }
+        },
+        {
+          "target": "steps",
+          "at": "s6.c3",
+          "offset": 0.0,
+          "dur": 0.1,
+          "set": {
+            "active": 0
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c3",
+          "offset": 0.0,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[3].step"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c3",
+          "offset": 0.1,
+          "dur": 0.6,
+          "macro": "recolour",
+          "args": {
+            "assignments": "$data:kmeans.demo.iterations[3].assignments",
+            "stagger": 0
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c3",
+          "offset": 0.6,
+          "dur": 0.1,
+          "set": {
+            "value": "$data:kmeans.demo.iterations[3].wcss",
+            "colour": "#7CE8B0"
+          }
+        },
+        {
+          "target": "steps",
+          "at": "s6.c3",
+          "offset": 0.9,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "badge",
+          "at": "s6.c3",
+          "offset": 1.1,
+          "dur": 0.6,
+          "ease": "outBack",
+          "set": {
+            "scale": 0.8
+          },
+          "tween": {
+            "opacity": 1,
+            "scale": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s6.c3",
+          "offset": 1.6,
+          "dur": 1.2,
+          "tween": {
+            "trails": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "configuration",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s7.c1"
+        },
+        {
+          "id": "s7.c2",
+          "hold": 0.6
+        },
+        {
+          "id": "s7.c3"
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "ComparisonGrid",
+          "slot": "panel",
+          "props": {
+            "rows": 2,
+            "cols": 3,
+            "top": 40,
+            "reveal": 0,
+            "stagger": 0.8,
+            "cells": [
+              {
+                "heading": "K = 1",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.points",
+                  "domain": "$data:kmeans.domain",
+                  "assignments": "$data:kmeans.sweep[0].assignments",
+                  "centroids": "$data:kmeans.sweep[0].centroids",
+                  "pointRadius": 5.5,
+                  "glowScale": 0.6,
+                  "padding": {
+                    "top": 14,
+                    "right": 14,
+                    "bottom": 14,
+                    "left": 14
+                  }
+                }
+              },
+              {
+                "heading": "K = 2",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.points",
+                  "domain": "$data:kmeans.domain",
+                  "assignments": "$data:kmeans.sweep[1].assignments",
+                  "centroids": "$data:kmeans.sweep[1].centroids",
+                  "pointRadius": 5.5,
+                  "glowScale": 0.6,
+                  "padding": {
+                    "top": 14,
+                    "right": 14,
+                    "bottom": 14,
+                    "left": 14
+                  }
+                }
+              },
+              {
+                "heading": "K = 3",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.points",
+                  "domain": "$data:kmeans.domain",
+                  "assignments": "$data:kmeans.sweep[2].assignments",
+                  "centroids": "$data:kmeans.sweep[2].centroids",
+                  "pointRadius": 5.5,
+                  "glowScale": 0.6,
+                  "padding": {
+                    "top": 14,
+                    "right": 14,
+                    "bottom": 14,
+                    "left": 14
+                  }
+                }
+              },
+              {
+                "heading": "K = 4",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.points",
+                  "domain": "$data:kmeans.domain",
+                  "assignments": "$data:kmeans.sweep[3].assignments",
+                  "centroids": "$data:kmeans.sweep[3].centroids",
+                  "pointRadius": 5.5,
+                  "glowScale": 0.6,
+                  "padding": {
+                    "top": 14,
+                    "right": 14,
+                    "bottom": 14,
+                    "left": 14
+                  }
+                }
+              },
+              {
+                "heading": "K = 5",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.points",
+                  "domain": "$data:kmeans.domain",
+                  "assignments": "$data:kmeans.sweep[4].assignments",
+                  "centroids": "$data:kmeans.sweep[4].centroids",
+                  "pointRadius": 5.5,
+                  "glowScale": 0.6,
+                  "padding": {
+                    "top": 14,
+                    "right": 14,
+                    "bottom": 14,
+                    "left": 14
+                  }
+                }
+              },
+              {
+                "heading": "K = 6",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.points",
+                  "domain": "$data:kmeans.domain",
+                  "assignments": "$data:kmeans.sweep[5].assignments",
+                  "centroids": "$data:kmeans.sweep[5].centroids",
+                  "pointRadius": 5.5,
+                  "glowScale": 0.6,
+                  "padding": {
+                    "top": 14,
+                    "right": 14,
+                    "bottom": 14,
+                    "left": 14
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s7.c2",
+          "offset": 0.1,
+          "dur": 2.6,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "configuration",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s8.c1",
+          "hold": 0.4
+        },
+        {
+          "id": "s8.c2"
+        },
+        {
+          "id": "s8.c3",
+          "vars": {
+            "k": {
+              "ref": "$data:kmeans.elbow.k",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s8.c4"
+        }
+      ],
+      "elements": {
+        "chart": {
+          "type": "LineChart",
+          "slot": "panel",
+          "props": {
+            "series": [
+              {
+                "points": "$data:kmeans.elbow.points",
+                "colour": "#FFC08A"
+              }
+            ],
+            "xDomain": [
+              0.5,
+              8.5
+            ],
+            "yDomain": "$data:kmeans.elbow.yDomain",
+            "xTicks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "xLabel": "$t:axis.k",
+            "yLabel": "$t:hud.wcss",
+            "draw": 0,
+            "highlightX": "$data:kmeans.elbow.k",
+            "highlightT": 0,
+            "highlightLabel": "$t:s8.elbowLabel"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "chart",
+          "at": "s8.c1",
+          "offset": 0.3,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "draw": 1
+          }
+        },
+        {
+          "target": "chart",
+          "at": "s8.c3",
+          "offset": 0.4,
+          "dur": 0.8,
+          "ease": "outBack",
+          "tween": {
+            "highlightT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "application",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s9.c1",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c2",
+          "hold": 1.6
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:kmeans.segmentation.points",
+            "domain": "$data:kmeans.segmentation.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.visits",
+              "y": "$t:axis.spend"
+            },
+            "axesT": 0,
+            "glyph": "person",
+            "pointRadius": 10,
+            "padding": {
+              "top": 110,
+              "right": 70,
+              "bottom": 96,
+              "left": 70
+            },
+            "reveal": 0,
+            "revealStagger": 0.6,
+            "callouts": [
+              {
+                "at": "$data:kmeans.segmentation.standardised.centroids[0]",
+                "text": "$t:seg.occasional",
+                "series": 0,
+                "dx": 150,
+                "dy": 95
+              },
+              {
+                "at": "$data:kmeans.segmentation.standardised.centroids[1]",
+                "text": "$t:seg.loyal",
+                "series": 1,
+                "dx": 20,
+                "dy": -150
+              },
+              {
+                "at": "$data:kmeans.segmentation.standardised.centroids[2]",
+                "text": "$t:seg.highSpender",
+                "series": 2,
+                "dx": 260,
+                "dy": 10
+              }
+            ],
+            "calloutT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s9.c1",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "axesT": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s9.c1",
+          "offset": 0.8,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s9.c2",
+          "offset": 0.1,
+          "dur": 1.2,
+          "macro": "recolour",
+          "args": {
+            "assignments": "$data:kmeans.segmentation.standardised.assignments",
+            "stagger": 0.3
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s9.c2",
+          "offset": 1.2,
+          "dur": 2.4,
+          "ease": "linear",
+          "tween": {
+            "calloutT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s10",
+      "stage": "limitations",
+      "labelKey": "s10.label",
+      "titleKey": "s10.title",
+      "titleHighlightKey": "s10.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s10.c1"
+        },
+        {
+          "id": "s10.c2",
+          "hold": 0.3
+        },
+        {
+          "id": "s10.c4"
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "ComparisonGrid",
+          "slot": "panel",
+          "props": {
+            "rows": 1,
+            "cols": 2,
+            "top": 86,
+            "reveal": 0,
+            "stagger": 0.5,
+            "cells": [
+              {
+                "heading": "$t:s10.unscaled",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.segmentation.points",
+                  "domain": "$data:kmeans.segmentation.domain",
+                  "equalScale": false,
+                  "glyph": "auto",
+                  "assignments": "$data:kmeans.segmentation.raw.assignments",
+                  "centroids": "$data:kmeans.segmentation.raw.centroids",
+                  "pointRadius": 7,
+                  "padding": {
+                    "top": 30,
+                    "right": 24,
+                    "bottom": 30,
+                    "left": 24
+                  }
+                }
+              },
+              {
+                "heading": "$t:s10.scaled",
+                "type": "ScatterPlot",
+                "props": {
+                  "points": "$data:kmeans.segmentation.points",
+                  "domain": "$data:kmeans.segmentation.domain",
+                  "equalScale": false,
+                  "glyph": "auto",
+                  "assignments": "$data:kmeans.segmentation.standardised.assignments",
+                  "centroids": "$data:kmeans.segmentation.standardised.centroids",
+                  "pointRadius": 7,
+                  "padding": {
+                    "top": 30,
+                    "right": 24,
+                    "bottom": 30,
+                    "left": 24
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s10.c1",
+          "offset": 0.3,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s11",
+      "stage": "summary",
+      "labelKey": "s11.label",
+      "titleKey": "s11.title",
+      "titleHighlightKey": "s11.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s11.c1"
+        },
+        {
+          "id": "s11.c2",
+          "hold": 0.3
+        },
+        {
+          "id": "s11.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s11.i1",
+              "$t:s11.i2",
+              "$t:s11.i3",
+              "$t:s11.i4",
+              "$t:s11.i5"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s11.c1",
+          "offset": 0.1,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 0.8
+          }
+        },
+        {
+          "target": "card",
+          "at": "s11.c2",
+          "offset": 0.0,
+          "dur": 1.2,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

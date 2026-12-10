@@ -1,0 +1,29 @@
+/**
+ * Lesson index: static imports so the Remotion bundle contains every lesson's definition,
+ * generated maths data and language files. Adding a lesson = one entry here.
+ */
+import kmeansData from "../data/generated/kmeans.json";
+import kmeansEn from "../i18n/en/kmeans.json";
+import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
+import { Lesson, LessonSchema, Strings } from "./engine/schema";
+
+export type LessonBundle = {
+  lesson: Lesson;
+  data: Record<string, unknown>;
+  strings: Record<string, Strings>; // by language code
+};
+
+const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; strings: Record<string, Strings> }> = {
+  "ml.unsupervised.kmeans": {
+    lesson: kmeansLesson,
+    data: { kmeans: kmeansData },
+    strings: { en: kmeansEn as Strings },
+  },
+};
+
+export const LESSONS: Record<string, LessonBundle> = Object.fromEntries(
+  Object.entries(raw).map(([id, b]) => [id, { ...b, lesson: LessonSchema.parse(b.lesson) }])
+);
+
+export const LANGUAGES = ["en", "fr", "de", "ru"] as const;
+export type Lang = (typeof LANGUAGES)[number];

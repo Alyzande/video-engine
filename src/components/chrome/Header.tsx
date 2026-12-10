@@ -1,27 +1,33 @@
 import React from "react";
+import { fitText } from "@remotion/layout-utils";
 import { useCurrentFrame } from "remotion";
 import { progress } from "../../animation";
-import { branding, colours, fonts, layout, LessonStage, lessonStages, type } from "../../design/tokens";
+import { useFontsReady } from "../../design/fonts";
+import { brandFonts, BrandFontKey, branding, colours, fonts, layout, LessonStage, lessonStages, type } from "../../design/tokens";
 
-/** Personal-brand watermark, top right. */
-export const Branding: React.FC<{ name?: string }> = ({ name = branding.name }) => (
+/** Personal-brand watermark, top right. Typeface chosen in tokens (`branding.font`). */
+export const Branding: React.FC<{ name?: string; font?: BrandFontKey; style?: React.CSSProperties }> = ({ name = branding.name, font = branding.font, style }) => {
+  const bf = brandFonts[font];
+  return (
   <div
     style={{
       position: "absolute",
-      top: layout.brandingY - 26,
+      top: layout.brandingY - 28,
       right: layout.marginX,
       display: "flex",
       alignItems: "center",
       gap: 14,
-      padding: "10px 22px 10px 16px",
+      height: 60,
+      padding: "0 26px 0 18px",
       borderRadius: 999,
       border: `1.5px solid ${colours.panel.border}`,
       background: "rgba(6,26,28,0.6)",
-      fontFamily: fonts.sans,
-      fontWeight: 600,
-      fontSize: 28,
-      color: colours.text.primary,
-      letterSpacing: "0.02em",
+      fontFamily: `"${bf.family}"`,
+      fontWeight: bf.weight,
+      fontStyle: bf.style,
+      fontSize: bf.size,
+      color: colours.text.warm,
+      ...style,
     }}
   >
     <svg width={26} height={26} viewBox="0 0 26 26">
@@ -30,9 +36,10 @@ export const Branding: React.FC<{ name?: string }> = ({ name = branding.name }) 
       <path d="M8 20 A5 5 0 0 1 18 20" fill="none" stroke="#FF7F7A" strokeWidth={3} strokeLinecap="round" />
       <circle cx={13} cy={20} r={2.2} fill={colours.text.warm} />
     </svg>
-    {name}
+    <span style={{ lineHeight: 1, paddingBottom: 2 }}>{name}</span>
   </div>
-);
+  );
+};
 
 /**
  * Lesson rail: signature progress indicator showing the educational stage.
@@ -126,6 +133,10 @@ export const Title: React.FC<{ text: string; highlight?: string; colour?: string
 }) => {
   const frame = useCurrentFrame();
   const p = progress(frame, startFrame + 4, 18, "outCubic");
+  // Shrink to fit one line (down to 64px); beyond that the title wraps (flagged by QA checks).
+  const fontsReady = useFontsReady();
+  const fitted = !fontsReady ? size : fitText({ text, withinWidth: 1080 - layout.marginX * 2 - 8, fontFamily: fonts.sans, fontWeight: "800", letterSpacing: "-0.02em" }).fontSize;
+  size = Math.max(64, Math.min(size, Math.floor(fitted)));
   const i = highlight ? text.indexOf(highlight) : -1;
   const parts =
     i >= 0 && highlight

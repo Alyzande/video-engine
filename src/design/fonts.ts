@@ -2,8 +2,9 @@
  * Local font loading (no network). Subsets: Latin, Latin-ext (FR/DE), Cyrillic (RU), Greek (Σ, μ, σ).
  * Rendering waits (delayRender) until every face is ready, so no frame is drawn in a fallback font.
  */
+import { useEffect, useState } from "react";
 import { continueRender, delayRender, staticFile } from "remotion";
-import { fonts } from "./tokens";
+import { brandFonts, fonts } from "./tokens";
 
 const RANGES = {
   latin:
@@ -20,6 +21,18 @@ const FACES: Array<{ family: string; file: string; weights: number[] }> = [
 ];
 
 let started = false;
+let ready = false;
+let resolveReady: () => void = () => {};
+const readyPromise = new Promise<void>((r) => (resolveReady = r));
+
+/** True once all faces are loaded. Text measurement must wait for this (measureText caches results). */
+export function useFontsReady(): boolean {
+  const [ok, setOk] = useState(ready);
+  useEffect(() => {
+    if (!ok) readyPromise.then(() => setOk(true));
+  }, [ok]);
+  return ok;
+}
 
 export function ensureFonts(): void {
   if (started || typeof document === "undefined") return;
@@ -39,10 +52,24 @@ export function ensureFonts(): void {
       }
     }
   }
+  for (const b of Object.values(brandFonts)) {
+    const ff = new FontFace(b.family, `url(${staticFile(`fonts/${b.file}.woff2`)}) format("woff2")`, {
+      weight: String(b.weight),
+      style: b.style,
+    });
+    document.fonts.add(ff);
+    loads.push(ff.load());
+  }
   Promise.all(loads)
-    .then(() => continueRender(handle))
+    .then(() => {
+      ready = true;
+      resolveReady();
+      continueRender(handle);
+    })
     .catch((err) => {
       console.error("Font loading failed", err);
+      ready = true;
+      resolveReady();
       continueRender(handle);
     });
 }

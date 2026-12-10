@@ -159,3 +159,14 @@ def test_committed_json_is_up_to_date():
     r = subprocess.run([sys.executable, str(ROOT / "compute" / "run.py"), "kmeans", "--check"],
                        capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_changed_indices_and_history(data):
+    its = data["demo"]["iterations"]
+    for prev, it in zip(its, its[1:]):
+        changed = np.flatnonzero(np.asarray(prev["assignments"]) != np.asarray(it["assignments"]))
+        assert np.asarray(it["changedIndices"]).tolist() == changed.tolist() and it["changedCount"] == len(changed)
+    hist = data["demo"]["centroidHistory"]
+    assert np.allclose(hist[0], data["demo"]["init"]["centroids"])
+    assert np.allclose(hist[-1], data["demo"]["finalCentroids"])
+    assert [p[1] for p in data["elbow"]["points"]] == [s["wcss"] for s in data["sweep"]]
