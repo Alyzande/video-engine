@@ -6,6 +6,8 @@ import { StyleFrame, StyleFrameProps } from "./compositions/StyleFrame";
 import { video } from "./design/tokens";
 import { LESSONS } from "./lessons";
 
+const VOICES = ["alyzande", "google"];
+
 /** One LessonVideo composition per (lesson, language) that has a language file. */
 export const RemotionRoot: React.FC = () => (
   <>
@@ -23,6 +25,24 @@ export const RemotionRoot: React.FC = () => (
           defaultProps={{ lessonId: id, lang }}
         />
       ))
+    )}
+    {/* Voiced versions: render once public/audio/<lang>/<lesson>/<voice>/manifest.json exists. */}
+    {Object.entries(LESSONS).flatMap(([id, b]) =>
+      Object.keys(b.strings).flatMap((lang) =>
+        VOICES.map((voice) => (
+          <Composition<any, LessonVideoProps>
+            key={`${id}-${lang}-${voice}`}
+            id={`${id.split(".").pop()}-${lang}-${voice}`}
+            component={LessonVideo}
+            calculateMetadata={calculateLessonMetadata}
+            durationInFrames={300}
+            fps={video.fps}
+            width={video.width}
+            height={video.height}
+            defaultProps={{ lessonId: id, lang, voice }}
+          />
+        ))
+      )
     )}
     {(["intro", "assign", "converged"] as const).map((variant) => (
       <Still key={variant} id={`StyleFrame-${variant}`} component={StyleFrame as React.FC<StyleFrameProps>} width={video.width} height={video.height} defaultProps={{ variant }} />

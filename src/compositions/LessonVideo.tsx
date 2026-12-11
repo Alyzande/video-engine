@@ -3,7 +3,7 @@
  * Nothing in here is specific to any topic.
  */
 import React, { useMemo } from "react";
-import { AbsoluteFill, CalculateMetadataFunction, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, CalculateMetadataFunction, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { progress } from "../animation";
 import { Background } from "../components/chrome/Background";
 import { Caption, CaptionCue } from "../components/chrome/Caption";
@@ -15,27 +15,43 @@ import { expand, prepare, evaluate, TimedStep } from "../engine/animate";
 import { DataBag, resolveRef } from "../engine/refs";
 import { REGISTRY } from "../engine/registry";
 import { Lesson, SceneSpec, Strings } from "../engine/schema";
-import { buildTimeline, ResolvedScene, Timeline } from "../engine/timeline";
+import { AudioManifest, buildTimeline, ResolvedScene, Timeline } from "../engine/timeline";
 import { LESSONS } from "../lessons";
 
 ensureFonts();
 
-export type LessonVideoProps = { lessonId: string; lang: string };
+/**
+ * voice: omit for a silent video with estimated timing; otherwise the folder name under
+ * public/audio/<lang>/<lesson>/ (e.g. "alyzande", "google"). calculateMetadata loads its
+ * manifest.json and passes it on as `audio`, so timing follows the real recording.
+ */
+export type LessonVideoProps = { lessonId: string; lang: string; voice?: string; audio?: AudioManifest };
 
 const TRANS = 9; // crossfade frames between scenes
 
-export function loadLesson(lessonId: string, lang: string) {
+export function loadLesson(lessonId: string, lang: string, audio?: AudioManifest) {
   const b = LESSONS[lessonId];
   if (!b) throw new Error(`Unknown lesson ${lessonId}`);
   const strings = b.strings[lang];
   if (!strings) throw new Error(`Lesson ${lessonId} has no "${lang}" language file`);
-  const timeline = buildTimeline(b.lesson, strings, b.data, lang, video.fps);
+  const timeline = buildTimeline(b.lesson, strings, b.data, lang, video.fps, audio);
   return { ...b, strings, timeline };
 }
 
-export const calculateLessonMetadata: CalculateMetadataFunction<LessonVideoProps> = ({ props }) => {
-  const { timeline } = loadLesson(props.lessonId, props.lang);
-  return { durationInFrames: timeline.durationInFrames + TRANS };
+export const calculateLessonMetadata: CalculateMetadataFunction<LessonVideoProps> = async ({ props }) => {
+  let audio: AudioManifest | undefined;
+  if (props.voice) {
+    const short = props.lessonId.split(".").pop();
+    const url = staticFile(`audio/${props.lang}/${short}/${props.voice}/manifest.json`);
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`No narration for voice "${props.voice}": ${url} not found. Run the splitter or TTS step first.`);
+    audio = (await res.json()) as AudioManifest;
+    const { lesson } = LESSONS[props.lessonId];
+    const missing = lesson.scenes.flatMap((s) => s.cues.map((c) => c.id)).filter((id) => !audio![id]);
+    if (missing.length) throw new Error(`Voice "${props.voice}" is missing clips for: ${missing.join(", ")}`);
+  }
+  const { timeline } = loadLesson(props.lessonId, props.lang, audio);
+  return { durationInFrames: timeline.durationInFrames + TRANS, props: { ...props, audio } };
 };
 
 const accentColour = (name: string) => (name === "brand" ? colours.accent.brand : series.find((s) => s.name === name)?.colour ?? name);
@@ -146,9 +162,9 @@ const SceneView: React.FC<{
   );
 };
 
-export const LessonVideo: React.FC<LessonVideoProps> = ({ lessonId, lang }) => {
+export const LessonVideo: React.FC<LessonVideoProps> = ({ lessonId, lang, audio }) => {
   const frame = useCurrentFrame();
-  const { lesson, data, strings, timeline } = useMemo(() => loadLesson(lessonId, lang), [lessonId, lang]);
+  const { lesson, data, strings, timeline } = useMemo(() => loadLesson(lessonId, lang, audio), [lessonId, lang, audio]);
   const prepared = useMemo(() => lesson.scenes.map((s, i) => prepareScene(s, timeline.scenes[i], data, strings)), [lesson, timeline, data, strings]);
 
   const current = timeline.scenes.find((s) => frame >= s.startFrame && frame < s.endFrame) ?? timeline.scenes[timeline.scenes.length - 1];
@@ -172,6 +188,13 @@ export const LessonVideo: React.FC<LessonVideoProps> = ({ lessonId, lang }) => {
         <SceneView key={s.id} scene={s} rs={timeline.scenes[i]} elements={prepared[i]} strings={strings} lang={lang} lesson={lesson} isFirst={i === 0} isLast={i === lesson.scenes.length - 1} />
       ))}
       <Caption cues={cues} />
+      {timeline.cues.map((c) =>
+        c.audioFile ? (
+          <Sequence key={c.id} from={c.startFrame} durationInFrames={c.endFrame - c.startFrame + TRANS} layout="none">
+            <Audio src={staticFile(c.audioFile)} />
+          </Sequence>
+        ) : null
+      )}
     </AbsoluteFill>
   );
 };

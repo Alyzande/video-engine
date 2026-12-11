@@ -98,3 +98,12 @@ Fonts: SIL Open Font License 1.1 (see `public/fonts/OFL-*.txt`). NumPy and sciki
 
 Spoken numbers use placeholders bound to data (`"vars": {"w": {"ref": "$data:…wcss", "format": "int"}}`),
 so narration can never disagree with the maths, and numbers are formatted for each language (89.3 / 89,3).
+
+## Narration
+
+1. `npm run voiceover -- kmeans en` writes the recording script, the Google TTS script and `tts-input.json` to `review/kmeans/en/`.
+2. Record the whole script in one take (pauses between lines), export a mono WAV.
+3. `npm run split -- path/to/take.wav --lesson kmeans --lang en --voice alyzande` normalises loudness (-16 LUFS), finds the line breaks, and writes one clip per cue plus `manifest.json` to `public/audio/en/kmeans/alyzande/` and a report to `review/kmeans/en/split-alyzande.md`. Fixes go in `review/kmeans/en/split-alyzande.overrides.json` (`cut` ranges for fluffed lines, or forced `boundaries`).
+4. Render `kmeans-en-alyzande` (or `kmeans-en-google`): the timeline now follows the real recording.
+
+`public/audio/` is not committed (large WAVs); keep the original takes safe elsewhere.

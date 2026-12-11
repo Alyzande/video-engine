@@ -12,11 +12,12 @@
     "test:math": "python3 -m pytest math/tests -q",
     "typecheck": "tsc --noEmit",
     "voiceover": "tsx scripts/voiceover.ts",
+    "split": "python3 audio/split_take.py",
     "script": "tsx scripts/script-report.ts",
     "storyboard": "tsx scripts/contact-sheet.ts",
     "srt": "tsx scripts/export-srt.ts",
     "preview": "remotion render kmeans-en out/kmeans-en-preview.mp4 --scale 0.5 --crf 28",
-    "check": "tsc --noEmit && vitest run && python3 -m pytest compute/tests -q && python3 compute/run.py kmeans --check"
+    "check": "tsc --noEmit && vitest run && python3 -m pytest compute/tests audio/tests -q && python3 compute/run.py kmeans --check"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "5.3.1",
