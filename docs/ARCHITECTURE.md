@@ -315,11 +315,18 @@ The demo seed is chosen so that convergence takes several visible iterations (fo
 | 1 | Brand | **Resolved:** personal brand, name **Alyzande**. No logo; the name appears as a watermark |
 | 2 | Visual identity | **Resolved in direction:** your lagoon palette adapted for dark video (§1.3). Final sign-off happens on the style-frame still |
 | 3 | Duration | **Resolved:** 90–120 s |
-| 4 | Narration | **Open:** you are evaluating (a) your own voice recorded in Audacity and (b) Google Cloud TTS. The pipeline supports both: a WAV per cue, or a provider script |
+| 4 | Narration | **Resolved:** two versions of every video: (1) Alyzande's own voice, recorded in Audacity in **one take per video** and split per cue by a tool; (2) a female en-GB Google Cloud TTS voice. Scripts: `npm run voiceover -- kmeans en` |
 | 5 | Remotion licence | **Resolved:** the free licence covers individuals, including commercial use, so a personal brand qualifies. Revisit only if this becomes work for an employer of 4 or more people |
-| 6 | UK English spelling | **Assumed yes** (please confirm) |
+| 6 | UK English spelling | **Resolved:** en-GB for now; recheck if the videos gain interest outside the UK |
 | 7 | FR/DE/RU review | **Resolved:** you review. Mitigation: a technical **glossary per language**, with standard terms sourced from scikit-learn's localised docs and academic usage, flagged for your approval, plus a back-translation report |
 | 8 | Background music | **Resolved:** none |
+| 9 | Watermark font | **Resolved:** Cormorant Garamond italic |
+| 10 | "Illustrative/synthetic data" tag | **Resolved:** shown only when the numbers have a strong chance of being misunderstood as real (e.g. sector application videos that name a bank or retailer type). Not on theory videos, where brief thought makes it clear |
+| 11 | Topic order | **Resolved:** publishing order mixed across areas. Next three after K-means: linear regression, gradient descent, precision/recall |
+| 12 | Deep learning | **Resolved:** reduced to 5 topics; experiment tracking folded into pipelines |
+| 13 | Application videos | **Resolved:** practical and sector-specific. In the main 60: banking card fraud detection; wholesale/warehouse customer churn; fashion retail store demand forecasting; lending credit scoring. Companion series: manufacturing predictive maintenance; insurance claims email triage; NHS scan screening support; online grocery recommendations |
+| 14 | Code | **Resolved (option C):** each topic gets an explainer (type 1); selected topics also get a separate code-along video (type 2: visualisation above, synchronised code below, our own style). Language coverage of code-alongs still open |
+| 15 | K-means length | **Open:** current estimate ~130 s vs 90–120 s target. Options: accept up to ~2:15, drop the recap, or drop the k-means++ line |
 
 **Version control:** GitHub is not connected yet. The work lives in this container, which is temporary. I will provide a downloadable archive at the end of each phase until GitHub is connected.
 

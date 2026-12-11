@@ -1,0 +1,123 @@
+{
+ "lesson": "ml.unsupervised.kmeans",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here are sixty data points. None of them has a label."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can an algorithm find the groups on its own?"
+  },
+  {
+   "id": "s2.c1",
+   "text": "K-means splits data into K clusters, each with a centre, called a centroid."
+  },
+  {
+   "id": "s2.c3",
+   "text": "The goal: keep every point close to its centroid, by minimising the total squared distance."
+  },
+  {
+   "id": "s3.c1",
+   "text": "First, choose K. Here, it's three."
+  },
+  {
+   "id": "s3.c2",
+   "text": "Then place three centroids at random."
+  },
+  {
+   "id": "s3.c3",
+   "text": "Libraries use a smarter start, k-means plus plus, but random shows the idea."
+  },
+  {
+   "id": "s4.c1",
+   "text": "Step one, assign: each point joins its nearest centroid."
+  },
+  {
+   "id": "s4.c2",
+   "text": "Dashed lines mark each centroid's territory."
+  },
+  {
+   "id": "s5.c1",
+   "text": "Step two, update: each centroid moves to the mean of its points."
+  },
+  {
+   "id": "s5.c2",
+   "text": "The total squared distance drops from four hundred and seven to two hundred and forty-nine."
+  },
+  {
+   "id": "s6.c1",
+   "text": "Then repeat: points switch clusters, and the centroids follow."
+  },
+  {
+   "id": "s6.c2",
+   "text": "Each round, fewer points move."
+  },
+  {
+   "id": "s6.c3",
+   "text": "In round four nothing changes: the algorithm has converged."
+  },
+  {
+   "id": "s7.c1",
+   "text": "But how do we choose K?"
+  },
+  {
+   "id": "s7.c2",
+   "text": "Here's the same data with K from one to six."
+  },
+  {
+   "id": "s7.c3",
+   "text": "More clusters always fit tighter, so the lowest distance isn't the answer."
+  },
+  {
+   "id": "s8.c1",
+   "text": "Plot the total squared distance for each K."
+  },
+  {
+   "id": "s8.c2",
+   "text": "It falls steeply, then levels off."
+  },
+  {
+   "id": "s8.c3",
+   "text": "The bend, or elbow, at K equals three is a good choice."
+  },
+  {
+   "id": "s8.c4",
+   "text": "Real data is rarely this tidy: treat the elbow as a guide, not a rule."
+  },
+  {
+   "id": "s9.c1",
+   "text": "In practice, cluster customers by visits per month and spend per visit,"
+  },
+  {
+   "id": "s9.c2",
+   "text": "and three segments emerge: occasional visitors, loyal regulars and high spenders."
+  },
+  {
+   "id": "s10.c1",
+   "text": "One catch: K-means compares raw distances."
+  },
+  {
+   "id": "s10.c2",
+   "text": "Unscaled, spend in pounds swamps visits, and the segments come out wrong. Standardise first, and they're found."
+  },
+  {
+   "id": "s10.c4",
+   "text": "It's also pulled by outliers, and expects round clusters of similar size."
+  },
+  {
+   "id": "s11.c1",
+   "text": "Recap: choose K, assign, update, and repeat until nothing changes."
+  },
+  {
+   "id": "s11.c2",
+   "text": "Scale your features, and choose K with care."
+  },
+  {
+   "id": "s11.c3",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

@@ -142,7 +142,7 @@ export const motion = {
 
 export const branding = {
   name: "Alyzande",
-  font: "dancing" as BrandFontKey,
+  font: "cormorant" as BrandFontKey,
   tagline: "Machine learning, visualised",
 } as const;
 
