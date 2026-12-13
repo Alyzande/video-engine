@@ -1,0 +1,87 @@
+{
+ "lesson": "ml.evaluation.pr",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Imagine one thousand card payments, and ten of them are fraud."
+  },
+  {
+   "id": "s1.c2",
+   "text": "A model that says \"never fraud\" is ninety-nine percent accurate, and completely useless."
+  },
+  {
+   "id": "s2.c3",
+   "text": "So split the predictions four ways."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Fraud caught: true positives. Good payments flagged: false positives."
+  },
+  {
+   "id": "s2.c5",
+   "text": "Fraud missed: false negatives. And good payments left alone: true negatives."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Precision asks: of the payments we flagged, how many really were fraud?"
+  },
+  {
+   "id": "s3.c7",
+   "text": "Here, eight of fourteen: fifty-seven percent."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Recall asks: of all the fraud, how much did we catch?"
+  },
+  {
+   "id": "s4.c9",
+   "text": "Here, eight of ten: eighty percent."
+  },
+  {
+   "id": "s5.c10",
+   "text": "The model gives each payment a risk score, and we choose the cut-off."
+  },
+  {
+   "id": "s5.c11",
+   "text": "Lower it, and we catch more fraud, but flag more good customers."
+  },
+  {
+   "id": "s5.c12",
+   "text": "Raise it, and we flag fewer good customers, but miss more fraud."
+  },
+  {
+   "id": "s6.c13",
+   "text": "You can't usually max out both. This curve shows the trade-off."
+  },
+  {
+   "id": "s7.c14",
+   "text": "A spam filter needs high precision, so real emails aren't binned."
+  },
+  {
+   "id": "s7.c15",
+   "text": "Screening for a common condition, like diabetes, needs high recall: a false alarm means a second test, but a missed case goes untreated."
+  },
+  {
+   "id": "s8.c16",
+   "text": "To sum up both in one number, use the Fone score, a balance of the two."
+  },
+  {
+   "id": "s8.c17",
+   "text": "Here, Fone is zero point six seven."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Recap: accuracy can mislead when one class is rare."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Check precision and recall, and choose the cut-off for the cost of each mistake."
+  },
+  {
+   "id": "s9.c20",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

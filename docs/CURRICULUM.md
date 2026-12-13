@@ -9,7 +9,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | Batch | Videos | Status |
 |---|---|---|
 | 1 | K-means | ✅ |
-| 2 | Linear regression · Gradient descent · Precision and recall | 🟡 linear regression and gradient descent rendered (deliverables, awaiting review) · 🛠 precision and recall next |
+| 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 📝 scripts out for review |
 | 4 | (proposed) Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ○ |
 
@@ -73,7 +73,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Evaluating models (5)*
 31. Confusion matrix ○
-32. Precision, recall and F1 📝 (batch 2)
+32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ ○
 34. Regression metrics: MAE, RMSE, R² ★ ○
 35. Cross-validation and tuning ○
