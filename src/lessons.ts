@@ -8,6 +8,9 @@ import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
 import dtreeData from "../data/generated/dtree.json";
 import dtreeEn from "../i18n/en/dtree.json";
 import dtreeLesson from "../lessons/dtree/dtree.lesson.json";
+import leakData from "../data/generated/leak.json";
+import leakEn from "../i18n/en/leak.json";
+import leakLesson from "../lessons/leak/leak.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
@@ -50,6 +53,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: dtreeLesson,
     data: { dtree: dtreeData },
     strings: { en: dtreeEn as Strings },
+  },
+  "ml.data.leak": {
+    lesson: leakLesson,
+    data: { leak: leakData },
+    strings: { en: leakEn as Strings },
   },
 };
 

@@ -1,0 +1,103 @@
+1
+00:00:00,267 --> 00:00:06,667
+A model scores 99 percent in testing,
+then fails in the real world.
+
+2
+00:00:06,667 --> 00:00:08,467
+What went wrong?
+
+3
+00:00:09,033 --> 00:00:12,833
+A model must be judged on
+data it has never seen.
+
+4
+00:00:12,833 --> 00:00:17,467
+So before training, set aside
+a test set, and don't touch it.
+
+5
+00:00:18,033 --> 00:00:23,100
+A model can fit its training data
+perfectly, and still fail on new data.
+
+6
+00:00:23,100 --> 00:00:25,867
+The test set is how you find out.
+
+7
+00:00:26,633 --> 00:00:31,200
+Data leakage is when information from
+the test set, or from the future,
+
+8
+00:00:31,200 --> 00:00:32,767
+sneaks into training.
+
+9
+00:00:32,767 --> 00:00:36,367
+The model looks brilliant,
+because it has seen the answers.
+
+10
+00:00:36,933 --> 00:00:42,633
+A common leak: scaling, or filling gaps,
+using statistics from all the data,
+
+11
+00:00:42,633 --> 00:00:44,233
+test set included.
+
+12
+00:00:44,233 --> 00:00:49,433
+Fit those steps on the training data
+only, then apply them to the test data.
+
+13
+00:00:50,200 --> 00:00:54,733
+With time series, a random split
+lets the model learn from the future.
+
+14
+00:00:54,733 --> 00:00:59,900
+Split by date instead: train on
+the past, test on what came after.
+
+15
+00:01:00,667 --> 00:01:03,833
+Sometimes a feature only
+exists because of the outcome,
+
+16
+00:01:03,833 --> 00:01:08,233
+like the date an account closed,
+when you're predicting who leaves.
+
+17
+00:01:08,233 --> 00:01:13,433
+Ask of every feature: would I really
+know this at the moment of prediction?
+
+18
+00:01:14,200 --> 00:01:18,867
+Tune your model on a separate validation
+set, and touch the test set once,
+
+19
+00:01:18,867 --> 00:01:20,167
+at the end.
+
+20
+00:01:21,133 --> 00:01:27,533
+Recap: split first, fit preprocessing on
+training data only, split time by date,
+
+21
+00:01:27,533 --> 00:01:30,233
+and question every feature.
+
+22
+00:01:30,233 --> 00:01:33,533
+Follow for more machine
+learning, visualised.

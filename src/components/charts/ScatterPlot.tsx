@@ -90,6 +90,10 @@ export type ScatterPlotProps = {
   squares?: number;
   /** Static extra lines (e.g. before/after an outlier, extrapolation). */
   lines?: readonly RefLine[];
+  /** A curve through data points (polyline in data space), drawn left to right with `curveT`. */
+  curve?: readonly Vec[] | null;
+  curveT?: number;
+  curveColour?: string;
   /** Dashed read-off: up from the x-axis to (x, y), then across to the y-axis. 0..1. */
   guide?: Guide | null;
   guideT?: number;
@@ -147,6 +151,9 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
     residuals = 0,
     squares = 0,
     lines = [],
+    curve = null,
+    curveT = 1,
+    curveColour = "lime",
     guide = null,
     guideT = 0,
     xTicks = [],
@@ -318,6 +325,10 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
               strokeDasharray={l.dashed ? "14 12" : undefined} />
           );
         })}
+        {curve && curveT > 0 && (
+          <polyline points={curve.slice(0, Math.max(2, Math.round(curve.length * clamp01(curveT)))).map((p) => `${sx(p[0])},${sy(p[1])}`).join(" ")}
+            fill="none" stroke={colourOf(curveColour)} strokeWidth={6} strokeLinecap="round" strokeLinejoin="round" />
+        )}
         {hasLine && residuals > 0 &&
           points.map((p, i) => {
             const t = staggered(residuals, i, n, 0.5);

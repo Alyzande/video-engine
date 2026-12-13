@@ -12,6 +12,8 @@ import { PRCurve } from "../components/charts/PRCurve";
 import { ScoreCurves } from "../components/charts/ScoreCurves";
 import { TreeDiagram } from "../components/charts/TreeDiagram";
 import { TreePlot } from "../components/charts/TreePlot";
+import { DataTable } from "../components/charts/DataTable";
+import { DotPlot } from "../components/charts/DotPlot";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
@@ -61,6 +63,8 @@ export const REGISTRY: Record<string, Renderer> = {
   PaymentGrid: (p, c) => <PaymentGrid {...(p as any)} width={c.width} height={c.height} />,
   ScoreCurves: (p, c) => <ScoreCurves {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   PRCurve: (p, c) => <PRCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DataTable: (p, c) => <DataTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DotPlot: (p, c) => <DotPlot {...(p as any)} width={c.width} height={c.height} />,
   CardPair: (p, c) => <CardPair {...(p as any)} width={c.width} height={c.height} />,
   TreePlot: (p, c) => <TreePlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
   TreeDiagram: (p, c) => <TreeDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

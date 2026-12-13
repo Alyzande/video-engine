@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.data.leak",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A model scores ninety-nine percent in testing, then fails in the real world."
+  },
+  {
+   "id": "s1.c2",
+   "text": "What went wrong?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A model must be judged on data it has never seen."
+  },
+  {
+   "id": "s2.c4",
+   "text": "So before training, set aside a test set, and don't touch it."
+  },
+  {
+   "id": "s3.c5",
+   "text": "A model can fit its training data perfectly, and still fail on new data."
+  },
+  {
+   "id": "s3.c6",
+   "text": "The test set is how you find out."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Data leakage is when information from the test set, or from the future, sneaks into training."
+  },
+  {
+   "id": "s4.c8",
+   "text": "The model looks brilliant, because it has seen the answers."
+  },
+  {
+   "id": "s5.c9",
+   "text": "A common leak: scaling, or filling gaps, using statistics from all the data, test set included."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Fit those steps on the training data only, then apply them to the test data."
+  },
+  {
+   "id": "s6.c11",
+   "text": "With time series, a random split lets the model learn from the future."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Split by date instead: train on the past, test on what came after."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Sometimes a feature only exists because of the outcome, like the date an account closed, when you're predicting who leaves."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Ask of every feature: would I really know this at the moment of prediction?"
+  },
+  {
+   "id": "s8.c15",
+   "text": "Tune your model on a separate validation set, and touch the test set once, at the end."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Recap: split first, fit preprocessing on training data only, split time by date, and question every feature."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

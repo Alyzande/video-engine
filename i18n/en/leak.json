@@ -1,0 +1,185 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Train/test splits and data leakage",
+ "lesson.titleHighlight": "data leakage",
+ "category": "Preparing data",
+ "thumb.title": "Why your model scored 99% and failed",
+ "thumb.highlight": "99%",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a model must be tested on data it has never seen.",
+ "obj.2": "Recognise three common leaks: preprocessing, time and target-derived features.",
+ "obj.3": "Use a validation set for tuning and keep the test set for one final check.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "Overfitting",
+ "stage.mechanism": "Leak one",
+ "stage.configuration": "Leak two",
+ "stage.limitations": "Leak three",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "card.test.title": "In testing",
+ "card.test.tag": "ACCURACY",
+ "card.test.body": "Looks ready to ship.",
+ "card.prod.title": "In production",
+ "card.prod.tag": "ACCURACY",
+ "card.prod.body": "On real customers, a month later.",
+ "col.signup": "JOINED",
+ "col.plan": "PLAN",
+ "col.spend": "SPEND",
+ "col.closed": "CLOSED ON",
+ "col.left": "LEFT?",
+ "plan.basic": "Basic",
+ "plan.plus": "Plus",
+ "yes": "Yes",
+ "no": "No",
+ "pile.train": "TRAIN",
+ "pile.val": "VALIDATION",
+ "pile.test": "TEST",
+ "axis.input": "Input",
+ "axis.output": "Output",
+ "axis.spend": "MONTHLY SPEND",
+ "hud.trainErr": "TRAIN ERROR",
+ "hud.testErr": "TEST ERROR",
+ "dots.train": "Training rows",
+ "dots.test": "Test rows",
+ "mean.all": "MEAN, ALL ROWS",
+ "mean.train": "MEAN, TRAIN ONLY",
+ "s2.label": "Why we split",
+ "s2.title": "Lock the test set away",
+ "s2.highlight": "Lock",
+ "s3.label": "Overfitting",
+ "s3.title": "Perfect on training, wrong on new data",
+ "s3.highlight": "wrong",
+ "s4.label": "Leakage",
+ "s4.title": "When the test set leaks",
+ "s4.highlight": "leaks",
+ "s5.label": "Preprocessing",
+ "s5.title": "Fit preprocessing on training data",
+ "s5.highlight": "training data",
+ "s6.label": "Time",
+ "s6.title": "Don't learn from the future",
+ "s6.highlight": "future",
+ "s7.label": "Leaky features",
+ "s7.title": "The answer in disguise",
+ "s7.highlight": "in disguise",
+ "s8.label": "Validation",
+ "s8.title": "Three piles, not two",
+ "s8.highlight": "Three piles",
+ "s9.label": "Recap",
+ "s9.title": "Avoiding leakage in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Split first, and lock the test set away",
+ "s9.i2": "Fit preprocessing on training data only",
+ "s9.i3": "Split time series by date",
+ "s9.i4": "Ask if you'd really know each feature in time",
+ "s1.c1": {
+  "say": "A model scores 99 percent in testing, then fails in the real world.",
+  "emphasis": [
+   "fails"
+  ]
+ },
+ "s1.c2": {
+  "say": "What went wrong?",
+  "emphasis": [
+   "wrong"
+  ]
+ },
+ "s2.c3": {
+  "say": "A model must be judged on data it has never seen.",
+  "emphasis": [
+   "never seen"
+  ]
+ },
+ "s2.c4": {
+  "say": "So before training, set aside a test set, and don't touch it.",
+  "emphasis": [
+   "don't touch it"
+  ]
+ },
+ "s3.c5": {
+  "say": "A model can fit its training data perfectly, and still fail on new data.",
+  "emphasis": [
+   "perfectly"
+  ]
+ },
+ "s3.c6": {
+  "say": "The test set is how you find out.",
+  "emphasis": [
+   "find out"
+  ]
+ },
+ "s4.c7": {
+  "say": "Data leakage is when information from the test set, or from the future, sneaks into training.",
+  "emphasis": [
+   "sneaks into training"
+  ]
+ },
+ "s4.c8": {
+  "say": "The model looks brilliant, because it has seen the answers.",
+  "emphasis": [
+   "seen the answers"
+  ]
+ },
+ "s5.c9": {
+  "say": "A common leak: scaling, or filling gaps, using statistics from all the data, test set included.",
+  "emphasis": [
+   "test set included"
+  ]
+ },
+ "s5.c10": {
+  "say": "Fit those steps on the training data only, then apply them to the test data.",
+  "emphasis": [
+   "training data only"
+  ]
+ },
+ "s6.c11": {
+  "say": "With time series, a random split lets the model learn from the future.",
+  "emphasis": [
+   "the future"
+  ]
+ },
+ "s6.c12": {
+  "say": "Split by date instead: train on the past, test on what came after.",
+  "emphasis": [
+   "by date"
+  ]
+ },
+ "s7.c13": {
+  "say": "Sometimes a feature only exists because of the outcome, like the date an account closed, when you're predicting who leaves.",
+  "emphasis": [
+   "because of the outcome"
+  ]
+ },
+ "s7.c14": {
+  "say": "Ask of every feature: would I really know this at the moment of prediction?",
+  "emphasis": [
+   "moment of prediction"
+  ]
+ },
+ "s8.c15": {
+  "say": "Tune your model on a separate validation set, and touch the test set once, at the end.",
+  "emphasis": [
+   "once"
+  ]
+ },
+ "s9.c16": {
+  "say": "Recap: split first, fit preprocessing on training data only, split time by date, and question every feature.",
+  "emphasis": [
+   "question every feature"
+  ]
+ },
+ "s9.c17": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Why your model scored 99% and failed.\n\nA test score only means something if the model has never seen the test data. Data leakage is when information from the test set, or from the future, sneaks into training, and the score looks far better than reality.\n\nThree leaks to watch for:\n• Preprocessing: scaling or filling gaps with statistics from all the data. Fit those steps on the training data only.\n• Time: a random split lets the model learn from the future. Split by date.\n• Leaky features: a column that only exists because of the outcome, like the date an account closed when predicting who leaves.\n\nTune on a validation set, and touch the test set once, at the end.\n\n#MachineLearning #DataScience #DataLeakage #MLOps #Apprenticeships",
+ "card.test.big": "99%",
+ "card.prod.big": "61%"
+}

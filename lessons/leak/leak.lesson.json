@@ -1,0 +1,847 @@
+{
+  "id": "ml.data.leak",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.linreg"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    120
+  ],
+  "data": {
+    "leak": "data/generated/leak.json"
+  },
+  "references": [
+    {
+      "title": "Kaufman, S., Rosset, S., Perlich, C. & Stitelman, O. (2012). Leakage in data mining: formulation, detection, and avoidance. ACM Transactions on Knowledge Discovery from Data 6(4).",
+      "url": "https://doi.org/10.1145/2382577.2382579"
+    },
+    {
+      "title": "scikit-learn user guide: Common pitfalls and recommended practices (data leakage)",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s1",
+    "cue": "s1.c1",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.3
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.test.title",
+                "tag": "$t:card.test.tag",
+                "body": "$t:card.test.body",
+                "colour": "aqua",
+                "big": "$t:card.test.big"
+              },
+              {
+                "title": "$t:card.prod.title",
+                "tag": "$t:card.prod.tag",
+                "body": "$t:card.prod.body",
+                "colour": "coral",
+                "big": "$t:card.prod.big"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s1.c1",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s1.c1",
+          "anchor": "end",
+          "offset": -0.9,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DataTable",
+          "slot": "panel",
+          "props": {
+            "rows": {
+              "signup": "$data:leak.rows.signup",
+              "plan": "$data:leak.rows.plan",
+              "spend": "$data:leak.rows.spend",
+              "left": "$data:leak.rows.left",
+              "closed": "$data:leak.rows.closed"
+            },
+            "assign": "$data:leak.rows.random",
+            "headers": {
+              "signup": "$t:col.signup",
+              "plan": "$t:col.plan",
+              "spend": "$t:col.spend",
+              "closed": "$t:col.closed",
+              "left": "$t:col.left"
+            },
+            "planNames": [
+              "$t:plan.basic",
+              "$t:plan.plus"
+            ],
+            "yesNo": [
+              "$t:yes",
+              "$t:no"
+            ],
+            "pileLabels": [
+              "$t:pile.train",
+              "$t:pile.val",
+              "$t:pile.test"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s2.c3",
+          "offset": 0.1,
+          "dur": 1.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s2.c3",
+          "anchor": "end",
+          "offset": -0.8,
+          "dur": 0.8,
+          "tween": {
+            "colourT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "pileT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s2.c4",
+          "anchor": "end",
+          "offset": -0.9,
+          "dur": 0.6,
+          "ease": "outBack",
+          "tween": {
+            "lockT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "train": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:leak.overfit.train",
+            "domain": "$data:leak.overfit.domain",
+            "padding": {
+              "top": 110,
+              "right": 56,
+              "bottom": 56,
+              "left": 56
+            },
+            "assignments": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "pointRadius": 13,
+            "reveal": 0,
+            "axes": {
+              "x": "$t:axis.input",
+              "y": "$t:axis.output"
+            },
+            "axesT": 1,
+            "curve": "$data:leak.overfit.curve",
+            "curveT": 0,
+            "curveColour": "lime"
+          }
+        },
+        "test": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:leak.overfit.test",
+            "domain": "$data:leak.overfit.domain",
+            "padding": {
+              "top": 110,
+              "right": 56,
+              "bottom": 56,
+              "left": 56
+            },
+            "assignments": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "pointRadius": 13,
+            "reveal": 0,
+            "revealStagger": 0.6,
+            "axes": null
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.trainErr",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:leak.overfit.trainMse"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.testErr",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:leak.overfit.testMse"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "train",
+          "at": "s3.c5",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "train",
+          "at": "s3.c5",
+          "offset": 0.8,
+          "dur": 2.0,
+          "ease": "inOutSine",
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c5",
+          "anchor": "end",
+          "offset": -0.5,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "test",
+          "at": "s3.c6",
+          "offset": 0.1,
+          "dur": 1.2,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c6",
+          "offset": 1.0,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "definition",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DataTable",
+          "slot": "panel",
+          "props": {
+            "rows": {
+              "signup": "$data:leak.rows.signup",
+              "plan": "$data:leak.rows.plan",
+              "spend": "$data:leak.rows.spend",
+              "left": "$data:leak.rows.left",
+              "closed": "$data:leak.rows.closed"
+            },
+            "assign": "$data:leak.rows.random",
+            "headers": {
+              "signup": "$t:col.signup",
+              "plan": "$t:col.plan",
+              "spend": "$t:col.spend",
+              "closed": "$t:col.closed",
+              "left": "$t:col.left"
+            },
+            "planNames": [
+              "$t:plan.basic",
+              "$t:plan.plus"
+            ],
+            "yesNo": [
+              "$t:yes",
+              "$t:no"
+            ],
+            "pileLabels": [
+              "$t:pile.train",
+              "$t:pile.val",
+              "$t:pile.test"
+            ],
+            "pileT": 1,
+            "colourT": 1,
+            "lockT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c7",
+          "offset": 0.3,
+          "dur": 0.5,
+          "tween": {
+            "lockT": 0.25
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c7",
+          "offset": 0.6,
+          "dur": 2.0,
+          "ease": "inOutSine",
+          "tween": {
+            "dripT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c8",
+          "offset": 0.0,
+          "dur": 1.2,
+          "tween": {
+            "contamT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c9"
+        },
+        {
+          "id": "s5.c10",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "dots": {
+          "type": "DotPlot",
+          "slot": "panel",
+          "props": {
+            "a": "$data:leak.scaling.train",
+            "b": "$data:leak.scaling.test",
+            "domain": [
+              10,
+              90
+            ],
+            "ticks": [
+              20,
+              40,
+              60,
+              80
+            ],
+            "prefix": "£",
+            "reveal": 0,
+            "bT": 0,
+            "bDim": 0,
+            "markerT0": 0,
+            "markerT1": 0,
+            "colours": [
+              "aqua",
+              "coral"
+            ],
+            "groupLabels": [
+              "$t:dots.train",
+              "$t:dots.test"
+            ],
+            "axis": "$t:axis.spend",
+            "markers": [
+              {
+                "value": "$data:leak.scaling.meanAll",
+                "label": "$t:mean.all",
+                "colour": "coral",
+                "t": 0,
+                "side": "right",
+                "level": 0
+              },
+              {
+                "value": "$data:leak.scaling.meanTrain",
+                "label": "$t:mean.train",
+                "colour": "aqua",
+                "t": 0,
+                "side": "left",
+                "level": 1
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "dots",
+          "at": "s5.c9",
+          "offset": 0.1,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "dots",
+          "at": "s5.c9",
+          "offset": 1.0,
+          "dur": 1.0,
+          "tween": {
+            "bT": 1
+          }
+        },
+        {
+          "target": "dots",
+          "at": "s5.c9",
+          "anchor": "end",
+          "offset": -1.0,
+          "dur": 0.8,
+          "tween": {
+            "markerT0": 1
+          }
+        },
+        {
+          "target": "dots",
+          "at": "s5.c10",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "bDim": 1,
+            "markerT0": 0.3
+          }
+        },
+        {
+          "target": "dots",
+          "at": "s5.c10",
+          "offset": 0.8,
+          "dur": 0.8,
+          "tween": {
+            "markerT1": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "configuration",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s6.c11"
+        },
+        {
+          "id": "s6.c12",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DataTable",
+          "slot": "panel",
+          "props": {
+            "rows": {
+              "signup": "$data:leak.rows.signup",
+              "plan": "$data:leak.rows.plan",
+              "spend": "$data:leak.rows.spend",
+              "left": "$data:leak.rows.left",
+              "closed": "$data:leak.rows.closed"
+            },
+            "assign": "$data:leak.rows.time",
+            "headers": {
+              "signup": "$t:col.signup",
+              "plan": "$t:col.plan",
+              "spend": "$t:col.spend",
+              "closed": "$t:col.closed",
+              "left": "$t:col.left"
+            },
+            "planNames": [
+              "$t:plan.basic",
+              "$t:plan.plus"
+            ],
+            "yesNo": [
+              "$t:yes",
+              "$t:no"
+            ],
+            "pileLabels": [
+              "$t:pile.train",
+              "$t:pile.val",
+              "$t:pile.test"
+            ],
+            "prevAssign": "$data:leak.rows.random",
+            "assignT": 0,
+            "column": "signup",
+            "columnT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s6.c11",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "columnT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c11",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "colourT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c12",
+          "offset": 0.3,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "assignT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c14",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DataTable",
+          "slot": "panel",
+          "props": {
+            "rows": {
+              "signup": "$data:leak.rows.signup",
+              "plan": "$data:leak.rows.plan",
+              "spend": "$data:leak.rows.spend",
+              "left": "$data:leak.rows.left",
+              "closed": "$data:leak.rows.closed"
+            },
+            "assign": "$data:leak.rows.random",
+            "headers": {
+              "signup": "$t:col.signup",
+              "plan": "$t:col.plan",
+              "spend": "$t:col.spend",
+              "closed": "$t:col.closed",
+              "left": "$t:col.left"
+            },
+            "planNames": [
+              "$t:plan.basic",
+              "$t:plan.plus"
+            ],
+            "yesNo": [
+              "$t:yes",
+              "$t:no"
+            ],
+            "pileLabels": [
+              "$t:pile.train",
+              "$t:pile.val",
+              "$t:pile.test"
+            ],
+            "column": "closed",
+            "columnT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s7.c13",
+          "offset": 1.0,
+          "dur": 1.0,
+          "tween": {
+            "columnT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "application",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c15",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DataTable",
+          "slot": "panel",
+          "props": {
+            "rows": {
+              "signup": "$data:leak.rows.signup",
+              "plan": "$data:leak.rows.plan",
+              "spend": "$data:leak.rows.spend",
+              "left": "$data:leak.rows.left",
+              "closed": "$data:leak.rows.closed"
+            },
+            "assign": "$data:leak.rows.three",
+            "headers": {
+              "signup": "$t:col.signup",
+              "plan": "$t:col.plan",
+              "spend": "$t:col.spend",
+              "closed": "$t:col.closed",
+              "left": "$t:col.left"
+            },
+            "planNames": [
+              "$t:plan.basic",
+              "$t:plan.plus"
+            ],
+            "yesNo": [
+              "$t:yes",
+              "$t:no"
+            ],
+            "pileLabels": [
+              "$t:pile.train",
+              "$t:pile.val",
+              "$t:pile.test"
+            ],
+            "prevAssign": "$data:leak.rows.random",
+            "assignT": 0,
+            "pileT": 1,
+            "colourT": 1,
+            "lockT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s8.c15",
+          "offset": 0.3,
+          "dur": 1.8,
+          "ease": "inOutCubic",
+          "tween": {
+            "assignT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c16",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c17",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c16",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
