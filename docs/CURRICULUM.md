@@ -9,7 +9,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | Batch | Videos | Status |
 |---|---|---|
 | 1 | K-means | ✅ |
-| 2 | Linear regression · Gradient descent · Precision and recall | 📝 scripts out for review; maths and visuals being built in parallel |
+| 2 | Linear regression · Gradient descent · Precision and recall | 📝 scripts out for review · 🛠 linear regression maths done (tested), visuals next |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 📝 scripts out for review |
 | 4 | (proposed) Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ○ |
 
