@@ -56,20 +56,19 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 *A counter of distance calculations climbs as more songs are added to the memory.*
 
 12. The catch: each prediction measures the distance to every stored example. With millions of songs, that's slow without clever indexing.
-13. And with many features, everything ends up far from everything, so "nearest" means less.
 
 **Scene 8 · In practice**
 
 *Two cards: "more like this" recommendations; filling in missing values from similar rows.*
 
-14. You'll find the idea behind "more like this" recommendations, and in filling in missing values from similar rows.
+13. You'll find the idea behind "more like this" recommendations, and in filling in missing values from similar rows.
 
 **Scene 9 · Recap**
 
 *Summary card.*
 
-15. Recap: remember the examples, scale the features, find the k nearest, and let them vote.
-16. Follow for more machine learning, visualised.
+14. Recap: remember the examples, scale the features, find the k nearest, and let them vote.
+15. Follow for more machine learning, visualised.
 
 ---
 
@@ -119,25 +118,24 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 11. Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets {accTree} of new flights right. The forest gets {accForest}.
 12. Adding more trees doesn't cause overfitting. The accuracy just levels off.
 
-**Scene 7 · Free checks**
+**Scene 7 · A free check**
 
-*Left: the left-out rows of each bag being tested ("out-of-bag"). Right: feature importance bars: {topFeature} first.*
+*The left-out rows of each bag are tested on the trees that never saw them ("out-of-bag"); the score fills in: {oobAcc}.*
 
-13. The rows each tree never saw give a free test score, called the out-of-bag estimate.
-14. The forest can also rank features by how much they help. Here, {topFeature} matters most.
+13. The rows each tree never saw give a free test score, called the out-of-bag estimate. Here it's {oobAcc}, close to the real test score.
 
 **Scene 8 · The trade-off**
 
 *One readable tree beside a wall of trees.*
 
-15. The cost: you lose the single readable tree. A forest is harder to explain, and slower to run.
+14. The cost: you lose the single readable tree. A forest is harder to explain, and slower to run.
 
 **Scene 9 · Recap**
 
 *Summary card.*
 
-16. Recap: random rows, random features, many trees, one vote.
-17. Follow for more machine learning, visualised.
+15. Recap: random rows, random features, many trees, one vote.
+16. Follow for more machine learning, visualised.
 
 ---
 
@@ -184,28 +182,27 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 
 *The data splits once into a locked test box, then the remaining rows go through cross-validation. Only at the end does the box unlock: {testAcc}.*
 
-11. One warning. If you tune on the cross-validation scores, they become a little optimistic.
-12. So lock away a final test set first, and use it once, at the very end.
+11. Before any of this, lock away a final test set, and use it once, at the very end.
 
 **Scene 7 · Special cases**
 
 *Left: stratified folds, each with the same share of cancellations. Right: a timeline where each fold trains on the past and tests on the next month.*
 
-13. If one class is rare, use stratified folds, so each fold keeps the same mix.
-14. For data over time, never shuffle. Train on the past and test on the future, or you'll leak, as we saw in data leakage.
+12. If one class is rare, use stratified folds, so each fold keeps the same mix.
+13. For data over time, never shuffle. Train on the past and test on the future, or you'll leak, as we saw in data leakage.
 
 **Scene 8 · The cost**
 
 *A timer: one model trained once vs {folds} times.*
 
-15. The cost is time: {folds} folds means training {folds} models.
+14. The cost is time: {folds} folds means training {folds} models.
 
 **Scene 9 · Recap**
 
 *Summary card.*
 
-16. Recap: rotate the test set, average the scores, tune on folds, and keep a final test set locked away.
-17. Follow for more machine learning, visualised.
+15. Recap: rotate the test set, average the scores, tune on folds, and keep a final test set locked away.
+16. Follow for more machine learning, visualised.
 
 ---
 
@@ -216,3 +213,11 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 3. **Random forests, scene 7:** it covers both out-of-bag scores and feature importance. Keep both, or just feature importance? Importance also has its own video later (topic 55).
 4. **Cross-validation, scene 6:** the "optimistic after tuning" warning is subtle. Keep it, or simply say "keep a final test set"?
 5. **Batch 6 proposal:** confusion matrix, gradient boosting (follows on from random forests), and the neuron and activation functions (first step into neural networks). OK?
+
+## Decisions (review)
+
+1. Examples approved: songs and playlists, flight delays, gym memberships.
+2. k-nearest neighbours: curse-of-dimensionality line removed; the "slow with millions of songs" catch stands on its own.
+3. Random forests: feature importance removed (it has its own video, topic 55); out-of-bag score kept as the one "free check".
+4. Cross-validation: "optimistic after tuning" warning removed; the video simply says to lock away a final test set and use it once.
+5. Batch 6 approved in principle: confusion matrix, gradient boosting, the neuron and activation functions (checked against the plan; see CURRICULUM.md).

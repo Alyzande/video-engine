@@ -12,7 +12,8 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
-| 5 | k-nearest neighbours · Random forests · Cross-validation | 📝 scripts with Alyzande for review: [batch-05-draft.md](scripts/batch-05-draft.md) |
+| 5 | k-nearest neighbours · Random forests · Cross-validation | ✅ scripts approved · building · [batch-05-draft.md](scripts/batch-05-draft.md) |
+| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ topics approved · scripts next. Confusion matrix goes beyond batch 2's four cells: several classes and the accuracy trap. The neuron opens the deep-learning list, which is still marked "to confirm" |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -33,6 +34,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Logistic regression | football shots: distance (and angle) → goal; credit scoring card | Sport; lending |
 | Feature scaling | used cars: mileage and age; nearest neighbour | Motoring |
 | Overfitting | café ice-cream sales vs temperature | Hospitality |
+| k-nearest neighbours | songs by tempo and energy: workout or chill playlist | Music streaming |
+| Random forests | flight delays: departure hour, wind, airport busyness | Air travel |
+| Cross-validation | gym members: renew or cancel; tuning k | Fitness |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -64,10 +68,10 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 18. Linear regression ★ 🟡 (batch 2)
 19. Gradient descent ★ 🟡 (batch 2)
 20. Logistic regression 🟡 (batch 4)
-21. k-nearest neighbours ★ 📝 (batch 5)
+21. k-nearest neighbours ★ 🛠 (batch 5)
 22. Decision trees 🟡 (batch 3)
-23. Random forests 📝 (batch 5)
-24. Gradient boosting ○
+23. Random forests 🛠 (batch 5)
+24. Gradient boosting (batch 6)
 25. Support vector machines ○
 26. Naive Bayes ○
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
@@ -76,11 +80,11 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 30. Time series forecasting ★ ○
 
 *Evaluating models (5)*
-31. Confusion matrix ○
+31. Confusion matrix (batch 6)
 32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ ○
 34. Regression metrics: MAE, RMSE, R² ★ ○
-35. Cross-validation and tuning 📝 (batch 5)
+35. Cross-validation and tuning 🛠 (batch 5)
 
 *Unsupervised learning (5)*
 36. K-means ✅
@@ -90,7 +94,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 40. Anomaly detection ★ ○
 
 *Deep learning (5, reduced from 8)*: proposed five, to confirm
-41. The neuron, the perceptron and activation functions ○
+41. The neuron, the perceptron and activation functions (batch 6)
 42. Backpropagation ○
 43. Optimisers: SGD, momentum, Adam ★ ○
 44. Convolutional networks (CNNs) ○
