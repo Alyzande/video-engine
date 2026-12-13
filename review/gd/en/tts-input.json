@@ -1,0 +1,83 @@
+{
+ "lesson": "ml.optimisation.gd",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Linear regression has a formula for the best line."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Most models don't. So how do they learn?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Plot the error for every possible slope, and you get a valley."
+  },
+  {
+   "id": "s2.c4",
+   "text": "The best slope is at the bottom."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Start anywhere. You can't see the whole valley, but you can feel which way is downhill."
+  },
+  {
+   "id": "s3.c6",
+   "text": "That steepness is the gradient."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Take a step downhill, in proportion to the gradient. Then measure again."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Near the bottom the ground flattens, so the steps get smaller on their own."
+  },
+  {
+   "id": "s5.c9",
+   "text": "The step size is set by the learning rate."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Too small, and it takes forever. Too large, and it overshoots and can fly off."
+  },
+  {
+   "id": "s6.c11",
+   "text": "With two settings, the valley becomes a bowl, and the path heads for the lowest point."
+  },
+  {
+   "id": "s6.c12",
+   "text": "After thirty-two steps, its slope is within zero point zero one pounds per square metre of the exact answer from the formula."
+  },
+  {
+   "id": "s7.c13",
+   "text": "If one feature is measured in much bigger units than the other, the bowl gets stretched and the path zigzags."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Scale your features, and it heads straight down."
+  },
+  {
+   "id": "s8.c15",
+   "text": "With millions of rows, models estimate the gradient from a small random batch."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Each step is a bit noisy, but much cheaper."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Recap: measure the gradient, step downhill, repeat."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Choose the learning rate with care, and scale your features."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
