@@ -1,0 +1,87 @@
+{
+ "lesson": "ml.supervised.linreg",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here are forty flats. Bigger flats cost more to rent."
+  },
+  {
+   "id": "s1.c2",
+   "text": "But how much more, for every extra square metre?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Linear regression draws the straight line that best follows the data."
+  },
+  {
+   "id": "s2.c4",
+   "text": "The line has two numbers: where it starts, the intercept, and how steeply it climbs, the slope."
+  },
+  {
+   "id": "s3.c5",
+   "text": "No line passes through every point."
+  },
+  {
+   "id": "s3.c6",
+   "text": "The gap between a point and the line is its error, called a residual."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Square each error, so big misses count much more than small ones, and add them up."
+  },
+  {
+   "id": "s4.c8",
+   "text": "The best line is the one with the smallest total. That's least squares."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Tilt the line too far either way, and the total grows."
+  },
+  {
+   "id": "s5.c10",
+   "text": "At the best line, the total is as small as it can be."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Here, the slope is fourteen point eight four pounds per square metre."
+  },
+  {
+   "id": "s6.c12",
+   "text": "So each extra square metre adds about fifteen pounds a month."
+  },
+  {
+   "id": "s7.c13",
+   "text": "To predict, read the line: a seventy-five square metre flat should rent for about one thousand five hundred and forty pounds."
+  },
+  {
+   "id": "s8.c14",
+   "text": "R squared tells you how much of the variation the line explains."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Here it's eighty-seven percent: size explains most of the difference in rent, but not all of it."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Watch out: one extreme point can drag the line."
+  },
+  {
+   "id": "s9.c17",
+   "text": "A straight line can't follow a curve."
+  },
+  {
+   "id": "s9.c18",
+   "text": "And predictions far outside your data are guesses."
+  },
+  {
+   "id": "s10.c19",
+   "text": "Recap: fit the line that minimises the squared errors, read the slope, check R squared."
+  },
+  {
+   "id": "s10.c20",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

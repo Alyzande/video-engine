@@ -1,0 +1,101 @@
+1
+00:00:00,267 --> 00:00:04,700
+Here are 40 flats. Bigger
+flats cost more to rent.
+
+2
+00:00:04,700 --> 00:00:08,600
+But how much more, for
+every extra square metre?
+
+3
+00:00:09,167 --> 00:00:13,100
+Linear regression draws the straight
+line that best follows the data.
+
+4
+00:00:13,100 --> 00:00:18,867
+The line has two numbers: where it starts,
+the intercept, and how steeply it climbs,
+
+5
+00:00:18,867 --> 00:00:19,867
+the slope.
+
+6
+00:00:20,433 --> 00:00:23,000
+No line passes through every point.
+
+7
+00:00:23,000 --> 00:00:27,233
+The gap between a point and the line
+is its error, called a residual.
+
+8
+00:00:27,800 --> 00:00:33,167
+Square each error, so big misses count
+much more than small ones, and add them up.
+
+9
+00:00:33,167 --> 00:00:37,833
+The best line is the one with the
+smallest total. That's least squares.
+
+10
+00:00:38,400 --> 00:00:41,600
+Tilt the line too far either
+way, and the total grows.
+
+11
+00:00:41,600 --> 00:00:45,400
+At the best line, the total
+is as small as it can be.
+
+12
+00:00:46,567 --> 00:00:50,833
+Here, the slope is
+£14.84 per square metre.
+
+13
+00:00:50,833 --> 00:00:54,600
+So each extra square metre
+adds about £15 a month.
+
+14
+00:00:55,167 --> 00:01:03,233
+To predict, read the line: a 75 m²
+flat should rent for about £1,540.
+
+15
+00:01:03,800 --> 00:01:08,000
+R² tells you how much of the
+variation the line explains.
+
+16
+00:01:08,000 --> 00:01:14,067
+Here it's 87%: size explains most of the
+difference in rent, but not all of it.
+
+17
+00:01:14,633 --> 00:01:18,033
+Watch out: one extreme
+point can drag the line.
+
+18
+00:01:18,033 --> 00:01:20,333
+A straight line can't follow a curve.
+
+19
+00:01:20,333 --> 00:01:23,933
+And predictions far outside
+your data are guesses.
+
+20
+00:01:24,500 --> 00:01:31,500
+Recap: fit the line that minimises the
+squared errors, read the slope, check R².
+
+21
+00:01:31,500 --> 00:01:34,700
+Follow for more machine
+learning, visualised.

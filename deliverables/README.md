@@ -13,3 +13,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | Topic | English | FR | DE | RU |
 |---|---|---|---|---|
 | K-means | ✅ [kmeans/en](kmeans/en) | | | |
+| Linear regression | 🟡 [linreg/en](linreg/en) (awaiting review) | | | |

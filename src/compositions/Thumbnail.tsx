@@ -3,6 +3,7 @@
  * frozen at the end of its thumbnail cue, under a large two-line title. Everything important
  * sits inside the central 4:5 area (y 285–1635) in case a feed crops the portrait frame.
  */
+import { measureText } from "@remotion/layout-utils";
 import React, { useMemo } from "react";
 import { AbsoluteFill } from "remotion";
 import { Background } from "../components/chrome/Background";
@@ -38,10 +39,29 @@ const PanelElements: React.FC<{ elements: PreparedElement[]; lang: string; scene
   );
 };
 
-/** Two-tone title, split into balanced lines, as large as fits. */
+/** Two-tone title on at most two lines: the split that makes the longer line shortest, as large as fits. */
 const BigTitle: React.FC<{ text: string; highlight?: string }> = ({ text, highlight }) => {
-  useFontsReady();
-  const parts = highlight && text.includes(highlight) ? text.split(highlight) : [text];
+  const ready = useFontsReady();
+  const words = text.split(" ");
+  const hStart = highlight ? text.indexOf(highlight) : -1;
+  // Character offset of each word, to colour the words inside the highlight.
+  const offsets = words.reduce<number[]>((acc, w, k) => (acc.push(k ? acc[k - 1] + words[k - 1].length + 1 : 0), acc), []);
+  const isHl = (k: number) => hStart >= 0 && offsets[k] >= hStart && offsets[k] < hStart + highlight!.length;
+  const avail = (1080 - 2 * layout.marginX) * 0.96;
+  const width = (t: string) => measureText({ text: t, fontFamily: fonts.sans, fontWeight: "800", fontSize: 124, letterSpacing: "-0.03em" }).width;
+  let split = words.length;
+  let best = width(text);
+  if (best > avail) {
+    for (let k = 1; k < words.length; k++) {
+      const m = Math.max(width(words.slice(0, k).join(" ")), width(words.slice(k).join(" ")));
+      if (m < best || split === words.length) { best = m; split = k; }
+    }
+  }
+  const fontSize = ready ? Math.min(124, Math.floor((124 * avail) / best)) : 124;
+  const line = (from: number, to: number) =>
+    words.slice(from, to).map((w, k) => (
+      <span key={k} style={{ color: isHl(from + k) ? colours.accent.brand : undefined }}>{(k ? " " : "") + w}</span>
+    ));
   return (
     <div
       style={{
@@ -52,22 +72,15 @@ const BigTitle: React.FC<{ text: string; highlight?: string }> = ({ text, highli
         textAlign: "center",
         fontFamily: fonts.sans,
         fontWeight: 800,
-        fontSize: 124,
+        fontSize,
         lineHeight: 1.04,
         letterSpacing: "-0.03em",
         color: colours.text.primary,
-        textWrap: "balance",
+        whiteSpace: "nowrap",
       }}
     >
-      {parts.length === 2 ? (
-        <>
-          {parts[0]}
-          <span style={{ color: colours.accent.brand, whiteSpace: "nowrap" }}>{highlight}</span>
-          {parts[1]}
-        </>
-      ) : (
-        text
-      )}
+      <div>{line(0, split)}</div>
+      {split < words.length && <div>{line(split, words.length)}</div>}
     </div>
   );
 };
