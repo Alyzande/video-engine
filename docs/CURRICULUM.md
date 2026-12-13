@@ -11,7 +11,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 1 | K-means | ✅ |
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
-| 4 | (proposed) Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ○ |
+| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 📝 scripts drafted ([batch-04-draft.md](scripts/batch-04-draft.md)), awaiting review |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -29,6 +29,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Decision trees | late parcel deliveries: distance and stops | Logistics |
 | Data leakage | customer model, account-closed-date leak; time-based split | General |
 | PCA | height vs arm span; handwritten digits (real, 64 columns); spend vs discount (scaling) | General |
+| Logistic regression (proposed) | football shots: distance (and angle) → goal; credit scoring card | Sport; lending |
+| Feature scaling (proposed) | used cars: mileage and age; nearest neighbour | Motoring |
+| Overfitting (proposed) | café ice-cream sales vs temperature | Hospitality |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
