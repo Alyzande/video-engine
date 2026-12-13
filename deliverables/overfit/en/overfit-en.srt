@@ -1,0 +1,105 @@
+1
+00:00:00,267 --> 00:00:04,267
+A café records its ice-cream sales
+and the temperature each day.
+
+2
+00:00:04,267 --> 00:00:07,100
+How complex should a model of this be?
+
+3
+00:00:07,667 --> 00:00:09,633
+A straight line is too simple.
+
+4
+00:00:09,633 --> 00:00:13,967
+It misses the bend, on the training
+days and on new days alike.
+
+5
+00:00:13,967 --> 00:00:17,600
+That's underfitting,
+also called high bias.
+
+6
+00:00:18,167 --> 00:00:23,267
+A very flexible curve gets close to every
+training point. It's chasing the noise.
+
+7
+00:00:23,267 --> 00:00:29,333
+On new days it does worse. That's
+overfitting, also called high variance.
+
+8
+00:00:29,900 --> 00:00:34,333
+In between, a model captures the
+pattern and ignores the noise.
+
+9
+00:00:35,500 --> 00:00:39,567
+As a model gets more complex,
+its training error keeps falling.
+
+10
+00:00:39,567 --> 00:00:42,467
+But error on new days
+falls, then rises again.
+
+11
+00:00:42,467 --> 00:00:45,800
+The best model sits at
+the bottom of the U.
+
+12
+00:00:46,767 --> 00:00:50,167
+Variance means the model
+changes a lot with the sample.
+
+13
+00:00:50,167 --> 00:00:53,967
+Refit the flexible curve on
+new days, and it swings about.
+
+14
+00:00:53,967 --> 00:00:58,667
+The straight line barely moves, but
+it's wrong in the same way every time.
+
+15
+00:00:58,667 --> 00:01:00,033
+That's bias.
+
+16
+00:01:01,000 --> 00:01:06,667
+To fix overfitting: get more data, use
+a simpler model, or add regularisation,
+
+17
+00:01:06,667 --> 00:01:09,467
+which penalises extreme curves.
+
+18
+00:01:09,467 --> 00:01:14,633
+To fix underfitting: use a more flexible
+model, or give it better features.
+
+19
+00:01:15,400 --> 00:01:21,000
+With 150 days instead of 15, even
+the flexible curve calms down.
+
+20
+00:01:22,167 --> 00:01:26,233
+Recap: too simple means bias,
+too flexible means variance,
+
+21
+00:01:26,233 --> 00:01:30,633
+and error on new data shows
+you where the balance lies.
+
+22
+00:01:30,633 --> 00:01:33,867
+Follow for more machine
+learning, visualised.

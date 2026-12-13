@@ -21,3 +21,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | Principal component analysis | 🟡 [pca/en](pca/en) (awaiting review) | | | |
 | Logistic regression | 🟡 [logreg/en](logreg/en) (awaiting review) | | | |
 | Feature scaling | 🟡 [scaling/en](scaling/en) (awaiting review) | | | |
+| Overfitting and the bias–variance trade-off | 🟡 [overfit/en](overfit/en) (awaiting review) | | | |
