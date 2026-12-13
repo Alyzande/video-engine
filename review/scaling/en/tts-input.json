@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.data.scaling",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here are forty used cars, by mileage and age."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Which car is most like this one: A, or B?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Many models measure similarity as distance."
+  },
+  {
+   "id": "s2.c4",
+   "text": "But in raw units, a thousand miles counts a thousand times more than one year of age."
+  },
+  {
+   "id": "s2.c5",
+   "text": "So mileage decides everything, and age is ignored."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Standardising fixes this: subtract each column's mean, then divide by its standard deviation."
+  },
+  {
+   "id": "s3.c7",
+   "text": "Now one unit means one standard deviation, in every column."
+  },
+  {
+   "id": "s4.c8",
+   "text": "And the nearest car changes, because age finally counts."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Scaling helps training too. Unscaled, gradient descent zig-zags down a narrow valley."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Scaled, the valley is much rounder, and it gets there in five steps instead of eighty-eight."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Another option, min-max scaling, squeezes each column between zero and one."
+  },
+  {
+   "id": "s6.c12",
+   "text": "But one extreme value, like a taxi with three hundred and ten thousand miles, squashes everything else."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Models built on distances or gradients need scaling: K-means, nearest neighbours, PCA and neural networks."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Tree-based models don't. A split works the same in any units."
+  },
+  {
+   "id": "s8.c15",
+   "text": "And fit the scaler on training data only, or the test set leaks in."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Recap: standardise for distance and gradient models, watch for extreme values, and fit on training data only."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

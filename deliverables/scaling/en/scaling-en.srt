@@ -1,0 +1,102 @@
+1
+00:00:00,267 --> 00:00:04,067
+Here are 40 used cars, by mileage and age.
+
+2
+00:00:04,067 --> 00:00:08,433
+Which car is most like this one: A, or B?
+
+3
+00:00:09,000 --> 00:00:12,133
+Many models measure
+similarity as distance.
+
+4
+00:00:12,133 --> 00:00:13,167
+But in raw units,
+
+5
+00:00:13,167 --> 00:00:17,433
+a thousand miles counts a thousand
+times more than one year of age.
+
+6
+00:00:17,433 --> 00:00:21,300
+So mileage decides everything,
+and age is ignored.
+
+7
+00:00:21,867 --> 00:00:25,533
+Standardising fixes this:
+subtract each column's mean,
+
+8
+00:00:25,533 --> 00:00:28,367
+then divide by its standard deviation.
+
+9
+00:00:28,367 --> 00:00:33,033
+Now one unit means one standard
+deviation, in every column.
+
+10
+00:00:33,600 --> 00:00:38,567
+And the nearest car changes,
+because age finally counts.
+
+11
+00:00:39,733 --> 00:00:41,700
+Scaling helps training too.
+
+12
+00:00:41,700 --> 00:00:46,033
+Unscaled, gradient descent
+zig-zags down a narrow valley.
+
+13
+00:00:46,033 --> 00:00:51,800
+Scaled, the valley is much rounder, and
+it gets there in 5 steps instead of 88.
+
+14
+00:00:52,767 --> 00:00:58,133
+Another option, min-max scaling, squeezes
+each column between zero and one.
+
+15
+00:00:58,133 --> 00:01:05,467
+But one extreme value, like a taxi with
+310,000 miles, squashes everything else.
+
+16
+00:01:06,433 --> 00:01:12,400
+Models built on distances or gradients
+need scaling: K-means, nearest neighbours,
+
+17
+00:01:12,400 --> 00:01:14,700
+PCA and neural networks.
+
+18
+00:01:14,700 --> 00:01:19,367
+Tree-based models don't. A split
+works the same in any units.
+
+19
+00:01:20,133 --> 00:01:25,200
+And fit the scaler on training data
+only, or the test set leaks in.
+
+20
+00:01:26,367 --> 00:01:31,367
+Recap: standardise for distance and
+gradient models, watch for extreme values,
+
+21
+00:01:31,367 --> 00:01:33,800
+and fit on training data only.
+
+22
+00:01:33,800 --> 00:01:36,867
+Follow for more machine
+learning, visualised.

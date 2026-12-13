@@ -31,7 +31,10 @@ export const DotPlot: React.FC<{
   markerT0?: number;
   markerT1?: number;
   markerT2?: number;
-}> = ({ width, height, a, b, domain, ticks = [], prefix = "", reveal = 1, bT = 0, bDim = 0, colours: cols, groupLabels, axis, markers = [], digits = 0, markerT0, markerT1, markerT2 }) => {
+  /** Baseline of the first group label. */
+  labelY?: number;
+  labelAlign?: "left" | "right";
+}> = ({ width, height, a, b, domain, ticks = [], prefix = "", reveal = 1, bT = 0, bDim = 0, colours: cols, groupLabels, axis, markers = [], digits = 0, markerT0, markerT1, markerT2, labelY = 110, labelAlign = "left" }) => {
   const colOf = (c?: string) => series.find((s) => s.name === c)?.colour ?? c ?? colours.text.primary;
   const ca = colOf(cols?.[0] ?? "aqua");
   const cb = colOf(cols?.[1] ?? "coral");
@@ -69,9 +72,9 @@ export const DotPlot: React.FC<{
         return t > 0 ? <circle key={`b${i}`} cx={x} cy={y} r={(d / 2 - 2) * t} fill={cb} opacity={0.9 * (1 - 0.7 * bDim)} /> : null;
       })}
       {groupLabels && (
-        <g fontFamily={fonts.mono} fontWeight={700} fontSize={fs} letterSpacing="0.06em">
-          <text x={pad.l} y={110} fill={ca} opacity={clamp01(reveal * 2)}>● {groupLabels[0]}</text>
-          <text x={pad.l} y={150} fill={cb} opacity={clamp01(bT * 2) * (1 - 0.7 * bDim)}>● {groupLabels[1]}</text>
+        <g fontFamily={fonts.mono} fontWeight={700} fontSize={fs} letterSpacing="0.06em" textAnchor={labelAlign === "right" ? "end" : "start"}>
+          <text x={labelAlign === "right" ? width - pad.r : pad.l} y={labelY} fill={ca} opacity={clamp01(reveal * 2)}>● {groupLabels[0]}</text>
+          <text x={labelAlign === "right" ? width - pad.r : pad.l} y={labelY + 40} fill={cb} opacity={clamp01(bT * 2) * (1 - 0.7 * bDim)}>● {groupLabels[1]}</text>
         </g>
       )}
       {markers.map((m, i) => {

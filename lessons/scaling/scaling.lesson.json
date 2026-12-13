@@ -1,0 +1,1032 @@
+{
+  "id": "ml.data.scaling",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.optimisation.gd",
+    "ml.data.leak"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    130
+  ],
+  "data": {
+    "scaling": "data/generated/scaling.json",
+    "leak": "data/generated/leak.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Preprocessing data (standardisation, min-max scaling)",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "title": "James, G., Witten, D., Hastie, T. & Tibshirani, R. (2021). An Introduction to Statistical Learning, 2nd ed., section 4.7.6 (standardising for KNN). Springer.",
+      "url": "https://www.statlearning.com"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:scaling.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "ScaleView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:scaling.cars",
+            "z": "$data:scaling.z",
+            "domain": "$data:scaling.domain",
+            "zDomain": "$data:scaling.zDomain",
+            "target": "$data:scaling.target",
+            "candA": "$data:scaling.candA",
+            "candB": "$data:scaling.candB",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "zx": "$t:view.zx",
+              "zy": "$t:view.zy",
+              "a": "$t:view.a",
+              "b": "$t:view.b",
+              "nearest": "$t:view.nearest",
+              "trueScale": "$t:view.trueScale"
+            },
+            "reveal": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "A: 42,400 mi, 11 yrs",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": "     "
+              },
+              {
+                "text": "B: 45,200 mi, 5.2 yrs",
+                "colour": "#D7F27A"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 1.8,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s1.c2",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "markT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s1.c2",
+          "offset": 0.5,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4"
+        },
+        {
+          "id": "s2.c5",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "ScaleView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:scaling.cars",
+            "z": "$data:scaling.z",
+            "domain": "$data:scaling.domain",
+            "zDomain": "$data:scaling.zDomain",
+            "target": "$data:scaling.target",
+            "candA": "$data:scaling.candA",
+            "candB": "$data:scaling.candB",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "zx": "$t:view.zx",
+              "zy": "$t:view.zy",
+              "a": "$t:view.a",
+              "b": "$t:view.b",
+              "nearest": "$t:view.nearest",
+              "trueScale": "$t:view.trueScale"
+            },
+            "markT": 1
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 1,
+            "size": 38,
+            "parts": [
+              {
+                "text": "A: 42,400 mi, 11 yrs",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": "     "
+              },
+              {
+                "text": "B: 45,200 mi, 5.2 yrs",
+                "colour": "#D7F27A"
+              }
+            ]
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.distA",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:scaling.rawDist.A"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.distB",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:scaling.rawDist.B"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "linkAT": 1,
+            "linkBT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 2.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "flatT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s2.c5",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c5",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s2.c5",
+          "offset": 0.5,
+          "dur": 0.6,
+          "tween": {
+            "nearestT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c6"
+        },
+        {
+          "id": "s3.c7",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "ScaleView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:scaling.cars",
+            "z": "$data:scaling.z",
+            "domain": "$data:scaling.domain",
+            "zDomain": "$data:scaling.zDomain",
+            "target": "$data:scaling.target",
+            "candA": "$data:scaling.candA",
+            "candB": "$data:scaling.candB",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "zx": "$t:view.zx",
+              "zy": "$t:view.zy",
+              "a": "$t:view.a",
+              "b": "$t:view.b",
+              "nearest": "$t:view.nearest",
+              "trueScale": "$t:view.trueScale"
+            },
+            "markT": 1,
+            "flatT": 1
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "z = ("
+              },
+              {
+                "text": "$t:eq.value"
+              },
+              {
+                "text": " − "
+              },
+              {
+                "text": "$t:eq.mean",
+                "colour": "#5FF0E8"
+              },
+              {
+                "text": ") ÷ "
+              },
+              {
+                "text": "$t:eq.sd",
+                "colour": "#5FF0E8"
+              }
+            ]
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.sdMiles",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:scaling.sd[0]"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.sdAge",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:scaling.sd[1]"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "eq",
+          "at": "s3.c6",
+          "offset": 0.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c6",
+          "offset": 0.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c6",
+          "offset": 0.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s3.c6",
+          "offset": 1.0,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "flatT": 0
+          }
+        },
+        {
+          "target": "v",
+          "at": "s3.c7",
+          "offset": 0.0,
+          "dur": 2.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "stdT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "ScaleView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:scaling.cars",
+            "z": "$data:scaling.z",
+            "domain": "$data:scaling.domain",
+            "zDomain": "$data:scaling.zDomain",
+            "target": "$data:scaling.target",
+            "candA": "$data:scaling.candA",
+            "candB": "$data:scaling.candB",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "zx": "$t:view.zx",
+              "zy": "$t:view.zy",
+              "a": "$t:view.a",
+              "b": "$t:view.b",
+              "nearest": "$t:view.nearest",
+              "trueScale": "$t:view.trueScale"
+            },
+            "markT": 1,
+            "stdT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.distA",
+            "format": "fixed2",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:scaling.stdDist.A"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.distB",
+            "format": "fixed2",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:scaling.stdDist.B"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s4.c8",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "linkAT": 1,
+            "linkBT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c8",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s4.c8",
+          "offset": 1.0,
+          "dur": 1.0,
+          "tween": {
+            "ringT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s4.c8",
+          "offset": 1.8,
+          "dur": 0.6,
+          "tween": {
+            "nearestT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c9"
+        },
+        {
+          "id": "s5.c10",
+          "hold": 1.0,
+          "vars": {
+            "scaledSteps": {
+              "ref": "$data:scaling.gd.scaled.steps",
+              "format": "int"
+            },
+            "unscaledSteps": {
+              "ref": "$data:scaling.gd.unscaled.steps",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "ComparisonGrid",
+          "slot": "panel",
+          "props": {
+            "rows": 1,
+            "cols": 2,
+            "top": 86,
+            "reveal": 0,
+            "stagger": 0.5,
+            "pass": [
+              "pathT"
+            ],
+            "pathT": 0,
+            "cells": [
+              {
+                "heading": "$t:gd.unscaled",
+                "type": "ContourPlot",
+                "props": {
+                  "domain": "$data:scaling.gd.unscaled.domain",
+                  "centre": "$data:scaling.gd.unscaled.centre",
+                  "ellipses": "$data:scaling.gd.unscaled.ellipses",
+                  "path": "$data:scaling.gd.unscaled.path",
+                  "pathT": 0,
+                  "dotRadius": 9,
+                  "axes": {
+                    "x": "$t:axis.wMiles",
+                    "y": "$t:axis.wAge"
+                  },
+                  "padding": {
+                    "top": 20,
+                    "right": 20,
+                    "bottom": 54,
+                    "left": 48
+                  }
+                }
+              },
+              {
+                "heading": "$t:gd.scaled",
+                "type": "ContourPlot",
+                "props": {
+                  "domain": "$data:scaling.gd.scaled.domain",
+                  "centre": "$data:scaling.gd.scaled.centre",
+                  "ellipses": "$data:scaling.gd.scaled.ellipses",
+                  "path": "$data:scaling.gd.scaled.path",
+                  "pathT": 0,
+                  "dotRadius": 9,
+                  "axes": {
+                    "x": "$t:axis.wMiles",
+                    "y": "$t:axis.wAge"
+                  },
+                  "padding": {
+                    "top": 20,
+                    "right": 20,
+                    "bottom": 54,
+                    "left": 48
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.stepsU",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:scaling.gd.unscaled.steps"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.stepsS",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:scaling.gd.scaled.steps"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s5.c9",
+          "offset": 0.1,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s5.c9",
+          "offset": 1.0,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "pathT": "$data:scaling.config.gd.showSteps"
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c10",
+          "offset": 0.3,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c10",
+          "offset": 0.3,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c11"
+        },
+        {
+          "id": "s6.c12",
+          "hold": 1.0,
+          "vars": {
+            "taxi": {
+              "ref": "$data:scaling.config.taxi",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "top": {
+          "type": "DotPlot",
+          "slot": "panel",
+          "props": {
+            "a": "$data:scaling.minmax.without",
+            "b": [],
+            "domain": [
+              0,
+              1
+            ],
+            "ticks": [
+              0,
+              0.5,
+              1
+            ],
+            "reveal": 0,
+            "bT": 0,
+            "colours": [
+              "dusk",
+              "coral"
+            ],
+            "groupLabels": [
+              "$t:mm.without",
+              ""
+            ],
+            "labelY": 44,
+            "labelAlign": "right",
+            "box": {
+              "x": 0,
+              "y": 60,
+              "w": 936,
+              "h": 310
+            }
+          }
+        },
+        "bot": {
+          "type": "DotPlot",
+          "slot": "panel",
+          "props": {
+            "a": "$data:scaling.minmax.with",
+            "b": [
+              "$data:scaling.minmax.taxi"
+            ],
+            "domain": [
+              0,
+              1
+            ],
+            "ticks": [
+              0,
+              0.5,
+              1
+            ],
+            "reveal": 0,
+            "bT": 0,
+            "colours": [
+              "dusk",
+              "coral"
+            ],
+            "groupLabels": [
+              "$t:mm.with",
+              "$t:mm.taxi"
+            ],
+            "labelY": 44,
+            "labelAlign": "right",
+            "box": {
+              "x": 0,
+              "y": 380,
+              "w": 936,
+              "h": 310
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.minmax",
+            "format": "fixed1",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": ""
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "x′ = (x − min) ÷ (max − min)"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hud",
+          "at": "s6.c11",
+          "offset": 0.1,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "eq",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "top",
+          "at": "s6.c11",
+          "offset": 0.4,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "bot",
+          "at": "s6.c12",
+          "offset": 0.1,
+          "dur": 0.6,
+          "tween": {
+            "bT": 1
+          }
+        },
+        {
+          "target": "bot",
+          "at": "s6.c12",
+          "offset": 0.6,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c14",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.needs.title",
+                "tag": "$t:card.needs.tag",
+                "body": "$t:card.needs.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.not.title",
+                "tag": "$t:card.not.tag",
+                "body": "$t:card.not.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s7.c13",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s7.c14",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "application",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s8.c15",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DataTable",
+          "slot": "panel",
+          "props": {
+            "rows": {
+              "signup": "$data:leak.rows.signup",
+              "plan": "$data:leak.rows.plan",
+              "spend": "$data:leak.rows.spend",
+              "left": "$data:leak.rows.left",
+              "closed": "$data:leak.rows.closed"
+            },
+            "assign": "$data:leak.rows.random",
+            "pileT": 1,
+            "colourT": 1,
+            "lockT": 1,
+            "headers": {
+              "signup": "$t:col.signup",
+              "plan": "$t:col.plan",
+              "spend": "$t:col.spend",
+              "closed": "$t:col.closed",
+              "left": "$t:col.left"
+            },
+            "planNames": [
+              "",
+              ""
+            ],
+            "yesNo": [
+              "",
+              ""
+            ],
+            "pileLabels": [
+              "$t:pile.train",
+              "",
+              "$t:pile.test"
+            ]
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.fitOn",
+                "colour": "#5FF0E8"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "eq",
+          "at": "s8.c15",
+          "offset": 0.3,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c16",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c17",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c16",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

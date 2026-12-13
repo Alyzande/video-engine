@@ -19,6 +19,7 @@ import { PixelImage } from "../components/charts/PixelImage";
 import { ScreeChart } from "../components/charts/ScreeChart";
 import { LogisticPlot } from "../components/charts/LogisticPlot";
 import { LogitPanels } from "../components/charts/LogitPanels";
+import { ScaleView } from "../components/charts/ScaleView";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
@@ -75,6 +76,7 @@ export const REGISTRY: Record<string, Renderer> = {
   ScreeChart: (p, c) => <ScreeChart {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LogisticPlot: (p, c) => <LogisticPlot {...(p as any)} width={c.width} height={c.height} lang={c.lang} idPrefix={c.idPrefix} />,
   LogitPanels: (p, c) => <LogitPanels {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   CardPair: (p, c) => <CardPair {...(p as any)} width={c.width} height={c.height} />,
   TreePlot: (p, c) => <TreePlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
   TreeDiagram: (p, c) => <TreeDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

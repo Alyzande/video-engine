@@ -20,3 +20,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | Train/test splits and data leakage | 🟡 [leak/en](leak/en) (awaiting review) | | | |
 | Principal component analysis | 🟡 [pca/en](pca/en) (awaiting review) | | | |
 | Logistic regression | 🟡 [logreg/en](logreg/en) (awaiting review) | | | |
+| Feature scaling | 🟡 [scaling/en](scaling/en) (awaiting review) | | | |

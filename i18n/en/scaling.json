@@ -1,0 +1,195 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Feature scaling",
+ "lesson.titleHighlight": "scaling",
+ "category": "Preparing data",
+ "thumb.title": "Why miles drown out years",
+ "thumb.highlight": "drown out",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why features in different units distort distances.",
+ "obj.2": "Standardise features, and compare min-max scaling.",
+ "obj.3": "Know which models need scaling, and fit scalers on training data only.",
+ "stage.hook": "The question",
+ "stage.definition": "Raw units",
+ "stage.principle": "Standardising",
+ "stage.mechanism": "A new neighbour",
+ "stage.configuration": "Training",
+ "stage.limitations": "Min-max",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "view.x": "Mileage",
+ "view.y": "Age (years)",
+ "view.zx": "Mileage (standardised)",
+ "view.zy": "Age (standardised)",
+ "view.a": "A",
+ "view.b": "B",
+ "view.nearest": "NEAREST",
+ "view.trueScale": "TRUE SCALE: 1 MILE = 1 YEAR",
+ "hud.distA": "DISTANCE TO A",
+ "hud.distB": "TO B",
+ "hud.sdMiles": "SD MILEAGE",
+ "hud.sdAge": "SD AGE",
+ "hud.stepsU": "UNSCALED · STEPS",
+ "hud.stepsS": "SCALED · STEPS",
+ "hud.minmax": "MIN-MAX SCALED MILEAGE",
+ "eq.value": "value",
+ "eq.mean": "mean",
+ "eq.sd": "standard deviation",
+ "eq.fitOn": "Mean and SD: from the training pile only",
+ "gd.unscaled": "Unscaled",
+ "gd.scaled": "Standardised",
+ "axis.wMiles": "Weight: mileage",
+ "axis.wAge": "Weight: age",
+ "mm.without": "40 cars",
+ "mm.with": "The same 40 cars…",
+ "mm.taxi": "…plus one taxi",
+ "card.needs.title": "Needs scaling",
+ "card.needs.tag": "DISTANCES",
+ "card.needs.body": "K-means\nNearest neighbours\nPCA\nNeural networks",
+ "card.not.title": "Doesn't",
+ "card.not.tag": "SPLITS",
+ "card.not.body": "Decision trees\nRandom forests",
+ "col.signup": "JOINED",
+ "col.plan": "PLAN",
+ "col.spend": "SPEND",
+ "col.closed": "CLOSED ON",
+ "col.left": "LEFT?",
+ "pile.train": "TRAIN",
+ "pile.test": "TEST",
+ "s2.label": "Raw units",
+ "s2.title": "Miles drown out years",
+ "s2.highlight": "drown out",
+ "s3.label": "Standardising",
+ "s3.title": "Put every column on one scale",
+ "s3.highlight": "one scale",
+ "s4.label": "A new neighbour",
+ "s4.title": "Now age counts",
+ "s4.highlight": "age counts",
+ "s5.label": "Training",
+ "s5.title": "A rounder valley",
+ "s5.highlight": "rounder",
+ "s6.label": "Min-max",
+ "s6.title": "One extreme value",
+ "s6.highlight": "extreme",
+ "s7.label": "Who needs it",
+ "s7.title": "Which models need scaling?",
+ "s7.highlight": "need scaling",
+ "s8.label": "Don't leak",
+ "s8.title": "Fit the scaler on training data",
+ "s8.highlight": "training data",
+ "s9.label": "Recap",
+ "s9.title": "Feature scaling in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Raw units let big numbers dominate",
+ "s9.i2": "Standardise: subtract the mean, divide by the SD",
+ "s9.i3": "Distance and gradient models need it; trees don't",
+ "s9.i4": "Fit the scaler on training data only",
+ "s1.c1": {
+  "say": "Here are {n} used cars, by mileage and age.",
+  "emphasis": [
+   "mileage and age"
+  ]
+ },
+ "s1.c2": {
+  "say": "Which car is most like this one: A, or B?",
+  "emphasis": [
+   "most like"
+  ]
+ },
+ "s2.c3": {
+  "say": "Many models measure similarity as distance.",
+  "emphasis": [
+   "distance"
+  ]
+ },
+ "s2.c4": {
+  "say": "But in raw units, a thousand miles counts a thousand times more than one year of age.",
+  "emphasis": [
+   "a thousand times"
+  ]
+ },
+ "s2.c5": {
+  "say": "So mileage decides everything, and age is ignored.",
+  "emphasis": [
+   "age is ignored"
+  ]
+ },
+ "s3.c6": {
+  "say": "Standardising fixes this: subtract each column's mean, then divide by its standard deviation.",
+  "emphasis": [
+   "Standardising"
+  ]
+ },
+ "s3.c7": {
+  "say": "Now one unit means one standard deviation, in every column.",
+  "emphasis": [
+   "every column"
+  ]
+ },
+ "s4.c8": {
+  "say": "And the nearest car changes, because age finally counts.",
+  "emphasis": [
+   "age finally counts"
+  ]
+ },
+ "s5.c9": {
+  "say": "Scaling helps training too. Unscaled, gradient descent zig-zags down a narrow valley.",
+  "emphasis": [
+   "zig-zags"
+  ]
+ },
+ "s5.c10": {
+  "say": "Scaled, the valley is much rounder, and it gets there in {scaledSteps} steps instead of {unscaledSteps}.",
+  "emphasis": [
+   "{scaledSteps} steps"
+  ]
+ },
+ "s6.c11": {
+  "say": "Another option, min-max scaling, squeezes each column between zero and one.",
+  "emphasis": [
+   "between zero and one"
+  ]
+ },
+ "s6.c12": {
+  "say": "But one extreme value, like a taxi with {taxi} miles, squashes everything else.",
+  "emphasis": [
+   "squashes everything else"
+  ]
+ },
+ "s7.c13": {
+  "say": "Models built on distances or gradients need scaling: K-means, nearest neighbours, PCA and neural networks.",
+  "emphasis": [
+   "distances or gradients"
+  ]
+ },
+ "s7.c14": {
+  "say": "Tree-based models don't. A split works the same in any units.",
+  "emphasis": [
+   "any units"
+  ]
+ },
+ "s8.c15": {
+  "say": "And fit the scaler on training data only, or the test set leaks in.",
+  "emphasis": [
+   "training data only"
+  ]
+ },
+ "s9.c16": {
+  "say": "Recap: standardise for distance and gradient models, watch for extreme values, and fit on training data only.",
+  "emphasis": [
+   "training data only"
+  ]
+ },
+ "s9.c17": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Why miles drown out years.\n\nAsk which used car is most like another, by mileage and age, and in raw units mileage wins every time: a gap of a thousand miles counts a thousand times more than a year. In the video, the 'nearest' car has almost the same mileage, but is six years older.\n\nStandardise each column (subtract its mean, divide by its standard deviation) and age finally counts: the nearest car changes. It helps training too: on the same data, gradient descent needs 5 steps instead of 88.\n\nMin-max scaling is the other common option, but one extreme value, like a 310,000-mile taxi, squashes everything else.\n\nK-means, nearest neighbours, PCA and neural networks need scaling; decision trees and random forests don't. And fit the scaler on training data only.\n\nThe cars are simulated for teaching; every number is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #FeatureEngineering #DataPreparation #Apprenticeships"
+}

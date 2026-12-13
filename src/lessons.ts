@@ -17,6 +17,9 @@ import pcaLesson from "../lessons/pca/pca.lesson.json";
 import logregData from "../data/generated/logreg.json";
 import logregEn from "../i18n/en/logreg.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
+import scalingData from "../data/generated/scaling.json";
+import scalingEn from "../i18n/en/scaling.json";
+import scalingLesson from "../lessons/scaling/scaling.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
@@ -74,6 +77,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: logregLesson,
     data: { logreg: logregData },
     strings: { en: logregEn as Strings },
+  },
+  "ml.data.scaling": {
+    lesson: scalingLesson,
+    data: { scaling: scalingData, leak: leakData },
+    strings: { en: scalingEn as Strings },
   },
 };
 
