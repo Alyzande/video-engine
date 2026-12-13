@@ -1,11 +1,13 @@
 """
-Google Cloud Text-to-Speech narration.
+Google Gemini text-to-speech narration (Gemini API, generativelanguage.googleapis.com).
 
     python3 audio/tts_google.py audition --lang en                # one line in each shortlisted voice
-    python3 audio/tts_google.py render --lesson kmeans --lang en --voice-name en-GB-Chirp3-HD-Aoede
+    python3 audio/tts_google.py render --lesson kmeans --lang en --voice-name Sulafat
 
 The API key is never read here: the environment's network proxy adds the
-X-Goog-Api-Key header to requests for texttospeech.googleapis.com.
+X-Goog-Api-Key header to requests for generativelanguage.googleapis.com.
+Delivery is steered by a bracketed style tag before each line (the model has no separate
+system instruction); every line uses the same tag so the read stays consistent.
 
 render: one clip per cue from review/<lesson>/<lang>/tts-input.json (the same text as the
 human script, numbers already spelled out), silence trimmed, the SAME gain applied to every
@@ -20,6 +22,8 @@ import base64
 import hashlib
 import io
 import json
+import re
+import time
 import subprocess
 import sys
 import urllib.error
@@ -33,36 +37,51 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import split_take as st  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-API = "https://texttospeech.googleapis.com/v1/text:synthesize"
+MODEL = "gemini-3.8-flash-tts"
+API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 CACHE = ROOT / ".cache" / "tts"
-SHORTLIST = {
-    "en": ["en-GB-Chirp3-HD-Aoede", "en-GB-Chirp3-HD-Kore", "en-GB-Chirp3-HD-Leda", "en-GB-Neural2-A", "en-GB-Neural2-C", "en-GB-Studio-C"],
+# Gemini's prebuilt female voices that suit calm teaching (Google's own one-word descriptions).
+SHORTLIST = ["Sulafat", "Aoede", "Kore", "Achernar", "Vindemiatrix", "Leda"]
+STYLE = {
+    "en": "[warm, clear British English accent, calm teacher]",
+    "fr": "[voix claire et chaleureuse, accent français standard, ton de professeure calme]",
+    "de": "[warme, klare Stimme, Hochdeutsch, ruhige Lehrerin]",
+    "ru": "[тёплый, чёткий голос, литературное произношение, спокойная учительница]",
 }
-LANG_CODES = {"en": "en-GB", "fr": "fr-FR", "de": "de-DE", "ru": "ru-RU"}
 
 
-def synthesize(text: str, voice: str, lang: str, rate: float = 1.0) -> np.ndarray:
+def _hint(code: int) -> str:
+    return " (check the network secret for generativelanguage.googleapis.com, header X-Goog-Api-Key)" if code in (401, 403) else ""
+
+
+def synthesize(text: str, voice: str, lang: str, model: str = MODEL, refresh: bool = False) -> np.ndarray:
     body = {
-        "input": {"text": text},
-        "voice": {"languageCode": LANG_CODES[lang], "name": voice},
-        "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": st.SR, "speakingRate": rate},
+        "contents": [{"parts": [{"text": f"{STYLE[lang]} {text}"}]}],
+        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}},
     }
-    key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()[:24]
+    key = hashlib.sha256((model + json.dumps(body, sort_keys=True)).encode()).hexdigest()[:24]
     cached = CACHE / f"{key}.wav"
-    if not cached.exists():
-        req = urllib.request.Request(API, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                audio = base64.b64decode(json.load(r)["audioContent"])
-        except urllib.error.HTTPError as e:
-            msg = e.read().decode(errors="replace")[:600]
-            hint = " (no API key reached Google: check the network secret for texttospeech.googleapis.com, header X-Goog-Api-Key)" if e.code in (401, 403) else ""
-            raise SystemExit(f"Google TTS error {e.code}{hint}: {msg}")
+    if refresh or not cached.exists():
+        req = urllib.request.Request(API.format(model=model), data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        for attempt in range(8):
+            try:
+                with urllib.request.urlopen(req, timeout=120) as r:
+                    d = json.load(r)
+                break
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode(errors="replace")[:600]
+                if e.code in (429, 500, 503) and attempt < 7:  # rate limit (10/min on Tier 1) or transient
+                    m = re.search(r"retry in ([\d.]+)s", msg)
+                    wait = float(m.group(1)) + 1 if m else 20
+                    print(f"     (Google rate limit, waiting {wait:.0f}s)", flush=True)
+                    time.sleep(wait)
+                    continue
+                raise SystemExit(f"Gemini TTS error {e.code}{_hint(e.code)}: {msg}")
+        else:
+            raise SystemExit("Gemini TTS: gave up after repeated rate limits")
         CACHE.mkdir(parents=True, exist_ok=True)
-        cached.write_bytes(audio)
-    with wave.open(io.BytesIO(cached.read_bytes())) as w:
-        assert w.getframerate() == st.SR and w.getnchannels() == 1 and w.getsampwidth() == 2, "unexpected TTS audio format"
-        return np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768
+        cached.write_bytes(base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
+    return st.read_raw(cached)  # decodes and resamples 24 kHz → 48 kHz mono
 
 
 def trim(x: np.ndarray) -> np.ndarray:
@@ -81,13 +100,28 @@ def loudness(x: np.ndarray) -> float:
     return float(lines[-1].split()[1])
 
 
-def render(lesson: str, lang: str, voice: str, rate: float, target: float = -16.0, pre: float = 0.10, post: float = 0.20) -> None:
+def render(lesson: str, lang: str, voice: str, target: float = -16.0, pre: float = 0.10, post: float = 0.20) -> None:
     review = ROOT / "review" / lesson / lang
     cues = json.loads((review / "tts-input.json").read_text())["cues"]
-    raw = []
+    weights = st.expected_weights([c["text"] for c in cues])
+    raw, warnings = [], []
     for i, c in enumerate(cues, 1):
-        print(f"  {i:2}/{len(cues)} {c['id']}", flush=True)
-        raw.append(trim(synthesize(c["text"], voice, lang, rate)))
+        y = trim(synthesize(c["text"], voice, lang))
+        # Speech models occasionally add or drop words: a clip far from its expected length is
+        # regenerated (up to twice) and reported if it still looks wrong.
+        for attempt in range(3):
+            raw_ok = True
+            if i > 3:
+                rate = sum(len(r) for r in raw) / st.SR / weights[: len(raw)].sum()
+                ratio = len(y) / st.SR / (weights[i - 1] * rate)
+                raw_ok = 0.6 <= ratio <= 1.6
+            if raw_ok or attempt == 2:
+                break
+            y = trim(synthesize(c["text"], voice, lang, refresh=True))
+        if not raw_ok:
+            warnings.append(f"{c['id']}: length {ratio:.2f}× expected after retries — listen to this line")
+        print(f"  {i:2}/{len(cues)} {c['id']} {len(y) / st.SR:.2f}s", flush=True)
+        raw.append(y)
     gap = np.zeros(int(0.5 * st.SR), dtype=np.float32)
     gain = 10 ** ((target - loudness(np.concatenate([np.concatenate([r, gap]) for r in raw]))) / 20)
     ceiling = 10 ** (-1.5 / 20)
@@ -102,9 +136,11 @@ def render(lesson: str, lang: str, voice: str, rate: float, target: float = -16.
         st.write_wav(out / f"{c['id']}.wav", y)
         manifest[c["id"]] = {"file": f"audio/{lang}/{lesson}/google/{c['id']}.wav", "durationSec": round(len(y) / st.SR, 3)}
     (out / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
-    meta = {"voice": voice, "speakingRate": rate, "gainDb": round(20 * np.log10(gain), 2), "totalSpeechSec": round(sum(len(r) for r in raw) / st.SR, 2)}
+    meta = {"model": MODEL, "voice": voice, "style": STYLE[lang], "warnings": warnings, "gainDb": round(20 * np.log10(gain), 2), "totalSpeechSec": round(sum(len(r) for r in raw) / st.SR, 2)}
     (review / "tts-google.json").write_text(json.dumps(meta, indent=1) + "\n")
     print(f"{len(cues)} clips → {out.relative_to(ROOT)}  ({meta})")
+    for w in warnings:
+        print("  ⚠", w)
 
 
 def audition(lang: str, line: str | None) -> None:
@@ -112,13 +148,13 @@ def audition(lang: str, line: str | None) -> None:
     outdir = ROOT / "out" / "audition" / lang
     outdir.mkdir(parents=True, exist_ok=True)
     parts = []
-    for v in SHORTLIST[lang]:
+    for v in SHORTLIST:
         y = trim(synthesize(text, v, lang))
         st.write_wav(outdir / f"{v}.wav", y)
         parts += [y, np.zeros(int(1.0 * st.SR), np.float32)]
         print("  ", v)
     st.write_wav(outdir / "all-voices.wav", np.concatenate(parts))
-    print(f"wrote {outdir.relative_to(ROOT)}/ (voices in order: {', '.join(SHORTLIST[lang])})")
+    print(f"wrote {outdir.relative_to(ROOT)}/ (voices in order: {', '.join(SHORTLIST)})")
 
 
 def main() -> int:
@@ -131,12 +167,11 @@ def main() -> int:
     r.add_argument("--lesson", default="kmeans")
     r.add_argument("--lang", default="en")
     r.add_argument("--voice-name", required=True)
-    r.add_argument("--rate", type=float, default=1.0)
     args = ap.parse_args()
     if args.cmd == "audition":
         audition(args.lang, args.line)
     else:
-        render(args.lesson, args.lang, args.voice_name, args.rate)
+        render(args.lesson, args.lang, args.voice_name)
     return 0
 
 

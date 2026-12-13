@@ -82,7 +82,7 @@ rec.push("*(3 seconds of silence, then stop)*", "");
 // ---------- 2. Google TTS script ----------
 const tts = tl.cues.map((c) => ({ id: c.id, text: spell(c.say) }));
 const g: string[] = [];
-g.push(`# Google Cloud TTS script — ${strings[lesson.titleKey]} (${lang})`, "");
+g.push(`# Google Gemini TTS script — ${strings[lesson.titleKey]} (${lang})`, "");
 g.push(
   "Each line is synthesised as a separate clip, so no pauses are needed — the video timeline places each clip at its cue.",
   "",
