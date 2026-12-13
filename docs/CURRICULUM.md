@@ -1,0 +1,103 @@
+# Curriculum: 60 explainer videos (English first)
+
+Status: ✅ made · 🛠 building · 📝 script with Alyzande for review · ○ not started.
+★ = mostly reuses components that already exist.
+
+## Pipeline
+Batches of three, mixed across areas so LinkedIn followers see variety. While Alyzande reviews the scripts for batch N+1, batch N is built:
+
+| Batch | Videos | Status |
+|---|---|---|
+| 1 | K-means | ✅ |
+| 2 | Linear regression · Gradient descent · Precision and recall | 📝 scripts out for review; maths and visuals being built in parallel |
+| 3 | Decision trees · Train/test splits and data leakage · PCA | 📝 scripts out for review |
+| 4 | (proposed) Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ○ |
+
+Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
+
+## Topics
+
+*Maths and statistics foundations (10)*
+1. Mean, median and spread ○
+2. The normal distribution ○
+3. Probability and Bayes' theorem ○
+4. Correlation vs causation ★ ○
+5. Sampling and the central limit theorem ○
+6. Hypothesis tests and p-values ○
+7. Confidence intervals ○
+8. Vectors, dot products and distance ★ ○
+9. Matrices as transformations ○
+10. Gradients, the intuition ○
+
+*Preparing data (7)*
+11. Train/test splits and data leakage 📝 (batch 3)
+12. Feature scaling ★ ○
+13. Missing data ○
+14. Encoding categories ○
+15. Outliers ★ ○
+16. Feature engineering ○
+17. Imbalanced classes ○
+
+*Supervised learning (13)*
+18. Linear regression ★ 📝 (batch 2)
+19. Gradient descent ★ 📝 (batch 2)
+20. Logistic regression ○
+21. k-nearest neighbours ★ ○
+22. Decision trees 📝 (batch 3)
+23. Random forests ○
+24. Gradient boosting ○
+25. Support vector machines ○
+26. Naive Bayes ○
+27. Overfitting and the bias–variance trade-off ★ ○
+28. Regularisation ○
+29. Loss functions ★ ○
+30. Time series forecasting ★ ○
+
+*Evaluating models (5)*
+31. Confusion matrix ○
+32. Precision, recall and F1 📝 (batch 2)
+33. ROC curves and AUC ★ ○
+34. Regression metrics: MAE, RMSE, R² ★ ○
+35. Cross-validation and tuning ○
+
+*Unsupervised learning (5)*
+36. K-means ✅
+37. Hierarchical clustering ○
+38. DBSCAN ★ ○
+39. PCA ★ 📝 (batch 3)
+40. Anomaly detection ★ ○
+
+*Deep learning (5, reduced from 8)*: proposed five, to confirm
+41. The neuron, the perceptron and activation functions ○
+42. Backpropagation ○
+43. Optimisers: SGD, momentum, Adam ★ ○
+44. Convolutional networks (CNNs) ○
+45. Attention and transformers (with embeddings) ○
+
+*Language models (4)*
+46. Tokenisation ○
+47. How LLMs generate text ○
+48. Retrieval-augmented generation (RAG) ○
+49. Fine-tuning vs prompting ○
+
+*ML engineering in production (4; experiment tracking folded into pipelines)*
+50. ML pipelines, reproducibility and experiment tracking ○
+51. Deploying models: batch vs real-time ○
+52. Monitoring and data drift ★ ○
+53. A/B testing models ★ ○
+
+*Responsible AI (3)*
+54. Bias and fairness ○
+55. Explainability: feature importance ○
+56. UK GDPR and data protection for ML ○
+
+*Applications in practice (4, sector-specific; "illustrative data" tag where figures could be read as real)*
+57. Banking: card fraud detection ○
+58. Wholesale: which trade customers are about to stop ordering (churn) ○
+59. Fashion retail: store demand forecasting ○
+60. Lending: credit scoring, accuracy vs fairness ○
+
+## Companion series (outside the 60)
+- Applications: manufacturing predictive maintenance; insurance claims email triage; NHS scan screening support; online grocery recommendations.
+- Business value for less technical managers (e.g. "when should my shop start selling winter jumpers?"), each made after its matching explainer.
+- Code-along (type 2) versions of selected topics.
