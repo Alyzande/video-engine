@@ -9,6 +9,8 @@
  "lesson.titleHighlight": "Clustering",
  "category": "Unsupervised learning",
  "thumb.title": "How K-means finds groups",
+ "thumb.highlight": "K-means",
+ "thumb.tagline": "Machine learning, visualised",
  "obj.1": "Explain what K-means optimises.",
  "obj.2": "Trace the assign and update steps to convergence.",
  "obj.3": "Choose K with the elbow method and recognise K-means' limitations.",

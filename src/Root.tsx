@@ -3,6 +3,7 @@ import { Composition, Still } from "remotion";
 import { BrandingOptions } from "./compositions/BrandingOptions";
 import { calculateLessonMetadata, LessonVideo, LessonVideoProps } from "./compositions/LessonVideo";
 import { StyleFrame, StyleFrameProps } from "./compositions/StyleFrame";
+import { Thumbnail, ThumbnailProps } from "./compositions/Thumbnail";
 import { video } from "./design/tokens";
 import { LESSONS } from "./lessons";
 
@@ -49,6 +50,11 @@ export const RemotionRoot: React.FC = () => (
     {(["intro", "assign", "converged"] as const).map((variant) => (
       <Still key={variant} id={`StyleFrame-${variant}`} component={StyleFrame as React.FC<StyleFrameProps>} width={video.width} height={video.height} defaultProps={{ variant }} />
     ))}
+    {Object.entries(LESSONS).flatMap(([id, b]) =>
+      Object.keys(b.strings).map((lang) => (
+        <Still key={`thumb-${id}-${lang}`} id={`${id.split(".").pop()}-${lang}-thumbnail`} component={Thumbnail as React.FC<ThumbnailProps>} width={video.width} height={video.height} defaultProps={{ lessonId: id, lang }} />
+      ))
+    )}
     <Still id="BrandingOptions" component={BrandingOptions} width={video.width} height={video.height} />
   </>
 );

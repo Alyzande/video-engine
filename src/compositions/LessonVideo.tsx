@@ -56,9 +56,9 @@ export const calculateLessonMetadata: CalculateMetadataFunction<LessonVideoProps
 
 const accentColour = (name: string) => (name === "brand" ? colours.accent.brand : series.find((s) => s.name === name)?.colour ?? name);
 
-type PreparedElement = { id: string; slot: string; type: string; initial: Record<string, unknown>; steps: TimedStep[]; from: Record<string, unknown>[] };
+export type PreparedElement = { id: string; slot: string; type: string; initial: Record<string, unknown>; steps: TimedStep[]; from: Record<string, unknown>[] };
 
-function prepareScene(scene: SceneSpec, rs: ResolvedScene, data: DataBag, strings: Strings): PreparedElement[] {
+export function prepareScene(scene: SceneSpec, rs: ResolvedScene, data: DataBag, strings: Strings): PreparedElement[] {
   return Object.entries(scene.elements).map(([id, el]) => {
     const where = `${scene.id}.${id}`;
     const initial = { opacity: 1, ...(resolveRef(el.props, data, strings, where) as Record<string, unknown>) };
