@@ -1,5 +1,3 @@
-# Linear regression (EN): LinkedIn post
-
 Linear regression, visualised.
 
 The idea is simple: draw the straight line that best follows the data. "Best" has a precise meaning: square every error, add them up, and pick the line with the smallest total. That's least squares.
