@@ -1,0 +1,1156 @@
+{
+  "id": "ml.supervised.linreg",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "stats.mean",
+    "stats.variance"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    90,
+    120
+  ],
+  "data": {
+    "linreg": "data/generated/linreg.json"
+  },
+  "references": [
+    {
+      "title": "James, G. et al. (2023). An Introduction to Statistical Learning, 2nd ed., ch. 3: Linear Regression.",
+      "url": "https://www.statlearning.com/"
+    },
+    {
+      "title": "scikit-learn user guide: Ordinary Least Squares",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html#ordinary-least-squares"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c8",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:linreg.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2"
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "reveal": 0,
+            "revealStagger": 0.65
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.flats",
+            "format": "int",
+            "colour": "mist",
+            "opacity": 0,
+            "value": "$data:linreg.n"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s1.c1",
+          "offset": 0.1,
+          "dur": 1.8,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.3
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "lineSlope": "$data:linreg.fit.slope",
+            "lineIntercept": "$data:linreg.fit.intercept",
+            "lineT": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 44,
+            "parts": [
+              {
+                "text": "$t:eq.rent"
+              },
+              {
+                "text": " = "
+              },
+              {
+                "text": "$t:eq.intercept",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": " + "
+              },
+              {
+                "text": "$t:eq.slope",
+                "colour": "#5FF0E8"
+              },
+              {
+                "text": " × "
+              },
+              {
+                "text": "$t:eq.area"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s2.c3",
+          "offset": 0.4,
+          "dur": 1.4,
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.4
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "lineSlope": "$data:linreg.fit.slope",
+            "lineIntercept": "$data:linreg.fit.intercept"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s3.c6",
+          "offset": 0.1,
+          "dur": 1.6,
+          "ease": "linear",
+          "tween": {
+            "residuals": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "principle",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 0.3
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "lineSlope": "$data:linreg.fit.slope",
+            "lineIntercept": "$data:linreg.fit.intercept",
+            "residuals": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.total",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s4.c7",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "squares": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s4.c7",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s4.c7",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "set": {
+            "value": 0
+          },
+          "tween": {
+            "value": "$data:linreg.fit.sse"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c9"
+        },
+        {
+          "id": "s5.c10",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "lineSlope": "$data:linreg.fit.slope",
+            "lineIntercept": "$data:linreg.fit.intercept",
+            "residuals": 1,
+            "squares": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.total",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "x": "$data:linreg.fit.slope",
+            "parabola": {
+              "min": "$data:linreg.fit.sse",
+              "centre": "$data:linreg.fit.slope",
+              "k": "$data:linreg.fit.sxx"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 0.0,
+          "dur": 0.3,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "plot",
+          "at": "s5.c9",
+          "offset": 0.1,
+          "dur": 1.1,
+          "tween": {
+            "lineSlope": "$data:linreg.search[0].slope",
+            "lineIntercept": "$data:linreg.search[0].intercept"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 0.1,
+          "dur": 1.1,
+          "tween": {
+            "x": "$data:linreg.search[0].slope"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s5.c9",
+          "offset": 1.3,
+          "dur": 1.5,
+          "tween": {
+            "lineSlope": "$data:linreg.search[1].slope",
+            "lineIntercept": "$data:linreg.search[1].intercept"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 1.3,
+          "dur": 1.5,
+          "tween": {
+            "x": "$data:linreg.search[1].slope"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s5.c10",
+          "offset": 0.0,
+          "dur": 0.9,
+          "tween": {
+            "lineSlope": "$data:linreg.search[2].slope",
+            "lineIntercept": "$data:linreg.search[2].intercept"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c10",
+          "offset": 0.0,
+          "dur": 0.9,
+          "tween": {
+            "x": "$data:linreg.search[2].slope"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s5.c10",
+          "offset": 0.95,
+          "dur": 0.8,
+          "tween": {
+            "lineSlope": "$data:linreg.search[3].slope",
+            "lineIntercept": "$data:linreg.search[3].intercept"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c10",
+          "offset": 0.95,
+          "dur": 0.8,
+          "tween": {
+            "x": "$data:linreg.search[3].slope"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s5.c10",
+          "offset": 1.8,
+          "dur": 0.7,
+          "tween": {
+            "lineSlope": "$data:linreg.search[4].slope",
+            "lineIntercept": "$data:linreg.search[4].intercept"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c10",
+          "offset": 1.8,
+          "dur": 0.7,
+          "tween": {
+            "x": "$data:linreg.search[4].slope"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s5.c10",
+          "offset": 2.55,
+          "dur": 0.7,
+          "tween": {
+            "lineSlope": "$data:linreg.search[5].slope",
+            "lineIntercept": "$data:linreg.search[5].intercept"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c10",
+          "offset": 2.55,
+          "dur": 0.7,
+          "tween": {
+            "x": "$data:linreg.search[5].slope"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "mechanism",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c11",
+          "vars": {
+            "slope": {
+              "ref": "$data:linreg.fit.slope",
+              "format": "fixed2"
+            }
+          }
+        },
+        {
+          "id": "s6.c12",
+          "vars": {
+            "slope_int": {
+              "ref": "$data:linreg.fit.slope",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "lineSlope": "$data:linreg.fit.slope",
+            "lineIntercept": "$data:linreg.fit.intercept",
+            "residuals": 1,
+            "squares": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.slope",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:linreg.fit.slope"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.intercept",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:linreg.fit.intercept"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s6.c11",
+          "offset": 0.0,
+          "dur": 0.8,
+          "tween": {
+            "residuals": 0,
+            "squares": 0
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c11",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c11",
+          "offset": 0.6,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 0.6,
+          "vars": {
+            "x_new": {
+              "ref": "$data:linreg.predict.x",
+              "format": "int"
+            },
+            "y_new": {
+              "ref": "$data:linreg.predict.yRounded",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:linreg.points",
+            "domain": "$data:linreg.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "lineSlope": "$data:linreg.fit.slope",
+            "lineIntercept": "$data:linreg.fit.intercept",
+            "guide": {
+              "x": "$data:linreg.predict.x",
+              "y": "$data:linreg.predict.y",
+              "xUnit": "$t:unit.area",
+              "yRound": 10
+            },
+            "guideT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s7.c13",
+          "offset": 0.3,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "guideT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "configuration",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c14"
+        },
+        {
+          "id": "s8.c15",
+          "hold": 0.3,
+          "vars": {
+            "r2_percent": {
+              "ref": "$data:linreg.fit.r2",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "bars": {
+          "type": "BarCompare",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "bars": [
+              {
+                "label": "$t:bar.total",
+                "value": "$data:linreg.fit.sst",
+                "colour": "dusk"
+              },
+              {
+                "label": "$t:bar.explained",
+                "value": "$data:linreg.fit.ssr",
+                "colour": "aqua"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "R² =",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:linreg.fit.r2"
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 44,
+            "parts": [
+              {
+                "text": "R",
+                "sup": "2"
+              },
+              {
+                "text": " = "
+              },
+              {
+                "text": "$t:eq.explained",
+                "colour": "#5FF0E8"
+              },
+              {
+                "text": " ÷ "
+              },
+              {
+                "text": "$t:eq.total",
+                "colour": "#A3B3E6"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "bars",
+          "at": "s8.c14",
+          "offset": 0.3,
+          "dur": 2.2,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s8.c14",
+          "offset": 0.4,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s8.c15",
+          "offset": 0.1,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "limitations",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s9.c16"
+        },
+        {
+          "id": "s9.c17"
+        },
+        {
+          "id": "s9.c18",
+          "hold": 0.4
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "ComparisonGrid",
+          "slot": "panel",
+          "props": {
+            "rows": 1,
+            "cols": 3,
+            "top": 86,
+            "reveal": 0,
+            "stagger": 0.7,
+            "cells": [
+              {
+                "heading": "$t:s9.outlier",
+                "type": "ScatterPlot",
+                "props": {
+                  "padding": {
+                    "top": 24,
+                    "right": 24,
+                    "bottom": 28,
+                    "left": 24
+                  },
+                  "pointRadius": 6,
+                  "equalScale": false,
+                  "axes": {},
+                  "points": "$data:linreg.limits.outlier.points",
+                  "domain": "$data:linreg.limits.outlier.domain",
+                  "highlight": [
+                    40
+                  ],
+                  "highlightT": 1,
+                  "lines": [
+                    {
+                      "slope": "$data:linreg.fit.slope",
+                      "intercept": "$data:linreg.fit.intercept",
+                      "colour": "mist",
+                      "dashed": true,
+                      "opacity": 0.55,
+                      "width": 4
+                    },
+                    {
+                      "slope": "$data:linreg.limits.outlier.slope",
+                      "intercept": "$data:linreg.limits.outlier.intercept",
+                      "colour": "coral"
+                    }
+                  ]
+                }
+              },
+              {
+                "heading": "$t:s9.curve",
+                "type": "ScatterPlot",
+                "props": {
+                  "padding": {
+                    "top": 24,
+                    "right": 24,
+                    "bottom": 28,
+                    "left": 24
+                  },
+                  "pointRadius": 6,
+                  "equalScale": false,
+                  "axes": {},
+                  "points": "$data:linreg.limits.curve.points",
+                  "domain": "$data:linreg.limits.curve.domain",
+                  "lines": [
+                    {
+                      "slope": "$data:linreg.limits.curve.slope",
+                      "intercept": "$data:linreg.limits.curve.intercept",
+                      "colour": "coral"
+                    }
+                  ]
+                }
+              },
+              {
+                "heading": "$t:s9.far",
+                "type": "ScatterPlot",
+                "props": {
+                  "padding": {
+                    "top": 24,
+                    "right": 24,
+                    "bottom": 28,
+                    "left": 24
+                  },
+                  "pointRadius": 6,
+                  "equalScale": false,
+                  "axes": {},
+                  "points": "$data:linreg.points",
+                  "domain": "$data:linreg.limits.extrapolate.domain",
+                  "lines": [
+                    {
+                      "slope": "$data:linreg.fit.slope",
+                      "intercept": "$data:linreg.fit.intercept",
+                      "x0": 20,
+                      "x1": "$data:linreg.limits.extrapolate.dataMaxX",
+                      "colour": "aqua"
+                    },
+                    {
+                      "slope": "$data:linreg.fit.slope",
+                      "intercept": "$data:linreg.fit.intercept",
+                      "x0": "$data:linreg.limits.extrapolate.dataMaxX",
+                      "x1": "$data:linreg.limits.extrapolate.x",
+                      "colour": "coral",
+                      "dashed": true
+                    }
+                  ],
+                  "guide": {
+                    "x": "$data:linreg.limits.extrapolate.x",
+                    "y": "$data:linreg.limits.extrapolate.y",
+                    "labels": false
+                  },
+                  "guideT": 1
+                }
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s9.c16",
+          "offset": 0.1,
+          "dur": 0.9,
+          "tween": {
+            "reveal": 0.32
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s9.c17",
+          "offset": 0.1,
+          "dur": 0.9,
+          "tween": {
+            "reveal": 0.67
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s9.c18",
+          "offset": 0.1,
+          "dur": 0.9,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s10",
+      "stage": "summary",
+      "labelKey": "s10.label",
+      "titleKey": "s10.title",
+      "titleHighlightKey": "s10.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s10.c19",
+          "hold": 0.3
+        },
+        {
+          "id": "s10.c20",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s10.i1",
+              "$t:s10.i2",
+              "$t:s10.i3",
+              "$t:s10.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s10.c19",
+          "offset": 0.1,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

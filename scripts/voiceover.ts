@@ -20,7 +20,7 @@ const FPS = 30;
 const { lesson, data, strings } = loadFromDisk(lessonDir, lang);
 const tl = buildTimeline(lesson, strings, data, lang, FPS);
 
-const spell = (t: string) => (lang === "en" ? t.replace(/\d[\d,]*(\.\d+)?/g, (m) => numberWordsEnGB(m)) : t);
+const spell = (t: string) => (lang === "en" ? t.replace(/(\d[\d,]*(?:\.\d+)?)%/g, (_, m) => numberWordsEnGB(m) + " percent").replace(/\d[\d,]*(\.\d+)?/g, (m) => numberWordsEnGB(m)) : t);
 
 // ---------- pronunciation notes (only shown when the term appears) ----------
 const NOTES: Record<string, [RegExp, string][]> = {

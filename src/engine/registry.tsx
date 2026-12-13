@@ -3,6 +3,7 @@
  * Adding a component to the library = one entry here. No topic-specific code.
  */
 import React from "react";
+import { BarCompare } from "../components/charts/BarCompare";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
 import { Equation, SummaryCard } from "../components/ui/Cards";
@@ -16,8 +17,22 @@ type Renderer = (props: Record<string, any>, ctx: RenderCtx) => React.ReactNode;
 const seriesColour = (name?: string) => series.find((s) => s.name === name)?.colour ?? name;
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
+/**
+ * A Metric's value. With `parabola: {min, centre, k}` the value is min + k·(x − centre)², from the
+ * Metric's own tweenable `x` (e.g. the error total of a line tilting about the mean point; see linreg).
+ * Tween `x` with the same timing as the visual it describes, and the readout is exact at every frame.
+ */
+export function metricValue(p: Record<string, any>): unknown {
+  if (p.parabola && typeof p.x === "number") {
+    const { min, centre, k } = p.parabola as { min: number; centre: number; k: number };
+    return min + k * (p.x - centre) ** 2;
+  }
+  return p.value;
+}
+
 export const REGISTRY: Record<string, Renderer> = {
-  ScatterPlot: (p, c) => <ScatterPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
+  ScatterPlot: (p, c) => <ScatterPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
+  BarCompare: (p, c) => <BarCompare {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LineChart: (p, c) => <LineChart {...(p as any)} width={c.width} height={c.height} />,
   SummaryCard: (p, c) => <SummaryCard items={p.items} reveal={p.reveal} width={c.width} height={c.height} />,
   Equation: (p) => <Equation parts={p.parts} size={p.size} />,
@@ -26,7 +41,10 @@ export const REGISTRY: Record<string, Renderer> = {
   Metric: (p, c) => (
     <Metric
       label={p.label}
-      value={typeof p.value === "number" ? formatNumber(p.value, p.format ?? "fixed1", c.lang) : String(p.value ?? "")}
+      value={(() => {
+        const v = metricValue(p);
+        return typeof v === "number" ? formatNumber(v, p.format ?? "fixed1", c.lang) : String(v ?? "");
+      })()}
       colour={seriesColour(p.colour) ?? colours.text.warm}
     />
   ),

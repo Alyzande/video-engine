@@ -58,6 +58,12 @@ const accentColour = (name: string) => (name === "brand" ? colours.accent.brand 
 
 export type PreparedElement = { id: string; slot: string; type: string; initial: Record<string, unknown>; steps: TimedStep[]; from: Record<string, unknown>[] };
 
+function resolveTween(t: Record<string, number | string>, data: DataBag, strings: Strings, where: string): Record<string, number> {
+  const out = resolveRef(t, data, strings, where) as Record<string, unknown>;
+  for (const [k, v] of Object.entries(out)) if (typeof v !== "number") throw new Error(`${where}.${k}: tween target is not a number`);
+  return out as Record<string, number>;
+}
+
 export function prepareScene(scene: SceneSpec, rs: ResolvedScene, data: DataBag, strings: Strings): PreparedElement[] {
   return Object.entries(scene.elements).map(([id, el]) => {
     const where = `${scene.id}.${id}`;
@@ -66,7 +72,7 @@ export function prepareScene(scene: SceneSpec, rs: ResolvedScene, data: DataBag,
       .map((a, i) => ({ a, r: rs.actions[i] }))
       .filter(({ a }) => a.target === id)
       .map(({ a, r }) => {
-        const resolved = { ...a, args: resolveRef(a.args ?? {}, data, strings, `${where}:args`) as Record<string, unknown>, set: a.set ? (resolveRef(a.set, data, strings, `${where}:set`) as Record<string, unknown>) : undefined };
+        const resolved = { ...a, args: resolveRef(a.args ?? {}, data, strings, `${where}:args`) as Record<string, unknown>, set: a.set ? (resolveRef(a.set, data, strings, `${where}:set`) as Record<string, unknown>) : undefined, tween: a.tween ? resolveTween(a.tween, data, strings, `${where}:tween`) : undefined };
         const step = expand(resolved);
         return { ...step, startFrame: r.startFrame, endFrame: r.endFrame, ease: a.ease };
       })

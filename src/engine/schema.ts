@@ -29,7 +29,8 @@ export const ActionSchema = z
     dur: z.number().min(0).default(0.8),
     ease: z.enum(EASES).default("inOutCubic"),
     set: z.record(z.string(), z.any()).optional(),
-    tween: z.record(z.string(), z.number()).optional(),
+    /** Target values: numbers, or "$data:" references that resolve to numbers. */
+    tween: z.record(z.string(), z.union([z.number(), z.string().startsWith("$data:")])).optional(),
     macro: z.string().optional(),
     args: z.record(z.string(), z.any()).optional(),
   })

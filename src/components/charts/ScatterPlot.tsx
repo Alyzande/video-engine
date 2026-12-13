@@ -4,6 +4,7 @@ import { lerpPoint, mixColour, withAlpha } from "../../animation";
 import { useFontsReady } from "../../design/fonts";
 import { colours, fonts, glow, series, stroke, type } from "../../design/tokens";
 import { Pt, voronoiCells, voronoiEdges } from "../../engine/geometry/voronoi";
+import { formatNumber } from "../../engine/refs";
 import { CentroidMarker, Marker } from "../markers/Marker";
 
 type Vec = readonly number[];
@@ -18,6 +19,22 @@ export type Callout = {
   dx?: number;
   dy?: number;
 };
+
+/** A straight line y = intercept + slope·x, drawn between x0 and x1 (default: the x-domain). */
+export type RefLine = {
+  slope: number;
+  intercept: number;
+  x0?: number;
+  x1?: number;
+  /** Series name or colour. */
+  colour?: string;
+  dashed?: boolean;
+  opacity?: number;
+  width?: number;
+};
+
+/** Read-off guide. Labels default to the formatted x (plus `xUnit`) and y (rounded to `yRound`, with the y tick prefix/suffix). */
+export type Guide = { x: number; y: number; xLabel?: string; yLabel?: string; xUnit?: string; yRound?: number; labels?: boolean };
 
 export type ScatterPlotProps = {
   width: number;
@@ -60,6 +77,27 @@ export type ScatterPlotProps = {
   calloutT?: number;
   glowScale?: number;
   idPrefix?: string;
+
+  /** Fitted line (numbers, so actions can tween a tilt). null = no line. */
+  lineSlope?: number | null;
+  lineIntercept?: number | null;
+  /** 0..1 draws the line from left to right. */
+  lineT?: number;
+  lineColour?: string;
+  /** 0..1 vertical gaps between each point and the line (computed from the current line). */
+  residuals?: number;
+  /** 0..1 squares on the residuals: side = residual length, so area ∝ squared error. */
+  squares?: number;
+  /** Static extra lines (e.g. before/after an outlier, extrapolation). */
+  lines?: readonly RefLine[];
+  /** Dashed read-off: up from the x-axis to (x, y), then across to the y-axis. 0..1. */
+  guide?: Guide | null;
+  guideT?: number;
+  xTicks?: readonly number[];
+  yTicks?: readonly number[];
+  tickPrefix?: { x?: string; y?: string };
+  tickSuffix?: { x?: string; y?: string };
+  lang?: string;
 };
 
 const DEFAULT_PAD = { top: 96, right: 56, bottom: 56, left: 56 };
@@ -102,6 +140,20 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
     calloutT = 0,
     glowScale = 1,
     idPrefix = "sp",
+    lineSlope = null,
+    lineIntercept = null,
+    lineT = 1,
+    lineColour = "aqua",
+    residuals = 0,
+    squares = 0,
+    lines = [],
+    guide = null,
+    guideT = 0,
+    xTicks = [],
+    yTicks = [],
+    tickPrefix = {},
+    tickSuffix = {},
+    lang = "en",
   } = props;
   let domain: Domain = props.domain;
 
@@ -155,9 +207,19 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
   const g = glow.intensity * glowScale;
   const n = points.length;
 
+  const colourOf = (c?: string) => series.find((sr) => sr.name === c)?.colour ?? c ?? colours.text.primary;
+  const hasLine = typeof lineSlope === "number" && typeof lineIntercept === "number";
+  const lineY = (x: number) => (lineIntercept as number) + (lineSlope as number) * x;
+  const clipRect = { x: sx(domain.x[0]), y: sy(domain.y[1]), w: sx(domain.x[1]) - sx(domain.x[0]), h: sy(domain.y[0]) - sy(domain.y[1]) };
+  const tick = (v: number, axis: "x" | "y") => `${tickPrefix[axis] ?? ""}${formatNumber(v, "int", lang)}${tickSuffix[axis] ?? ""}`;
+  const residColour = series[1].colour;
+
   return (
     <svg width={width} height={height} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
       <defs>
+        <clipPath id={`${idPrefix}-clip`}>
+          <rect x={clipRect.x} y={clipRect.y} width={clipRect.w} height={clipRect.h} />
+        </clipPath>
         {series.map((sr, j) => (
           <radialGradient key={j} id={`${idPrefix}-halo-${j}`}>
             <stop offset="0%" stopColor={sr.colour} stopOpacity={0.9 * g} />
@@ -178,10 +240,27 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
           <path d={`M ${sx(domain.x[1]) - 12} ${sy(domain.y[0]) - 8} L ${sx(domain.x[1])} ${sy(domain.y[0])} L ${sx(domain.x[1]) - 12} ${sy(domain.y[0]) + 8}`} fill="none" stroke="rgba(230,246,245,0.5)" strokeWidth={stroke.axis} />
           <path d={`M ${sx(domain.x[0]) - 8} ${sy(domain.y[1]) + 12} L ${sx(domain.x[0])} ${sy(domain.y[1])} L ${sx(domain.x[0]) + 8} ${sy(domain.y[1]) + 12}`} fill="none" stroke="rgba(230,246,245,0.5)" strokeWidth={stroke.axis} />
           {axes.x && (
-            <text x={(sx(domain.x[0]) + sx(domain.x[1])) / 2} y={sy(domain.y[0]) + 46} textAnchor="middle" fill={colours.text.muted} fontFamily={fonts.sans} fontWeight={600} fontSize={type.axis}>
+            <text x={(sx(domain.x[0]) + sx(domain.x[1])) / 2} y={sy(domain.y[0]) + (xTicks.length ? 84 : 46)} textAnchor="middle" fill={colours.text.muted} fontFamily={fonts.sans} fontWeight={600} fontSize={type.axis}>
               {axes.x}
             </text>
           )}
+          {xTicks.map((v) => (
+            <g key={`xt${v}`}>
+              <line x1={sx(v)} y1={sy(domain.y[0])} x2={sx(v)} y2={sy(domain.y[0]) + 10} stroke="rgba(230,246,245,0.5)" strokeWidth={2} />
+              <text x={sx(v)} y={sy(domain.y[0]) + 40} textAnchor="middle" fill={colours.text.muted} fontFamily={fonts.mono} fontSize={type.axis - 4}>
+                {tick(v, "x")}
+              </text>
+            </g>
+          ))}
+          {yTicks.map((v) => (
+            <g key={`yt${v}`}>
+              <line x1={sx(domain.x[0]) - 10} y1={sy(v)} x2={sx(domain.x[0])} y2={sy(v)} stroke="rgba(230,246,245,0.5)" strokeWidth={2} />
+              <line x1={sx(domain.x[0])} y1={sy(v)} x2={sx(domain.x[1])} y2={sy(v)} stroke="rgba(230,246,245,0.06)" strokeWidth={1.5} />
+              <text x={sx(domain.x[0]) - 18} y={sy(v) + 9} textAnchor="end" fill={colours.text.muted} fontFamily={fonts.mono} fontSize={type.axis - 4}>
+                {tick(v, "y")}
+              </text>
+            </g>
+          ))}
           {axes.y && (
             <text x={sx(domain.x[0]) + 18} y={sy(domain.y[1]) + 6} fill={colours.text.muted} fontFamily={fonts.sans} fontWeight={600} fontSize={type.axis}>
               {axes.y}
@@ -213,6 +292,46 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
             strokeLinecap="round"
           />
         ))}
+
+      <g clipPath={`url(#${idPrefix}-clip)`}>
+        {hasLine && squares > 0 &&
+          points.map((p, i) => {
+            const t = staggered(squares, i, n, 0.5);
+            if (t <= 0) return null;
+            const r = p[1] - lineY(p[0]);
+            const side = Math.abs(r) * syk * t;
+            const x = sx(p[0]);
+            const yTop = Math.min(sy(p[1]), sy(lineY(p[0])));
+            const yLen = Math.abs(r) * syk;
+            const left = r >= 0 ? x : x - side;
+            return (
+              <rect key={`sq${i}`} x={left} y={yTop + (yLen - side) * (r >= 0 ? 1 : 0)} width={side} height={side}
+                fill={withAlpha(residColour, 0.13)} stroke={withAlpha(residColour, 0.55)} strokeWidth={1.5} />
+            );
+          })}
+        {lines.map((l, i) => {
+          const x0 = l.x0 ?? domain.x[0];
+          const x1 = l.x1 ?? domain.x[1];
+          return (
+            <line key={`rl${i}`} x1={sx(x0)} y1={sy(l.intercept + l.slope * x0)} x2={sx(x1)} y2={sy(l.intercept + l.slope * x1)}
+              stroke={colourOf(l.colour)} strokeOpacity={l.opacity ?? 1} strokeWidth={l.width ?? 5} strokeLinecap="round"
+              strokeDasharray={l.dashed ? "14 12" : undefined} />
+          );
+        })}
+        {hasLine && residuals > 0 &&
+          points.map((p, i) => {
+            const t = staggered(residuals, i, n, 0.5);
+            if (t <= 0) return null;
+            const yl = sy(lineY(p[0]));
+            const yp = sy(p[1]);
+            return <line key={`r${i}`} x1={sx(p[0])} y1={yl} x2={sx(p[0])} y2={yl + (yp - yl) * t} stroke={residColour} strokeWidth={3.5} strokeLinecap="round" />;
+          })}
+        {hasLine && lineT > 0 && (
+          <line x1={sx(domain.x[0])} y1={sy(lineY(domain.x[0]))}
+            x2={sx(domain.x[0] + (domain.x[1] - domain.x[0]) * clamp01(lineT))} y2={sy(lineY(domain.x[0] + (domain.x[1] - domain.x[0]) * clamp01(lineT)))}
+            stroke={colourOf(lineColour)} strokeWidth={6} strokeLinecap="round" />
+        )}
+      </g>
 
       {connectors > 0 && assignments && shownCentroids && (
         <g>
@@ -255,6 +374,41 @@ export const ScatterPlot: React.FC<ScatterPlotProps> = (props) => {
           </g>
         );
       })}
+
+      {guide && guideT > 0 && (() => {
+        const gx = sx(guide.x);
+        const gy = sy(guide.y);
+        const by = sy(domain.y[0]);
+        const lx = sx(domain.x[0]);
+        const up = clamp01(guideT / 0.5);
+        const across = clamp01((guideT - 0.5) / 0.5);
+        const c = colours.accent.signal;
+        const showLabels = guide.labels !== false;
+        const xLabel = guide.xLabel ?? `${formatNumber(guide.x, "int", lang)}${guide.xUnit ?? ""}`;
+        const yr = guide.yRound ?? 1;
+        const yLabel = guide.yLabel ?? tick(Math.round(guide.y / yr) * yr, "y");
+        const pill = (x: number, y: number, text: string, op: number, anchor: "middle" | "start") => {
+          const fs = type.axis - 2;
+          const tw = fontsReady ? measureText({ text, fontFamily: fonts.mono, fontSize: fs, fontWeight: "600" }).width : text.length * fs * 0.6;
+          const bw = tw + 28;
+          const cx = anchor === "middle" ? x : x + bw / 2;
+          return (
+            <g opacity={op}>
+              <rect x={cx - bw / 2} y={y - 24} width={bw} height={48} rx={24} fill="rgba(6,26,28,0.94)" stroke={c} strokeWidth={2.5} />
+              <text x={cx} y={y + 8} textAnchor="middle" fill={c} fontFamily={fonts.mono} fontWeight={600} fontSize={fs}>{text}</text>
+            </g>
+          );
+        };
+        return (
+          <g>
+            <line x1={gx} y1={by} x2={gx} y2={by + (gy - by) * up} stroke={c} strokeWidth={3.5} strokeDasharray="10 9" />
+            {across > 0 && <line x1={gx} y1={gy} x2={gx + (lx - gx) * across} y2={gy} stroke={c} strokeWidth={3.5} strokeDasharray="10 9" />}
+            {up >= 1 && <circle cx={gx} cy={gy} r={13} fill={c} stroke="#061A1C" strokeWidth={3} />}
+            {showLabels && pill(gx, by + 40, xLabel, up, "middle")}
+            {showLabels && across > 0 && pill(lx + 14, gy - 40, yLabel, across, "start")}
+          </g>
+        );
+      })()}
 
       {shownCentroids?.map(([x, y], j) => (
         <CentroidMarker key={`c${j}`} x={x} y={y} colour={series[j % series.length].colour}

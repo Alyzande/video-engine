@@ -5,6 +5,9 @@
 import kmeansData from "../data/generated/kmeans.json";
 import kmeansEn from "../i18n/en/kmeans.json";
 import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
+import linregData from "../data/generated/linreg.json";
+import linregEn from "../i18n/en/linreg.json";
+import linregLesson from "../lessons/linreg/linreg.lesson.json";
 import { Lesson, LessonSchema, Strings } from "./engine/schema";
 
 export type LessonBundle = {
@@ -18,6 +21,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: kmeansLesson,
     data: { kmeans: kmeansData },
     strings: { en: kmeansEn as Strings },
+  },
+  "ml.supervised.linreg": {
+    lesson: linregLesson,
+    data: { linreg: linregData },
+    strings: { en: linregEn as Strings },
   },
 };
 

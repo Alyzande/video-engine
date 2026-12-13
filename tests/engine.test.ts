@@ -3,10 +3,12 @@ import { evaluate, expand, prepare, TimedStep } from "../src/engine/animate";
 import { resolveRef, formatNumber } from "../src/engine/refs";
 import { buildTimeline, chunkCaption, toSrt, wrapLines } from "../src/engine/timeline";
 import { loadFromDisk } from "../scripts/lib";
+import { metricValue } from "../src/engine/registry";
 
 const { lesson, data, strings } = loadFromDisk("kmeans", "en");
 
-describe("lesson definition", () => {
+describe.each(["kmeans", "linreg"])("lesson definition: %s", (dir) => {
+  const { lesson, data, strings } = loadFromDisk(dir, "en");
   it("every element/action reference resolves and every action targets a real element and cue", () => {
     for (const s of lesson.scenes) {
       const cueIds = new Set(s.cues.map((c) => c.id));
@@ -15,6 +17,7 @@ describe("lesson definition", () => {
         expect(s.elements[a.target], `${s.id}: ${a.target}`).toBeDefined();
         expect(cueIds.has(a.at), `${s.id}: cue ${a.at}`).toBe(true);
         expect(() => resolveRef({ ...a.args, ...a.set }, data, strings, s.id)).not.toThrow();
+        for (const v of Object.values(resolveRef(a.tween ?? {}, data, strings, s.id) as object)) expect(typeof v, `${s.id}: tween`).toBe("number");
       }
       for (const k of [s.labelKey, s.titleKey, s.titleHighlightKey].filter(Boolean)) expect(strings[k!], k).toBeDefined();
     }
@@ -25,6 +28,18 @@ describe("lesson definition", () => {
   });
   it("title highlight is a substring of the title", () => {
     for (const s of lesson.scenes) if (s.titleHighlightKey) expect(String(strings[s.titleKey])).toContain(String(strings[s.titleHighlightKey]));
+  });
+  it("builds a timeline with every placeholder filled", () => {
+    expect(() => buildTimeline(lesson, strings, data, "en", 30)).not.toThrow();
+  });
+});
+
+describe("linear regression readout", () => {
+  const { data } = loadFromDisk("linreg", "en");
+  const lr = data.linreg as any;
+  it("the tilting total equals the sum of squared errors at every searched slope", () => {
+    const parabola = { min: lr.fit.sse, centre: lr.fit.slope, k: lr.fit.sxx };
+    for (const s of lr.search) expect(metricValue({ parabola, x: s.slope }) as number).toBeCloseTo(s.sse, 3);
   });
 });
 

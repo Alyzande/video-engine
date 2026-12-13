@@ -1,0 +1,203 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Linear Regression",
+ "lesson.titleHighlight": "Regression",
+ "category": "Supervised learning",
+ "thumb.title": "How a line learns from data",
+ "thumb.highlight": "line",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain what the slope and intercept of a fitted line mean.",
+ "obj.2": "Describe least squares: the line that minimises the sum of squared residuals.",
+ "obj.3": "Use a fitted line to predict, read R², and recognise outliers, curvature and extrapolation.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "Least squares",
+ "stage.mechanism": "How it works",
+ "stage.configuration": "Fit quality",
+ "stage.application": "Predicting",
+ "stage.limitations": "Limitations",
+ "stage.summary": "Recap",
+ "hud.flats": "FLATS",
+ "hud.total": "Σe²",
+ "hud.slope": "SLOPE £/m²",
+ "hud.intercept": "INTERCEPT £",
+ "axis.area": "Floor area (m²)",
+ "axis.rent": "Rent (£ per month)",
+ "tick.yPrefix": "£",
+ "tick.ySuffix": "",
+ "unit.area": " m²",
+ "eq.rent": "rent",
+ "eq.intercept": "intercept",
+ "eq.slope": "slope",
+ "eq.area": "area",
+ "eq.explained": "explained",
+ "eq.total": "total",
+ "bar.total": "Total variation in rent",
+ "bar.explained": "Explained by the line",
+ "s2.label": "The idea",
+ "s2.title": "Fit a straight line",
+ "s2.highlight": "straight line",
+ "s3.label": "Errors",
+ "s3.title": "Every point misses a little",
+ "s3.highlight": "misses",
+ "s4.label": "Least squares",
+ "s4.title": "Square the errors, add them up",
+ "s4.highlight": "Square",
+ "s5.label": "Searching",
+ "s5.title": "Find the smallest total",
+ "s5.highlight": "smallest",
+ "s6.label": "The answer",
+ "s6.title": "Slope and intercept",
+ "s6.highlight": "Slope",
+ "s7.label": "Predicting",
+ "s7.title": "Read the line",
+ "s7.highlight": "Read",
+ "s8.label": "Fit quality",
+ "s8.title": "How good is the fit?",
+ "s8.highlight": "How good",
+ "s9.label": "Limitations",
+ "s9.title": "Where lines go wrong",
+ "s9.highlight": "go wrong",
+ "s9.outlier": "OUTLIER",
+ "s9.curve": "CURVE",
+ "s9.far": "TOO FAR",
+ "s10.label": "Recap",
+ "s10.title": "Linear regression in short",
+ "s10.highlight": "in short",
+ "s10.i1": "Fit the line that minimises the squared errors",
+ "s10.i2": "Slope: change in y for each unit of x",
+ "s10.i3": "Predict by reading the line",
+ "s10.i4": "Check R², outliers, curves and range",
+ "s1.c1": {
+  "say": "Here are {n} flats. Bigger flats cost more to rent.",
+  "emphasis": [
+   "cost more"
+  ]
+ },
+ "s1.c2": {
+  "say": "But how much more, for every extra square metre?",
+  "emphasis": [
+   "how much more"
+  ]
+ },
+ "s2.c3": {
+  "say": "Linear regression draws the straight line that best follows the data.",
+  "emphasis": [
+   "straight line"
+  ]
+ },
+ "s2.c4": {
+  "say": "The line has two numbers: where it starts, the intercept, and how steeply it climbs, the slope.",
+  "emphasis": [
+   "intercept",
+   "slope"
+  ]
+ },
+ "s3.c5": {
+  "say": "No line passes through every point.",
+  "emphasis": [
+   "every point"
+  ]
+ },
+ "s3.c6": {
+  "say": "The gap between a point and the line is its error, called a residual.",
+  "emphasis": [
+   "residual"
+  ]
+ },
+ "s4.c7": {
+  "say": "Square each error, so big misses count much more than small ones, and add them up.",
+  "emphasis": [
+   "Square"
+  ]
+ },
+ "s4.c8": {
+  "say": "The best line is the one with the smallest total. That's least squares.",
+  "emphasis": [
+   "least squares"
+  ]
+ },
+ "s5.c9": {
+  "say": "Tilt the line too far either way, and the total grows.",
+  "emphasis": [
+   "grows"
+  ]
+ },
+ "s5.c10": {
+  "say": "At the best line, the total is as small as it can be.",
+  "emphasis": [
+   "as small as it can be"
+  ]
+ },
+ "s6.c11": {
+  "say": "Here, the slope is {slope} pounds per square metre.",
+  "emphasis": [
+   "slope"
+  ],
+  "caption": "Here, the slope is £{slope} per square metre."
+ },
+ "s6.c12": {
+  "say": "So each extra square metre adds about {slope_int} pounds a month.",
+  "emphasis": [
+   "about"
+  ],
+  "caption": "So each extra square metre adds about £{slope_int} a month."
+ },
+ "s7.c13": {
+  "say": "To predict, read the line: a {x_new} square metre flat should rent for about {y_new} pounds.",
+  "emphasis": [
+   "predict"
+  ],
+  "caption": "To predict, read the line: a {x_new} m² flat should rent for about £{y_new}."
+ },
+ "s8.c14": {
+  "say": "R squared tells you how much of the variation the line explains.",
+  "emphasis": [
+   "R²"
+  ],
+  "caption": "R² tells you how much of the variation the line explains."
+ },
+ "s8.c15": {
+  "say": "Here it's {r2_percent}: size explains most of the difference in rent, but not all of it.",
+  "emphasis": [
+   "not all"
+  ]
+ },
+ "s9.c16": {
+  "say": "Watch out: one extreme point can drag the line.",
+  "emphasis": [
+   "drag"
+  ]
+ },
+ "s9.c17": {
+  "say": "A straight line can't follow a curve.",
+  "emphasis": [
+   "curve"
+  ]
+ },
+ "s9.c18": {
+  "say": "And predictions far outside your data are guesses.",
+  "emphasis": [
+   "guesses"
+  ]
+ },
+ "s10.c19": {
+  "say": "Recap: fit the line that minimises the squared errors, read the slope, check R squared.",
+  "emphasis": [
+   "squared errors"
+  ],
+  "caption": "Recap: fit the line that minimises the squared errors, read the slope, check R²."
+ },
+ "s10.c20": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Linear regression, visualised.\n\nThe idea is simple: draw the straight line that best follows the data. \"Best\" has a precise meaning: square every error, add them up, and pick the line with the smallest total. That's least squares.\n\nIn this example, 40 flats: each extra square metre adds about £15 a month in rent, and size explains 87% of the variation. Every number in the video comes from a real fit, cross-checked against scikit-learn.\n\nThree things to watch for: outliers that drag the line, curved patterns, and predictions far outside your data.\n\n#MachineLearning #DataScience #LinearRegression #Statistics #Apprenticeships"
+}

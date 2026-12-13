@@ -27,7 +27,8 @@ export const MACROS: Record<string, (args: Props) => Step> = {
   spawnCentroids: (a) => ({ set: { centroids: a.centroids, prevCentroids: null, moveT: 1, centroidReveal: 0, centroidTicks: 0 }, tween: { centroidReveal: 1, centroidTicks: 1 } }),
 };
 
-export function expand(action: ActionSpec): Step {
+/** Expects resolved values: tween targets are numbers by now (references resolved by the caller). */
+export function expand(action: Omit<ActionSpec, "tween"> & { tween?: Record<string, number> }): Step {
   if (action.macro) {
     const m = MACROS[action.macro];
     if (!m) throw new Error(`unknown macro "${action.macro}"`);

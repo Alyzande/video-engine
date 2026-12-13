@@ -84,3 +84,11 @@ def test_deterministic_and_committed_json_up_to_date(d):
     assert json.dumps(to_jsonable(again)) == json.dumps(to_jsonable(d))
     r = subprocess.run([sys.executable, str(ROOT / "compute/run.py"), "linreg", "--check"], capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
+
+
+def test_sse_parabola_identity():
+    d = to_jsonable(topic.build())
+    f = d["fit"]
+    for s in d["search"]:
+        assert s["sse"] == pytest.approx(f["sse"] + f["sxx"] * (s["slope"] - f["slope"]) ** 2, rel=1e-9)
+    assert len(d["limits"]["outlier"]["points"]) == d["n"] + 1

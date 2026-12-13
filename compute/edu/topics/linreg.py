@@ -88,14 +88,19 @@ def build(config: dict = CONFIG) -> dict:
             "fitted": fitted, "residuals": resid,
             "line": [[domain["x"][0], intercept + slope * domain["x"][0]], [domain["x"][1], intercept + slope * domain["x"][1]]],
             "meanPoint": [xm, ym],
+            # SSE of a line pivoting about the mean point is exactly sse + sxx·(b − slope)²,
+            # so the animated readout can be computed in closed form at any tilt.
+            "sxx": float(((x - xm) ** 2).sum()),
         },
         "search": search,
         "sseCurve": sse_curve,
         "predict": {"x": x_new, "y": y_new, "yRounded": round(y_new / 10) * 10},
         "limits": {
-            "outlier": {"point": [o["area"], o["rent"]], "slope": so, "intercept": io, "slopeChange": so - slope},
+            "outlier": {"point": [o["area"], o["rent"]], "points": np.column_stack([xo, yo]),
+                        "domain": {"x": domain["x"], "y": nice_domain(yo, pad=0.1, step=250.0)}, "slope": so, "intercept": io, "slopeChange": so - slope},
             "curve": {"points": np.column_stack([xc, yc]), "slope": sc, "intercept": ic,
                       "domain": {"x": nice_domain(xc, step=1.0), "y": nice_domain(yc, step=1.0)}},
-            "extrapolate": {"x": x_far, "y": intercept + slope * x_far, "dataMaxX": float(x.max())},
+            "extrapolate": {"x": x_far, "y": intercept + slope * x_far, "dataMaxX": float(x.max()),
+                            "domain": {"x": [0.0, 260.0], "y": [0.0, 4500.0]}},
         },
     }
