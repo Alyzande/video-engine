@@ -1,0 +1,101 @@
+1
+00:00:00,267 --> 00:00:06,500
+Here are 120 parcel deliveries. Some
+arrived on time, some were late.
+
+2
+00:00:06,500 --> 00:00:09,700
+Can we find simple rules
+that tell them apart?
+
+3
+00:00:10,267 --> 00:00:14,733
+A decision tree asks one
+yes-or-no question at a time.
+
+4
+00:00:14,733 --> 00:00:20,133
+It tries every possible cut, and keeps
+the one that best separates the groups.
+
+5
+00:00:21,000 --> 00:00:25,233
+"Best" means the groups on each
+side are as pure as possible.
+
+6
+00:00:25,233 --> 00:00:30,767
+A common measure is Gini impurity:
+zero means one colour only.
+
+7
+00:00:31,333 --> 00:00:35,100
+Then it repeats on each
+side, asking a new question.
+
+8
+00:00:35,100 --> 00:00:39,900
+Each answer adds a branch, and the
+plot becomes a set of rectangles.
+
+9
+00:00:40,467 --> 00:00:43,667
+To predict, follow the
+questions from the top.
+
+10
+00:00:43,667 --> 00:00:49,867
+More than 30.3 km, and more than
+35 stops? Likely to be late.
+
+11
+00:00:50,433 --> 00:00:55,033
+Keep splitting, and the tree can
+carve a box for every single delivery.
+
+12
+00:00:55,033 --> 00:01:01,033
+It scores 100% on the data it learned
+from, and only 78% on new deliveries.
+
+13
+00:01:01,033 --> 00:01:04,767
+That's overfitting: it
+memorised the noise.
+
+14
+00:01:05,333 --> 00:01:09,833
+Limit the depth, or require a minimum
+number of deliveries per leaf.
+
+15
+00:01:09,833 --> 00:01:13,600
+Here, a depth of 2 works best on new data.
+
+16
+00:01:14,167 --> 00:01:18,400
+Trees are easy to explain,
+and need no feature scaling.
+
+17
+00:01:18,400 --> 00:01:24,067
+But a single tree is unstable: small
+changes in the data can change it a lot.
+
+18
+00:01:24,067 --> 00:01:27,233
+Forests fix that, in another video.
+
+19
+00:01:27,800 --> 00:01:32,233
+Recap: ask the question that best
+separates the groups, repeat,
+
+20
+00:01:32,233 --> 00:01:34,800
+and stop before it memorises.
+
+21
+00:01:34,800 --> 00:01:38,367
+Follow for more machine
+learning, visualised.

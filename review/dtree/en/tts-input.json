@@ -1,0 +1,83 @@
+{
+ "lesson": "ml.supervised.dtree",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here are one hundred and twenty parcel deliveries. Some arrived on time, some were late."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can we find simple rules that tell them apart?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A decision tree asks one yes-or-no question at a time."
+  },
+  {
+   "id": "s2.c4",
+   "text": "It tries every possible cut, and keeps the one that best separates the groups."
+  },
+  {
+   "id": "s3.c5",
+   "text": "\"Best\" means the groups on each side are as pure as possible."
+  },
+  {
+   "id": "s3.c6",
+   "text": "A common measure is Gini impurity: zero means one colour only."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Then it repeats on each side, asking a new question."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Each answer adds a branch, and the plot becomes a set of rectangles."
+  },
+  {
+   "id": "s5.c9",
+   "text": "To predict, follow the questions from the top."
+  },
+  {
+   "id": "s5.c10",
+   "text": "More than thirty point three kilometres, and more than thirty-five stops? Likely to be late."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Keep splitting, and the tree can carve a box for every single delivery."
+  },
+  {
+   "id": "s6.c12",
+   "text": "It scores one hundred percent on the data it learned from, and only seventy-eight percent on new deliveries."
+  },
+  {
+   "id": "s6.c13",
+   "text": "That's overfitting: it memorised the noise."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Limit the depth, or require a minimum number of deliveries per leaf."
+  },
+  {
+   "id": "s7.c15",
+   "text": "Here, a depth of two works best on new data."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Trees are easy to explain, and need no feature scaling."
+  },
+  {
+   "id": "s8.c17",
+   "text": "But a single tree is unstable: small changes in the data can change it a lot. Forests fix that, in another video."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Recap: ask the question that best separates the groups, repeat, and stop before it memorises."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

@@ -16,3 +16,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | Linear regression | 🟡 [linreg/en](linreg/en) (awaiting review) | | | |
 | Gradient descent | 🟡 [gd/en](gd/en) (awaiting review) | | | |
 | Precision and recall | 🟡 [pr/en](pr/en) (awaiting review) | | | |
+| Decision trees | 🟡 [dtree/en](dtree/en) (awaiting review) | | | |

@@ -10,7 +10,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 |---|---|---|
 | 1 | K-means | ✅ |
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
-| 3 | Decision trees · Train/test splits and data leakage · PCA | 📝 scripts out for review |
+| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 decision trees rendered · 🛠 leakage and PCA next (scripts as drafted; review questions defaulted) |
 | 4 | (proposed) Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ○ |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -61,7 +61,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 19. Gradient descent ★ 🟡 (batch 2)
 20. Logistic regression ○
 21. k-nearest neighbours ★ ○
-22. Decision trees 📝 (batch 3)
+22. Decision trees 🟡 (batch 3)
 23. Random forests ○
 24. Gradient boosting ○
 25. Support vector machines ○

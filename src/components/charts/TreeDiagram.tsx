@@ -76,7 +76,8 @@ export const TreeDiagram: React.FC<{
         const lit = onPath(n) ? pathT : 0;
         const leafCls = n.predict ?? 0;
         const c = n.leaf ? (leafCls === 1 ? series[1].colour : series[0].colour) : colours.text.primary;
-        const label = n.leaf ? `${classes[leafCls]} ${n.late}/${n.n}` : question(n);
+        // A leaf shows how many of its deliveries belong to the class it predicts.
+        const label = n.leaf ? `${classes[leafCls]} ${leafCls === 1 ? n.late : n.n - n.late}/${n.n}` : question(n);
         const w = n.leaf ? boxW : Math.min(width - 20, Math.max(boxW, label.length * fs * 0.62 + 30));
         return (
           <g key={n.id} opacity={t} transform={`translate(0 ${(1 - t) * -8})`}>
