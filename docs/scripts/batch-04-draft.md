@@ -221,3 +221,11 @@ New sectors this batch, to keep the range wide: sport (football shots), motoring
 3. **Feature scaling, scene 6:** I'd show min-max scaling being wrecked by one extreme car. Worth including, or keep the video to standardisation only?
 4. **Overfitting, scene 7:** regularisation gets one line here. Should it get its own video later in the curriculum?
 5. **Batch 5 proposal:** k-nearest neighbours, random forests, cross-validation. OK?
+
+## Decisions (review)
+
+1. Examples approved: football shots, used cars, café ice-cream sales.
+2. Odds line kept.
+3. Min-max scene with the extreme (taxi) car kept.
+4. Regularisation: no separate video for now; decide from viewer response.
+5. Batch 5 approved: k-nearest neighbours, random forests, cross-validation.

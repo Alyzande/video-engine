@@ -11,7 +11,8 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 1 | K-means | ✅ |
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
-| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 📝 scripts drafted ([batch-04-draft.md](scripts/batch-04-draft.md)), awaiting review |
+| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ✅ scripts approved ([batch-04-draft.md](scripts/batch-04-draft.md)) · 🛠 building |
+| 5 | k-nearest neighbours · Random forests · Cross-validation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -29,9 +30,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Decision trees | late parcel deliveries: distance and stops | Logistics |
 | Data leakage | customer model, account-closed-date leak; time-based split | General |
 | PCA | height vs arm span; handwritten digits (real, 64 columns); spend vs discount (scaling) | General |
-| Logistic regression (proposed) | football shots: distance (and angle) → goal; credit scoring card | Sport; lending |
-| Feature scaling (proposed) | used cars: mileage and age; nearest neighbour | Motoring |
-| Overfitting (proposed) | café ice-cream sales vs temperature | Hospitality |
+| Logistic regression | football shots: distance (and angle) → goal; credit scoring card | Sport; lending |
+| Feature scaling | used cars: mileage and age; nearest neighbour | Motoring |
+| Overfitting | café ice-cream sales vs temperature | Hospitality |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -122,3 +123,5 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 - Applications: manufacturing predictive maintenance; insurance claims email triage; NHS scan screening support; online grocery recommendations.
 - Business value for less technical managers (e.g. "when should my shop start selling winter jumpers?"), each made after its matching explainer.
 - Code-along (type 2) versions of selected topics.
+
+**Regularisation:** no dedicated video for now; decide from viewer response.
