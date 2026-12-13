@@ -13,6 +13,7 @@
     "typecheck": "tsc --noEmit",
     "voiceover": "tsx scripts/voiceover.ts",
     "split": "python3 audio/split_take.py",
+    "tts": "python3 audio/tts_google.py",
     "script": "tsx scripts/script-report.ts",
     "storyboard": "tsx scripts/contact-sheet.ts",
     "srt": "tsx scripts/export-srt.ts",
