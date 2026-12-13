@@ -40,10 +40,12 @@ ROOT = Path(__file__).resolve().parent.parent
 MODEL = "gemini-3.8-flash-tts"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 CACHE = ROOT / ".cache" / "tts"
-# Gemini's prebuilt female voices that suit calm teaching (Google's own one-word descriptions).
-SHORTLIST = ["Sulafat", "Aoede", "Kore", "Achernar", "Vindemiatrix", "Leda"]
+# Voices are ids from GET v1beta/voices: the library's prebuilt voices (e.g. "en-gb-tutor-4", with a
+# built-in accent) or the user's own custom voices designed in AI Studio ("voice_xxxxxxxx").
+# Shortlist: British English female voices whose library persona fits calm teaching.
+SHORTLIST = ["en-gb-tutor-4", "en-gb-tutor-13", "en-gb-training-2", "en-gb-tutor-21", "en-gb-tutor-11", "en-gb-storyteller-2"]
 STYLE = {
-    "en": "[warm, clear British English accent, calm teacher]",
+    "en": "[clear, warm, calm teacher]",
     "fr": "[voix claire et chaleureuse, accent français standard, ton de professeure calme]",
     "de": "[warme, klare Stimme, Hochdeutsch, ruhige Lehrerin]",
     "ru": "[тёплый, чёткий голос, литературное произношение, спокойная учительница]",
