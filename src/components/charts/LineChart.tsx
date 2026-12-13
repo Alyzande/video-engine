@@ -22,6 +22,8 @@ export type LineChartProps = {
   highlightX?: number | null;
   highlightT?: number;
   highlightLabel?: string;
+  /** Restrict the highlight to one series (default: all). */
+  highlightSeries?: number | null;
   /** Shade the region between two x values (e.g. "diminishing returns"). */
   band?: { from: number; to: number; label?: string } | null;
   bandT?: number;
@@ -44,6 +46,7 @@ export const LineChart: React.FC<LineChartProps> = ({
   highlightX = null,
   highlightT = 0,
   highlightLabel,
+  highlightSeries = null,
   band = null,
   bandT = 0,
 }) => {
@@ -129,7 +132,11 @@ export const LineChart: React.FC<LineChartProps> = ({
                 </g>
               ) : null
             )}
-            {highlightX !== null && highlightT > 0 && (() => {
+            {s.label && draw >= 0.999 && (
+              <text x={pts[pts.length - 1][0] - 4} y={pts[pts.length - 1][1] + (si % 2 ? 46 : -26)} textAnchor="end" fill={colour}
+                fontFamily={fonts.sans} fontWeight={700} fontSize={type.axis}>{s.label}</text>
+            )}
+            {highlightX !== null && highlightT > 0 && (highlightSeries === null || highlightSeries === si) && (() => {
               const p = s.points.find((q) => q[0] === highlightX);
               if (!p) return null;
               const [hx, hy] = [sx(p[0]), sy(p[1])];

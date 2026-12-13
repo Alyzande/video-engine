@@ -10,6 +10,8 @@ import { LossCurve } from "../components/charts/LossCurve";
 import { PaymentGrid } from "../components/charts/PaymentGrid";
 import { PRCurve } from "../components/charts/PRCurve";
 import { ScoreCurves } from "../components/charts/ScoreCurves";
+import { TreeDiagram } from "../components/charts/TreeDiagram";
+import { TreePlot } from "../components/charts/TreePlot";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
@@ -60,6 +62,8 @@ export const REGISTRY: Record<string, Renderer> = {
   ScoreCurves: (p, c) => <ScoreCurves {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   PRCurve: (p, c) => <PRCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   CardPair: (p, c) => <CardPair {...(p as any)} width={c.width} height={c.height} />,
+  TreePlot: (p, c) => <TreePlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
+  TreeDiagram: (p, c) => <TreeDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LineChart: (p, c) => <LineChart {...(p as any)} width={c.width} height={c.height} />,
   SummaryCard: (p, c) => <SummaryCard items={p.items} reveal={p.reveal} width={c.width} height={c.height} />,
   Equation: (p) => <Equation parts={p.parts} size={p.size} />,

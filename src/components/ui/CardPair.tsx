@@ -28,7 +28,7 @@ export const CardPair: React.FC<{
             <div style={{ alignSelf: "flex-start", fontFamily: fonts.mono, fontWeight: 700, fontSize: type.hud - 2, color: "#061A1C", background: col, borderRadius: 999, padding: "8px 20px", letterSpacing: "0.06em" }}>
               {c.tag}
             </div>
-            <div style={{ fontFamily: fonts.sans, fontWeight: 600, fontSize: type.body + 2, color: colours.text.warm, lineHeight: 1.3 }}>{c.body}</div>
+            <div style={{ fontFamily: fonts.sans, fontWeight: 600, fontSize: type.body + 2, color: colours.text.warm, lineHeight: 1.3, whiteSpace: "pre-line" }}>{c.body}</div>
           </div>
         );
       })}

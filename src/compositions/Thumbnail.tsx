@@ -29,9 +29,11 @@ const PanelElements: React.FC<{ elements: PreparedElement[]; lang: string; scene
         .map((el) => {
           const props = evaluate(el.initial, el.steps, frame, el.from);
           const op = typeof props.opacity === "number" ? props.opacity : 1;
+          const box = props.box as { x: number; y: number; w: number; h: number } | undefined;
+          const pos = box ? { left: box.x, top: box.y, width: box.w, height: box.h } : { inset: 0 };
           return op > 0 ? (
-            <div key={el.id} style={{ position: "absolute", inset: 0, opacity: op }}>
-              {REGISTRY[el.type](props as Record<string, any>, { width: P.w, height: P.h, lang, idPrefix: `thumb-${sceneId}-${el.id}` })}
+            <div key={el.id} style={{ position: "absolute", ...pos, opacity: op }}>
+              {REGISTRY[el.type](props as Record<string, any>, { width: box?.w ?? P.w, height: box?.h ?? P.h, lang, idPrefix: `thumb-${sceneId}-${el.id}` })}
             </div>
           ) : null;
         })}

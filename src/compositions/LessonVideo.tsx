@@ -104,9 +104,12 @@ const SceneView: React.FC<{
     const props = evaluate(el.initial, el.steps, frame, el.from);
     const op = typeof props.opacity === "number" ? props.opacity : 1;
     if (op <= 0) return null;
+    // Optional `box: {x, y, w, h}` places an element in part of its slot (e.g. plot above, diagram below).
+    const box = props.box as { x: number; y: number; w: number; h: number } | undefined;
+    const pos = box ? { left: box.x, top: box.y, width: box.w, height: box.h } : { inset: 0 };
     return (
-      <div key={el.id} style={{ position: "absolute", inset: 0, opacity: op, ...(centred ? { display: "flex", justifyContent: "center", alignItems: "center" } : {}) }}>
-        {REGISTRY[el.type](props as Record<string, any>, { width, height, lang, idPrefix: `${scene.id}-${el.id}` })}
+      <div key={el.id} style={{ position: "absolute", ...pos, opacity: op, ...(centred ? { display: "flex", justifyContent: "center", alignItems: "center" } : {}) }}>
+        {REGISTRY[el.type](props as Record<string, any>, { width: box?.w ?? width, height: box?.h ?? height, lang, idPrefix: `${scene.id}-${el.id}` })}
       </div>
     );
   };

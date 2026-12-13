@@ -1,0 +1,950 @@
+{
+  "id": "ml.supervised.dtree",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.classification"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    90,
+    120
+  ],
+  "data": {
+    "dtree": "data/generated/dtree.json"
+  },
+  "references": [
+    {
+      "title": "Breiman, L., Friedman, J., Olshen, R. & Stone, C. (1984). Classification and Regression Trees. Wadsworth."
+    },
+    {
+      "title": "scikit-learn user guide: Decision Trees",
+      "url": "https://scikit-learn.org/stable/modules/tree.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c10",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:dtree.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.3
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "TreePlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:dtree.points",
+            "labels": "$data:dtree.labels",
+            "domain": "$data:dtree.domain",
+            "axes": {
+              "x": "$t:axis.km",
+              "y": "$t:axis.stops"
+            },
+            "xTicks": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ],
+            "yTicks": [
+              20,
+              40,
+              60
+            ],
+            "giniLabel": "$t:hud.gini",
+            "padding": {
+              "top": 76,
+              "right": 40,
+              "bottom": 104,
+              "left": 100
+            },
+            "reveal": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.deliveries",
+            "format": "int",
+            "colour": "mist",
+            "opacity": 0,
+            "value": "$data:dtree.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.late",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:dtree.nLate"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s1.c1",
+          "offset": 0.1,
+          "dur": 1.8,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 0.5,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 1.6,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "TreePlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:dtree.points",
+            "labels": "$data:dtree.labels",
+            "domain": "$data:dtree.domain",
+            "axes": {
+              "x": "$t:axis.km",
+              "y": "$t:axis.stops"
+            },
+            "xTicks": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ],
+            "yTicks": [
+              20,
+              40,
+              60
+            ],
+            "giniLabel": "$t:hud.gini",
+            "padding": {
+              "top": 76,
+              "right": 40,
+              "bottom": 104,
+              "left": 100
+            },
+            "cut": 6,
+            "cutT": 0,
+            "barsT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s2.c3",
+          "offset": 0.6,
+          "dur": 0.6,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s2.c4",
+          "offset": 0.0,
+          "dur": 0.5,
+          "tween": {
+            "barsT": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s2.c4",
+          "offset": 0.1,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "cut": 56
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s2.c4",
+          "anchor": "end",
+          "offset": -0.6,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "cut": "$data:dtree.root.threshold"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.5
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "TreePlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:dtree.points",
+            "labels": "$data:dtree.labels",
+            "domain": "$data:dtree.domain",
+            "axes": {
+              "x": "$t:axis.km",
+              "y": "$t:axis.stops"
+            },
+            "xTicks": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ],
+            "yTicks": [
+              20,
+              40,
+              60
+            ],
+            "giniLabel": "$t:hud.gini",
+            "padding": {
+              "top": 76,
+              "right": 40,
+              "bottom": 104,
+              "left": 100
+            },
+            "cut": "$data:dtree.root.threshold",
+            "cutT": 1,
+            "barsT": 1
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 42,
+            "parts": [
+              {
+                "text": "Gini = 1 − p"
+              },
+              {
+                "text": "",
+                "sup": "2"
+              },
+              {
+                "text": " − (1 − p)"
+              },
+              {
+                "text": "",
+                "sup": "2"
+              }
+            ]
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.before",
+            "format": "fixed2",
+            "colour": "mist",
+            "opacity": 0,
+            "value": "$data:dtree.root.giniBefore"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "eq",
+          "at": "s3.c5",
+          "offset": 0.6,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c6",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 0.5
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "TreePlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:dtree.points",
+            "labels": "$data:dtree.labels",
+            "domain": "$data:dtree.domain",
+            "axes": {},
+            "xTicks": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ],
+            "yTicks": [
+              20,
+              40,
+              60
+            ],
+            "giniLabel": "$t:hud.gini",
+            "padding": {
+              "top": 64,
+              "right": 30,
+              "bottom": 70,
+              "left": 80
+            },
+            "pointRadius": 6,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 936,
+              "h": 400
+            },
+            "leaves": "$data:dtree.tree.leaves",
+            "regionsT": 0,
+            "cut": "$data:dtree.root.threshold",
+            "cutT": 1
+          }
+        },
+        "tree": {
+          "type": "TreeDiagram",
+          "slot": "panel",
+          "props": {
+            "box": {
+              "x": 0,
+              "y": 392,
+              "w": 936,
+              "h": 290
+            },
+            "nodes": "$data:dtree.tree.nodes",
+            "features": [
+              {
+                "name": "$t:feat.km",
+                "unit": "km"
+              },
+              {
+                "name": "$t:feat.stops",
+                "whole": true
+              }
+            ],
+            "classes": [
+              "$t:cls.ontime",
+              "$t:cls.late"
+            ],
+            "yes": "$t:tree.yes",
+            "no": "$t:tree.no",
+            "grow": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s4.c7",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "cutT": 0,
+            "regionsT": 0.5
+          }
+        },
+        {
+          "target": "tree",
+          "at": "s4.c7",
+          "offset": 0.4,
+          "dur": 1.2,
+          "tween": {
+            "grow": 2
+          }
+        },
+        {
+          "target": "tree",
+          "at": "s4.c8",
+          "offset": 0.2,
+          "dur": 1.4,
+          "tween": {
+            "grow": 3
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s4.c8",
+          "offset": 0.2,
+          "dur": 1.4,
+          "tween": {
+            "regionsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "application",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c9"
+        },
+        {
+          "id": "s5.c10",
+          "hold": 0.6,
+          "vars": {
+            "km": {
+              "ref": "$data:dtree.say.km",
+              "format": "fixed1"
+            },
+            "stops": {
+              "ref": "$data:dtree.say.stops",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "TreePlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:dtree.points",
+            "labels": "$data:dtree.labels",
+            "domain": "$data:dtree.domain",
+            "axes": {},
+            "xTicks": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ],
+            "yTicks": [
+              20,
+              40,
+              60
+            ],
+            "giniLabel": "$t:hud.gini",
+            "padding": {
+              "top": 64,
+              "right": 30,
+              "bottom": 70,
+              "left": 80
+            },
+            "pointRadius": 6,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 936,
+              "h": 400
+            },
+            "leaves": "$data:dtree.tree.leaves",
+            "regionsT": 1,
+            "highlightLeaf": "$data:dtree.lateLeafIndex",
+            "highlightT": 0
+          }
+        },
+        "tree": {
+          "type": "TreeDiagram",
+          "slot": "panel",
+          "props": {
+            "box": {
+              "x": 0,
+              "y": 392,
+              "w": 936,
+              "h": 290
+            },
+            "nodes": "$data:dtree.tree.nodes",
+            "features": [
+              {
+                "name": "$t:feat.km",
+                "unit": "km"
+              },
+              {
+                "name": "$t:feat.stops",
+                "whole": true
+              }
+            ],
+            "classes": [
+              "$t:cls.ontime",
+              "$t:cls.late"
+            ],
+            "yes": "$t:tree.yes",
+            "no": "$t:tree.no",
+            "grow": 3,
+            "path": "$data:dtree.lateLeafPath",
+            "pathT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "tree",
+          "at": "s5.c9",
+          "offset": 0.4,
+          "dur": 1.6,
+          "ease": "linear",
+          "tween": {
+            "pathT": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s5.c10",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "highlightT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c11"
+        },
+        {
+          "id": "s6.c12",
+          "vars": {
+            "test_acc": {
+              "ref": "$data:dtree.fullTest",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s6.c13",
+          "hold": 0.4
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "TreePlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:dtree.points",
+            "labels": "$data:dtree.labels",
+            "domain": "$data:dtree.domain",
+            "axes": {
+              "x": "$t:axis.km",
+              "y": "$t:axis.stops"
+            },
+            "xTicks": [
+              10,
+              20,
+              30,
+              40,
+              50,
+              60
+            ],
+            "yTicks": [
+              20,
+              40,
+              60
+            ],
+            "giniLabel": "$t:hud.gini",
+            "padding": {
+              "top": 76,
+              "right": 40,
+              "bottom": 104,
+              "left": 100
+            },
+            "leaves": "$data:dtree.full.leaves",
+            "regionsT": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.train",
+            "format": "percent0",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:dtree.fullTrain"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.test",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:dtree.fullTest"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "regionsT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c12",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c12",
+          "offset": 1.6,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "configuration",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s7.c14"
+        },
+        {
+          "id": "s7.c15",
+          "hold": 0.6,
+          "vars": {
+            "best_depth": {
+              "ref": "$data:dtree.best.depth",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "chart": {
+          "type": "LineChart",
+          "slot": "panel",
+          "props": {
+            "series": [
+              {
+                "points": "$data:dtree.curves.train",
+                "colour": "#A3B3E6",
+                "label": "$t:line.train"
+              },
+              {
+                "points": "$data:dtree.curves.test",
+                "colour": "#5FF0E8",
+                "label": "$t:line.test"
+              }
+            ],
+            "xDomain": [
+              0.5,
+              10.5
+            ],
+            "yDomain": [
+              0.6,
+              1.04
+            ],
+            "xTicks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ],
+            "xLabel": "$t:axis.depth",
+            "yLabel": "$t:axis.accuracy",
+            "draw": 0,
+            "highlightX": "$data:dtree.best.depth",
+            "highlightSeries": 1,
+            "highlightT": 0,
+            "padding": {
+              "top": 110,
+              "right": 60,
+              "bottom": 120,
+              "left": 80
+            }
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.bestDepth",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:dtree.best.depth"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "chart",
+          "at": "s7.c14",
+          "offset": 0.2,
+          "dur": 2.6,
+          "ease": "linear",
+          "tween": {
+            "draw": 1
+          }
+        },
+        {
+          "target": "chart",
+          "at": "s7.c15",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "highlightT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s7.c15",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "limitations",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s8.c16",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c17",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.good.title",
+                "tag": "$t:card.good.tag",
+                "body": "$t:card.good.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.bad.title",
+                "tag": "$t:card.bad.tag",
+                "body": "$t:card.bad.body",
+                "colour": "coral"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s8.c16",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s8.c17",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c18",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c19",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c18",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

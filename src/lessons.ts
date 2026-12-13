@@ -5,6 +5,9 @@
 import kmeansData from "../data/generated/kmeans.json";
 import kmeansEn from "../i18n/en/kmeans.json";
 import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
+import dtreeData from "../data/generated/dtree.json";
+import dtreeEn from "../i18n/en/dtree.json";
+import dtreeLesson from "../lessons/dtree/dtree.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
@@ -42,6 +45,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: prLesson,
     data: { pr: prData },
     strings: { en: prEn as Strings },
+  },
+  "ml.supervised.dtree": {
+    lesson: dtreeLesson,
+    data: { dtree: dtreeData },
+    strings: { en: dtreeEn as Strings },
   },
 };
 
