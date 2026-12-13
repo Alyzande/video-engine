@@ -1,0 +1,969 @@
+{
+  "id": "ml.supervised.knn",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.data.scaling",
+    "ml.evaluation.overfit"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    130
+  ],
+  "data": {
+    "knn": "data/generated/knn.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Nearest neighbors",
+      "url": "https://scikit-learn.org/stable/modules/neighbors.html"
+    },
+    {
+      "title": "James, G., Witten, D., Hastie, T. & Tibshirani, R. (2021). An Introduction to Statistical Learning, 2nd ed., sections 2.2.3 and 4.7.6 (K-nearest neighbors). Springer.",
+      "url": "https://www.statlearning.com"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:knn.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 1.8,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s1.c2",
+          "offset": 0.2,
+          "dur": 0.8,
+          "ease": "outBack",
+          "tween": {
+            "queryT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "vars": {
+            "k": {
+              "ref": "$data:knn.k",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.6,
+          "vars": {
+            "votes": {
+              "ref": "$data:knn.std.votes[0]",
+              "format": "int"
+            },
+            "k": {
+              "ref": "$data:knn.k",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "queryT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.workout",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:knn.std.votes[0]"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.chill",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:knn.std.votes[1]"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 0.6,
+          "dur": 1.2,
+          "tween": {
+            "linkT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 1.4,
+          "dur": 1.0,
+          "tween": {
+            "ringT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s2.c4",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "voteT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "queryT": 1
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.noFit",
+                "colour": "#5FF0E8"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s3.c5",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "memT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s3.c5",
+          "offset": 1.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c6"
+        },
+        {
+          "id": "s4.c7",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "queryT": 1,
+            "linkT": 1,
+            "ringT": 1,
+            "voteT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.workout",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:knn.raw.votes[0]"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.chill",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:knn.raw.votes[1]"
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.dist"
+              },
+              {
+                "text": "5² = 25",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": "   "
+              },
+              {
+                "text": "$t:eq.distE"
+              },
+              {
+                "text": "0.4² = 0.16",
+                "colour": "#5FF0E8"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "eq",
+          "at": "s4.c6",
+          "offset": 0.4,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s4.c7",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "rawT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c8"
+        },
+        {
+          "id": "s5.c9"
+        },
+        {
+          "id": "s5.c10",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "queryT": 1,
+            "regionK": 0,
+            "regionT": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.k",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "x": 0,
+            "table": {
+              "x": "$data:knn.kIndex",
+              "y": "$data:knn.kList"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s5.c8",
+          "offset": 0.2,
+          "dur": 1.0,
+          "tween": {
+            "regionT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c8",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "regionK": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "x": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s5.c9",
+          "offset": 1.2,
+          "dur": 0.6,
+          "tween": {
+            "regionK": 2
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c9",
+          "offset": 1.2,
+          "dur": 0.6,
+          "tween": {
+            "x": 2
+          }
+        },
+        {
+          "target": "v",
+          "at": "s5.c9",
+          "offset": 2.2,
+          "dur": 0.6,
+          "tween": {
+            "regionK": 3
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c9",
+          "offset": 2.2,
+          "dur": 0.6,
+          "tween": {
+            "x": 3
+          }
+        },
+        {
+          "target": "v",
+          "at": "s5.c9",
+          "offset": 3.2,
+          "dur": 0.6,
+          "tween": {
+            "regionK": 4
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c9",
+          "offset": 3.2,
+          "dur": 0.6,
+          "tween": {
+            "x": 4
+          }
+        },
+        {
+          "target": "v",
+          "at": "s5.c10",
+          "offset": 1.0,
+          "dur": 0.8,
+          "tween": {
+            "regionK": 2
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c10",
+          "offset": 1.0,
+          "dur": 0.8,
+          "tween": {
+            "x": 2
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "configuration",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c11",
+          "hold": 1.0,
+          "vars": {
+            "ratingPred": {
+              "ref": "$data:knn.ratingPred",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "queryT": 1,
+            "linkT": 1,
+            "ringT": 1,
+            "voteT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.rating",
+            "format": "fixed1",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:knn.ratingPred"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s6.c11",
+          "offset": 0.3,
+          "dur": 1.6,
+          "tween": {
+            "ratingT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c11",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c12",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "KNNView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:knn.songs",
+            "z": "$data:knn.z",
+            "playlist": "$data:knn.playlist",
+            "queryZ": "$data:knn.queryZ",
+            "mean": "$data:knn.mean",
+            "sd": "$data:knn.sd",
+            "zDomain": "$data:knn.zDomain",
+            "xTicks": "$data:knn.tempoTicks",
+            "yTicks": "$data:knn.energyTicks",
+            "stdNb": "$data:knn.std.neighbours",
+            "rawNb": "$data:knn.raw.neighbours",
+            "stdClass": "$data:knn.std.class",
+            "rawClass": "$data:knn.raw.class",
+            "stdRadius": "$data:knn.std.radius",
+            "rawRadiusZ": "$data:knn.raw.radiusZ",
+            "regions": "$data:knn.regions",
+            "grid": "$data:knn.grid",
+            "ratings": "$data:knn.rating",
+            "ratingPred": "$data:knn.ratingPred",
+            "labels": {
+              "x": "$t:view.x",
+              "y": "$t:view.y",
+              "workout": "$t:view.workout",
+              "chill": "$t:view.chill",
+              "newSong": "$t:view.newSong",
+              "memory": "$t:view.memory",
+              "rawBand": "$t:view.rawBand",
+              "average": "$t:view.average"
+            },
+            "queryT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.distances",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:knn.n"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s7.c12",
+          "offset": 0.2,
+          "dur": 1.6,
+          "tween": {
+            "allLinksT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s7.c12",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudL",
+          "at": "s7.c12",
+          "offset": 2.6,
+          "dur": 2.4,
+          "ease": "inOutCubic",
+          "tween": {
+            "value": "$data:knn.bigN"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "application",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.recs.title",
+                "tag": "$t:card.recs.tag",
+                "body": "$t:card.recs.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.fill.title",
+                "tag": "$t:card.fill.tag",
+                "body": "$t:card.fill.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s8.c13",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s8.c13",
+          "offset": 2.4,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c14",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c15",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c14",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

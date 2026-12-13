@@ -22,3 +22,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | Logistic regression | 🟡 [logreg/en](logreg/en) (awaiting review) | | | |
 | Feature scaling | 🟡 [scaling/en](scaling/en) (awaiting review) | | | |
 | Overfitting and the bias–variance trade-off | 🟡 [overfit/en](overfit/en) (awaiting review) | | | |
+| k-nearest neighbours | 🟡 [knn/en](knn/en) (awaiting review) | | | |

@@ -17,6 +17,9 @@ import pcaLesson from "../lessons/pca/pca.lesson.json";
 import logregData from "../data/generated/logreg.json";
 import logregEn from "../i18n/en/logreg.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
+import knnData from "../data/generated/knn.json";
+import knnEn from "../i18n/en/knn.json";
+import knnLesson from "../lessons/knn/knn.lesson.json";
 import scalingData from "../data/generated/scaling.json";
 import scalingEn from "../i18n/en/scaling.json";
 import scalingLesson from "../lessons/scaling/scaling.lesson.json";
@@ -90,6 +93,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: overfitLesson,
     data: { overfit: overfitData },
     strings: { en: overfitEn as Strings },
+  },
+  "ml.supervised.knn": {
+    lesson: knnLesson,
+    data: { knn: knnData },
+    strings: { en: knnEn as Strings },
   },
 };
 

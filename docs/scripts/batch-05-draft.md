@@ -22,7 +22,7 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 *Lines reach out from the new song to its {k} nearest songs; a ring grows until it holds them.*
 
 3. k-nearest neighbours has a simple answer: find the {k} songs closest to it, and let them vote.
-4. {votes} of the {k} are workout songs, so the new song goes in the workout playlist.
+4. {votes} of the {k} are workout songs. So the new song joins the workout playlist.
 
 **Scene 3 · No training**
 

@@ -1,0 +1,67 @@
+{
+ "lesson": "ml.supervised.knn",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here are forty songs from a streaming app, by tempo and energy, each in a workout or a chill playlist."
+  },
+  {
+   "id": "s1.c2",
+   "text": "A new song arrives. Which playlist should it go in?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "k-nearest neighbours has a simple answer: find the five songs closest to it, and let them vote."
+  },
+  {
+   "id": "s2.c4",
+   "text": "four of the five are workout songs. So the new song joins the workout playlist."
+  },
+  {
+   "id": "s3.c5",
+   "text": "There's no training step. The model just remembers every example, and does all its work when a question arrives."
+  },
+  {
+   "id": "s4.c6",
+   "text": "Closeness is measured by distance, so scale your features first."
+  },
+  {
+   "id": "s4.c7",
+   "text": "In raw units, tempo swamps energy, and the neighbours are the wrong songs. We covered this in feature scaling."
+  },
+  {
+   "id": "s5.c8",
+   "text": "The choice of k matters. With k equals one, every song counts, even odd ones, and the border is jagged. That's overfitting."
+  },
+  {
+   "id": "s5.c9",
+   "text": "With a very large k, the border is too smooth and misses real detail. That's underfitting."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Pick an odd k for two classes to avoid ties, and choose its value with cross-validation, coming up in this series."
+  },
+  {
+   "id": "s6.c11",
+   "text": "It can predict numbers too. Average the neighbours' ratings, and the new song is predicted three point eight stars."
+  },
+  {
+   "id": "s7.c12",
+   "text": "The catch: each prediction measures the distance to every stored example. With millions of songs, that's slow without clever indexing."
+  },
+  {
+   "id": "s8.c13",
+   "text": "You'll find the idea behind \"more like this\" recommendations, and in filling in missing values from similar rows."
+  },
+  {
+   "id": "s9.c14",
+   "text": "Recap: remember the examples, scale the features, find the k nearest, and let them vote."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

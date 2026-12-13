@@ -1,0 +1,166 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "k-nearest neighbours",
+ "lesson.titleHighlight": "nearest neighbours",
+ "category": "Supervised learning",
+ "thumb.title": "Tell me who your neighbours are",
+ "thumb.highlight": "neighbours",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Classify a new example by a vote of its k nearest examples.",
+ "obj.2": "Explain why features must be scaled, and how k trades overfitting against underfitting.",
+ "obj.3": "Know the costs: every prediction compares against every stored example.",
+ "stage.hook": "The question",
+ "stage.definition": "The vote",
+ "stage.principle": "No training",
+ "stage.mechanism": "Scaling",
+ "stage.configuration": "Choosing k",
+ "stage.limitations": "The catch",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "view.x": "Tempo (bpm)",
+ "view.y": "Energy",
+ "view.workout": "WORKOUT",
+ "view.chill": "CHILL",
+ "view.newSong": "NEW SONG",
+ "view.memory": "MEMORY: EVERY SONG",
+ "view.rawBand": "RAW UNITS",
+ "hud.workout": "WORKOUT VOTES",
+ "hud.chill": "CHILL VOTES",
+ "hud.k": "k",
+ "hud.rating": "PREDICTED RATING",
+ "hud.distances": "DISTANCES",
+ "eq.noFit": "Training = storing the data",
+ "eq.dist": "Tempo gap 5 bpm: ",
+ "eq.distE": "Energy gap 0.4: ",
+ "card.recs.title": "More like this",
+ "card.recs.tag": "RECOMMENDATIONS",
+ "card.recs.body": "Songs, films, products\nclose to ones you liked",
+ "card.fill.title": "Filling gaps",
+ "card.fill.tag": "MISSING VALUES",
+ "card.fill.body": "Borrow a missing value\nfrom the most similar rows",
+ "s2.label": "The vote",
+ "s2.title": "Let the neighbours vote",
+ "s2.highlight": "vote",
+ "s3.label": "No training",
+ "s3.title": "It just remembers",
+ "s3.highlight": "remembers",
+ "s4.label": "Scaling",
+ "s4.title": "Tempo drowns out energy",
+ "s4.highlight": "drowns out",
+ "s5.label": "Choosing k",
+ "s5.title": "Jagged or smooth?",
+ "s5.highlight": "Jagged",
+ "s6.label": "Numbers too",
+ "s6.title": "Average the neighbours",
+ "s6.highlight": "Average",
+ "s7.label": "The catch",
+ "s7.title": "Every prediction checks everything",
+ "s7.highlight": "everything",
+ "s8.label": "In practice",
+ "s8.title": "Where you'll meet it",
+ "s8.highlight": "meet it",
+ "s9.label": "Recap",
+ "s9.title": "k-nearest neighbours in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Remember every example; no training step",
+ "s9.i2": "Scale the features before measuring distance",
+ "s9.i3": "Find the k nearest and let them vote (or average)",
+ "s9.i4": "Small k overfits, large k underfits",
+ "s1.c1": {
+  "say": "Here are {n} songs from a streaming app, by tempo and energy, each in a workout or a chill playlist.",
+  "emphasis": [
+   "tempo and energy"
+  ]
+ },
+ "s1.c2": {
+  "say": "A new song arrives. Which playlist should it go in?",
+  "emphasis": [
+   "Which playlist"
+  ]
+ },
+ "s2.c3": {
+  "say": "k-nearest neighbours has a simple answer: find the {k} songs closest to it, and let them vote.",
+  "emphasis": [
+   "let them vote"
+  ]
+ },
+ "s2.c4": {
+  "say": "{votes} of the {k} are workout songs. So the new song joins the workout playlist.",
+  "emphasis": [
+   "workout playlist"
+  ]
+ },
+ "s3.c5": {
+  "say": "There's no training step. The model just remembers every example, and does all its work when a question arrives.",
+  "emphasis": [
+   "remembers every example"
+  ]
+ },
+ "s4.c6": {
+  "say": "Closeness is measured by distance, so scale your features first.",
+  "emphasis": [
+   "scale your features"
+  ]
+ },
+ "s4.c7": {
+  "say": "In raw units, tempo swamps energy, and the neighbours are the wrong songs. We covered this in feature scaling.",
+  "emphasis": [
+   "the wrong songs"
+  ]
+ },
+ "s5.c8": {
+  "say": "The choice of k matters. With k equals one, every song counts, even odd ones, and the border is jagged. That's overfitting.",
+  "emphasis": [
+   "overfitting"
+  ]
+ },
+ "s5.c9": {
+  "say": "With a very large k, the border is too smooth and misses real detail. That's underfitting.",
+  "emphasis": [
+   "underfitting"
+  ]
+ },
+ "s5.c10": {
+  "say": "Pick an odd k for two classes to avoid ties, and choose its value with cross-validation, coming up in this series.",
+  "emphasis": [
+   "cross-validation"
+  ]
+ },
+ "s6.c11": {
+  "say": "It can predict numbers too. Average the neighbours' ratings, and the new song is predicted {ratingPred} stars.",
+  "emphasis": [
+   "{ratingPred} stars"
+  ]
+ },
+ "s7.c12": {
+  "say": "The catch: each prediction measures the distance to every stored example. With millions of songs, that's slow without clever indexing.",
+  "emphasis": [
+   "every stored example"
+  ]
+ },
+ "s8.c13": {
+  "say": "You'll find the idea behind \"more like this\" recommendations, and in filling in missing values from similar rows.",
+  "emphasis": [
+   "more like this"
+  ]
+ },
+ "s9.c14": {
+  "say": "Recap: remember the examples, scale the features, find the k nearest, and let them vote.",
+  "emphasis": [
+   "let them vote"
+  ]
+ },
+ "s9.c15": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Tell me who your neighbours are, and I'll tell you which playlist you belong in.\n\nk-nearest neighbours is the simplest classifier there is. To place a new song in a \"workout\" or \"chill\" playlist, find the 5 songs most like it, by tempo and energy, and let them vote. In the video, 4 of the 5 are workout songs. There's no training step: the model just remembers every example.\n\nThree things to get right:\n• Scale the features. In raw units, tempo (60 to 180 bpm) swamps energy (0 to 1), the neighbours become the wrong songs, and the vote flips to chill.\n• Choose k. With k = 1 the border is jagged and wraps around single odd songs (overfitting); with a very large k it's too smooth (underfitting). Choose it with cross-validation.\n• Mind the cost. Every prediction measures the distance to every stored example.\n\nIt predicts numbers too: average the neighbours' star ratings.\n\nThe songs are simulated for teaching; every number is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #KNN #SupervisedLearning #Apprenticeships",
+ "view.average": "AVERAGE"
+}

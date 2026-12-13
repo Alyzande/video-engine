@@ -1,0 +1,129 @@
+1
+00:00:00,267 --> 00:00:04,767
+Here are 40 songs from a streaming
+app, by tempo and energy,
+
+2
+00:00:04,767 --> 00:00:07,833
+each in a workout or a chill playlist.
+
+3
+00:00:07,833 --> 00:00:11,700
+A new song arrives. Which
+playlist should it go in?
+
+4
+00:00:12,267 --> 00:00:17,233
+k-nearest neighbours has a simple
+answer: find the 5 songs closest to it,
+
+5
+00:00:17,233 --> 00:00:18,700
+and let them vote.
+
+6
+00:00:18,700 --> 00:00:24,367
+4 of the 5 are workout songs. So the
+new song joins the workout playlist.
+
+7
+00:00:24,933 --> 00:00:26,400
+There's no training step.
+
+8
+00:00:26,400 --> 00:00:28,667
+The model just remembers every example,
+
+9
+00:00:28,667 --> 00:00:31,933
+and does all its work
+when a question arrives.
+
+10
+00:00:32,700 --> 00:00:37,333
+Closeness is measured by distance,
+so scale your features first.
+
+11
+00:00:37,333 --> 00:00:42,100
+In raw units, tempo swamps energy, and
+the neighbours are the wrong songs.
+
+12
+00:00:42,100 --> 00:00:44,967
+We covered this in feature scaling.
+
+13
+00:00:45,933 --> 00:00:47,800
+The choice of k matters.
+
+14
+00:00:47,800 --> 00:00:53,800
+With k equals one, every song counts,
+even odd ones, and the border is jagged.
+
+15
+00:00:53,800 --> 00:00:55,500
+That's overfitting.
+
+16
+00:00:55,500 --> 00:01:00,400
+With a very large k, the border is
+too smooth and misses real detail.
+
+17
+00:01:00,400 --> 00:01:02,033
+That's underfitting.
+
+18
+00:01:02,033 --> 00:01:04,800
+Pick an odd k for two
+classes to avoid ties,
+
+19
+00:01:04,800 --> 00:01:09,700
+and choose its value with
+cross-validation, coming up in this series.
+
+20
+00:01:10,667 --> 00:01:12,433
+It can predict numbers too.
+
+21
+00:01:12,433 --> 00:01:17,800
+Average the neighbours' ratings, and
+the new song is predicted 3.8 stars.
+
+22
+00:01:18,767 --> 00:01:23,100
+The catch: each prediction measures
+the distance to every stored example.
+
+23
+00:01:23,100 --> 00:01:27,267
+With millions of songs, that's
+slow without clever indexing.
+
+24
+00:01:28,433 --> 00:01:32,133
+You'll find the idea behind
+"more like this" recommendations,
+
+25
+00:01:32,133 --> 00:01:35,833
+and in filling in missing
+values from similar rows.
+
+26
+00:01:36,800 --> 00:01:41,867
+Recap: remember the examples, scale
+the features, find the k nearest,
+
+27
+00:01:41,867 --> 00:01:43,733
+and let them vote.
+
+28
+00:01:43,733 --> 00:01:47,000
+Follow for more machine
+learning, visualised.
