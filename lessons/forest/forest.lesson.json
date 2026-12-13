@@ -1,0 +1,898 @@
+{
+  "id": "ml.supervised.forest",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.dtree",
+    "ml.evaluation.overfit"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    130
+  ],
+  "data": {
+    "forest": "data/generated/forest.json"
+  },
+  "references": [
+    {
+      "title": "Breiman, L. (2001). Random forests. Machine Learning, 45, 5–32.",
+      "url": "https://doi.org/10.1023/A:1010933404324"
+    },
+    {
+      "title": "scikit-learn user guide: Ensembles, random forests",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html#random-forests"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c10",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:forest.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "FlightBoard",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:forest.board",
+            "reveal": 0,
+            "statusT": 0,
+            "status": [
+              "$t:cls.ontime",
+              "$t:cls.delayed"
+            ],
+            "headers": {
+              "time": "$t:board.time",
+              "wind": "$t:board.wind",
+              "busy": "$t:board.busy",
+              "status": "$t:board.status"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 3.0,
+          "dur": 2.0,
+          "tween": {
+            "statusT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "t0": {
+          "type": "TreeDiagram",
+          "slot": "panel",
+          "props": {
+            "opacity": 0,
+            "box": {
+              "x": 0,
+              "y": 150,
+              "w": 936,
+              "h": 520
+            },
+            "nodes": "$data:forest.fragile[0]",
+            "features": [
+              {
+                "name": "$t:feat.hour",
+                "whole": true
+              },
+              {
+                "name": "$t:feat.wind",
+                "unit": "km/h",
+                "whole": true
+              },
+              {
+                "name": "$t:feat.busy",
+                "whole": true
+              }
+            ],
+            "classes": [
+              "$t:cls.ontime",
+              "$t:cls.delayed"
+            ],
+            "yes": "$t:tree.yes",
+            "no": "$t:tree.no"
+          }
+        },
+        "t1": {
+          "type": "TreeDiagram",
+          "slot": "panel",
+          "props": {
+            "opacity": 0,
+            "box": {
+              "x": 0,
+              "y": 150,
+              "w": 936,
+              "h": 520
+            },
+            "nodes": "$data:forest.fragile[1]",
+            "features": [
+              {
+                "name": "$t:feat.hour",
+                "whole": true
+              },
+              {
+                "name": "$t:feat.wind",
+                "unit": "km/h",
+                "whole": true
+              },
+              {
+                "name": "$t:feat.busy",
+                "whole": true
+              }
+            ],
+            "classes": [
+              "$t:cls.ontime",
+              "$t:cls.delayed"
+            ],
+            "yes": "$t:tree.yes",
+            "no": "$t:tree.no"
+          }
+        },
+        "t2": {
+          "type": "TreeDiagram",
+          "slot": "panel",
+          "props": {
+            "opacity": 0,
+            "box": {
+              "x": 0,
+              "y": 150,
+              "w": 936,
+              "h": 520
+            },
+            "nodes": "$data:forest.fragile[2]",
+            "features": [
+              {
+                "name": "$t:feat.hour",
+                "whole": true
+              },
+              {
+                "name": "$t:feat.wind",
+                "unit": "km/h",
+                "whole": true
+              },
+              {
+                "name": "$t:feat.busy",
+                "whole": true
+              }
+            ],
+            "classes": [
+              "$t:cls.ontime",
+              "$t:cls.delayed"
+            ],
+            "yes": "$t:tree.yes",
+            "no": "$t:tree.no"
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.sample",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "x": 0,
+            "table": {
+              "x": [
+                0,
+                1,
+                2
+              ],
+              "y": [
+                1,
+                2,
+                3
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "t0",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "t0",
+          "at": "s2.c3",
+          "offset": 2.6,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "t1",
+          "at": "s2.c3",
+          "offset": 2.8,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 2.6,
+          "dur": 0.4,
+          "tween": {
+            "x": 1
+          }
+        },
+        {
+          "target": "t1",
+          "at": "s2.c4",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "t2",
+          "at": "s2.c4",
+          "offset": 0.6,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s2.c4",
+          "offset": 0.4,
+          "dur": 0.4,
+          "tween": {
+            "x": 2
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "bags": {
+          "type": "BootstrapBags",
+          "slot": "panel",
+          "props": {
+            "nRows": "$data:forest.config.bagRows",
+            "bags": "$data:forest.bags",
+            "outOfBag": "$data:forest.outOfBag",
+            "labels": {
+              "all": "$t:bags.all",
+              "bag": "$t:bags.bag",
+              "out": "$t:bags.out",
+              "test": "$t:bags.test"
+            },
+            "reveal": 0,
+            "bagT": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.bag",
+                "colour": "#FFC08A"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "bags",
+          "at": "s3.c5",
+          "offset": 0.1,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "bags",
+          "at": "s3.c5",
+          "offset": 0.8,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "bagT": 3
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s3.c5",
+          "offset": 1.4,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "bags",
+          "at": "s3.c6",
+          "offset": 0.6,
+          "dur": 1.6,
+          "tween": {
+            "oobT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "FeaturePicks",
+          "slot": "panel",
+          "props": {
+            "features": [
+              "$t:feat.hour",
+              "$t:feat.wind",
+              "$t:feat.busy"
+            ],
+            "picks": "$data:forest.picks",
+            "splitLabel": "$t:picks.split",
+            "reveal": 0,
+            "pickT": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.picks",
+                "colour": "#D7F27A"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s4.c7",
+          "offset": 0.1,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s4.c7",
+          "offset": 1.4,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "pickT": 4
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s4.c7",
+          "offset": 1.0,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "vars": {
+            "votesDelayed": {
+              "ref": "$data:forest.query.delayed",
+              "format": "int"
+            },
+            "nTrees": {
+              "ref": "$data:forest.nTrees",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s5.c10",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "ForestVote",
+          "slot": "panel",
+          "props": {
+            "votes": "$data:forest.query.votes",
+            "reveal": 0,
+            "voteT": 0,
+            "labels": {
+              "delayed": "$t:cls.delayed",
+              "onTime": "$t:cls.ontime",
+              "flight": "$t:vote.flight"
+            }
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.average",
+                "colour": "#5FF0E8"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s5.c9",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s5.c9",
+          "offset": 0.8,
+          "dur": 3.6,
+          "ease": "inOutSine",
+          "tween": {
+            "voteT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s5.c10",
+          "offset": 0.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "configuration",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c11",
+          "vars": {
+            "accTree": {
+              "ref": "$data:forest.accTree",
+              "format": "percent0"
+            },
+            "accForest": {
+              "ref": "$data:forest.accForest",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s6.c12",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "LineChart",
+          "slot": "panel",
+          "props": {
+            "series": [
+              {
+                "points": [
+                  [
+                    1,
+                    0.755
+                  ],
+                  [
+                    100,
+                    0.755
+                  ]
+                ],
+                "colour": "#FF7F7A",
+                "label": "$t:line.tree"
+              },
+              {
+                "points": "$data:forest.curve",
+                "colour": "#5FF0E8",
+                "label": "$t:line.forest"
+              }
+            ],
+            "xDomain": [
+              0,
+              104
+            ],
+            "yDomain": [
+              0.68,
+              0.86
+            ],
+            "xTicks": [
+              1,
+              25,
+              50,
+              75,
+              100
+            ],
+            "xLabel": "$t:axis.trees",
+            "yLabel": "$t:axis.acc",
+            "draw": 0,
+            "padding": {
+              "top": 170,
+              "right": 60,
+              "bottom": 120,
+              "left": 96
+            }
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.tree",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:forest.accTree"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.forest",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:forest.accForest"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "c",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "draw": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c11",
+          "offset": 3.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "configuration",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 1.0,
+          "vars": {
+            "oobAcc": {
+              "ref": "$data:forest.oobAcc",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "bags": {
+          "type": "BootstrapBags",
+          "slot": "panel",
+          "props": {
+            "nRows": "$data:forest.config.bagRows",
+            "bags": "$data:forest.bags",
+            "outOfBag": "$data:forest.outOfBag",
+            "labels": {
+              "all": "$t:bags.all",
+              "bag": "$t:bags.bag",
+              "out": "$t:bags.out",
+              "test": "$t:bags.test"
+            },
+            "bagT": 3,
+            "oobT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.oob",
+            "format": "percent0",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:forest.oobAcc"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.test",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:forest.accForest"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "bags",
+          "at": "s7.c13",
+          "offset": 0.3,
+          "dur": 1.6,
+          "tween": {
+            "testT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s7.c13",
+          "offset": 2.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s7.c13",
+          "offset": 3.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "limitations",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s8.c14",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.tree.title",
+                "tag": "$t:card.tree.tag",
+                "body": "$t:card.tree.body",
+                "colour": "coral"
+              },
+              {
+                "title": "$t:card.forest.title",
+                "tag": "$t:card.forest.tag",
+                "body": "$t:card.forest.body",
+                "colour": "aqua"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s8.c14",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s8.c14",
+          "offset": 2.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c15",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c16",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c15",
+          "offset": 0.1,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

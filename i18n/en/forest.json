@@ -1,0 +1,184 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Random forests",
+ "lesson.titleHighlight": "forests",
+ "category": "Supervised learning",
+ "thumb.title": "Why many trees beat one",
+ "thumb.highlight": "many trees",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a single decision tree has high variance.",
+ "obj.2": "Describe the two sources of randomness in a random forest: bootstrapped rows and random features at each split.",
+ "obj.3": "Read a forest's vote, and use the out-of-bag score as a free check.",
+ "stage.hook": "The question",
+ "stage.definition": "One tree",
+ "stage.principle": "Bootstrapping",
+ "stage.mechanism": "Random features",
+ "stage.configuration": "The forest",
+ "stage.limitations": "The trade-off",
+ "stage.summary": "Recap",
+ "board.time": "DEPARTS",
+ "board.wind": "WIND",
+ "board.busy": "FLIGHTS/HR",
+ "board.status": "STATUS",
+ "cls.ontime": "On time",
+ "cls.delayed": "Delayed",
+ "tree.yes": "yes",
+ "tree.no": "no",
+ "feat.hour": "Hour",
+ "feat.wind": "Wind",
+ "feat.busy": "Departures",
+ "hud.sample": "BOOTSTRAP SAMPLE",
+ "hud.tree": "ONE TREE",
+ "hud.forest": "FOREST",
+ "hud.oob": "OUT-OF-BAG",
+ "hud.test": "TEST",
+ "bags.all": "FLIGHTS",
+ "bags.bag": "BAG",
+ "bags.out": "LEFT OUT",
+ "bags.test": "→ TEST ROWS",
+ "eq.bag": "12 draws, with replacement",
+ "eq.picks": "Each split may try only 2 of the 3 features",
+ "eq.average": "Predicting a number? Average the trees",
+ "picks.split": "SPLIT",
+ "vote.flight": "NEW FLIGHT · 20:00 · WIND 16 km/h · 36 DEPARTURES/HR",
+ "line.tree": "One tree",
+ "line.forest": "Forest",
+ "axis.trees": "Number of trees",
+ "axis.acc": "Accuracy on new flights",
+ "card.tree.title": "One tree",
+ "card.tree.tag": "READABLE",
+ "card.tree.body": "Follow the questions\nby hand\nFast to run",
+ "card.forest.title": "A forest",
+ "card.forest.tag": "ACCURATE",
+ "card.forest.body": "100 trees to explain\nSlower to run\nMore memory",
+ "s2.label": "One tree",
+ "s2.title": "Change the data, change the tree",
+ "s2.highlight": "change the tree",
+ "s3.label": "Bootstrapping",
+ "s3.title": "Many slightly different datasets",
+ "s3.highlight": "different",
+ "s4.label": "Random features",
+ "s4.title": "A second dose of randomness",
+ "s4.highlight": "randomness",
+ "s5.label": "The vote",
+ "s5.title": "Every tree votes",
+ "s5.highlight": "votes",
+ "s6.label": "Why it works",
+ "s6.title": "Mistakes cancel out",
+ "s6.highlight": "cancel out",
+ "s7.label": "A free check",
+ "s7.title": "Test on the rows left out",
+ "s7.highlight": "left out",
+ "s8.label": "The trade-off",
+ "s8.title": "Accuracy vs explanation",
+ "s8.highlight": "explanation",
+ "s9.label": "Recap",
+ "s9.title": "Random forests in short",
+ "s9.highlight": "in short",
+ "s9.i1": "One deep tree is fragile: high variance",
+ "s9.i2": "Each tree gets a bootstrap sample of the rows",
+ "s9.i3": "Each split tries a random few features",
+ "s9.i4": "Many trees vote; the out-of-bag score checks them",
+ "s1.c1": {
+  "say": "Here are {n} flights, with the hour they left, the wind speed and how busy the airport was, and whether each one was delayed.",
+  "emphasis": [
+   "delayed"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can we predict which flights will be late?",
+  "emphasis": [
+   "late"
+  ]
+ },
+ "s2.c3": {
+  "say": "A decision tree is a good start, but it's fragile. Change the data a little, and you can get a very different tree.",
+  "emphasis": [
+   "very different tree"
+  ]
+ },
+ "s2.c4": {
+  "say": "That's high variance, the same problem we saw in overfitting.",
+  "emphasis": [
+   "high variance"
+  ]
+ },
+ "s3.c5": {
+  "say": "A random forest grows many trees, each on a different random sample of the rows, drawn with replacement.",
+  "emphasis": [
+   "drawn with replacement"
+  ]
+ },
+ "s3.c6": {
+  "say": "This is called bootstrapping. Each sample leaves out about a third of the rows.",
+  "emphasis": [
+   "bootstrapping"
+  ]
+ },
+ "s4.c7": {
+  "say": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features.",
+  "emphasis": [
+   "random few"
+  ]
+ },
+ "s4.c8": {
+  "say": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways.",
+  "emphasis": [
+   "disagree in useful ways"
+  ]
+ },
+ "s5.c9": {
+  "say": "To predict, every tree votes. {votesDelayed} of {nTrees} trees say this flight will be delayed, so the forest says delayed.",
+  "emphasis": [
+   "every tree votes"
+  ]
+ },
+ "s5.c10": {
+  "say": "For numbers, it averages the trees instead.",
+  "emphasis": [
+   "averages"
+  ]
+ },
+ "s6.c11": {
+  "say": "Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets {accTree} of new flights right. The forest gets {accForest}.",
+  "emphasis": [
+   "The forest gets {accForest}"
+  ]
+ },
+ "s6.c12": {
+  "say": "Adding more trees doesn't cause overfitting. The accuracy just levels off.",
+  "emphasis": [
+   "levels off"
+  ]
+ },
+ "s7.c13": {
+  "say": "The rows each tree never saw give a free test score, called the out-of-bag estimate. Here it's {oobAcc}, close to the real test score.",
+  "emphasis": [
+   "out-of-bag"
+  ]
+ },
+ "s8.c14": {
+  "say": "The cost: you lose the single readable tree. A forest is harder to explain, and slower to run.",
+  "emphasis": [
+   "harder to explain"
+  ]
+ },
+ "s9.c15": {
+  "say": "Recap: random rows, random features, many trees, one vote.",
+  "emphasis": [
+   "one vote"
+  ]
+ },
+ "s9.c16": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Why many trees beat one.\n\nA single decision tree is fragile: resample the same flights a little and you can get a completely different tree. In the video, three bootstrap samples of the same 300 flights give three trees that each ask a different first question (wind, hour of day, how busy the airport is). That's high variance.\n\nA random forest turns that weakness into a strength:\n• each tree is grown on a bootstrap sample of the rows (drawn with replacement, so about a third are left out);\n• at each split, a tree may only try a random few of the features;\n• every tree votes, and the majority wins (or the trees' answers are averaged for numbers).\n\nOn 3,000 new flights, one fully grown tree gets 76% right; a forest of 100 trees gets 82%. Adding trees doesn't overfit: accuracy just levels off. And the rows each tree never saw give a free check, the out-of-bag score: 80% here.\n\nThe cost: no single readable tree, and slower predictions.\n\nThe flights are simulated for teaching; every number is computed with scikit-learn.\n\n#MachineLearning #DataScience #RandomForest #SupervisedLearning #Apprenticeships"
+}

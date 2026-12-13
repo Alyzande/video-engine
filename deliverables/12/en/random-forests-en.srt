@@ -1,0 +1,122 @@
+1
+00:00:00,267 --> 00:00:03,167
+Here are 300 flights,
+with the hour they left,
+
+2
+00:00:03,167 --> 00:00:08,300
+the wind speed and how busy the airport
+was, and whether each one was delayed.
+
+3
+00:00:08,300 --> 00:00:11,333
+Can we predict which flights will be late?
+
+4
+00:00:11,900 --> 00:00:15,933
+A decision tree is a good
+start, but it's fragile.
+
+5
+00:00:15,933 --> 00:00:21,300
+Change the data a little, and you
+can get a very different tree.
+
+6
+00:00:21,300 --> 00:00:25,567
+That's high variance, the same
+problem we saw in overfitting.
+
+7
+00:00:26,333 --> 00:00:31,533
+A random forest grows many trees, each
+on a different random sample of the rows,
+
+8
+00:00:31,533 --> 00:00:33,267
+drawn with replacement.
+
+9
+00:00:33,267 --> 00:00:38,733
+This is called bootstrapping. Each sample
+leaves out about a third of the rows.
+
+10
+00:00:39,500 --> 00:00:41,667
+There's a second dose of randomness.
+
+11
+00:00:41,667 --> 00:00:46,267
+At each split, a tree may only choose
+from a random few of the features.
+
+12
+00:00:46,267 --> 00:00:49,933
+That stops every tree from relying
+on the same strong feature,
+
+13
+00:00:49,933 --> 00:00:52,733
+so the trees disagree in useful ways.
+
+14
+00:00:53,500 --> 00:00:55,633
+To predict, every tree votes.
+
+15
+00:00:55,633 --> 00:01:01,400
+78 of 100 trees say this flight will
+be delayed, so the forest says delayed.
+
+16
+00:01:01,400 --> 00:01:04,400
+For numbers, it averages
+the trees instead.
+
+17
+00:01:05,167 --> 00:01:10,767
+Each tree makes its own mistakes, and
+averaging cancels many of them out.
+
+18
+00:01:10,767 --> 00:01:13,767
+One tree gets 76% of new flights right.
+
+19
+00:01:13,767 --> 00:01:15,533
+The forest gets 82%.
+
+20
+00:01:15,533 --> 00:01:20,500
+Adding more trees doesn't cause
+overfitting. The accuracy just levels off.
+
+21
+00:01:21,467 --> 00:01:27,100
+The rows each tree never saw give a free
+test score, called the out-of-bag estimate.
+
+22
+00:01:27,100 --> 00:01:30,633
+Here it's 80%, close
+to the real test score.
+
+23
+00:01:31,600 --> 00:01:34,867
+The cost: you lose the
+single readable tree.
+
+24
+00:01:34,867 --> 00:01:39,133
+A forest is harder to
+explain, and slower to run.
+
+25
+00:01:40,100 --> 00:01:45,933
+Recap: random rows, random
+features, many trees, one vote.
+
+26
+00:01:45,933 --> 00:01:48,900
+Follow for more machine
+learning, visualised.

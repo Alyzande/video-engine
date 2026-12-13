@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.supervised.forest",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here are three hundred flights, with the hour they left, the wind speed and how busy the airport was, and whether each one was delayed."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can we predict which flights will be late?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A decision tree is a good start, but it's fragile. Change the data a little, and you can get a very different tree."
+  },
+  {
+   "id": "s2.c4",
+   "text": "That's high variance, the same problem we saw in overfitting."
+  },
+  {
+   "id": "s3.c5",
+   "text": "A random forest grows many trees, each on a different random sample of the rows, drawn with replacement."
+  },
+  {
+   "id": "s3.c6",
+   "text": "This is called bootstrapping. Each sample leaves out about a third of the rows."
+  },
+  {
+   "id": "s4.c7",
+   "text": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features."
+  },
+  {
+   "id": "s4.c8",
+   "text": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways."
+  },
+  {
+   "id": "s5.c9",
+   "text": "To predict, every tree votes. seventy-eight of one hundred trees say this flight will be delayed, so the forest says delayed."
+  },
+  {
+   "id": "s5.c10",
+   "text": "For numbers, it averages the trees instead."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets seventy-six percent of new flights right. The forest gets eighty-two percent."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Adding more trees doesn't cause overfitting. The accuracy just levels off."
+  },
+  {
+   "id": "s7.c13",
+   "text": "The rows each tree never saw give a free test score, called the out-of-bag estimate. Here it's eighty percent, close to the real test score."
+  },
+  {
+   "id": "s8.c14",
+   "text": "The cost: you lose the single readable tree. A forest is harder to explain, and slower to run."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Recap: random rows, random features, many trees, one vote."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

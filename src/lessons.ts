@@ -17,6 +17,9 @@ import pcaLesson from "../lessons/pca/pca.lesson.json";
 import logregData from "../data/generated/logreg.json";
 import logregEn from "../i18n/en/logreg.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
+import forestData from "../data/generated/forest.json";
+import forestEn from "../i18n/en/forest.json";
+import forestLesson from "../lessons/forest/forest.lesson.json";
 import knnData from "../data/generated/knn.json";
 import knnEn from "../i18n/en/knn.json";
 import knnLesson from "../lessons/knn/knn.lesson.json";
@@ -98,6 +101,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: knnLesson,
     data: { knn: knnData },
     strings: { en: knnEn as Strings },
+  },
+  "ml.supervised.forest": {
+    lesson: forestLesson,
+    data: { forest: forestData },
+    strings: { en: forestEn as Strings },
   },
 };
 
