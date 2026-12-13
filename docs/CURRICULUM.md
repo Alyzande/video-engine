@@ -15,6 +15,24 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
+## Audience and publishing
+- Level 7 ML engineer apprentices in England (plus their managers for the companion series). No need to mirror the apprenticeship standard's wording; learners can map topics themselves.
+- **Hold publishing until several videos are ready**, so the LinkedIn series doesn't start with a lone post. Finished videos wait in `deliverables/`.
+
+## Example register (keep a wide range of sectors and everyday settings)
+| Video | Example | Sector / setting |
+|---|---|---|
+| K-means | shop customers: visits vs spend | Retail |
+| Linear regression | flat size vs monthly rent | Housing |
+| Gradient descent | same flats (continuity with linear regression) | Housing |
+| Precision and recall | card payments (fraud); spam filter; screening for a common condition | Banking; email; health (light) |
+| Decision trees | late parcel deliveries: distance and stops | Logistics |
+| Data leakage | customer model, account-closed-date leak; time-based split | General |
+| PCA | many-column dataset | General |
+| Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
+
+Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
+
 ## Topics
 
 *Maths and statistics foundations (10)*

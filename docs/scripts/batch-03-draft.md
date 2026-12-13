@@ -10,9 +10,9 @@ Three more explainers in English, in the same format as batch 2: about 2–2½ m
 
 **Scene 1 · The question**
 
-*Dots of two colours, customers who renewed a subscription and customers who left, plotted by months as a customer and support calls.*
+*Dots of two colours, parcel deliveries that arrived on time and ones that were late, plotted by distance and number of stops on the van's route.*
 
-1. Here are {n} customers. Some renewed, some left.
+1. Here are {n} parcel deliveries. Some arrived on time, some were late.
 2. Can we find simple rules that tell them apart?
 
 **Scene 2 · The first question**
@@ -41,21 +41,21 @@ Three more explainers in English, in the same format as batch 2: about 2–2½ m
 *The finished tree, three levels; one path lights up from top to leaf.*
 
 9. To predict, follow the questions from the top.
-10. Fewer than {months} months, and more than {calls} support calls? Likely to leave.
+10. More than {km} kilometres, and more than {stops} stops? Likely to be late.
 
 **Scene 6 · Growing too far**
 
 *The tree keeps splitting until every point has its own tiny box; training accuracy 100 percent, test accuracy drops.*
 
-11. Keep splitting, and the tree can carve a box for every single customer.
-12. It scores 100 percent on the data it learned from, and only {test_acc} on new customers.
+11. Keep splitting, and the tree can carve a box for every single delivery.
+12. It scores 100 percent on the data it learned from, and only {test_acc} on new deliveries.
 13. That's overfitting: it memorised the noise.
 
 **Scene 7 · Keeping it in check**
 
 *A depth slider; test accuracy peaks at a moderate depth.*
 
-14. Limit the depth, or require a minimum number of customers per leaf.
+14. Limit the depth, or require a minimum number of deliveries per leaf.
 15. Here, a depth of {best_depth} works best on new data.
 
 **Scene 8 · Strengths and limits**
@@ -212,7 +212,7 @@ Three more explainers in English, in the same format as batch 2: about 2–2½ m
 
 ## Questions for you
 
-1. **Decision trees example:** subscription customers renewing or leaving. Good, or would you prefer something else?
+1. **Decision trees example:** changed from customer churn to late parcel deliveries, because churn has its own application video (wholesale) and the series needs a range of sectors. OK?
 2. **Data leakage:** the "99 percent then 61 percent" story isn't real data, but it's a typical pattern. Should it carry the illustrative tag, or is the framing clear enough?
 3. **PCA:** pitched at the right level for apprentices, without any eigenvector maths?
 4. **Batch 4 proposal:** logistic regression, feature scaling, overfitting and the bias–variance trade-off. OK?

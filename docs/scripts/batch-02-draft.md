@@ -1,5 +1,7 @@
 # Batch 2: draft scripts for review
 
+> **Review 1 (13/12):** examples approved; cancer screening replaced with a lighter diagnosis example; line 10 of linear regression no longer reads out the large number (it stays on screen).
+
 Three explainer videos in English, in the K-means style: portrait, about 2–2½ minutes each, read by the Google voice (Tutor 13).
 
 **How to read this:** each scene has a short note in *italics* on what's on screen, then the lines she says. Anything in {curly brackets} is a number the maths will work out, so the narration always matches the chart. All data is made up for teaching, like the K-means examples.
@@ -45,7 +47,7 @@ Three explainer videos in English, in the K-means style: portrait, about 2–2½
 *The line tilts back and forth; the total rises and falls, and settles at its lowest.*
 
 9. Tilt the line too far either way, and the total grows.
-10. At the best line, it's as small as it can be: {sse}.
+10. At the best line, the total is as small as it can be.
 
 **Scene 6 · The answer**
 
@@ -203,10 +205,10 @@ Three explainer videos in English, in the K-means style: portrait, about 2–2½
 
 **Scene 7 · Which matters?**
 
-*Two cards: spam filter (precision), cancer screening (recall).*
+*Two cards: spam filter (precision), screening for a common condition (recall).*
 
 14. A spam filter needs high precision, so real emails aren't binned.
-15. Cancer screening needs high recall, because missing a case is worse than a second check.
+15. Screening for a common condition, like diabetes, needs high recall: a false alarm means a second test, but a missed case goes untreated.
 
 **Scene 8 · One number**
 
@@ -230,4 +232,4 @@ Three explainer videos in English, in the K-means style: portrait, about 2–2½
 1. **Examples:** flat rents (regression), card fraud (precision/recall). Do these suit your apprentices, or would you prefer other examples?
 2. **Category names:** "Supervised learning", "Optimisation", "Model evaluation". Do those match how the apprenticeship standard groups these topics?
 3. **Gradient descent:** too much? The mini-batch and scaling scenes could be cut to keep it shorter.
-4. **The cancer screening example:** fine, or too heavy for LinkedIn?
+4. ~~The cancer screening example~~: replaced (too heavy).
