@@ -6,7 +6,9 @@ import { StyleFrame, StyleFrameProps } from "./compositions/StyleFrame";
 import { video } from "./design/tokens";
 import { LESSONS } from "./lessons";
 
-const VOICES = ["alyzande", "google"];
+// Narration: Google Gemini TTS only (decided 13/12). "alyzande" (own recordings) stays supported
+// by audio/split_take.py; add it back here to render a recorded take.
+const VOICES = ["google"];
 
 /** One LessonVideo composition per (lesson, language) that has a language file. */
 export const RemotionRoot: React.FC = () => (

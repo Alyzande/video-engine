@@ -315,7 +315,7 @@ The demo seed is chosen so that convergence takes several visible iterations (fo
 | 1 | Brand | **Resolved:** personal brand, name **Alyzande**. No logo; the name appears as a watermark |
 | 2 | Visual identity | **Resolved in direction:** your lagoon palette adapted for dark video (§1.3). Final sign-off happens on the style-frame still |
 | 3 | Duration | **Resolved:** 90–120 s |
-| 4 | Narration | **Resolved:** two versions of every video: (1) Alyzande's own voice, recorded in Audacity in **one take per video** and split per cue by a tool; (2) a female en-GB Google Cloud TTS voice. Scripts: `npm run voiceover -- kmeans en` |
+| 4 | Narration | **Resolved (revised 13/12):** Google Gemini TTS only (see #17). Own-voice recording was tried (K-means draft) and dropped: too much work per video. The one-take splitter (`audio/split_take.py`) stays in the repo in case a recorded voice is wanted later |
 | 5 | Remotion licence | **Resolved:** the free licence covers individuals, including commercial use, so a personal brand qualifies. Revisit only if this becomes work for an employer of 4 or more people |
 | 6 | UK English spelling | **Resolved:** en-GB for now; recheck if the videos gain interest outside the UK |
 | 7 | FR/DE/RU review | **Resolved:** you review. Mitigation: a technical **glossary per language**, with standard terms sourced from scikit-learn's localised docs and academic usage, flagged for your approval, plus a back-translation report |

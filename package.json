@@ -17,6 +17,7 @@
     "script": "tsx scripts/script-report.ts",
     "storyboard": "tsx scripts/contact-sheet.ts",
     "srt": "tsx scripts/export-srt.ts",
+    "final": "remotion render kmeans-en-google out/kmeans-en-google.mp4 --crf 20 --audio-bitrate 192k",
     "preview": "remotion render kmeans-en out/kmeans-en-preview.mp4 --scale 0.5 --crf 28",
     "check": "tsc --noEmit && vitest run && python3 -m pytest compute/tests audio/tests -q && python3 compute/run.py kmeans --check"
   },
