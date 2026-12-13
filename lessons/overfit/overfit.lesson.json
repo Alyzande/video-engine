@@ -1,0 +1,993 @@
+{
+  "id": "ml.evaluation.overfit",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.linreg",
+    "ml.data.leak"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    130
+  ],
+  "data": {
+    "overfit": "data/generated/overfit.json"
+  },
+  "references": [
+    {
+      "title": "James, G., Witten, D., Hastie, T. & Tibshirani, R. (2021). An Introduction to Statistical Learning, 2nd ed., section 2.2 (The bias-variance trade-off). Springer.",
+      "url": "https://www.statlearning.com"
+    },
+    {
+      "title": "scikit-learn: Underfitting vs. overfitting (example)",
+      "url": "https://scikit-learn.org/stable/auto_examples/model_selection/plot_underfitting_overfitting.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c6",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1"
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.5
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": "$data:overfit.train",
+            "xTicks": [
+              10,
+              15,
+              20,
+              25,
+              30
+            ],
+            "yTicks": [
+              0,
+              50,
+              100,
+              150,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.sales",
+              "train": "$t:lbl.train",
+              "fresh": "$t:lbl.new"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": "$data:overfit.train",
+            "xTicks": [
+              10,
+              15,
+              20,
+              25,
+              30
+            ],
+            "yTicks": [
+              0,
+              50,
+              100,
+              150,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.sales",
+              "train": "$t:lbl.train",
+              "fresh": "$t:lbl.new"
+            },
+            "curves": [
+              {
+                "points": "$data:overfit.models.simple.curve",
+                "colour": "peach"
+              }
+            ],
+            "curvesT": 0,
+            "newPoints": "$data:overfit.valShow",
+            "newT": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.train",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:overfit.models.simple.train"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.new",
+            "format": "fixed1",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:overfit.models.simple.val"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 1.6,
+          "ease": "inOutSine",
+          "tween": {
+            "curvesT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s2.c3",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "f",
+          "at": "s2.c4",
+          "offset": 0.1,
+          "dur": 1.2,
+          "tween": {
+            "newT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c4",
+          "offset": 0.9,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": "$data:overfit.train",
+            "xTicks": [
+              10,
+              15,
+              20,
+              25,
+              30
+            ],
+            "yTicks": [
+              0,
+              50,
+              100,
+              150,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.sales",
+              "train": "$t:lbl.train",
+              "fresh": "$t:lbl.new"
+            },
+            "curves": [
+              {
+                "points": "$data:overfit.models.high.curve",
+                "colour": "lime"
+              }
+            ],
+            "curvesT": 0,
+            "newPoints": "$data:overfit.valShow",
+            "newT": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.train",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:overfit.models.high.train"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.new",
+            "format": "fixed1",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:overfit.models.high.val"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s3.c5",
+          "offset": 0.2,
+          "dur": 1.6,
+          "ease": "inOutSine",
+          "tween": {
+            "curvesT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c5",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "f",
+          "at": "s3.c6",
+          "offset": 0.1,
+          "dur": 1.2,
+          "tween": {
+            "newT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c6",
+          "offset": 0.9,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c7",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": "$data:overfit.train",
+            "xTicks": [
+              10,
+              15,
+              20,
+              25,
+              30
+            ],
+            "yTicks": [
+              0,
+              50,
+              100,
+              150,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.sales",
+              "train": "$t:lbl.train",
+              "fresh": "$t:lbl.new"
+            },
+            "curves": [
+              {
+                "points": "$data:overfit.models.best.curve",
+                "colour": "aqua"
+              }
+            ],
+            "curvesT": 0,
+            "newPoints": "$data:overfit.valShow",
+            "newT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.train",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:overfit.models.best.train"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.new",
+            "format": "fixed1",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:overfit.models.best.val"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s4.c7",
+          "offset": 0.2,
+          "dur": 1.6,
+          "ease": "inOutSine",
+          "tween": {
+            "curvesT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c8"
+        },
+        {
+          "id": "s5.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "chart": {
+          "type": "LineChart",
+          "slot": "panel",
+          "props": {
+            "series": [
+              {
+                "points": "$data:overfit.uTrain",
+                "colour": "#5FF0E8",
+                "label": "$t:line.train"
+              },
+              {
+                "points": "$data:overfit.uVal",
+                "colour": "#FF7F7A",
+                "label": "$t:line.new"
+              }
+            ],
+            "xDomain": [
+              0.5,
+              12.5
+            ],
+            "yDomain": [
+              0,
+              22
+            ],
+            "xTicks": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "xLabel": "$t:axis.degree",
+            "yLabel": "$t:axis.error",
+            "draw": 0,
+            "highlightX": "$data:overfit.best",
+            "highlightSeries": 1,
+            "highlightT": 0,
+            "padding": {
+              "top": 110,
+              "right": 60,
+              "bottom": 120,
+              "left": 80
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.best",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:overfit.best"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "chart",
+          "at": "s5.c8",
+          "offset": 0.1,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "draw": 1
+          }
+        },
+        {
+          "target": "chart",
+          "at": "s5.c9",
+          "offset": 1.6,
+          "dur": 0.6,
+          "tween": {
+            "highlightT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 1.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c10"
+        },
+        {
+          "id": "s6.c11",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "simple": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": [],
+            "xTicks": [
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              100,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.tempShort",
+              "y": "$t:axis.salesShort"
+            },
+            "curvesT": 0,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "w": 468,
+              "h": 690
+            },
+            "curves": [
+              {
+                "points": "$data:overfit.truth",
+                "colour": "#E6F6F5",
+                "width": 3,
+                "dashed": true,
+                "opacity": 0.6
+              },
+              {
+                "points": "$data:overfit.refits.simple[0]",
+                "colour": "peach",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.simple[1]",
+                "colour": "peach",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.simple[2]",
+                "colour": "peach",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.simple[3]",
+                "colour": "peach",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.simple[4]",
+                "colour": "peach",
+                "width": 4
+              }
+            ]
+          }
+        },
+        "high": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": [],
+            "xTicks": [
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              100,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.tempShort",
+              "y": "$t:axis.salesShort"
+            },
+            "curvesT": 0,
+            "box": {
+              "x": 468,
+              "y": 0,
+              "w": 468,
+              "h": 690
+            },
+            "curves": [
+              {
+                "points": "$data:overfit.truth",
+                "colour": "#E6F6F5",
+                "width": 3,
+                "dashed": true,
+                "opacity": 0.6
+              },
+              {
+                "points": "$data:overfit.refits.high[0]",
+                "colour": "lime",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.high[1]",
+                "colour": "lime",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.high[2]",
+                "colour": "lime",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.high[3]",
+                "colour": "lime",
+                "width": 4
+              },
+              {
+                "points": "$data:overfit.refits.high[4]",
+                "colour": "lime",
+                "width": 4
+              }
+            ]
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.simple",
+            "format": "fixed1",
+            "colour": "peach",
+            "opacity": 0,
+            "value": ""
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.flex",
+            "format": "fixed1",
+            "colour": "lime",
+            "opacity": 0,
+            "value": ""
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s6.c10",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c10",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "high",
+          "at": "s6.c10",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "curvesT": 1
+          }
+        },
+        {
+          "target": "simple",
+          "at": "s6.c11",
+          "offset": 0.1,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "curvesT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s7.c12",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c13",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.over.title",
+                "tag": "$t:card.over.tag",
+                "body": "$t:card.over.body",
+                "colour": "lime"
+              },
+              {
+                "title": "$t:card.under.title",
+                "tag": "$t:card.under.tag",
+                "body": "$t:card.under.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s7.c12",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s7.c13",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "application",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s8.c14",
+          "hold": 1.2,
+          "vars": {
+            "nBig": {
+              "ref": "$data:overfit.config.nBig",
+              "format": "int"
+            },
+            "nSmall": {
+              "ref": "$data:overfit.config.nSmall",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FitsPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:overfit.domain",
+            "points": "$data:overfit.big.points",
+            "xTicks": [
+              10,
+              15,
+              20,
+              25,
+              30
+            ],
+            "yTicks": [
+              0,
+              50,
+              100,
+              150,
+              200
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.sales",
+              "train": "$t:lbl.big",
+              "fresh": "$t:lbl.new"
+            },
+            "pointRadius": 7,
+            "reveal": 0,
+            "curvesT": 0,
+            "curves": [
+              {
+                "points": "$data:overfit.models.high.curve",
+                "colour": "lime",
+                "width": 4,
+                "dashed": true,
+                "opacity": 0.45
+              },
+              {
+                "points": "$data:overfit.big.curve",
+                "colour": "lime"
+              }
+            ]
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.degree",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:overfit.models.high.degree"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.new",
+            "format": "fixed1",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:overfit.big.val"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s8.c14",
+          "offset": 0.1,
+          "dur": 1.4,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s8.c14",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "f",
+          "at": "s8.c14",
+          "offset": 1.2,
+          "dur": 2.4,
+          "ease": "inOutSine",
+          "tween": {
+            "curvesT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s8.c14",
+          "offset": 3.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c15",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c16",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c15",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

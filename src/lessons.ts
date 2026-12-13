@@ -20,6 +20,9 @@ import logregLesson from "../lessons/logreg/logreg.lesson.json";
 import scalingData from "../data/generated/scaling.json";
 import scalingEn from "../i18n/en/scaling.json";
 import scalingLesson from "../lessons/scaling/scaling.lesson.json";
+import overfitData from "../data/generated/overfit.json";
+import overfitEn from "../i18n/en/overfit.json";
+import overfitLesson from "../lessons/overfit/overfit.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
@@ -82,6 +85,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: scalingLesson,
     data: { scaling: scalingData, leak: leakData },
     strings: { en: scalingEn as Strings },
+  },
+  "ml.evaluation.overfit": {
+    lesson: overfitLesson,
+    data: { overfit: overfitData },
+    strings: { en: overfitEn as Strings },
   },
 };
 

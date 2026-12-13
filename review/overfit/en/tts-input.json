@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.overfit",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A café records its ice-cream sales and the temperature each day."
+  },
+  {
+   "id": "s1.c2",
+   "text": "How complex should a model of this be?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A straight line is too simple. It misses the bend, on the training days and on new days alike."
+  },
+  {
+   "id": "s2.c4",
+   "text": "That's underfitting, also called high bias."
+  },
+  {
+   "id": "s3.c5",
+   "text": "A very flexible curve gets close to every training point. It's chasing the noise."
+  },
+  {
+   "id": "s3.c6",
+   "text": "On new days it does worse. That's overfitting, also called high variance."
+  },
+  {
+   "id": "s4.c7",
+   "text": "In between, a model captures the pattern and ignores the noise."
+  },
+  {
+   "id": "s5.c8",
+   "text": "As a model gets more complex, its training error keeps falling."
+  },
+  {
+   "id": "s5.c9",
+   "text": "But error on new days falls, then rises again. The best model sits at the bottom of the U."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Variance means the model changes a lot with the sample. Refit the flexible curve on new days, and it swings about."
+  },
+  {
+   "id": "s6.c11",
+   "text": "The straight line barely moves, but it's wrong in the same way every time. That's bias."
+  },
+  {
+   "id": "s7.c12",
+   "text": "To fix overfitting: get more data, use a simpler model, or add regularisation, which penalises extreme curves."
+  },
+  {
+   "id": "s7.c13",
+   "text": "To fix underfitting: use a more flexible model, or give it better features."
+  },
+  {
+   "id": "s8.c14",
+   "text": "With one hundred and fifty days instead of fifteen even the flexible curve calms down."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Recap: too simple means bias, too flexible means variance, and error on new data shows you where the balance lies."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

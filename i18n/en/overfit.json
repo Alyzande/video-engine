@@ -1,0 +1,173 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Overfitting and the bias–variance trade-off",
+ "lesson.titleHighlight": "Overfitting",
+ "category": "Model evaluation",
+ "thumb.title": "Too simple, too clever, just right",
+ "thumb.highlight": "too clever",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Recognise underfitting (high bias) and overfitting (high variance).",
+ "obj.2": "Use validation error against model complexity to choose a model.",
+ "obj.3": "Know the usual fixes for each, including more data.",
+ "stage.hook": "The question",
+ "stage.definition": "Too simple",
+ "stage.principle": "Too clever",
+ "stage.mechanism": "Just right",
+ "stage.configuration": "The U-curve",
+ "stage.limitations": "Bias and variance",
+ "stage.application": "Fixes",
+ "stage.summary": "Recap",
+ "axis.temp": "Temperature (°C)",
+ "axis.tempShort": "°C",
+ "axis.sales": "Ice creams sold",
+ "axis.salesShort": "Sold",
+ "axis.degree": "Model complexity (polynomial degree)",
+ "axis.error": "Error (cones)",
+ "lbl.train": "Training days",
+ "lbl.new": "New days",
+ "lbl.big": "150 training days",
+ "line.train": "Training",
+ "line.new": "New days",
+ "hud.train": "TRAIN ERROR",
+ "hud.new": "NEW-DAY ERROR",
+ "hud.best": "BEST DEGREE",
+ "hud.simple": "STRAIGHT LINE ×5",
+ "hud.flex": "FLEXIBLE ×5",
+ "hud.degree": "DEGREE",
+ "card.over.title": "Overfitting",
+ "card.over.tag": "HIGH VARIANCE",
+ "card.over.body": "More data\nA simpler model\nRegularisation",
+ "card.under.title": "Underfitting",
+ "card.under.tag": "HIGH BIAS",
+ "card.under.body": "A more flexible model\nBetter features",
+ "s2.label": "Too simple",
+ "s2.title": "Too simple: underfitting",
+ "s2.highlight": "underfitting",
+ "s3.label": "Too clever",
+ "s3.title": "Too clever: overfitting",
+ "s3.highlight": "overfitting",
+ "s4.label": "Just right",
+ "s4.title": "Just right",
+ "s4.highlight": "right",
+ "s5.label": "The U-curve",
+ "s5.title": "Find the bottom of the U",
+ "s5.highlight": "bottom of the U",
+ "s6.label": "Bias and variance",
+ "s6.title": "Wobbly or wrong?",
+ "s6.highlight": "Wobbly",
+ "s7.label": "Fixes",
+ "s7.title": "How to fix each",
+ "s7.highlight": "fix",
+ "s8.label": "More data",
+ "s8.title": "More data calms it down",
+ "s8.highlight": "More data",
+ "s9.label": "Recap",
+ "s9.title": "The trade-off in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Too simple: high bias, misses the pattern",
+ "s9.i2": "Too flexible: high variance, chases the noise",
+ "s9.i3": "Choose complexity by validation error",
+ "s9.i4": "More data tames flexible models",
+ "s1.c1": {
+  "say": "A café records its ice-cream sales and the temperature each day.",
+  "emphasis": [
+   "ice-cream sales"
+  ]
+ },
+ "s1.c2": {
+  "say": "How complex should a model of this be?",
+  "emphasis": [
+   "How complex"
+  ]
+ },
+ "s2.c3": {
+  "say": "A straight line is too simple. It misses the bend, on the training days and on new days alike.",
+  "emphasis": [
+   "misses the bend"
+  ]
+ },
+ "s2.c4": {
+  "say": "That's underfitting, also called high bias.",
+  "emphasis": [
+   "underfitting"
+  ]
+ },
+ "s3.c5": {
+  "say": "A very flexible curve gets close to every training point. It's chasing the noise.",
+  "emphasis": [
+   "chasing the noise"
+  ]
+ },
+ "s3.c6": {
+  "say": "On new days it does worse. That's overfitting, also called high variance.",
+  "emphasis": [
+   "overfitting"
+  ]
+ },
+ "s4.c7": {
+  "say": "In between, a model captures the pattern and ignores the noise.",
+  "emphasis": [
+   "captures the pattern"
+  ]
+ },
+ "s5.c8": {
+  "say": "As a model gets more complex, its training error keeps falling.",
+  "emphasis": [
+   "keeps falling"
+  ]
+ },
+ "s5.c9": {
+  "say": "But error on new days falls, then rises again. The best model sits at the bottom of the U.",
+  "emphasis": [
+   "bottom of the U"
+  ]
+ },
+ "s6.c10": {
+  "say": "Variance means the model changes a lot with the sample. Refit the flexible curve on new days, and it swings about.",
+  "emphasis": [
+   "swings about"
+  ]
+ },
+ "s6.c11": {
+  "say": "The straight line barely moves, but it's wrong in the same way every time. That's bias.",
+  "emphasis": [
+   "That's bias"
+  ]
+ },
+ "s7.c12": {
+  "say": "To fix overfitting: get more data, use a simpler model, or add regularisation, which penalises extreme curves.",
+  "emphasis": [
+   "more data"
+  ]
+ },
+ "s7.c13": {
+  "say": "To fix underfitting: use a more flexible model, or give it better features.",
+  "emphasis": [
+   "better features"
+  ]
+ },
+ "s8.c14": {
+  "say": "With {nBig} days instead of {nSmall}, even the flexible curve calms down.",
+  "emphasis": [
+   "calms down"
+  ]
+ },
+ "s9.c15": {
+  "say": "Recap: too simple means bias, too flexible means variance, and error on new data shows you where the balance lies.",
+  "emphasis": [
+   "where the balance lies"
+  ]
+ },
+ "s9.c16": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Too simple, too clever, just right.\n\nA café's ice-cream sales rise with temperature, faster on hot days. Fit a straight line and it misses the bend: error stays high on the training days and on new days (underfitting, high bias). Fit a very flexible curve and it hugs all 15 training days, then does worse on new days (overfitting, high variance).\n\nPlot error against model complexity and training error keeps falling, while error on new days falls, then rises: the best model sits at the bottom of that U. Here, a gentle curve (degree 2) wins.\n\nFixes: for overfitting, more data, a simpler model or regularisation; for underfitting, a more flexible model or better features. With 150 days instead of 15, even the flexible curve calms down.\n\nThe café data is simulated for teaching; every error is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #Overfitting #BiasVariance #Apprenticeships"
+}
