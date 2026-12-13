@@ -1,0 +1,1144 @@
+{
+  "id": "ml.optimisation.gd",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "ml.supervised.linreg",
+    "maths.derivative"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    90,
+    120
+  ],
+  "data": {
+    "gd": "data/generated/gd.json"
+  },
+  "references": [
+    {
+      "title": "Goodfellow, I., Bengio, Y. & Courville, A. (2016). Deep Learning, ch. 4.3 and 8.1.",
+      "url": "https://www.deeplearningbook.org/"
+    },
+    {
+      "title": "Ruder, S. (2016). An overview of gradient descent optimization algorithms. arXiv:1609.04747.",
+      "url": "https://arxiv.org/abs/1609.04747"
+    },
+    {
+      "title": "scikit-learn user guide: Stochastic Gradient Descent",
+      "url": "https://scikit-learn.org/stable/modules/sgd.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c8",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1"
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.5
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:gd.points",
+            "domain": "$data:gd.domain",
+            "equalScale": false,
+            "axes": {
+              "x": "$t:axis.area",
+              "y": "$t:axis.rent"
+            },
+            "padding": {
+              "top": 96,
+              "right": 44,
+              "bottom": 112,
+              "left": 132
+            },
+            "pointRadius": 9,
+            "xTicks": [
+              40,
+              60,
+              80,
+              100
+            ],
+            "yTicks": [
+              1000,
+              1500,
+              2000
+            ],
+            "tickPrefix": {
+              "y": "$t:tick.yPrefix"
+            },
+            "tickSuffix": {
+              "y": "$t:tick.ySuffix"
+            },
+            "reveal": 0,
+            "revealStagger": 0.5,
+            "lineT": 0,
+            "lineSlope": "$data:gd.spin[0].slope",
+            "lineIntercept": "$data:gd.spin[0].intercept",
+            "lineColour": "peach"
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.flats",
+            "format": "int",
+            "colour": "mist",
+            "opacity": 0,
+            "value": "$data:gd.n"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s1.c1",
+          "offset": 0.1,
+          "dur": 1.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "plot",
+          "at": "s1.c1",
+          "offset": 1.2,
+          "dur": 0.6,
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s1.c1",
+          "offset": 2.0,
+          "dur": 1.1,
+          "tween": {
+            "lineSlope": "$data:gd.spin[1].slope",
+            "lineIntercept": "$data:gd.spin[1].intercept"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s1.c2",
+          "offset": 0.0,
+          "dur": 1.0,
+          "tween": {
+            "lineSlope": "$data:gd.spin[2].slope",
+            "lineIntercept": "$data:gd.spin[2].intercept"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s1.c2",
+          "offset": 1.2,
+          "dur": 1.0,
+          "tween": {
+            "lineSlope": "$data:gd.spin[3].slope",
+            "lineIntercept": "$data:gd.spin[3].intercept"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.3
+        }
+      ],
+      "elements": {
+        "view": {
+          "type": "DescentView",
+          "slot": "panel",
+          "props": {
+            "plot": {
+              "points": "$data:gd.points",
+              "domain": "$data:gd.domain",
+              "equalScale": false,
+              "axes": {},
+              "padding": {
+                "top": 70,
+                "right": 44,
+                "bottom": 50,
+                "left": 132
+              },
+              "pointRadius": 7,
+              "xTicks": [
+                40,
+                60,
+                80,
+                100
+              ],
+              "yTicks": [
+                1000,
+                2000
+              ],
+              "tickPrefix": {
+                "y": "$t:tick.yPrefix"
+              },
+              "tickSuffix": {
+                "y": "$t:tick.ySuffix"
+              }
+            },
+            "curve": {
+              "parabola": "$data:gd.curve.parabola",
+              "domain": "$data:gd.curve.domain",
+              "steps": "$data:gd.curve.steps",
+              "axes": {
+                "x": "$t:axis.slope",
+                "y": "$t:axis.error"
+              },
+              "padding": {
+                "top": 30,
+                "right": 44,
+                "bottom": 66,
+                "left": 60
+              }
+            },
+            "meanPoint": "$data:gd.meanPoint",
+            "step": 0,
+            "split": 0.5,
+            "curveT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "view",
+          "at": "s2.c3",
+          "offset": 0.4,
+          "dur": 2.2,
+          "ease": "inOutSine",
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "view",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "minT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.4
+        }
+      ],
+      "elements": {
+        "view": {
+          "type": "DescentView",
+          "slot": "panel",
+          "props": {
+            "plot": {
+              "points": "$data:gd.points",
+              "domain": "$data:gd.domain",
+              "equalScale": false,
+              "axes": {},
+              "padding": {
+                "top": 70,
+                "right": 44,
+                "bottom": 50,
+                "left": 132
+              },
+              "pointRadius": 7,
+              "xTicks": [
+                40,
+                60,
+                80,
+                100
+              ],
+              "yTicks": [
+                1000,
+                2000
+              ],
+              "tickPrefix": {
+                "y": "$t:tick.yPrefix"
+              },
+              "tickSuffix": {
+                "y": "$t:tick.ySuffix"
+              }
+            },
+            "curve": {
+              "parabola": "$data:gd.curve.parabola",
+              "domain": "$data:gd.curve.domain",
+              "steps": "$data:gd.curve.steps",
+              "axes": {
+                "x": "$t:axis.slope",
+                "y": "$t:axis.error"
+              },
+              "padding": {
+                "top": 30,
+                "right": 44,
+                "bottom": 66,
+                "left": 60
+              }
+            },
+            "meanPoint": "$data:gd.meanPoint",
+            "step": 0,
+            "split": 0.5,
+            "minT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "view",
+          "at": "s3.c5",
+          "offset": 1.6,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "tangentT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 1.6
+        }
+      ],
+      "elements": {
+        "view": {
+          "type": "DescentView",
+          "slot": "panel",
+          "props": {
+            "plot": {
+              "points": "$data:gd.points",
+              "domain": "$data:gd.domain",
+              "equalScale": false,
+              "axes": {},
+              "padding": {
+                "top": 70,
+                "right": 44,
+                "bottom": 50,
+                "left": 132
+              },
+              "pointRadius": 7,
+              "xTicks": [
+                40,
+                60,
+                80,
+                100
+              ],
+              "yTicks": [
+                1000,
+                2000
+              ],
+              "tickPrefix": {
+                "y": "$t:tick.yPrefix"
+              },
+              "tickSuffix": {
+                "y": "$t:tick.ySuffix"
+              }
+            },
+            "curve": {
+              "parabola": "$data:gd.curve.parabola",
+              "domain": "$data:gd.curve.domain",
+              "steps": "$data:gd.curve.steps",
+              "axes": {
+                "x": "$t:axis.slope",
+                "y": "$t:axis.error"
+              },
+              "padding": {
+                "top": 30,
+                "right": 44,
+                "bottom": 66,
+                "left": 60
+              }
+            },
+            "meanPoint": "$data:gd.meanPoint",
+            "step": 0,
+            "split": 0.5,
+            "tangentT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.step",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": 0
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.slope",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:gd.curve.steps[0]"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "view",
+          "at": "s4.c7",
+          "offset": 0.0,
+          "dur": 0.5,
+          "tween": {
+            "tangentT": 0
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c7",
+          "offset": 1.0,
+          "dur": 0.9,
+          "tween": {
+            "step": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 1.0,
+          "dur": 0.9,
+          "tween": {
+            "value": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 1.0,
+          "dur": 0.9,
+          "tween": {
+            "value": "$data:gd.curve.steps[1]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c7",
+          "offset": 2.1,
+          "dur": 0.9,
+          "tween": {
+            "step": 2
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 2.1,
+          "dur": 0.9,
+          "tween": {
+            "value": 2
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 2.1,
+          "dur": 0.9,
+          "tween": {
+            "value": "$data:gd.curve.steps[2]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c7",
+          "offset": 3.2,
+          "dur": 0.9,
+          "tween": {
+            "step": 3
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 3.2,
+          "dur": 0.9,
+          "tween": {
+            "value": 3
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 3.2,
+          "dur": 0.9,
+          "tween": {
+            "value": "$data:gd.curve.steps[3]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c8",
+          "offset": 0.2,
+          "dur": 0.7,
+          "tween": {
+            "step": 4
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c8",
+          "offset": 0.2,
+          "dur": 0.7,
+          "tween": {
+            "value": 4
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 0.2,
+          "dur": 0.7,
+          "tween": {
+            "value": "$data:gd.curve.steps[4]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c8",
+          "offset": 1.0,
+          "dur": 0.7,
+          "tween": {
+            "step": 5
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c8",
+          "offset": 1.0,
+          "dur": 0.7,
+          "tween": {
+            "value": 5
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 1.0,
+          "dur": 0.7,
+          "tween": {
+            "value": "$data:gd.curve.steps[5]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c8",
+          "offset": 1.8,
+          "dur": 0.7,
+          "tween": {
+            "step": 6
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c8",
+          "offset": 1.8,
+          "dur": 0.7,
+          "tween": {
+            "value": 6
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 1.8,
+          "dur": 0.7,
+          "tween": {
+            "value": "$data:gd.curve.steps[6]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c8",
+          "offset": 2.6,
+          "dur": 0.7,
+          "tween": {
+            "step": 7
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c8",
+          "offset": 2.6,
+          "dur": 0.7,
+          "tween": {
+            "value": 7
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 2.6,
+          "dur": 0.7,
+          "tween": {
+            "value": "$data:gd.curve.steps[7]"
+          }
+        },
+        {
+          "target": "view",
+          "at": "s4.c8",
+          "offset": 3.4,
+          "dur": 0.7,
+          "tween": {
+            "step": 8
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c8",
+          "offset": 3.4,
+          "dur": 0.7,
+          "tween": {
+            "value": 8
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 3.4,
+          "dur": 0.7,
+          "tween": {
+            "value": "$data:gd.curve.steps[8]"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "hold": 0.2
+        },
+        {
+          "id": "s5.c10",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "ComparisonGrid",
+          "slot": "panel",
+          "props": {
+            "rows": 1,
+            "cols": 3,
+            "top": 86,
+            "reveal": 0,
+            "stagger": 0.4,
+            "cells": [
+              {
+                "heading": "$t:s5.small",
+                "type": "LossCurve",
+                "props": {
+                  "parabola": "$data:gd.curve.parabola",
+                  "domain": "$data:gd.curve.domain",
+                  "padding": {
+                    "top": 30,
+                    "right": 14,
+                    "bottom": 24,
+                    "left": 14
+                  },
+                  "step": 0,
+                  "steps": "$data:gd.curve.rateRuns.small",
+                  "colour": "dusk"
+                }
+              },
+              {
+                "heading": "$t:s5.good",
+                "type": "LossCurve",
+                "props": {
+                  "parabola": "$data:gd.curve.parabola",
+                  "domain": "$data:gd.curve.domain",
+                  "padding": {
+                    "top": 30,
+                    "right": 14,
+                    "bottom": 24,
+                    "left": 14
+                  },
+                  "step": 0,
+                  "steps": "$data:gd.curve.rateRuns.good",
+                  "colour": "aqua"
+                }
+              },
+              {
+                "heading": "$t:s5.large",
+                "type": "LossCurve",
+                "props": {
+                  "parabola": "$data:gd.curve.parabola",
+                  "domain": "$data:gd.curve.domain",
+                  "padding": {
+                    "top": 30,
+                    "right": 14,
+                    "bottom": 24,
+                    "left": 14
+                  },
+                  "step": 0,
+                  "steps": "$data:gd.curve.rateRuns.large",
+                  "colour": "coral"
+                }
+              }
+            ],
+            "pass": [
+              "step"
+            ],
+            "step": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s5.c10",
+          "offset": 0.0,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "step": 6
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "mechanism",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c11"
+        },
+        {
+          "id": "s6.c12",
+          "hold": 0.6,
+          "vars": {
+            "steps": {
+              "ref": "$data:gd.bowl.steps",
+              "format": "int"
+            },
+            "gap": {
+              "ref": "$data:gd.bowl.slopeGap",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ContourPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:gd.bowl.domain",
+            "centre": "$data:gd.bowl.centre",
+            "ellipses": "$data:gd.bowl.ellipses",
+            "path": "$data:gd.bowl.path",
+            "pathT": 0,
+            "contoursT": 0,
+            "axes": {
+              "x": "$t:axis.w",
+              "y": "$t:axis.a"
+            },
+            "padding": {
+              "top": 76,
+              "right": 40,
+              "bottom": 64,
+              "left": 64
+            }
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.step",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s6.c11",
+          "offset": 0.1,
+          "dur": 1.6,
+          "tween": {
+            "contoursT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c11",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "plot",
+          "at": "s6.c11",
+          "offset": 1.8,
+          "dur": 5.5,
+          "ease": "linear",
+          "tween": {
+            "pathT": "$data:gd.bowl.steps"
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s6.c11",
+          "offset": 1.8,
+          "dur": 5.5,
+          "ease": "linear",
+          "tween": {
+            "value": "$data:gd.bowl.steps"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c14",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "ComparisonGrid",
+          "slot": "panel",
+          "props": {
+            "rows": 1,
+            "cols": 2,
+            "top": 86,
+            "reveal": 0,
+            "stagger": 0.5,
+            "pass": [
+              "pathT"
+            ],
+            "pathT": 0,
+            "cells": [
+              {
+                "heading": "$t:s7.unscaled",
+                "type": "ContourPlot",
+                "props": {
+                  "domain": "$data:gd.scaling.unscaled.domain",
+                  "centre": "$data:gd.scaling.unscaled.centre",
+                  "ellipses": "$data:gd.scaling.unscaled.ellipses",
+                  "path": "$data:gd.scaling.unscaled.path",
+                  "pathT": 0,
+                  "dotRadius": 9,
+                  "axes": {
+                    "x": "$t:axis.wArea",
+                    "y": "$t:axis.wFloor"
+                  },
+                  "padding": {
+                    "top": 20,
+                    "right": 20,
+                    "bottom": 54,
+                    "left": 48
+                  }
+                }
+              },
+              {
+                "heading": "$t:s7.scaled",
+                "type": "ContourPlot",
+                "props": {
+                  "domain": "$data:gd.scaling.scaled.domain",
+                  "centre": "$data:gd.scaling.scaled.centre",
+                  "ellipses": "$data:gd.scaling.scaled.ellipses",
+                  "path": "$data:gd.scaling.scaled.path",
+                  "pathT": 0,
+                  "dotRadius": 9,
+                  "axes": {
+                    "x": "$t:axis.wArea",
+                    "y": "$t:axis.wFloor"
+                  },
+                  "padding": {
+                    "top": 20,
+                    "right": 20,
+                    "bottom": 54,
+                    "left": 48
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s7.c13",
+          "offset": 0.1,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s7.c13",
+          "offset": 1.2,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "pathT": "$data:gd.config.scaling.steps"
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "application",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s8.c15"
+        },
+        {
+          "id": "s8.c16",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "plot": {
+          "type": "ContourPlot",
+          "slot": "panel",
+          "props": {
+            "domain": "$data:gd.bowl.domain",
+            "centre": "$data:gd.bowl.centre",
+            "ellipses": "$data:gd.bowl.ellipses",
+            "path": "$data:gd.minibatch.path",
+            "pathT": 0,
+            "ghostPath": "$data:gd.minibatch.fullBatchPath",
+            "ghostT": 0,
+            "colour": "dusk",
+            "axes": {
+              "x": "$t:axis.w",
+              "y": "$t:axis.a"
+            },
+            "padding": {
+              "top": 76,
+              "right": 40,
+              "bottom": 64,
+              "left": 64
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "plot",
+          "at": "s8.c15",
+          "offset": 0.2,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "pathT": "$data:gd.config.minibatch.steps"
+          }
+        },
+        {
+          "target": "plot",
+          "at": "s8.c16",
+          "offset": 0.5,
+          "dur": 0.8,
+          "tween": {
+            "ghostT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c17",
+          "hold": 0.2
+        },
+        {
+          "id": "s9.c18",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c19",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c17",
+          "offset": 0.1,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "card",
+          "at": "s9.c18",
+          "offset": 0.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

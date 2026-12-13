@@ -5,6 +5,9 @@
 import kmeansData from "../data/generated/kmeans.json";
 import kmeansEn from "../i18n/en/kmeans.json";
 import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
+import gdData from "../data/generated/gd.json";
+import gdEn from "../i18n/en/gd.json";
+import gdLesson from "../lessons/gd/gd.lesson.json";
 import linregData from "../data/generated/linreg.json";
 import linregEn from "../i18n/en/linreg.json";
 import linregLesson from "../lessons/linreg/linreg.lesson.json";
@@ -26,6 +29,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: linregLesson,
     data: { linreg: linregData },
     strings: { en: linregEn as Strings },
+  },
+  "ml.optimisation.gd": {
+    lesson: gdLesson,
+    data: { gd: gdData },
+    strings: { en: gdEn as Strings },
   },
 };
 

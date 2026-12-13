@@ -1,0 +1,187 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Gradient Descent",
+ "lesson.titleHighlight": "Descent",
+ "category": "Optimisation",
+ "thumb.title": "How models learn: walking downhill",
+ "thumb.highlight": "downhill",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain the loss surface and the gradient as the local direction of steepest increase.",
+ "obj.2": "Trace gradient descent steps and the effect of the learning rate.",
+ "obj.3": "Explain why feature scaling and mini-batches matter in practice.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "The gradient",
+ "stage.mechanism": "How it works",
+ "stage.configuration": "Learning rate",
+ "stage.application": "In practice",
+ "stage.limitations": "Pitfalls",
+ "stage.summary": "Recap",
+ "hud.flats": "FLATS",
+ "hud.step": "STEP",
+ "hud.slope": "SLOPE £/m²",
+ "axis.area": "Floor area (m²)",
+ "axis.rent": "Rent (£ per month)",
+ "tick.yPrefix": "£",
+ "tick.ySuffix": "",
+ "axis.slope": "Slope (£ per m²)",
+ "axis.error": "Error",
+ "axis.w": "Slope (scaled area)",
+ "axis.a": "Intercept (£)",
+ "axis.wArea": "Area weight",
+ "axis.wFloor": "Floor weight",
+ "s2.label": "The loss curve",
+ "s2.title": "Error forms a valley",
+ "s2.highlight": "valley",
+ "s3.label": "The gradient",
+ "s3.title": "Feel the slope",
+ "s3.highlight": "slope",
+ "s4.label": "Take a step",
+ "s4.title": "Step downhill",
+ "s4.highlight": "downhill",
+ "s5.label": "Learning rate",
+ "s5.title": "How big a step?",
+ "s5.highlight": "How big",
+ "s5.small": "TOO SMALL",
+ "s5.good": "GOOD",
+ "s5.large": "TOO LARGE",
+ "s6.label": "Two settings",
+ "s6.title": "The valley becomes a bowl",
+ "s6.highlight": "bowl",
+ "s7.label": "Pitfalls",
+ "s7.title": "Scale your features",
+ "s7.highlight": "Scale",
+ "s7.unscaled": "UNSCALED",
+ "s7.scaled": "SCALED",
+ "s8.label": "In practice",
+ "s8.title": "Mini-batches",
+ "s8.highlight": "Mini-batches",
+ "s9.label": "Recap",
+ "s9.title": "Gradient descent in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Measure the gradient: which way is downhill",
+ "s9.i2": "Step against it, scaled by the learning rate",
+ "s9.i3": "Repeat until the steps become tiny",
+ "s9.i4": "Scale features; use mini-batches for big data",
+ "s1.c1": {
+  "say": "Linear regression has a formula for the best line.",
+  "emphasis": [
+   "formula"
+  ]
+ },
+ "s1.c2": {
+  "say": "Most models don't. So how do they learn?",
+  "emphasis": [
+   "how do they learn"
+  ]
+ },
+ "s2.c3": {
+  "say": "Plot the error for every possible slope, and you get a valley.",
+  "emphasis": [
+   "valley"
+  ]
+ },
+ "s2.c4": {
+  "say": "The best slope is at the bottom.",
+  "emphasis": [
+   "bottom"
+  ]
+ },
+ "s3.c5": {
+  "say": "Start anywhere. You can't see the whole valley, but you can feel which way is downhill.",
+  "emphasis": [
+   "downhill"
+  ]
+ },
+ "s3.c6": {
+  "say": "That steepness is the gradient.",
+  "emphasis": [
+   "gradient"
+  ]
+ },
+ "s4.c7": {
+  "say": "Take a step downhill, in proportion to the gradient. Then measure again.",
+  "emphasis": [
+   "step downhill"
+  ]
+ },
+ "s4.c8": {
+  "say": "Near the bottom the ground flattens, so the steps get smaller on their own.",
+  "emphasis": [
+   "smaller"
+  ]
+ },
+ "s5.c9": {
+  "say": "The step size is set by the learning rate.",
+  "emphasis": [
+   "learning rate"
+  ]
+ },
+ "s5.c10": {
+  "say": "Too small, and it takes forever. Too large, and it overshoots and can fly off.",
+  "emphasis": [
+   "overshoots"
+  ]
+ },
+ "s6.c11": {
+  "say": "With two settings, the valley becomes a bowl, and the path heads for the lowest point.",
+  "emphasis": [
+   "bowl"
+  ]
+ },
+ "s6.c12": {
+  "say": "After {steps} steps, its slope is within {gap} pounds per square metre of the exact answer from the formula.",
+  "emphasis": [
+   "exact answer"
+  ],
+  "caption": "After {steps} steps, its slope is within £{gap} per m² of the exact answer from the formula."
+ },
+ "s7.c13": {
+  "say": "If one feature is measured in much bigger units than the other, the bowl gets stretched and the path zigzags.",
+  "emphasis": [
+   "zigzags"
+  ]
+ },
+ "s7.c14": {
+  "say": "Scale your features, and it heads straight down.",
+  "emphasis": [
+   "Scale"
+  ]
+ },
+ "s8.c15": {
+  "say": "With millions of rows, models estimate the gradient from a small random batch.",
+  "emphasis": [
+   "small random batch"
+  ]
+ },
+ "s8.c16": {
+  "say": "Each step is a bit noisy, but much cheaper.",
+  "emphasis": [
+   "cheaper"
+  ]
+ },
+ "s9.c17": {
+  "say": "Recap: measure the gradient, step downhill, repeat.",
+  "emphasis": [
+   "repeat"
+  ]
+ },
+ "s9.c18": {
+  "say": "Choose the learning rate with care, and scale your features.",
+  "emphasis": [
+   "learning rate"
+  ]
+ },
+ "s9.c19": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Gradient descent, visualised.\n\nMost models have no formula for their best settings. They learn by walking downhill: measure the gradient, take a step against it, repeat.\n\nThe video uses the same 40 flats as the linear regression one, so you can watch gradient descent find the answer the formula gives: within a penny per square metre after 32 steps.\n\nTwo practical lessons: the learning rate decides whether you creep, settle or fly off, and unscaled features stretch the bowl so the path zigzags.\n\n#MachineLearning #DataScience #GradientDescent #DeepLearning #Apprenticeships"
+}

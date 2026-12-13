@@ -7,7 +7,7 @@ import { metricValue } from "../src/engine/registry";
 
 const { lesson, data, strings } = loadFromDisk("kmeans", "en");
 
-describe.each(["kmeans", "linreg"])("lesson definition: %s", (dir) => {
+describe.each(["kmeans", "linreg", "gd"])("lesson definition: %s", (dir) => {
   const { lesson, data, strings } = loadFromDisk(dir, "en");
   it("every element/action reference resolves and every action targets a real element and cue", () => {
     for (const s of lesson.scenes) {
@@ -112,5 +112,13 @@ describe("number formatting by locale", () => {
     expect(formatNumber(1234.56, "fixed1", "en")).toBe("1,234.6");
     expect(formatNumber(89.3467, "fixed1", "de")).toBe("89,3");
     expect(formatNumber(89.3467, "fixed1", "fr")).toBe("89,3");
+  });
+});
+
+describe("captions", () => {
+  it("never split a decimal number", () => {
+    const chunks = chunkCaption("After 32 steps, its slope is within £0.01 per m² of the exact answer from the formula. Then it stops.");
+    expect(chunks.some((c) => c.includes("£0.01"))).toBe(true);
+    expect(chunks.every((c) => !c.startsWith("01"))).toBe(true);
   });
 });

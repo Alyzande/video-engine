@@ -4,6 +4,9 @@
  */
 import React from "react";
 import { BarCompare } from "../components/charts/BarCompare";
+import { ContourPlot } from "../components/charts/ContourPlot";
+import { DescentView } from "../components/charts/DescentView";
+import { LossCurve } from "../components/charts/LossCurve";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
 import { Equation, SummaryCard } from "../components/ui/Cards";
@@ -33,6 +36,9 @@ export function metricValue(p: Record<string, any>): unknown {
 export const REGISTRY: Record<string, Renderer> = {
   ScatterPlot: (p, c) => <ScatterPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
   BarCompare: (p, c) => <BarCompare {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LossCurve: (p, c) => <LossCurve {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
+  DescentView: (p, c) => <DescentView {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
+  ContourPlot: (p, c) => <ContourPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
   LineChart: (p, c) => <LineChart {...(p as any)} width={c.width} height={c.height} />,
   SummaryCard: (p, c) => <SummaryCard items={p.items} reveal={p.reveal} width={c.width} height={c.height} />,
   Equation: (p) => <Equation parts={p.parts} size={p.size} />,
@@ -59,12 +65,16 @@ export const ComparisonGrid: React.FC<{
   rows: number;
   cols: number;
   cells: { heading: string; type: string; props: Record<string, any>; badge?: string }[];
+  /** Grid props copied into every cell's props, so one action can drive all cells (e.g. ["step"]). */
+  pass?: string[];
+  [k: string]: unknown;
   reveal?: number;
   stagger?: number;
   gap?: number;
   top?: number;
   ctx: RenderCtx;
-}> = ({ rows, cols, cells, reveal = 1, stagger = 0.7, gap = 22, top = 92, ctx }) => {
+}> = ({ rows, cols, cells, reveal = 1, stagger = 0.7, gap = 22, top = 92, ctx, pass = [], ...rest }) => {
+  const shared = Object.fromEntries(pass.filter((k) => k in rest).map((k) => [k, rest[k]]));
   const side = 30;
   const cw = (ctx.width - side * 2 - gap * (cols - 1)) / cols;
   const ch = (ctx.height - top - side - gap * (rows - 1)) / rows;
@@ -84,7 +94,7 @@ export const ComparisonGrid: React.FC<{
               {cell.badge && <span style={{ color: colours.text.muted, fontWeight: 400 }}>{cell.badge}</span>}
             </div>
             <div style={{ position: "absolute", top: headH, left: 0, width: cw, height: ch - headH, borderRadius: radius.chip, background: "rgba(230,246,245,0.03)", border: "1.5px solid rgba(127,216,214,0.14)", overflow: "hidden" }}>
-              {render?.(cell.props, { ...ctx, width: cw, height: ch - headH, idPrefix: `${ctx.idPrefix}-g${i}` })}
+              {render?.({ ...cell.props, ...shared }, { ...ctx, width: cw, height: ch - headH, idPrefix: `${ctx.idPrefix}-g${i}` })}
             </div>
           </div>
         );

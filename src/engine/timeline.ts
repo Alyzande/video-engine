@@ -55,7 +55,8 @@ export function estimateSeconds(text: string, lang: string): number {
 /** Split caption text into ≤ 2-line chunks, preferring sentence and clause boundaries. */
 export function chunkCaption(text: string, max = CAPTION_MAX_CHARS): string[] {
   if (text.length <= max) return [text];
-  const sentences = text.match(/[^.!?]+[.!?]+["»”)]*\s*|[^.!?]+$/g)?.map((s) => s.trim()).filter(Boolean) ?? [text];
+  // Sentence ends are punctuation followed by a space, so decimals such as "£0.01" stay whole.
+  const sentences = text.split(/(?<=[.!?]["»”)]*)\s+/).map((s) => s.trim()).filter(Boolean);
   const out: string[] = [];
   for (const s of sentences) {
     if (s.length <= max) {
