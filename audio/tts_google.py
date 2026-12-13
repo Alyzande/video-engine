@@ -56,9 +56,9 @@ def _hint(code: int) -> str:
     return " (check the network secret for generativelanguage.googleapis.com, header X-Goog-Api-Key)" if code in (401, 403) else ""
 
 
-def synthesize(text: str, voice: str, lang: str, model: str = MODEL, refresh: bool = False) -> np.ndarray:
+def synthesize(text: str, voice: str, lang: str, model: str = MODEL, refresh: bool = False, raw_prompt: bool = False) -> np.ndarray:
     body = {
-        "contents": [{"parts": [{"text": f"{STYLE[lang]} {text}"}]}],
+        "contents": [{"parts": [{"text": text if raw_prompt else f"{STYLE[lang]} {text}"}]}],
         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}},
     }
     key = hashlib.sha256((model + json.dumps(body, sort_keys=True)).encode()).hexdigest()[:24]
@@ -102,12 +102,38 @@ def loudness(x: np.ndarray) -> float:
     return float(lines[-1].split()[1])
 
 
-def render(lesson: str, lang: str, voice: str, target: float = -16.0, pre: float = 0.10, post: float = 0.20) -> None:
+def block_clips(cues: list[dict], voice: str, lang: str) -> list[np.ndarray] | None:
+    """Whole script in ONE request (consistent delivery, ~30 s, no rate-limit waits), split at the
+    '[long pause]' breaks with the same splitter as a human take. None if the split looks wrong."""
+    prompt = f"{STYLE[lang]}\n\n" + "\n\n[long pause]\n\n".join(c["text"] for c in cues)
+    for attempt in range(4):
+        x = synthesize(prompt, voice, lang, raw_prompt=True, refresh=attempt > 0)
+        for min_gap in (0.5, 0.35):  # the model's line breaks are shorter than a human's deliberate pauses
+            try:
+                segs, clips, _ = st.split(x, cues, min_gap=min_gap)
+            except ValueError as e:
+                print(f"  block attempt {attempt + 1}: {e}")
+                continue
+            bad = [s.cue for s in segs if not 0.6 <= s.ratio <= 1.6]
+            if not bad:
+                return [trim(c) for c in clips]  # split adds faded margins; trim back to the speech
+            print(f"  block attempt {attempt + 1} (min gap {min_gap}s): suspicious lengths for {', '.join(bad)}")
+    return None
+
+
+def render(lesson: str, lang: str, voice: str, mode: str = "block", target: float = -16.0, pre: float = 0.10, post: float = 0.20) -> None:
     review = ROOT / "review" / lesson / lang
     cues = json.loads((review / "tts-input.json").read_text())["cues"]
     weights = st.expected_weights([c["text"] for c in cues])
     raw, warnings = [], []
-    for i, c in enumerate(cues, 1):
+    if mode == "block":
+        clips = block_clips(cues, voice, lang)
+        if clips is None:
+            print("  falling back to one request per line")
+            mode = "lines"
+        else:
+            raw = clips
+    for i, c in enumerate(cues if mode == "lines" else [], 1):
         y = trim(synthesize(c["text"], voice, lang))
         # Speech models occasionally add or drop words: a clip far from its expected length is
         # regenerated (up to twice) and reported if it still looks wrong.
@@ -138,7 +164,7 @@ def render(lesson: str, lang: str, voice: str, target: float = -16.0, pre: float
         st.write_wav(out / f"{c['id']}.wav", y)
         manifest[c["id"]] = {"file": f"audio/{lang}/{lesson}/google/{c['id']}.wav", "durationSec": round(len(y) / st.SR, 3)}
     (out / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
-    meta = {"model": MODEL, "voice": voice, "style": STYLE[lang], "warnings": warnings, "gainDb": round(20 * np.log10(gain), 2), "totalSpeechSec": round(sum(len(r) for r in raw) / st.SR, 2)}
+    meta = {"model": MODEL, "voice": voice, "mode": mode, "style": STYLE[lang], "warnings": warnings, "gainDb": round(20 * np.log10(gain), 2), "totalSpeechSec": round(sum(len(r) for r in raw) / st.SR, 2)}
     (review / "tts-google.json").write_text(json.dumps(meta, indent=1) + "\n")
     print(f"{len(cues)} clips → {out.relative_to(ROOT)}  ({meta})")
     for w in warnings:
@@ -169,11 +195,12 @@ def main() -> int:
     r.add_argument("--lesson", default="kmeans")
     r.add_argument("--lang", default="en")
     r.add_argument("--voice-name", required=True)
+    r.add_argument("--mode", choices=["block", "lines"], default="block", help="block: whole script in one request (default); lines: one request per line")
     args = ap.parse_args()
     if args.cmd == "audition":
         audition(args.lang, args.line)
     else:
-        render(args.lesson, args.lang, args.voice_name)
+        render(args.lesson, args.lang, args.voice_name, args.mode)
     return 0
 
 

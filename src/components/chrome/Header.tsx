@@ -6,38 +6,51 @@ import { useFontsReady } from "../../design/fonts";
 import { brandFonts, BrandFontKey, branding, colours, fonts, layout, LessonStage, lessonStages, type } from "../../design/tokens";
 
 /** Personal-brand watermark, top right. Typeface chosen in tokens (`branding.font`). */
-export const Branding: React.FC<{ name?: string; font?: BrandFontKey; style?: React.CSSProperties }> = ({ name = branding.name, font = branding.font, style }) => {
-  const bf = brandFonts[font];
+/**
+ * Brand wordmark, top right. Set in the heading typeface (Manrope ExtraBold, same tracking as the
+ * title) so it reads as part of the layout rather than a sticker.
+ *   variant "wordmark": plain text, no container (default)
+ *   variant "pill":     the same text inside the outlined capsule
+ *   variant "dot":      wordmark with a lagoon full stop, echoing the two-tone title
+ * `font` keeps the earlier script-face options available for comparison sheets.
+ */
+export type BrandingVariant = "wordmark" | "pill" | "dot";
+export const Branding: React.FC<{ name?: string; font?: BrandFontKey | "heading"; variant?: BrandingVariant; style?: React.CSSProperties }> = ({
+  name = branding.name,
+  font = branding.font,
+  variant = branding.variant,
+  style,
+}) => {
+  const heading = font === "heading";
+  const bf = heading ? null : brandFonts[font];
+  const pill = variant === "pill";
   return (
-  <div
-    style={{
-      position: "absolute",
-      top: layout.brandingY - 28,
-      right: layout.marginX,
-      display: "flex",
-      alignItems: "center",
-      gap: 14,
-      height: 60,
-      padding: "0 26px 0 18px",
-      borderRadius: 999,
-      border: `1.5px solid ${colours.panel.border}`,
-      background: "rgba(6,26,28,0.6)",
-      fontFamily: `"${bf.family}"`,
-      fontWeight: bf.weight,
-      fontStyle: bf.style,
-      fontSize: bf.size,
-      color: colours.text.warm,
-      ...style,
-    }}
-  >
-    <svg width={26} height={26} viewBox="0 0 26 26">
-      {/* Mark: three nested lagoon arcs, original to this brand */}
-      <path d="M3 20 A10 10 0 0 1 23 20" fill="none" stroke={colours.accent.brand} strokeWidth={3} strokeLinecap="round" />
-      <path d="M8 20 A5 5 0 0 1 18 20" fill="none" stroke="#FF7F7A" strokeWidth={3} strokeLinecap="round" />
-      <circle cx={13} cy={20} r={2.2} fill={colours.text.warm} />
-    </svg>
-    <span style={{ lineHeight: 1, paddingBottom: 2 }}>{name}</span>
-  </div>
+    <div
+      style={{
+        position: "absolute",
+        top: layout.brandingY - 28,
+        right: layout.marginX,
+        display: "flex",
+        alignItems: "center",
+        height: 60,
+        padding: pill ? "0 26px" : 0,
+        borderRadius: 999,
+        border: pill ? `1.5px solid ${colours.panel.border}` : "none",
+        background: pill ? "rgba(6,26,28,0.6)" : "transparent",
+        fontFamily: heading ? fonts.sans : `"${bf!.family}"`,
+        fontWeight: heading ? 800 : bf!.weight,
+        fontStyle: heading ? "normal" : bf!.style,
+        fontSize: heading ? 38 : bf!.size,
+        letterSpacing: heading ? "-0.02em" : undefined,
+        color: colours.text.primary,
+        ...style,
+      }}
+    >
+      <span style={{ lineHeight: 1 }}>
+        {name}
+        {variant === "dot" && <span style={{ color: colours.accent.brand }}>.</span>}
+      </span>
+    </div>
   );
 };
 

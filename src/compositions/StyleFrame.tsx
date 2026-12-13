@@ -7,7 +7,7 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Background } from "../components/chrome/Background";
 import { Caption, CaptionCue } from "../components/chrome/Caption";
-import { Branding, CategoryLabel, LessonRail, Title } from "../components/chrome/Header";
+import { Branding, BrandingVariant, CategoryLabel, LessonRail, Title } from "../components/chrome/Header";
 import { Panel } from "../components/chrome/Panel";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
 import { Badge, Metric, StepCycle } from "../components/ui/Hud";
@@ -25,12 +25,13 @@ const fmt = (v: number) => v.toLocaleString("en-GB", { minimumFractionDigits: 1,
 /** Stills render frame 0: start entrances well before it so everything is fully visible. */
 const S = -1000;
 
-export type StyleFrameProps = { variant: "intro" | "assign" | "converged" };
+export type StyleFrameProps = { variant: "intro" | "assign" | "converged"; brand?: BrandingVariant };
+const BrandContext = React.createContext<BrandingVariant | undefined>(undefined);
 
 const Shell: React.FC<{ stage: LessonStage; stageProgress?: number; children: React.ReactNode }> = ({ stage, stageProgress = 0.5, children }) => (
   <AbsoluteFill>
     <Background />
-    <Branding />
+    <BrandContext.Consumer>{(b) => <Branding variant={b} />}</BrandContext.Consumer>
     <LessonRail stage={stage} stageProgress={stageProgress} stageLabel={t[`stage.${stage}`]} />
     {children}
   </AbsoluteFill>
@@ -40,7 +41,13 @@ const still = (text: string, emphasis: string[] = []): CaptionCue[] => [
   { text, startFrame: -100, endFrame: 100000, emphasis: emphasis.map((phrase) => ({ phrase })) },
 ];
 
-export const StyleFrame: React.FC<StyleFrameProps> = ({ variant }) => {
+export const StyleFrame: React.FC<StyleFrameProps> = (props) => (
+  <BrandContext.Provider value={props.brand}>
+    <StyleFrameInner {...props} />
+  </BrandContext.Provider>
+);
+
+const StyleFrameInner: React.FC<StyleFrameProps> = ({ variant }) => {
   const pts = kmeans.points;
   const dom = kmeans.domain;
   const its = kmeans.demo.iterations;
