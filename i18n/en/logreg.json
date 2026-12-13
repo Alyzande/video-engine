@@ -1,0 +1,178 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Logistic regression",
+ "lesson.titleHighlight": "Logistic",
+ "category": "Supervised learning",
+ "thumb.title": "From a straight line to a probability",
+ "thumb.highlight": "probability",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a straight line can't model a probability, and how the sigmoid fixes it.",
+ "obj.2": "Read a probability off a fitted curve and interpret an odds ratio.",
+ "obj.3": "Describe log loss, the cut-off and the linear decision boundary.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "Reading it",
+ "stage.mechanism": "How it learns",
+ "stage.configuration": "Deciding",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "axis.distance": "Distance from goal (m)",
+ "axis.chance": "Chance of scoring",
+ "axis.chanceShort": "Chance",
+ "axis.angle": "Angle off centre (°)",
+ "lbl.goal": "GOAL",
+ "lbl.miss": "MISS",
+ "lbl.impossible": "IMPOSSIBLE: BELOW 0%",
+ "lbl.predictGoal": "PREDICT GOAL",
+ "lbl.goalHud": "● GOAL",
+ "lbl.missHud": "● MISS",
+ "hud.logloss": "LOG LOSS",
+ "hud.odds": "ODDS × PER METRE",
+ "eq.distance": "distance",
+ "card.xg.title": "Football",
+ "card.xg.tag": "EXPECTED GOALS",
+ "card.xg.body": "The chance each shot scores, from where it was taken.",
+ "card.credit.title": "Banking",
+ "card.credit.tag": "CREDIT SCORING",
+ "card.credit.body": "The chance a loan is repaid. Each weight is easy to explain.",
+ "s2.label": "Straight line",
+ "s2.title": "A straight line breaks",
+ "s2.highlight": "breaks",
+ "s3.label": "The sigmoid",
+ "s3.title": "Bend it into an S",
+ "s3.highlight": "an S",
+ "s4.label": "Reading it",
+ "s4.title": "Read off a probability",
+ "s4.highlight": "probability",
+ "s5.label": "Log loss",
+ "s5.title": "Punish confident mistakes",
+ "s5.highlight": "confident mistakes",
+ "s6.label": "Inside",
+ "s6.title": "A straight line inside",
+ "s6.highlight": "inside",
+ "s7.label": "Cut-off",
+ "s7.title": "From chance to decision",
+ "s7.highlight": "decision",
+ "s8.label": "Two inputs",
+ "s8.title": "A straight boundary",
+ "s8.highlight": "straight",
+ "s9.label": "In practice",
+ "s9.title": "Where it's used",
+ "s9.highlight": "used",
+ "s10.label": "Recap",
+ "s10.title": "Logistic regression in short",
+ "s10.highlight": "in short",
+ "s10.i1": "A straight line inside",
+ "s10.i2": "A sigmoid squeezes it into a probability",
+ "s10.i3": "Trained by minimising log loss",
+ "s10.i4": "A cut-off turns chances into decisions",
+ "s1.c1": {
+  "say": "Here are {n} shots at goal, and whether each one went in.",
+  "emphasis": [
+   "went in"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can we predict the chance a shot scores, from how far out it was taken?",
+  "emphasis": [
+   "the chance"
+  ]
+ },
+ "s2.c3": {
+  "say": "A straight line doesn't work. Far out, it predicts a chance below zero, which is impossible.",
+  "emphasis": [
+   "below zero"
+  ]
+ },
+ "s3.c4": {
+  "say": "Logistic regression bends the line into an S-shaped curve that always stays between zero and one.",
+  "emphasis": [
+   "S-shaped curve"
+  ]
+ },
+ "s3.c5": {
+  "say": "The curve is called the sigmoid.",
+  "emphasis": [
+   "sigmoid"
+  ]
+ },
+ "s4.c6": {
+  "say": "Read it like this: a shot from {d} metres scores about {p} of the time.",
+  "emphasis": [
+   "{p}"
+  ]
+ },
+ "s5.c7": {
+  "say": "Training adjusts the curve to give high chances to the shots that scored, and low chances to the misses.",
+  "emphasis": [
+   "high chances",
+   "low chances"
+  ]
+ },
+ "s5.c8": {
+  "say": "Confident wrong answers are punished hardest. This penalty is called log loss.",
+  "emphasis": [
+   "log loss"
+  ]
+ },
+ "s6.c9": {
+  "say": "Inside, it's still a straight line, a weighted sum of the inputs. The sigmoid squeezes it into a probability.",
+  "emphasis": [
+   "straight line"
+  ]
+ },
+ "s6.c10": {
+  "say": "Each extra metre multiplies the odds of scoring by {oddsRatio}.",
+  "emphasis": [
+   "{oddsRatio}"
+  ]
+ },
+ "s7.c11": {
+  "say": "To make a yes-or-no call, pick a cut-off. At fifty percent, shots from inside {boundary} metres are predicted goals.",
+  "emphasis": [
+   "cut-off"
+  ]
+ },
+ "s7.c12": {
+  "say": "Choose the cut-off the way we did for precision and recall: by the cost of each mistake.",
+  "emphasis": [
+   "cost of each mistake"
+  ]
+ },
+ "s8.c13": {
+  "say": "With two inputs, like distance and angle, the boundary between goals and misses becomes a straight line.",
+  "emphasis": [
+   "straight line"
+  ]
+ },
+ "s8.c14": {
+  "say": "That's why logistic regression is called a linear classifier.",
+  "emphasis": [
+   "linear classifier"
+  ]
+ },
+ "s9.c15": {
+  "say": "It's the idea behind expected goals in football, and it's used to score loan applications, because its weights are easy to explain.",
+  "emphasis": [
+   "easy to explain"
+  ]
+ },
+ "s10.c16": {
+  "say": "Recap: a straight line inside, a sigmoid outside, trained with log loss, and a cut-off to decide.",
+  "emphasis": [
+   "cut-off to decide"
+  ]
+ },
+ "s10.c17": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "From a straight line to a probability.\n\nPredicting a yes/no outcome, like whether a shot at goal scores, with a straight line fails: far enough out, it predicts a chance below zero.\n\nLogistic regression keeps the straight line inside (a weighted sum of the inputs) and squeezes it through an S-shaped curve, the sigmoid, so every prediction is a probability between 0 and 1. It's trained by minimising log loss, which punishes confident wrong answers hardest.\n\nIn the video's sample of 100 shots, each extra metre multiplies the odds of scoring by 0.83, and at a 50% cut-off shots from inside 11.2 metres are predicted goals. The same idea powers expected goals in football and credit scoring in banking.\n\nThe shots are simulated for teaching; every number is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #LogisticRegression #Classification #Apprenticeships"
+}

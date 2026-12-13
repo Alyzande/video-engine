@@ -11,7 +11,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 1 | K-means | ✅ |
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
-| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ✅ scripts approved ([batch-04-draft.md](scripts/batch-04-draft.md)) · 🛠 building |
+| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ✅ scripts approved ([batch-04-draft.md](scripts/batch-04-draft.md)) · 🟡 logistic regression rendered · 🛠 feature scaling next |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -63,7 +63,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Supervised learning (13)*
 18. Linear regression ★ 🟡 (batch 2)
 19. Gradient descent ★ 🟡 (batch 2)
-20. Logistic regression ○
+20. Logistic regression 🟡 (batch 4)
 21. k-nearest neighbours ★ ○
 22. Decision trees 🟡 (batch 3)
 23. Random forests ○

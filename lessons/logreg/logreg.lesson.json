@@ -1,0 +1,808 @@
+{
+  "id": "ml.supervised.logreg",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.linreg",
+    "ml.evaluation.pr"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    130
+  ],
+  "data": {
+    "logreg": "data/generated/logreg.json"
+  },
+  "references": [
+    {
+      "title": "James, G., Witten, D., Hastie, T. & Tibshirani, R. (2021). An Introduction to Statistical Learning, 2nd ed., chapter 4 (Logistic regression). Springer.",
+      "url": "https://www.statlearning.com"
+    },
+    {
+      "title": "scikit-learn user guide: Logistic regression",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c6",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:logreg.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.5
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "LogisticPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.points",
+            "domain": "$data:logreg.domain",
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "line": {
+              "slope": "$data:logreg.line.slope",
+              "intercept": "$data:logreg.line.intercept"
+            },
+            "xUnit": " m",
+            "labels": {
+              "goal": "$t:lbl.goal",
+              "miss": "$t:lbl.miss",
+              "impossible": "$t:lbl.impossible",
+              "x": "$t:axis.distance",
+              "y": "$t:axis.chance",
+              "predictYes": "$t:lbl.predictGoal"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "LogisticPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.points",
+            "domain": "$data:logreg.domain",
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "line": {
+              "slope": "$data:logreg.line.slope",
+              "intercept": "$data:logreg.line.intercept"
+            },
+            "xUnit": " m",
+            "labels": {
+              "goal": "$t:lbl.goal",
+              "miss": "$t:lbl.miss",
+              "impossible": "$t:lbl.impossible",
+              "x": "$t:axis.distance",
+              "y": "$t:axis.chance",
+              "predictYes": "$t:lbl.predictGoal"
+            },
+            "lineT": 0,
+            "impossibleT": 0,
+            "bendT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c3",
+          "offset": 0.1,
+          "dur": 1.4,
+          "ease": "inOutSine",
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c3",
+          "offset": 1.8,
+          "dur": 0.8,
+          "tween": {
+            "impossibleT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "definition",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c4"
+        },
+        {
+          "id": "s3.c5",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "LogisticPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.points",
+            "domain": "$data:logreg.domain",
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "line": {
+              "slope": "$data:logreg.line.slope",
+              "intercept": "$data:logreg.line.intercept"
+            },
+            "xUnit": " m",
+            "labels": {
+              "goal": "$t:lbl.goal",
+              "miss": "$t:lbl.miss",
+              "impossible": "$t:lbl.impossible",
+              "x": "$t:axis.distance",
+              "y": "$t:axis.chance",
+              "predictYes": "$t:lbl.predictGoal"
+            },
+            "lineT": 1,
+            "impossibleT": 1,
+            "bendT": 0,
+            "curveT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s3.c4",
+          "offset": 0.4,
+          "dur": 2.4,
+          "ease": "inOutCubic",
+          "tween": {
+            "bendT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c4",
+          "offset": 2.4,
+          "dur": 0.8,
+          "tween": {
+            "impossibleT": 0
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "principle",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c6",
+          "hold": 1.0,
+          "vars": {
+            "d": {
+              "ref": "$data:logreg.read.x",
+              "format": "int"
+            },
+            "p": {
+              "ref": "$data:logreg.read.p",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "LogisticPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.points",
+            "domain": "$data:logreg.domain",
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "line": {
+              "slope": "$data:logreg.line.slope",
+              "intercept": "$data:logreg.line.intercept"
+            },
+            "xUnit": " m",
+            "labels": {
+              "goal": "$t:lbl.goal",
+              "miss": "$t:lbl.miss",
+              "impossible": "$t:lbl.impossible",
+              "x": "$t:axis.distance",
+              "y": "$t:axis.chance",
+              "predictYes": "$t:lbl.predictGoal"
+            },
+            "curveT": 1,
+            "guideX": "$data:logreg.read.x",
+            "guideT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s4.c6",
+          "offset": 0.2,
+          "dur": 2.2,
+          "ease": "inOutSine",
+          "tween": {
+            "guideT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c7"
+        },
+        {
+          "id": "s5.c8",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "LogisticPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.points",
+            "domain": "$data:logreg.domain",
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "line": {
+              "slope": "$data:logreg.line.slope",
+              "intercept": "$data:logreg.line.intercept"
+            },
+            "xUnit": " m",
+            "labels": {
+              "goal": "$t:lbl.goal",
+              "miss": "$t:lbl.miss",
+              "impossible": "$t:lbl.impossible",
+              "x": "$t:axis.distance",
+              "y": "$t:axis.chance",
+              "predictYes": "$t:lbl.predictGoal"
+            },
+            "curveT": 1,
+            "fitT": 0,
+            "penaltyT": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.logloss",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 0,
+            "table": {
+              "x": "$data:logreg.path.t",
+              "y": "$data:logreg.path.loss"
+            },
+            "x": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s5.c7",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "penaltyT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c7",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "p",
+          "at": "s5.c7",
+          "offset": 1.0,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "fitT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c7",
+          "offset": 1.0,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "mechanism",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c9"
+        },
+        {
+          "id": "s6.c10",
+          "hold": 0.8,
+          "vars": {
+            "oddsRatio": {
+              "ref": "$data:logreg.fit.oddsRatio",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "lp": {
+          "type": "LogitPanels",
+          "slot": "panel",
+          "props": {
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "xDomain": "$data:logreg.domain.x",
+            "x": "$data:logreg.read.x",
+            "markerT": 0,
+            "xUnit": " m",
+            "labels": {
+              "x": "$t:axis.distance",
+              "z": "z",
+              "p": "$t:axis.chanceShort"
+            }
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 40,
+            "parts": [
+              {
+                "text": "z = "
+              },
+              {
+                "text": "-0.19",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": " × "
+              },
+              {
+                "text": "$t:eq.distance"
+              },
+              {
+                "text": " + 2.15"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.odds",
+            "format": "fixed2",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:logreg.fit.oddsRatio"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "eq",
+          "at": "s6.c9",
+          "offset": 0.2,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "lp",
+          "at": "s6.c9",
+          "offset": 1.2,
+          "dur": 0.8,
+          "tween": {
+            "markerT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s6.c10",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "configuration",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s7.c11",
+          "vars": {
+            "boundary": {
+              "ref": "$data:logreg.fit.boundary",
+              "format": "fixed1"
+            }
+          }
+        },
+        {
+          "id": "s7.c12",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "LogisticPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.points",
+            "domain": "$data:logreg.domain",
+            "fit": {
+              "w": "$data:logreg.fit.w",
+              "b": "$data:logreg.fit.b"
+            },
+            "line": {
+              "slope": "$data:logreg.line.slope",
+              "intercept": "$data:logreg.line.intercept"
+            },
+            "xUnit": " m",
+            "labels": {
+              "goal": "$t:lbl.goal",
+              "miss": "$t:lbl.miss",
+              "impossible": "$t:lbl.impossible",
+              "x": "$t:axis.distance",
+              "y": "$t:axis.chance",
+              "predictYes": "$t:lbl.predictGoal"
+            },
+            "curveT": 1,
+            "cutT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s7.c11",
+          "offset": 0.4,
+          "dur": 1.4,
+          "tween": {
+            "cutT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "configuration",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s8.c13"
+        },
+        {
+          "id": "s8.c14",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "sc": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:logreg.two.points",
+            "domain": "$data:logreg.two.domain",
+            "assignments": "$data:logreg.two.series",
+            "equalScale": false,
+            "padding": {
+              "top": 104,
+              "right": 48,
+              "bottom": 100,
+              "left": 80
+            },
+            "pointRadius": 11,
+            "reveal": 0,
+            "revealStagger": 0.5,
+            "axes": {
+              "x": "$t:axis.distance",
+              "y": "$t:axis.angle"
+            },
+            "axesT": 1,
+            "xTicks": [
+              0,
+              10,
+              20,
+              30,
+              40
+            ],
+            "yTicks": [
+              0,
+              20,
+              40,
+              60
+            ],
+            "lines": [
+              {
+                "slope": "$data:logreg.two.boundary.slope",
+                "intercept": "$data:logreg.two.boundary.intercept",
+                "colour": "lime",
+                "width": 6
+              }
+            ],
+            "lineT": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:lbl.goalHud",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": ""
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:lbl.missHud",
+            "format": "fixed1",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": ""
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "sc",
+          "at": "s8.c13",
+          "offset": 0.1,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s8.c13",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s8.c13",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "application",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s9.c15",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.xg.title",
+                "tag": "$t:card.xg.tag",
+                "body": "$t:card.xg.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.credit.title",
+                "tag": "$t:card.credit.tag",
+                "body": "$t:card.credit.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s9.c15",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s9.c15",
+          "offset": 2.6,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s10",
+      "stage": "summary",
+      "labelKey": "s10.label",
+      "titleKey": "s10.title",
+      "titleHighlightKey": "s10.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s10.c16",
+          "hold": 0.3
+        },
+        {
+          "id": "s10.c17",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s10.i1",
+              "$t:s10.i2",
+              "$t:s10.i3",
+              "$t:s10.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s10.c16",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

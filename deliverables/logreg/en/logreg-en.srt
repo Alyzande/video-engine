@@ -1,0 +1,121 @@
+1
+00:00:00,267 --> 00:00:04,300
+Here are 100 shots at goal,
+and whether each one went in.
+
+2
+00:00:04,300 --> 00:00:08,833
+Can we predict the chance a shot
+scores, from how far out it was taken?
+
+3
+00:00:09,400 --> 00:00:11,067
+A straight line doesn't work.
+
+4
+00:00:11,067 --> 00:00:15,267
+Far out, it predicts a chance
+below zero, which is impossible.
+
+5
+00:00:16,233 --> 00:00:21,233
+Logistic regression bends the line into an
+S-shaped curve that always stays between
+
+6
+00:00:21,233 --> 00:00:22,267
+zero and one.
+
+7
+00:00:22,267 --> 00:00:24,700
+The curve is called the sigmoid.
+
+8
+00:00:25,267 --> 00:00:30,900
+Read it like this: a shot from 8
+metres scores about 65% of the time.
+
+9
+00:00:31,867 --> 00:00:36,033
+Training adjusts the curve to give
+high chances to the shots that scored,
+
+10
+00:00:36,033 --> 00:00:37,967
+and low chances to the misses.
+
+11
+00:00:37,967 --> 00:00:43,267
+Confident wrong answers are punished
+hardest. This penalty is called log loss.
+
+12
+00:00:44,233 --> 00:00:48,200
+Inside, it's still a straight
+line, a weighted sum of the inputs.
+
+13
+00:00:48,200 --> 00:00:51,067
+The sigmoid squeezes
+it into a probability.
+
+14
+00:00:51,067 --> 00:00:55,900
+Each extra metre multiplies
+the odds of scoring by 0.83.
+
+15
+00:00:56,667 --> 00:00:59,400
+To make a yes-or-no call, pick a cut-off.
+
+16
+00:00:59,400 --> 00:01:04,167
+At fifty percent, shots from inside
+11.2 metres are predicted goals.
+
+17
+00:01:04,167 --> 00:01:07,400
+Choose the cut-off the way we
+did for precision and recall:
+
+18
+00:01:07,400 --> 00:01:09,533
+by the cost of each mistake.
+
+19
+00:01:10,100 --> 00:01:12,300
+With two inputs, like distance and angle,
+
+20
+00:01:12,300 --> 00:01:15,900
+the boundary between goals and
+misses becomes a straight line.
+
+21
+00:01:15,900 --> 00:01:19,800
+That's why logistic regression
+is called a linear classifier.
+
+22
+00:01:20,567 --> 00:01:23,167
+It's the idea behind
+expected goals in football,
+
+23
+00:01:23,167 --> 00:01:28,167
+and it's used to score loan applications,
+because its weights are easy to explain.
+
+24
+00:01:29,333 --> 00:01:34,167
+Recap: a straight line inside, a
+sigmoid outside, trained with log loss,
+
+25
+00:01:34,167 --> 00:01:36,300
+and a cut-off to decide.
+
+26
+00:01:36,300 --> 00:01:39,400
+Follow for more machine
+learning, visualised.

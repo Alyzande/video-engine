@@ -14,6 +14,9 @@ import leakLesson from "../lessons/leak/leak.lesson.json";
 import pcaData from "../data/generated/pca.json";
 import pcaEn from "../i18n/en/pca.json";
 import pcaLesson from "../lessons/pca/pca.lesson.json";
+import logregData from "../data/generated/logreg.json";
+import logregEn from "../i18n/en/logreg.json";
+import logregLesson from "../lessons/logreg/logreg.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
@@ -66,6 +69,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: pcaLesson,
     data: { pca: pcaData },
     strings: { en: pcaEn as Strings },
+  },
+  "ml.supervised.logreg": {
+    lesson: logregLesson,
+    data: { logreg: logregData },
+    strings: { en: logregEn as Strings },
   },
 };
 
