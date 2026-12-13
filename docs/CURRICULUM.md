@@ -12,7 +12,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
-| 5 | k-nearest neighbours · Random forests · Cross-validation | ✅ topics approved · scripts next |
+| 5 | k-nearest neighbours · Random forests · Cross-validation | 📝 scripts with Alyzande for review: [batch-05-draft.md](scripts/batch-05-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -64,9 +64,9 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 18. Linear regression ★ 🟡 (batch 2)
 19. Gradient descent ★ 🟡 (batch 2)
 20. Logistic regression 🟡 (batch 4)
-21. k-nearest neighbours ★ ○
+21. k-nearest neighbours ★ 📝 (batch 5)
 22. Decision trees 🟡 (batch 3)
-23. Random forests ○
+23. Random forests 📝 (batch 5)
 24. Gradient boosting ○
 25. Support vector machines ○
 26. Naive Bayes ○
@@ -80,7 +80,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ ○
 34. Regression metrics: MAE, RMSE, R² ★ ○
-35. Cross-validation and tuning ○
+35. Cross-validation and tuning 📝 (batch 5)
 
 *Unsupervised learning (5)*
 36. K-means ✅
