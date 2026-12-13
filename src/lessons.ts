@@ -11,6 +11,9 @@ import dtreeLesson from "../lessons/dtree/dtree.lesson.json";
 import leakData from "../data/generated/leak.json";
 import leakEn from "../i18n/en/leak.json";
 import leakLesson from "../lessons/leak/leak.lesson.json";
+import pcaData from "../data/generated/pca.json";
+import pcaEn from "../i18n/en/pca.json";
+import pcaLesson from "../lessons/pca/pca.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
@@ -58,6 +61,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: leakLesson,
     data: { leak: leakData },
     strings: { en: leakEn as Strings },
+  },
+  "ml.unsupervised.pca": {
+    lesson: pcaLesson,
+    data: { pca: pcaData },
+    strings: { en: pcaEn as Strings },
   },
 };
 

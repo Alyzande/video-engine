@@ -14,6 +14,9 @@ import { TreeDiagram } from "../components/charts/TreeDiagram";
 import { TreePlot } from "../components/charts/TreePlot";
 import { DataTable } from "../components/charts/DataTable";
 import { DotPlot } from "../components/charts/DotPlot";
+import { PCAView } from "../components/charts/PCAView";
+import { PixelImage } from "../components/charts/PixelImage";
+import { ScreeChart } from "../components/charts/ScreeChart";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
@@ -65,6 +68,9 @@ export const REGISTRY: Record<string, Renderer> = {
   PRCurve: (p, c) => <PRCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   DataTable: (p, c) => <DataTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   DotPlot: (p, c) => <DotPlot {...(p as any)} width={c.width} height={c.height} />,
+  PCAView: (p, c) => <PCAView {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
+  PixelImage: (p, c) => <PixelImage {...(p as any)} width={c.width} height={c.height} />,
+  ScreeChart: (p, c) => <ScreeChart {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   CardPair: (p, c) => <CardPair {...(p as any)} width={c.width} height={c.height} />,
   TreePlot: (p, c) => <TreePlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
   TreeDiagram: (p, c) => <TreeDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

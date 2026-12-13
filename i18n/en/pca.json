@@ -1,0 +1,186 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Principal component analysis",
+ "lesson.titleHighlight": "component",
+ "category": "Unsupervised learning",
+ "thumb.title": "PCA: fewer columns, same story",
+ "thumb.highlight": "fewer columns",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe a principal component as the direction of most spread.",
+ "obj.2": "Read variance explained to choose how many components to keep.",
+ "obj.3": "Standardise features before PCA, and know its limits.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "Projecting",
+ "stage.mechanism": "Second component",
+ "stage.application": "Many columns",
+ "stage.configuration": "Scale first",
+ "stage.limitations": "Trade-offs",
+ "stage.summary": "Recap",
+ "axis.height": "Height (cm)",
+ "axis.span": "Arm span (cm)",
+ "axis.component": "Component",
+ "axis.variation": "Variation explained",
+ "pc1": "PC1",
+ "pc2": "PC2",
+ "hud.spread": "SPREAD (CM)",
+ "hud.kept": "KEPT",
+ "hud.weights": "PC1 WEIGHTS",
+ "digit.title": "ONE HANDWRITTEN DIGIT",
+ "digit.caption": "8 × 8 pixels = 64 columns",
+ "scree.keep": "components:",
+ "digit.n0": "0",
+ "digit.n1": "1",
+ "digit.n4": "4",
+ "digit.n6": "6",
+ "bar.rawSpend": "Spend (£), unscaled",
+ "bar.rawDisc": "Discount use (%), unscaled",
+ "bar.stdSpend": "Spend, standardised",
+ "bar.stdDisc": "Discount use, standardised",
+ "weights.title": "DIGITS: PC1 IS A BLEND",
+ "weights.caption": "weight of each of the 64 pixels",
+ "eq.height": "height",
+ "eq.span": "arm span",
+ "s2.label": "Most spread",
+ "s2.title": "Find the direction of most spread",
+ "s2.highlight": "most spread",
+ "s3.label": "Projecting",
+ "s3.title": "One number instead of two",
+ "s3.highlight": "One number",
+ "s4.label": "Second component",
+ "s4.title": "At right angles",
+ "s4.highlight": "right angles",
+ "s5.label": "Many columns",
+ "s5.title": "A few components carry most",
+ "s5.highlight": "most",
+ "s6.label": "Seeing groups",
+ "s6.title": "64 columns, seen in 2",
+ "s6.highlight": "seen in 2",
+ "s7.label": "Scale first",
+ "s7.title": "Pounds swamp percentages",
+ "s7.highlight": "swamp",
+ "s8.label": "Trade-offs",
+ "s8.title": "Harder to explain",
+ "s8.highlight": "explain",
+ "s9.label": "Recap",
+ "s9.title": "PCA in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Find the directions of most spread",
+ "s9.i2": "Each is at right angles to the last",
+ "s9.i3": "Keep the top few components",
+ "s9.i4": "Standardise your features first",
+ "s1.c1": {
+  "say": "Real datasets can have hundreds of columns, and many say almost the same thing, like a person's height and arm span.",
+  "emphasis": [
+   "almost the same thing"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can we keep the story, and drop the repetition?",
+  "emphasis": [
+   "drop the repetition"
+  ]
+ },
+ "s2.c3": {
+  "say": "Look for the direction where the data spreads out the most.",
+  "emphasis": [
+   "spreads out the most"
+  ]
+ },
+ "s2.c4": {
+  "say": "That's the first principal component.",
+  "emphasis": [
+   "first principal component"
+  ]
+ },
+ "s3.c5": {
+  "say": "Project every point onto that line, and one number replaces two.",
+  "emphasis": [
+   "one number replaces two"
+  ]
+ },
+ "s3.c6": {
+  "say": "Here, it keeps {pc1} of the variation.",
+  "emphasis": [
+   "{pc1}"
+  ]
+ },
+ "s4.c7": {
+  "say": "The second component is at right angles to the first, and captures what's left.",
+  "emphasis": [
+   "right angles"
+  ]
+ },
+ "s4.c8": {
+  "say": "Together, they describe the data fully, just from a better angle.",
+  "emphasis": [
+   "better angle"
+  ]
+ },
+ "s5.c9": {
+  "say": "Now take images of handwritten digits: 8 by 8 pixels, so {d} columns.",
+  "emphasis": [
+   "{d} columns"
+  ]
+ },
+ "s5.c10": {
+  "say": "The first few components carry most of the information.",
+  "emphasis": [
+   "first few"
+  ]
+ },
+ "s5.c11": {
+  "say": "Here, {k} components keep {cum} of it.",
+  "emphasis": [
+   "{cum}"
+  ]
+ },
+ "s6.c12": {
+  "say": "Squash it down to two components, and you can finally see it, and spot groups.",
+  "emphasis": [
+   "spot groups"
+  ]
+ },
+ "s7.c13": {
+  "say": "Like K-means, PCA is sensitive to units. Pounds swamp percentages.",
+  "emphasis": [
+   "Pounds swamp percentages"
+  ]
+ },
+ "s7.c14": {
+  "say": "Standardise your features first.",
+  "emphasis": [
+   "Standardise"
+  ]
+ },
+ "s8.c15": {
+  "say": "The catch: each component is a blend of the original columns, so it's harder to explain.",
+  "emphasis": [
+   "harder to explain"
+  ]
+ },
+ "s8.c16": {
+  "say": "And PCA only finds straight-line patterns.",
+  "emphasis": [
+   "straight-line"
+  ]
+ },
+ "s9.c17": {
+  "say": "Recap: find the directions of most spread, keep the top few, and scale first.",
+  "emphasis": [
+   "scale first"
+  ]
+ },
+ "s9.c18": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "PCA: fewer columns, same story.\n\nMany columns say almost the same thing. Height and arm span, for example. Principal component analysis finds the direction where the data spreads out most, and projects each point onto it: one number instead of two, keeping 96% of the variation.\n\nOn 1,797 handwritten digits (8×8 pixels, so 64 columns), 10 components keep 74% of the variation, and just 2 are enough to see the digits form groups.\n\nTwo cautions: standardise first, or the column with the biggest units takes over, and remember each component is a blend of the original columns, so it's harder to explain.\n\nThe digits are scikit-learn's real dataset; every figure is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #PCA #DimensionalityReduction #Apprenticeships"
+}

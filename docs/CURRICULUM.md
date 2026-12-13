@@ -10,7 +10,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 |---|---|---|
 | 1 | K-means | ✅ |
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
-| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 decision trees and leakage rendered · 🛠 PCA next (scripts as drafted; review questions defaulted) |
+| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | (proposed) Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | ○ |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -28,7 +28,7 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Precision and recall | card payments (fraud); spam filter; screening for a common condition | Banking; email; health (light) |
 | Decision trees | late parcel deliveries: distance and stops | Logistics |
 | Data leakage | customer model, account-closed-date leak; time-based split | General |
-| PCA | many-column dataset | General |
+| PCA | height vs arm span; handwritten digits (real, 64 columns); spend vs discount (scaling) | General |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -82,7 +82,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 36. K-means ✅
 37. Hierarchical clustering ○
 38. DBSCAN ★ ○
-39. PCA ★ 📝 (batch 3)
+39. PCA ★ 🟡 (batch 3)
 40. Anomaly detection ★ ○
 
 *Deep learning (5, reduced from 8)*: proposed five, to confirm

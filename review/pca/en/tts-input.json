@@ -1,0 +1,79 @@
+{
+ "lesson": "ml.unsupervised.pca",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Real datasets can have hundreds of columns, and many say almost the same thing, like a person's height and arm span."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can we keep the story, and drop the repetition?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Look for the direction where the data spreads out the most."
+  },
+  {
+   "id": "s2.c4",
+   "text": "That's the first principal component."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Project every point onto that line, and one number replaces two."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Here, it keeps ninety-six percent of the variation."
+  },
+  {
+   "id": "s4.c7",
+   "text": "The second component is at right angles to the first, and captures what's left."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Together, they describe the data fully, just from a better angle."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Now take images of handwritten digits: eight by eight pixels, so sixty-four columns."
+  },
+  {
+   "id": "s5.c10",
+   "text": "The first few components carry most of the information."
+  },
+  {
+   "id": "s5.c11",
+   "text": "Here, ten components keep seventy-four percent of it."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Squash it down to two components, and you can finally see it, and spot groups."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Like K-means, PCA is sensitive to units. Pounds swamp percentages."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Standardise your features first."
+  },
+  {
+   "id": "s8.c15",
+   "text": "The catch: each component is a blend of the original columns, so it's harder to explain."
+  },
+  {
+   "id": "s8.c16",
+   "text": "And PCA only finds straight-line patterns."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Recap: find the directions of most spread, keep the top few, and scale first."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

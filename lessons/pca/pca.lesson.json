@@ -1,0 +1,898 @@
+{
+  "id": "ml.unsupervised.pca",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.unsupervised.kmeans"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    120
+  ],
+  "data": {
+    "pca": "data/generated/pca.json"
+  },
+  "references": [
+    {
+      "title": "Jolliffe, I. T. & Cadima, J. (2016). Principal component analysis: a review and recent developments. Phil. Trans. R. Soc. A 374: 20150202.",
+      "url": "https://doi.org/10.1098/rsta.2015.0202"
+    },
+    {
+      "title": "scikit-learn: Optical recognition of handwritten digits dataset (UCI)",
+      "url": "https://scikit-learn.org/stable/datasets/toy_dataset.html#digits-dataset"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c8",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1"
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.5
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "PCAView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pca.people.points",
+            "mean": "$data:pca.people.mean",
+            "domain": "$data:pca.people.domain",
+            "ticks": [
+              150,
+              160,
+              170,
+              180,
+              190
+            ],
+            "axes": {
+              "x": "$t:axis.height",
+              "y": "$t:axis.span"
+            },
+            "labels": {
+              "pc1": "$t:pc1",
+              "pc2": "$t:pc2"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "PCAView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pca.people.points",
+            "mean": "$data:pca.people.mean",
+            "domain": "$data:pca.people.domain",
+            "ticks": [
+              150,
+              160,
+              170,
+              180,
+              190
+            ],
+            "axes": {
+              "x": "$t:axis.height",
+              "y": "$t:axis.span"
+            },
+            "labels": {
+              "pc1": "$t:pc1",
+              "pc2": "$t:pc2"
+            },
+            "angle": 0,
+            "lineT": 0,
+            "shadowT": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.spread",
+            "format": "fixed1",
+            "colour": "lime",
+            "opacity": 0,
+            "table": {
+              "x": "$data:pca.people.sweep.angle",
+              "y": "$data:pca.people.sweep.sd"
+            },
+            "x": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 0.0,
+          "dur": 0.6,
+          "tween": {
+            "lineT": 1,
+            "shadowT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 0.3,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 0.7,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "angle": 150
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 0.7,
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 150
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c4",
+          "offset": 0.0,
+          "dur": 1.6,
+          "ease": "inOutSine",
+          "tween": {
+            "angle": "$data:pca.people.angle1"
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s2.c4",
+          "offset": 0.0,
+          "dur": 1.6,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pca.people.angle1"
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c4",
+          "offset": 1.4,
+          "dur": 0.5,
+          "tween": {
+            "labelT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.6,
+          "vars": {
+            "pc1": {
+              "ref": "$data:pca.people.share[0]",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "PCAView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pca.people.points",
+            "mean": "$data:pca.people.mean",
+            "domain": "$data:pca.people.domain",
+            "ticks": [
+              150,
+              160,
+              170,
+              180,
+              190
+            ],
+            "axes": {
+              "x": "$t:axis.height",
+              "y": "$t:axis.span"
+            },
+            "labels": {
+              "pc1": "$t:pc1",
+              "pc2": "$t:pc2"
+            },
+            "angle": "$data:pca.people.angle1",
+            "lineT": 1,
+            "shadowT": 1,
+            "labelT": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.kept",
+            "format": "percent0",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:pca.people.share[0]"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s3.c5",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "projT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s3.c6",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "PCAView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pca.people.points",
+            "mean": "$data:pca.people.mean",
+            "domain": "$data:pca.people.domain",
+            "ticks": [
+              150,
+              160,
+              170,
+              180,
+              190
+            ],
+            "axes": {
+              "x": "$t:axis.height",
+              "y": "$t:axis.span"
+            },
+            "labels": {
+              "pc1": "$t:pc1",
+              "pc2": "$t:pc2"
+            },
+            "angle": "$data:pca.people.angle1",
+            "lineT": 1,
+            "shadowT": 0,
+            "labelT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "PC1",
+            "format": "percent0",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:pca.people.share[0]"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "PC2",
+            "format": "percent0",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:pca.people.share[1]"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s4.c7",
+          "offset": 0.2,
+          "dur": 1.2,
+          "tween": {
+            "pc2T": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 1.2,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudL",
+          "at": "s4.c7",
+          "offset": 1.2,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "application",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "vars": {
+            "d": {
+              "ref": "$data:pca.digits.columns",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s5.c10"
+        },
+        {
+          "id": "s5.c11",
+          "hold": 0.8,
+          "vars": {
+            "k": {
+              "ref": "$data:pca.digits.keep",
+              "format": "int"
+            },
+            "cum": {
+              "ref": "$data:pca.digits.keepShare",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "img": {
+          "type": "PixelImage",
+          "slot": "panel",
+          "props": {
+            "values": "$data:pca.digits.example",
+            "cols": 8,
+            "max": 16,
+            "mode": "ink",
+            "reveal": 0,
+            "size": 420,
+            "title": "$t:digit.title",
+            "caption": "$t:digit.caption"
+          }
+        },
+        "scree": {
+          "type": "ScreeChart",
+          "slot": "panel",
+          "props": {
+            "share": "$data:pca.digits.share",
+            "cumulative": "$data:pca.digits.cumulative",
+            "keep": "$data:pca.digits.keep",
+            "reveal": 0,
+            "cumT": 0,
+            "keepT": 0,
+            "axes": {
+              "x": "$t:axis.component",
+              "y": "$t:axis.variation"
+            },
+            "keepLabel": "$t:scree.keep",
+            "opacity": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "img",
+          "at": "s5.c9",
+          "offset": 0.1,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "img",
+          "at": "s5.c10",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "scree",
+          "at": "s5.c10",
+          "offset": 0.2,
+          "dur": 0.3,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "scree",
+          "at": "s5.c10",
+          "offset": 0.3,
+          "dur": 1.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "scree",
+          "at": "s5.c11",
+          "offset": 0.0,
+          "dur": 1.6,
+          "ease": "inOutSine",
+          "tween": {
+            "cumT": 1
+          }
+        },
+        {
+          "target": "scree",
+          "at": "s5.c11",
+          "offset": 1.4,
+          "dur": 0.6,
+          "tween": {
+            "keepT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c12",
+          "hold": 1.6
+        }
+      ],
+      "elements": {
+        "sc": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pca.digits.points",
+            "domain": "$data:pca.digits.domain",
+            "assignments": "$data:pca.digits.labels",
+            "padding": {
+              "top": 104,
+              "right": 48,
+              "bottom": 70,
+              "left": 70
+            },
+            "pointRadius": 10,
+            "reveal": 0,
+            "revealStagger": 0.6,
+            "axes": {
+              "x": "PC1",
+              "y": "PC2"
+            },
+            "axesT": 1,
+            "calloutT": 0,
+            "callouts": [
+              {
+                "at": "$data:pca.digits.centres[0]",
+                "text": "$t:digit.n0",
+                "series": 0,
+                "dx": 0,
+                "dy": -64
+              },
+              {
+                "at": "$data:pca.digits.centres[1]",
+                "text": "$t:digit.n1",
+                "series": 1,
+                "dx": 0,
+                "dy": -64
+              },
+              {
+                "at": "$data:pca.digits.centres[2]",
+                "text": "$t:digit.n4",
+                "series": 2,
+                "dx": 0,
+                "dy": -64
+              },
+              {
+                "at": "$data:pca.digits.centres[3]",
+                "text": "$t:digit.n6",
+                "series": 3,
+                "dx": 0,
+                "dy": -64
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "sc",
+          "at": "s6.c12",
+          "offset": 0.1,
+          "dur": 2.2,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "sc",
+          "at": "s6.c12",
+          "offset": 2.4,
+          "dur": 0.8,
+          "tween": {
+            "calloutT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "configuration",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c14",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "bars": {
+          "type": "BarCompare",
+          "slot": "panel",
+          "props": {
+            "box": {
+              "x": 0,
+              "y": 70,
+              "w": 936,
+              "h": 620
+            },
+            "reveal": 0,
+            "max": 1,
+            "show": "value",
+            "format": "fixed2",
+            "bars": [
+              {
+                "label": "$t:bar.rawSpend",
+                "value": "$data:pca.scaling.rawWeights[0]",
+                "colour": "coral"
+              },
+              {
+                "label": "$t:bar.rawDisc",
+                "value": "$data:pca.scaling.rawWeights[1]",
+                "colour": "coral"
+              },
+              {
+                "label": "$t:bar.stdSpend",
+                "value": "$data:pca.scaling.stdWeights[0]",
+                "colour": "aqua"
+              },
+              {
+                "label": "$t:bar.stdDisc",
+                "value": "$data:pca.scaling.stdWeights[1]",
+                "colour": "aqua"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.weights",
+            "format": "fixed1",
+            "colour": "peach",
+            "opacity": 0,
+            "value": ""
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hud",
+          "at": "s7.c13",
+          "offset": 0.1,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "bars",
+          "at": "s7.c13",
+          "offset": 0.2,
+          "dur": 2.0,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "bars",
+          "at": "s7.c14",
+          "offset": 0.1,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "limitations",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s8.c15",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c16",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "img": {
+          "type": "PixelImage",
+          "slot": "panel",
+          "props": {
+            "values": "$data:pca.digits.pc1Weights",
+            "cols": 8,
+            "mode": "diverging",
+            "reveal": 0,
+            "size": 400,
+            "title": "$t:weights.title",
+            "caption": "$t:weights.caption"
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 40,
+            "parts": [
+              {
+                "text": "PC1",
+                "colour": "#D7F27A"
+              },
+              {
+                "text": " = 0.70 × "
+              },
+              {
+                "text": "$t:eq.height"
+              },
+              {
+                "text": " + 0.71 × "
+              },
+              {
+                "text": "$t:eq.span"
+              }
+            ]
+          }
+        },
+        "arc": {
+          "type": "ScatterPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pca.curve.points",
+            "domain": "$data:pca.curve.domain",
+            "equalScale": true,
+            "pointRadius": 11,
+            "opacity": 0,
+            "padding": {
+              "top": 104,
+              "right": 48,
+              "bottom": 60,
+              "left": 48
+            },
+            "lines": [
+              {
+                "slope": "$data:pca.curve.slope",
+                "intercept": "$data:pca.curve.intercept",
+                "colour": "lime",
+                "width": 6
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "img",
+          "at": "s8.c15",
+          "offset": 0.2,
+          "dur": 1.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s8.c15",
+          "offset": 0.4,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "img",
+          "at": "s8.c16",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "eq",
+          "at": "s8.c16",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "arc",
+          "at": "s8.c16",
+          "offset": 0.3,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c17",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c18",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c17",
+          "offset": 0.1,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
