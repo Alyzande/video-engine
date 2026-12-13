@@ -331,7 +331,7 @@ The demo seed is chosen so that convergence takes several visible iterations (fo
 | 18 | Production order | **Resolved:** make every topic in English first; French, German and Russian versions (with the glossary) come after the English series |
 | 16 | Manager sub-series | **Agreed in principle:** short videos on the *practical business application* of each idea, in terms a less technical manager clicks with (e.g. "when should my shop start selling winter jumpers?" for demand forecasting). Not sales material and not employer material: Alyzande-branded, personal LinkedIn only, 9:16, English. Four beats: a concrete business question → what the model does (one visual reused from the explainer) → what the answer is worth and the trade-off → what it needs (data, a decision owner). No equations; "illustrative data" tag on £ figures that could be read as real; no guaranteed-return claims. Candidate questions: which customers are alike; when to start selling winter stock; who is about to stop ordering; catching fraud without blocking good customers; is my data ready; using AI responsibly; does this need ML or an off-the-shelf tool. Each made right after its matching explainer |
 
-**Version control:** GitHub is not connected yet. The work lives in this container, which is temporary. I will provide a downloadable archive at the end of each phase until GitHub is connected.
+**Version control and delivery:** everything lives on GitHub (Alyzande/video-engine), including scripts for review (`docs/scripts/`) and approved final files (`deliverables/`). Google Drive is no longer used. Drafts are shared in the chat.
 
 ## 10. Development milestones (with acceptance criteria)
 

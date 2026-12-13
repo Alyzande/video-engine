@@ -1,0 +1,145 @@
+1
+00:00:00,267 --> 00:00:04,400
+Here are 60 data points.
+None of them has a label.
+
+2
+00:00:04,400 --> 00:00:06,833
+Can an algorithm find
+the groups on its own?
+
+3
+00:00:07,400 --> 00:00:13,900
+K-means splits data into K clusters,
+each with a centre, called a centroid.
+
+4
+00:00:13,900 --> 00:00:17,100
+The goal: keep every point
+close to its centroid,
+
+5
+00:00:17,100 --> 00:00:20,133
+by minimising the total
+squared distance, Σd².
+
+6
+00:00:20,700 --> 00:00:24,300
+First, choose K. Here, it's 3.
+
+7
+00:00:24,300 --> 00:00:27,367
+Then place 3 centroids at random.
+
+8
+00:00:27,400 --> 00:00:32,833
+Libraries use a smarter start,
+k-means++, but random shows the idea.
+
+9
+00:00:33,400 --> 00:00:38,633
+Step one, assign: each point
+joins its nearest centroid.
+
+10
+00:00:38,667 --> 00:00:41,433
+Dashed lines mark each
+centroid's territory.
+
+11
+00:00:42,600 --> 00:00:48,167
+Step two, update: each centroid
+moves to the mean of its points.
+
+12
+00:00:48,300 --> 00:00:53,467
+Σd² drops from 407 to 249.
+
+13
+00:00:54,033 --> 00:00:58,700
+Then repeat: points switch
+clusters, and the centroids follow.
+
+14
+00:00:59,133 --> 00:01:02,100
+Each round, fewer points move.
+
+15
+00:01:02,733 --> 00:01:07,400
+In round 4, nothing changes:
+the algorithm has converged.
+
+16
+00:01:07,967 --> 00:01:10,467
+But how do we choose K?
+
+17
+00:01:10,467 --> 00:01:14,067
+Here's the same data
+with K from one to six.
+
+18
+00:01:14,300 --> 00:01:18,967
+More clusters always fit tighter, so
+the lowest distance isn't the answer.
+
+19
+00:01:19,533 --> 00:01:22,900
+Plot Σd² for each K.
+
+20
+00:01:22,933 --> 00:01:25,733
+It falls steeply, then levels off.
+
+21
+00:01:25,733 --> 00:01:29,700
+The bend, or elbow, at
+K = 3, is a good choice.
+
+22
+00:01:29,700 --> 00:01:34,600
+Real data is rarely this tidy: treat
+the elbow as a guide, not a rule.
+
+23
+00:01:35,167 --> 00:01:40,800
+In practice, cluster customers by
+visits per month and spend per visit,
+
+24
+00:01:40,800 --> 00:01:47,100
+and three segments emerge: occasional
+visitors, loyal regulars and high spenders.
+
+25
+00:01:48,667 --> 00:01:52,367
+One catch: K-means compares raw distances.
+
+26
+00:01:52,367 --> 00:01:57,567
+Unscaled, spend in pounds swamps
+visits, and the segments come out wrong.
+
+27
+00:01:57,567 --> 00:02:00,733
+Standardise first, and they're found.
+
+28
+00:02:00,733 --> 00:02:06,933
+It's also pulled by outliers, and
+expects round clusters of similar size.
+
+29
+00:02:07,500 --> 00:02:13,433
+Recap: choose K, assign, update,
+and repeat until nothing changes.
+
+30
+00:02:13,433 --> 00:02:17,400
+Scale your features,
+and choose K with care.
+
+31
+00:02:17,400 --> 00:02:21,033
+Follow for more machine
+learning, visualised.

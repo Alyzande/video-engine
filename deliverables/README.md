@@ -1,0 +1,15 @@
+# Deliverables
+
+Finished, approved files ready to post, one folder per topic and language:
+
+- `<topic>-<lang>.mp4`: the video (1080×1920, 30 fps, Google voice, captions burned in)
+- `<topic>-<lang>-thumbnail.png`: optional cover image
+- `<topic>-<lang>.srt`: subtitles timed to the narration (LinkedIn: upload as captions)
+- `linkedin-post.md`: post text
+
+Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
+On a phone: open the file on GitHub, then "View raw" or the download button.
+
+| Topic | English | FR | DE | RU |
+|---|---|---|---|---|
+| K-means | ✅ [kmeans/en](kmeans/en) | | | |
