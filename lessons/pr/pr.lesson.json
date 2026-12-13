@@ -1,0 +1,951 @@
+{
+  "id": "ml.evaluation.pr",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.classification"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    90,
+    120
+  ],
+  "data": {
+    "pr": "data/generated/pr.json"
+  },
+  "references": [
+    {
+      "title": "Saito, T. & Rehmsmeier, M. (2015). The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS ONE 10(3).",
+      "url": "https://doi.org/10.1371/journal.pone.0118432"
+    },
+    {
+      "title": "scikit-learn user guide: Precision, recall and F-measures",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#precision-recall-f-measure-metrics"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:pr.n",
+              "format": "int"
+            },
+            "fraud": {
+              "ref": "$data:pr.main.positives",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.4,
+          "vars": {
+            "baseline": {
+              "ref": "$data:pr.baseline.accuracy",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "PaymentGrid",
+          "slot": "panel",
+          "props": {
+            "n": "$data:pr.n",
+            "positives": "$data:pr.fraudIndices",
+            "flagged": "$data:pr.flaggedIndices",
+            "cols": "$data:pr.config.gridCols",
+            "labels": {
+              "tp": "$t:grid.tp",
+              "fp": "$t:grid.fp",
+              "fn": "$t:grid.fn",
+              "tn": "$t:grid.tn"
+            },
+            "headers": {
+              "positive": "$t:grid.fraud",
+              "negative": "$t:grid.good",
+              "flagged": "$t:grid.flagged",
+              "notFlagged": "$t:grid.notFlagged"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.never",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:pr.baseline.accuracy"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s1.c1",
+          "offset": 0.1,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s1.c1",
+          "anchor": "end",
+          "offset": -1.2,
+          "dur": 0.8,
+          "tween": {
+            "ringT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c2",
+          "offset": 0.8,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4"
+        },
+        {
+          "id": "s2.c5",
+          "hold": 0.4
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "PaymentGrid",
+          "slot": "panel",
+          "props": {
+            "n": "$data:pr.n",
+            "positives": "$data:pr.fraudIndices",
+            "flagged": "$data:pr.flaggedIndices",
+            "cols": "$data:pr.config.gridCols",
+            "labels": {
+              "tp": "$t:grid.tp",
+              "fp": "$t:grid.fp",
+              "fn": "$t:grid.fn",
+              "tn": "$t:grid.tn"
+            },
+            "headers": {
+              "positive": "$t:grid.fraud",
+              "negative": "$t:grid.good",
+              "flagged": "$t:grid.flagged",
+              "notFlagged": "$t:grid.notFlagged"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 2.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "sortT": 1
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s2.c4",
+          "offset": 0.3,
+          "dur": 2.6,
+          "ease": "linear",
+          "tween": {
+            "labelsT": 0.5
+          }
+        },
+        {
+          "target": "grid",
+          "at": "s2.c5",
+          "offset": 0.3,
+          "dur": 2.6,
+          "ease": "linear",
+          "tween": {
+            "labelsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c6"
+        },
+        {
+          "id": "s3.c7",
+          "hold": 0.4,
+          "vars": {
+            "tp": {
+              "ref": "$data:pr.main.tp",
+              "format": "int"
+            },
+            "flagged": {
+              "ref": "$data:pr.main.flagged",
+              "format": "int"
+            },
+            "precision": {
+              "ref": "$data:pr.main.precision",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "PaymentGrid",
+          "slot": "panel",
+          "props": {
+            "n": "$data:pr.n",
+            "positives": "$data:pr.fraudIndices",
+            "flagged": "$data:pr.flaggedIndices",
+            "cols": "$data:pr.config.gridCols",
+            "labels": {
+              "tp": "$t:grid.tp",
+              "fp": "$t:grid.fp",
+              "fn": "$t:grid.fn",
+              "tn": "$t:grid.tn"
+            },
+            "headers": {
+              "positive": "$t:grid.fraud",
+              "negative": "$t:grid.good",
+              "flagged": "$t:grid.flagged",
+              "notFlagged": "$t:grid.notFlagged"
+            },
+            "sortT": 1,
+            "labelsT": 1,
+            "highlight": "flagged",
+            "highlightT": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 42,
+            "parts": [
+              {
+                "text": "$t:eq.precision",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": " = TP ÷ (TP + FP)"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.precision",
+            "format": "percent0",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:pr.main.precision"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s3.c6",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "highlightT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s3.c6",
+          "offset": 0.6,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s3.c7",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "principle",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s4.c8"
+        },
+        {
+          "id": "s4.c9",
+          "hold": 0.4,
+          "vars": {
+            "tp": {
+              "ref": "$data:pr.main.tp",
+              "format": "int"
+            },
+            "positives": {
+              "ref": "$data:pr.main.positives",
+              "format": "int"
+            },
+            "recall": {
+              "ref": "$data:pr.main.recall",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "grid": {
+          "type": "PaymentGrid",
+          "slot": "panel",
+          "props": {
+            "n": "$data:pr.n",
+            "positives": "$data:pr.fraudIndices",
+            "flagged": "$data:pr.flaggedIndices",
+            "cols": "$data:pr.config.gridCols",
+            "labels": {
+              "tp": "$t:grid.tp",
+              "fp": "$t:grid.fp",
+              "fn": "$t:grid.fn",
+              "tn": "$t:grid.tn"
+            },
+            "headers": {
+              "positive": "$t:grid.fraud",
+              "negative": "$t:grid.good",
+              "flagged": "$t:grid.flagged",
+              "notFlagged": "$t:grid.notFlagged"
+            },
+            "sortT": 1,
+            "labelsT": 1,
+            "highlight": "positives",
+            "highlightT": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 42,
+            "parts": [
+              {
+                "text": "$t:eq.recall",
+                "colour": "#FF7F7A"
+              },
+              {
+                "text": " = TP ÷ (TP + FN)"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.recall",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:pr.main.recall"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "grid",
+          "at": "s4.c8",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "highlightT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s4.c8",
+          "offset": 0.6,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s4.c9",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c10"
+        },
+        {
+          "id": "s5.c11"
+        },
+        {
+          "id": "s5.c12",
+          "hold": 1.6
+        }
+      ],
+      "elements": {
+        "curves": {
+          "type": "ScoreCurves",
+          "slot": "panel",
+          "props": {
+            "grid": "$data:pr.density.grid",
+            "negative": "$data:pr.density.good",
+            "positive": "$data:pr.density.fraud",
+            "positiveScores": "$data:pr.fraudScores",
+            "threshold": "$data:pr.main.threshold",
+            "thresholdT": 0,
+            "reveal": 0,
+            "labels": {
+              "negative": "$t:curve.good",
+              "positive": "$t:curve.fraud",
+              "cutoff": "$t:curve.cutoff",
+              "axis": "$t:axis.score"
+            }
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.precision",
+            "format": "percent0",
+            "colour": "peach",
+            "opacity": 0,
+            "table": {
+              "x": "$data:pr.table.threshold",
+              "y": "$data:pr.table.precision"
+            },
+            "x": "$data:pr.main.threshold"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.recall",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "table": {
+              "x": "$data:pr.table.threshold",
+              "y": "$data:pr.table.recall"
+            },
+            "x": "$data:pr.main.threshold"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "curves",
+          "at": "s5.c10",
+          "offset": 0.1,
+          "dur": 2.0,
+          "ease": "inOutSine",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "curves",
+          "at": "s5.c10",
+          "anchor": "end",
+          "offset": -0.6,
+          "dur": 0.6,
+          "tween": {
+            "thresholdT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c10",
+          "anchor": "end",
+          "offset": -0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c10",
+          "anchor": "end",
+          "offset": -0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "curves",
+          "at": "s5.c11",
+          "dur": 2.4,
+          "ease": "inOutSine",
+          "tween": {
+            "threshold": "$data:pr.sweep[1].threshold"
+          },
+          "offset": 0.2
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c11",
+          "dur": 2.4,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pr.sweep[1].threshold"
+          },
+          "offset": 0.2
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c11",
+          "dur": 2.4,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pr.sweep[1].threshold"
+          },
+          "offset": 0.2
+        },
+        {
+          "target": "curves",
+          "at": "s5.c12",
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "threshold": "$data:pr.sweep[2].threshold"
+          },
+          "offset": 0.2
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c12",
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pr.sweep[2].threshold"
+          },
+          "offset": 0.2
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c12",
+          "dur": 2.6,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pr.sweep[2].threshold"
+          },
+          "offset": 0.2
+        },
+        {
+          "target": "curves",
+          "at": "s5.c12",
+          "dur": 1.2,
+          "ease": "inOutSine",
+          "tween": {
+            "threshold": "$data:pr.sweep[3].threshold"
+          },
+          "anchor": "end",
+          "offset": 0.1
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c12",
+          "dur": 1.2,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pr.sweep[3].threshold"
+          },
+          "anchor": "end",
+          "offset": 0.1
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c12",
+          "dur": 1.2,
+          "ease": "inOutSine",
+          "tween": {
+            "x": "$data:pr.sweep[3].threshold"
+          },
+          "anchor": "end",
+          "offset": 0.1
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "configuration",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c13",
+          "hold": 2.2
+        }
+      ],
+      "elements": {
+        "pr": {
+          "type": "PRCurve",
+          "slot": "panel",
+          "props": {
+            "points": "$data:pr.prCurve",
+            "drawT": 0,
+            "markersT": 0,
+            "axes": {
+              "x": "$t:axis.recall",
+              "y": "$t:axis.precision"
+            },
+            "markers": [
+              {
+                "threshold": "$data:pr.sweep[2].threshold",
+                "label": "$t:curve.cutoff",
+                "colour": "dusk"
+              },
+              {
+                "threshold": "$data:pr.main.threshold",
+                "label": "$t:curve.cutoff",
+                "colour": "lime"
+              },
+              {
+                "threshold": "$data:pr.sweep[1].threshold",
+                "label": "$t:curve.cutoff",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "pr",
+          "at": "s6.c13",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "inOutSine",
+          "tween": {
+            "drawT": 1
+          }
+        },
+        {
+          "target": "pr",
+          "at": "s6.c13",
+          "offset": 2.6,
+          "dur": 1.6,
+          "ease": "linear",
+          "tween": {
+            "markersT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c14",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c15",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.spam.title",
+                "tag": "$t:card.spam.tag",
+                "body": "$t:card.spam.body",
+                "colour": "peach"
+              },
+              {
+                "title": "$t:card.screen.title",
+                "tag": "$t:card.screen.tag",
+                "body": "$t:card.screen.body",
+                "colour": "coral"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s7.c14",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s7.c15",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c16"
+        },
+        {
+          "id": "s8.c17",
+          "hold": 0.4,
+          "vars": {
+            "f1": {
+              "ref": "$data:pr.main.f1",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "bars": {
+          "type": "BarCompare",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "max": 1,
+            "show": "percent",
+            "bars": [
+              {
+                "label": "$t:hud.precisionWord",
+                "value": "$data:pr.main.precision",
+                "colour": "peach"
+              },
+              {
+                "label": "$t:hud.recallWord",
+                "value": "$data:pr.main.recall",
+                "colour": "coral"
+              },
+              {
+                "label": "F1",
+                "value": "$data:pr.main.f1",
+                "colour": "aqua"
+              }
+            ]
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 42,
+            "parts": [
+              {
+                "text": "F",
+                "sub": "1"
+              },
+              {
+                "text": " = 2 × P × R ÷ (P + R)"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "F1 =",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:pr.main.f1"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "bars",
+          "at": "s8.c16",
+          "offset": 0.2,
+          "dur": 2.4,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s8.c16",
+          "offset": 0.5,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s8.c17",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c18",
+          "hold": 0.2
+        },
+        {
+          "id": "s9.c19",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c20",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c18",
+          "offset": 0.1,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "card",
+          "at": "s9.c19",
+          "offset": 0.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

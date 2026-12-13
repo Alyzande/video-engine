@@ -7,7 +7,7 @@ import { metricValue } from "../src/engine/registry";
 
 const { lesson, data, strings } = loadFromDisk("kmeans", "en");
 
-describe.each(["kmeans", "linreg", "gd"])("lesson definition: %s", (dir) => {
+describe.each(["kmeans", "linreg", "gd", "pr"])("lesson definition: %s", (dir) => {
   const { lesson, data, strings } = loadFromDisk(dir, "en");
   it("every element/action reference resolves and every action targets a real element and cue", () => {
     for (const s of lesson.scenes) {
@@ -120,5 +120,16 @@ describe("captions", () => {
     const chunks = chunkCaption("After 32 steps, its slope is within £0.01 per m² of the exact answer from the formula. Then it stops.");
     expect(chunks.some((c) => c.includes("£0.01"))).toBe(true);
     expect(chunks.every((c) => !c.startsWith("01"))).toBe(true);
+  });
+});
+
+describe("precision and recall readouts", () => {
+  const { data } = loadFromDisk("pr", "en");
+  const pr = data.pr as any;
+  it("the table readout equals the true precision and recall at every sweep cut-off", () => {
+    for (const c of pr.sweep) {
+      expect(metricValue({ table: { x: pr.table.threshold, y: pr.table.precision }, x: c.threshold })).toBeCloseTo(c.precision, 9);
+      expect(metricValue({ table: { x: pr.table.threshold, y: pr.table.recall }, x: c.threshold })).toBeCloseTo(c.recall, 9);
+    }
   });
 });

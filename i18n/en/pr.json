@@ -1,0 +1,203 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Precision and Recall",
+ "lesson.titleHighlight": "Recall",
+ "category": "Model evaluation",
+ "thumb.title": "Why 99% accuracy can be useless",
+ "thumb.highlight": "99% accuracy",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why accuracy misleads when one class is rare.",
+ "obj.2": "Compute precision and recall from a confusion matrix.",
+ "obj.3": "Choose a cut-off from the costs of false positives and false negatives; summarise with F1.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "The metrics",
+ "stage.mechanism": "The cut-off",
+ "stage.configuration": "Trade-off",
+ "stage.application": "In practice",
+ "stage.limitations": "Limitations",
+ "stage.summary": "Recap",
+ "hud.never": "ACCURACY",
+ "hud.precision": "PRECISION",
+ "hud.recall": "RECALL",
+ "hud.precisionWord": "Precision",
+ "hud.recallWord": "Recall",
+ "grid.tp": "TP",
+ "grid.fp": "FP",
+ "grid.fn": "FN",
+ "grid.tn": "TN",
+ "grid.fraud": "FRAUD",
+ "grid.good": "GOOD",
+ "grid.flagged": "FLAGGED",
+ "grid.notFlagged": "NOT FLAGGED",
+ "eq.precision": "precision",
+ "eq.recall": "recall",
+ "curve.good": "Good payments",
+ "curve.fraud": "Fraud",
+ "curve.cutoff": "CUT-OFF",
+ "axis.score": "Risk score",
+ "axis.recall": "Recall",
+ "axis.precision": "Precision",
+ "card.spam.title": "Spam filter",
+ "card.spam.tag": "PRECISION",
+ "card.spam.body": "A false alarm bins a real email.",
+ "card.screen.title": "Diabetes screening",
+ "card.screen.tag": "RECALL",
+ "card.screen.body": "A false alarm means a second test. A missed case goes untreated.",
+ "s2.label": "Four outcomes",
+ "s2.title": "Split the predictions four ways",
+ "s2.highlight": "four ways",
+ "s3.label": "Precision",
+ "s3.title": "Of those flagged, how many?",
+ "s3.highlight": "flagged",
+ "s4.label": "Recall",
+ "s4.title": "Of all fraud, how much caught?",
+ "s4.highlight": "caught",
+ "s5.label": "The cut-off",
+ "s5.title": "Choose the cut-off",
+ "s5.highlight": "cut-off",
+ "s6.label": "Trade-off",
+ "s6.title": "You can't max out both",
+ "s6.highlight": "both",
+ "s7.label": "In practice",
+ "s7.title": "Which mistake costs more?",
+ "s7.highlight": "costs more",
+ "s8.label": "One number",
+ "s8.title": "The F1 score",
+ "s8.highlight": "F1",
+ "s9.label": "Recap",
+ "s9.title": "Precision and recall in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Accuracy misleads when one class is rare",
+ "s9.i2": "Precision: of those flagged, how many were right",
+ "s9.i3": "Recall: of all positives, how many were caught",
+ "s9.i4": "Set the cut-off by the cost of each mistake",
+ "s1.c1": {
+  "say": "Imagine {n} card payments, and {fraud} of them are fraud.",
+  "emphasis": [
+   "fraud"
+  ]
+ },
+ "s1.c2": {
+  "say": "A model that says \"never fraud\" is {baseline} accurate, and completely useless.",
+  "emphasis": [
+   "completely useless"
+  ]
+ },
+ "s2.c3": {
+  "say": "So split the predictions four ways.",
+  "emphasis": [
+   "four ways"
+  ]
+ },
+ "s2.c4": {
+  "say": "Fraud caught: true positives. Good payments flagged: false positives.",
+  "emphasis": [
+   "true positives",
+   "false positives"
+  ]
+ },
+ "s2.c5": {
+  "say": "Fraud missed: false negatives. And good payments left alone: true negatives.",
+  "emphasis": [
+   "false negatives",
+   "true negatives"
+  ]
+ },
+ "s3.c6": {
+  "say": "Precision asks: of the payments we flagged, how many really were fraud?",
+  "emphasis": [
+   "Precision"
+  ]
+ },
+ "s3.c7": {
+  "say": "Here, {tp} of {flagged}: {precision}.",
+  "emphasis": [
+   "{precision}"
+  ]
+ },
+ "s4.c8": {
+  "say": "Recall asks: of all the fraud, how much did we catch?",
+  "emphasis": [
+   "Recall"
+  ]
+ },
+ "s4.c9": {
+  "say": "Here, {tp} of {positives}: {recall}.",
+  "emphasis": [
+   "{recall}"
+  ]
+ },
+ "s5.c10": {
+  "say": "The model gives each payment a risk score, and we choose the cut-off.",
+  "emphasis": [
+   "cut-off"
+  ]
+ },
+ "s5.c11": {
+  "say": "Lower it, and we catch more fraud, but flag more good customers.",
+  "emphasis": [
+   "Lower"
+  ]
+ },
+ "s5.c12": {
+  "say": "Raise it, and we flag fewer good customers, but miss more fraud.",
+  "emphasis": [
+   "Raise"
+  ]
+ },
+ "s6.c13": {
+  "say": "You can't usually max out both. This curve shows the trade-off.",
+  "emphasis": [
+   "trade-off"
+  ]
+ },
+ "s7.c14": {
+  "say": "A spam filter needs high precision, so real emails aren't binned.",
+  "emphasis": [
+   "high precision"
+  ]
+ },
+ "s7.c15": {
+  "say": "Screening for a common condition, like diabetes, needs high recall: a false alarm means a second test, but a missed case goes untreated.",
+  "emphasis": [
+   "high recall"
+  ]
+ },
+ "s8.c16": {
+  "say": "To sum up both in one number, use the F1 score, a balance of the two.",
+  "emphasis": [
+   "F1 score"
+  ]
+ },
+ "s8.c17": {
+  "say": "Here, F1 is {f1}.",
+  "emphasis": [
+   "{f1}"
+  ]
+ },
+ "s9.c18": {
+  "say": "Recap: accuracy can mislead when one class is rare.",
+  "emphasis": [
+   "rare"
+  ]
+ },
+ "s9.c19": {
+  "say": "Check precision and recall, and choose the cut-off for the cost of each mistake.",
+  "emphasis": [
+   "cost of each mistake"
+  ]
+ },
+ "s9.c20": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Why 99% accuracy can be useless.\n\nIn 1,000 card payments with 10 frauds, a model that never flags anything is 99% accurate, and catches nothing.\n\nPrecision asks: of the payments we flagged, how many were really fraud? Recall asks: of all the fraud, how much did we catch? Moving the cut-off trades one for the other, so choose it by the cost of each mistake: a spam filter needs precision, screening for a condition like diabetes needs recall.\n\nEvery count in the video comes from a real run, cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #ModelEvaluation #Classification #Apprenticeships"
+}

@@ -7,6 +7,10 @@ import { BarCompare } from "../components/charts/BarCompare";
 import { ContourPlot } from "../components/charts/ContourPlot";
 import { DescentView } from "../components/charts/DescentView";
 import { LossCurve } from "../components/charts/LossCurve";
+import { PaymentGrid } from "../components/charts/PaymentGrid";
+import { PRCurve } from "../components/charts/PRCurve";
+import { ScoreCurves } from "../components/charts/ScoreCurves";
+import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
 import { ScatterPlot } from "../components/charts/ScatterPlot";
 import { Equation, SummaryCard } from "../components/ui/Cards";
@@ -24,8 +28,21 @@ const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
  * A Metric's value. With `parabola: {min, centre, k}` the value is min + k·(x − centre)², from the
  * Metric's own tweenable `x` (e.g. the error total of a line tilting about the mean point; see linreg).
  * Tween `x` with the same timing as the visual it describes, and the readout is exact at every frame.
+ * With `table: {x: [...ascending], y: [...]}` the value is y at the first x ≥ the Metric's `x`
+ * (e.g. precision at a cut-off: a cut-off flags exactly what the next score at or above it flags).
  */
 export function metricValue(p: Record<string, any>): unknown {
+  if (p.table && typeof p.x === "number") {
+    const xs = p.table.x as number[];
+    let lo = 0, hi = xs.length - 1;
+    if (p.x > xs[hi]) return p.table.y[hi];
+    while (lo < hi) {
+      const mid = (lo + hi) >> 1;
+      if (xs[mid] >= p.x - 1e-12) hi = mid;
+      else lo = mid + 1;
+    }
+    return p.table.y[lo];
+  }
   if (p.parabola && typeof p.x === "number") {
     const { min, centre, k } = p.parabola as { min: number; centre: number; k: number };
     return min + k * (p.x - centre) ** 2;
@@ -39,6 +56,10 @@ export const REGISTRY: Record<string, Renderer> = {
   LossCurve: (p, c) => <LossCurve {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
   DescentView: (p, c) => <DescentView {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} lang={c.lang} />,
   ContourPlot: (p, c) => <ContourPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
+  PaymentGrid: (p, c) => <PaymentGrid {...(p as any)} width={c.width} height={c.height} />,
+  ScoreCurves: (p, c) => <ScoreCurves {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PRCurve: (p, c) => <PRCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CardPair: (p, c) => <CardPair {...(p as any)} width={c.width} height={c.height} />,
   LineChart: (p, c) => <LineChart {...(p as any)} width={c.width} height={c.height} />,
   SummaryCard: (p, c) => <SummaryCard items={p.items} reveal={p.reveal} width={c.width} height={c.height} />,
   Equation: (p) => <Equation parts={p.parts} size={p.size} />,

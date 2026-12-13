@@ -19,7 +19,7 @@ export const BarCompare: React.FC<{
   height: number;
   reveal?: number;
   max?: number;
-  show?: "share" | "value";
+  show?: "share" | "value" | "percent";
   lang?: string;
 }> = ({ bars, width, height, reveal = 1, max, show = "share", lang = "en" }) => {
   const side = 64;
@@ -36,7 +36,7 @@ export const BarCompare: React.FC<{
         const c = colourOf(b.colour);
         const y = top + i * rowH;
         const w = (trackW * b.value) / full;
-        const label = show === "share" ? formatNumber(b.value / bars[0].value, "percent0", lang) : formatNumber(b.value, "int", lang);
+        const label = show === "share" ? formatNumber(b.value / bars[0].value, "percent0", lang) : show === "percent" ? formatNumber(b.value, "percent0", lang) : formatNumber(b.value, "int", lang);
         return (
           <g key={i} opacity={0.25 + 0.75 * Math.min(1, t * 3)}>
             <text x={side} y={y + 40} fill={colours.text.warm} fontFamily={fonts.sans} fontWeight={700} fontSize={type.body - 6}>

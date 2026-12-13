@@ -9,6 +9,9 @@ import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
 import linregData from "../data/generated/linreg.json";
+import prData from "../data/generated/pr.json";
+import prEn from "../i18n/en/pr.json";
+import prLesson from "../lessons/pr/pr.lesson.json";
 import linregEn from "../i18n/en/linreg.json";
 import linregLesson from "../lessons/linreg/linreg.lesson.json";
 import { Lesson, LessonSchema, Strings } from "./engine/schema";
@@ -34,6 +37,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: gdLesson,
     data: { gd: gdData },
     strings: { en: gdEn as Strings },
+  },
+  "ml.evaluation.pr": {
+    lesson: prLesson,
+    data: { pr: prData },
+    strings: { en: prEn as Strings },
   },
 };
 
