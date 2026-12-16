@@ -43,7 +43,7 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | The neuron | greenhouse vent: temperature and humidity | Farming |
 | Support vector machines | motor bearings: vibration and temperature, healthy or failing | Manufacturing |
 | Missing data | car insurance applications with blank income | Insurance |
-| Backpropagation | mobile game: will a new player come back tomorrow? | Gaming |
+| Backpropagation | online applications to a government service: will this one need a follow-up? | Civil service |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.

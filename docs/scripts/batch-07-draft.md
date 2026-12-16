@@ -4,7 +4,7 @@ Three more explainers in English, in the same format as before: about 1½–2 mi
 
 Each script stands alone: no references to other videos in the series.
 
-New sectors this batch, to keep the range wide: manufacturing (machine maintenance), insurance (application forms) and mobile gaming (player retention).
+New sectors this batch, to keep the range wide: manufacturing (machine maintenance), insurance (application forms) and the civil service (online applications to a government service).
 
 ---
 
@@ -134,16 +134,16 @@ New sectors this batch, to keep the range wide: manufacturing (machine maintenan
 
 **Scene 1 · The question**
 
-*A small network: two inputs (minutes played, levels completed on a player's first day of a mobile game), a hidden layer of {nHidden} neurons, and one output: the chance the player comes back tomorrow. Each connection is a line labelled with its weight.*
+*A small network: two inputs (minutes spent on an online application form for a government service, and how many answers were changed), a hidden layer of {nHidden} neurons, and one output: the chance the application will need a follow-up because something is missing or unclear. Each connection is a line labelled with its weight.*
 
-1. A mobile game wants to predict which new players will come back tomorrow. This small neural network has {nWeights} weights, all set at random.
+1. A government service wants to spot online applications that will need a follow-up, so staff can help sooner. This small neural network has {nWeights} weights, all set at random.
 2. How does it learn which weights to change?
 
 **Scene 2 · The forward pass**
 
-*One player's numbers flow left to right; each neuron lights up with its value. The output reads {p0}. The player did come back, so the right answer is 1.*
+*One application's numbers flow left to right; each neuron lights up with its value. The output reads {p0}. This application did need a follow-up, so the right answer is 1.*
 
-3. First, a player's data flows forward through the network. It predicts {p0}. This player did come back.
+3. First, one application's data flows forward through the network. It predicts {p0}. This application did need a follow-up.
 4. The loss measures how wrong that is: here, {loss0}.
 
 **Scene 3 · Who's to blame?**
@@ -161,16 +161,16 @@ New sectors this batch, to keep the range wide: manufacturing (machine maintenan
 
 **Scene 5 · The update**
 
-*Each weight moves a small step against its gradient: thicker or thinner lines, labels changing. The prediction for the same player rises from {p0} to {p1}.*
+*Each weight moves a small step against its gradient: thicker or thinner lines, labels changing. The prediction for the same application rises from {p0} to {p1}.*
 
 8. Then every weight takes a small step in the direction that lowers the loss. The step size is the learning rate.
-9. Run the same player through again, and the prediction rises from {p0} to {p1}.
+9. Run the same application through again, and the prediction rises from {p0} to {p1}.
 
 **Scene 6 · Repeat**
 
-*Forward, backward, update, over all {nPlayers} players, many times. A loss curve falls from {lossStart} to {lossEnd}; accuracy rises to {accuracy}.*
+*Forward, backward, update, over all {nApplications} applications, many times. A loss curve falls from {lossStart} to {lossEnd}; accuracy rises to {accuracy}.*
 
-10. Repeat for every player, many times over. The loss falls from {lossStart} to {lossEnd}.
+10. Repeat for every application, many times over. The loss falls from {lossStart} to {lossEnd}.
 
 **Scene 7 · Why it matters**
 
@@ -188,7 +188,19 @@ New sectors this batch, to keep the range wide: manufacturing (machine maintenan
 
 ---
 
-## Questions for you
+## Decisions (review)
+
+1. Backpropagation: not a mobile game. Now online applications to a government service (civil service).
+2. Support vector machines: show the clearest visual, the points lifting into 3D for the kernel trick.
+
+## Still open
+
+1. **Sectors:** manufacturing (support vector machines) and insurance (missing data). Happy with these?
+2. **Missing data, scene 3:** name the textbook terms (missing completely at random, at random, not at random), or keep plain words as drafted?
+3. **Backpropagation:** one on-screen chain-rule equation, or formula-free as drafted?
+4. **Batch 8 proposal:** naive Bayes, encoding categories, and optimisers (SGD, momentum, Adam). OK?
+
+## Original questions
 
 1. **Sectors:** factory machine maintenance (support vector machines), car insurance applications (missing data) and a mobile game (backpropagation). Happy with these?
 2. **Support vector machines, scene 5:** the kernel trick shown as points lifting into 3D. It's the clearest picture, but a 3D view is harder to read on a phone. Keep it, or show only the curved boundary on the flat chart?
