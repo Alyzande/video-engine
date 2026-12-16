@@ -15,7 +15,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | 🟡 all three rendered (deliverables 17–19, awaiting review) · [batch-07-draft.md](scripts/batch-07-draft.md) |
-| 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | ✅ topics approved · scripts next |
+| 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 📝 scripts drafted, with Alyzande for review · [batch-08-draft.md](scripts/batch-08-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -45,6 +45,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Support vector machines | motor bearings: vibration and temperature, healthy or failing | Manufacturing |
 | Missing data | car insurance applications with blank income | Insurance |
 | Backpropagation | online applications to a government service: will this one need a follow-up? | Civil service |
+| Naive Bayes | broadband help-desk messages: billing or fault? | Telecoms |
+| Encoding categories | job adverts: region, contract, seniority, job title → salary | Recruitment |
+| Optimisers | water company: tomorrow's demand (the error landscape) | Water supply |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -69,7 +72,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 11. Train/test splits and data leakage 🟡 (batch 3)
 12. Feature scaling ★ 🟡 (batch 4)
 13. Missing data 🟡 (batch 7)
-14. Encoding categories (batch 8)
+14. Encoding categories 📝 (batch 8)
 15. Outliers ★ ○
 16. Feature engineering ○
 17. Imbalanced classes ○
@@ -83,7 +86,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 23. Random forests 🟡 (batch 5)
 24. Gradient boosting 🟡 (batch 6)
 25. Support vector machines 🟡 (batch 7)
-26. Naive Bayes (batch 8)
+26. Naive Bayes 📝 (batch 8)
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
 28. Regularisation ○
 29. Loss functions ★ ○
@@ -106,7 +109,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Deep learning (5, reduced from 8)*: five topics confirmed
 41. The neuron, the perceptron and activation functions 🟡 (batch 6)
 42. Backpropagation 🟡 (batch 7)
-43. Optimisers: SGD, momentum, Adam ★ (batch 8)
+43. Optimisers: SGD, momentum, Adam ★ 📝 (batch 8)
 44. Convolutional networks (CNNs) ○
 45. Attention and transformers (with embeddings) ○
 
