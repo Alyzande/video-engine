@@ -1,0 +1,801 @@
+{
+  "id": "ml.deep.backprop",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "ml.deep.neuron",
+    "ml.optimisation.gd"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "backprop": "data/generated/backprop.json"
+  },
+  "references": [
+    {
+      "title": "Rumelhart, D. E., Hinton, G. E. and Williams, R. J. (1986). Learning representations by back-propagating errors. Nature 323",
+      "url": "https://doi.org/10.1038/323533a0"
+    },
+    {
+      "title": "Goodfellow, Bengio and Courville (2016). Deep Learning, section 6.5: Back-propagation",
+      "url": "https://www.deeplearningbook.org/contents/mlp.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c7",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "nWeights": {
+              "ref": "$data:backprop.nWeights",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "BackpropNet",
+          "slot": "panel",
+          "props": {
+            "P0": "$data:backprop.P0",
+            "P1": "$data:backprop.P1",
+            "G": "$data:backprop.G",
+            "h0": "$data:backprop.h0",
+            "h1": "$data:backprop.h1",
+            "p0": "$data:backprop.p0",
+            "p1": "$data:backprop.p1",
+            "inputs": [
+              {
+                "label": "$t:net.minutes",
+                "value": "9 min"
+              },
+              {
+                "label": "$t:net.changes",
+                "value": "11"
+              }
+            ],
+            "labels": {
+              "output": "$t:net.output",
+              "answer": "$t:net.answer",
+              "slope": "$t:net.slope",
+              "blame": "$t:net.blame"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.weights",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:backprop.nWeights"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.apps",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:backprop.n"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 1.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 4.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "vars": {
+            "p0": {
+              "ref": "$data:backprop.p0",
+              "format": "fixed2"
+            }
+          }
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8,
+          "vars": {
+            "loss0": {
+              "ref": "$data:backprop.loss0",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "BackpropNet",
+          "slot": "panel",
+          "props": {
+            "P0": "$data:backprop.P0",
+            "P1": "$data:backprop.P1",
+            "G": "$data:backprop.G",
+            "h0": "$data:backprop.h0",
+            "h1": "$data:backprop.h1",
+            "p0": "$data:backprop.p0",
+            "p1": "$data:backprop.p1",
+            "inputs": [
+              {
+                "label": "$t:net.minutes",
+                "value": "9 min"
+              },
+              {
+                "label": "$t:net.changes",
+                "value": "11"
+              }
+            ],
+            "labels": {
+              "output": "$t:net.output",
+              "answer": "$t:net.answer",
+              "slope": "$t:net.slope",
+              "blame": "$t:net.blame"
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.pred",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:backprop.p0"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.loss",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:backprop.loss0"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s2.c3",
+          "offset": 0.4,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "forwardT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 3.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "n",
+          "at": "s2.c3",
+          "offset": 6.2,
+          "dur": 0.5,
+          "tween": {
+            "answerT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c4",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "BackpropNet",
+          "slot": "panel",
+          "props": {
+            "P0": "$data:backprop.P0",
+            "P1": "$data:backprop.P1",
+            "G": "$data:backprop.G",
+            "h0": "$data:backprop.h0",
+            "h1": "$data:backprop.h1",
+            "p0": "$data:backprop.p0",
+            "p1": "$data:backprop.p1",
+            "inputs": [
+              {
+                "label": "$t:net.minutes",
+                "value": "9 min"
+              },
+              {
+                "label": "$t:net.changes",
+                "value": "11"
+              }
+            ],
+            "labels": {
+              "output": "$t:net.output",
+              "answer": "$t:net.answer",
+              "slope": "$t:net.slope",
+              "blame": "$t:net.blame"
+            },
+            "forwardT": 1,
+            "answerT": 1
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.loss",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 1,
+            "value": "$data:backprop.loss0"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s3.c5",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "blameT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c6"
+        },
+        {
+          "id": "s4.c7",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "BackpropNet",
+          "slot": "panel",
+          "props": {
+            "P0": "$data:backprop.P0",
+            "P1": "$data:backprop.P1",
+            "G": "$data:backprop.G",
+            "h0": "$data:backprop.h0",
+            "h1": "$data:backprop.h1",
+            "p0": "$data:backprop.p0",
+            "p1": "$data:backprop.p1",
+            "inputs": [
+              {
+                "label": "$t:net.minutes",
+                "value": "9 min"
+              },
+              {
+                "label": "$t:net.changes",
+                "value": "11"
+              }
+            ],
+            "labels": {
+              "output": "$t:net.output",
+              "answer": "$t:net.answer",
+              "slope": "$t:net.slope",
+              "blame": "$t:net.blame"
+            },
+            "forwardT": 1,
+            "answerT": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.gradients",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": ""
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.loss",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 1,
+            "value": "$data:backprop.loss0"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hud",
+          "at": "s4.c6",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "n",
+          "at": "s4.c6",
+          "offset": 0.4,
+          "dur": 2.4,
+          "ease": "inOutSine",
+          "tween": {
+            "backwardT": 0.67
+          }
+        },
+        {
+          "target": "n",
+          "at": "s4.c7",
+          "offset": 0.6,
+          "dur": 2.0,
+          "ease": "inOutSine",
+          "tween": {
+            "backwardT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c8"
+        },
+        {
+          "id": "s5.c9",
+          "hold": 1.2,
+          "vars": {
+            "p0": {
+              "ref": "$data:backprop.p0",
+              "format": "fixed2"
+            },
+            "p1": {
+              "ref": "$data:backprop.p1",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "BackpropNet",
+          "slot": "panel",
+          "props": {
+            "P0": "$data:backprop.P0",
+            "P1": "$data:backprop.P1",
+            "G": "$data:backprop.G",
+            "h0": "$data:backprop.h0",
+            "h1": "$data:backprop.h1",
+            "p0": "$data:backprop.p0",
+            "p1": "$data:backprop.p1",
+            "inputs": [
+              {
+                "label": "$t:net.minutes",
+                "value": "9 min"
+              },
+              {
+                "label": "$t:net.changes",
+                "value": "11"
+              }
+            ],
+            "labels": {
+              "output": "$t:net.output",
+              "answer": "$t:net.answer",
+              "slope": "$t:net.slope",
+              "blame": "$t:net.blame"
+            },
+            "forwardT": 1,
+            "answerT": 1,
+            "backwardT": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.before",
+            "format": "fixed2",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:backprop.p0"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.after",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:backprop.p1"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s5.c8",
+          "offset": 0.6,
+          "dur": 2.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "updateT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "n",
+          "at": "s5.c9",
+          "offset": 0.8,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "predT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c9",
+          "offset": 2.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c10",
+          "hold": 1.4,
+          "vars": {
+            "lossStart": {
+              "ref": "$data:backprop.lossStart",
+              "format": "fixed2"
+            },
+            "lossEnd": {
+              "ref": "$data:backprop.lossEnd",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "LineChart",
+          "slot": "panel",
+          "props": {
+            "series": [
+              {
+                "points": "$data:backprop.lossPlot",
+                "colour": "#5FF0E8",
+                "label": "$t:line.loss"
+              }
+            ],
+            "xDomain": [
+              0,
+              400
+            ],
+            "yDomain": [
+              0.3,
+              0.72
+            ],
+            "xTicks": [
+              0,
+              100,
+              200,
+              300,
+              400
+            ],
+            "xLabel": "$t:axis.epochs",
+            "yLabel": "$t:axis.loss",
+            "draw": 0,
+            "padding": {
+              "top": 170,
+              "right": 60,
+              "bottom": 120,
+              "left": 96
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.lossNow",
+            "format": "fixed2",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:backprop.lossEnd"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.accuracy",
+            "format": "percent0",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:backprop.accuracy"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s6.c10",
+          "offset": 0.3,
+          "dur": 4.0,
+          "ease": "inOutSine",
+          "tween": {
+            "draw": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s6.c10",
+          "offset": 4.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c10",
+          "offset": 4.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c11"
+        },
+        {
+          "id": "s7.c12",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BigNet",
+          "slot": "panel",
+          "props": {
+            "reveal": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 40,
+            "parts": [
+              {
+                "text": "PyTorch",
+                "colour": "#FFC08A"
+              },
+              {
+                "text": "   ·   "
+              },
+              {
+                "text": "TensorFlow",
+                "colour": "#FFC08A"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s7.c11",
+          "offset": 0.1,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s7.c11",
+          "offset": 2.0,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "sweepT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s7.c12",
+          "offset": 0.3,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c14",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4",
+              "$t:s8.i5"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c13",
+          "offset": 0.1,
+          "dur": 6.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

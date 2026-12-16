@@ -14,7 +14,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
-| 7 | Support vector machines · Missing data · Backpropagation | ✅ scripts approved · support vector machines (17) and missing data (18) rendered, awaiting review; backpropagation next · [batch-07-draft.md](scripts/batch-07-draft.md) |
+| 7 | Support vector machines · Missing data · Backpropagation | 🟡 all three rendered (deliverables 17–19, awaiting review) · [batch-07-draft.md](scripts/batch-07-draft.md) |
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -105,7 +105,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Deep learning (5, reduced from 8)*: five topics confirmed
 41. The neuron, the perceptron and activation functions 🟡 (batch 6)
-42. Backpropagation 🛠 (batch 7)
+42. Backpropagation 🟡 (batch 7)
 43. Optimisers: SGD, momentum, Adam ★ (batch 8)
 44. Convolutional networks (CNNs) ○
 45. Attention and transformers (with embeddings) ○

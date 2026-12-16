@@ -28,6 +28,7 @@ import { BoostView, EnsembleDiagram } from "../components/charts/GBParts";
 import { ActivationPlot, NeuronDiagram, NeuronPlot } from "../components/charts/NeuronParts";
 import { SVMLift, SVMView } from "../components/charts/SVMParts";
 import { AppTable, ImputeFlow, IncomeHist } from "../components/charts/MissingParts";
+import { BackpropNet, BigNet } from "../components/charts/BackpropParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
@@ -102,6 +103,8 @@ export const REGISTRY: Record<string, Renderer> = {
   AppTable: (p, c) => <AppTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   IncomeHist: (p, c) => <IncomeHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ImputeFlow: (p, c) => <ImputeFlow {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BackpropNet: (p, c) => <BackpropNet {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BigNet: (p, c) => <BigNet {...(p as any)} width={c.width} height={c.height} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,

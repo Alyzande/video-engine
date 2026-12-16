@@ -1,0 +1,63 @@
+{
+ "lesson": "ml.deep.backprop",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A government service wants to spot online applications that will need a follow-up, so staff can help sooner. This small neural network has nine weights, all set at random."
+  },
+  {
+   "id": "s1.c2",
+   "text": "How does it learn which weights to change?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "First, one application's data flows forward through the network. It predicts zero point two eight. This application did need a follow-up."
+  },
+  {
+   "id": "s2.c4",
+   "text": "The loss measures how wrong that is: here, one point two six."
+  },
+  {
+   "id": "s3.c5",
+   "text": "To improve, we need to know how much each weight is to blame. That's the gradient: how much the loss changes if we nudge that weight."
+  },
+  {
+   "id": "s4.c6",
+   "text": "Backpropagation starts at the output and works backwards, layer by layer."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Each layer passes the blame back to the layer before, multiplied by its own local slope. This is the chain rule from calculus."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Then every weight takes a small step in the direction that lowers the loss. The step size is the learning rate."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Run the same application through again, and the prediction rises from zero point two eight to zero point four nine."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Repeat for every application, many times over. The loss falls from zero point six eight to zero point four two."
+  },
+  {
+   "id": "s7.c11",
+   "text": "One backward pass gives the gradient for every weight, for about the cost of a forward pass. That's what makes networks with billions of weights trainable."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Libraries like PyTorch and TensorFlow do it automatically."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Recap: run forward to make a prediction, measure the loss, pass the blame backwards with the chain rule, and nudge every weight. Repeat."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

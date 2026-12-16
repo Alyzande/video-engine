@@ -32,6 +32,9 @@ import svmLesson from "../lessons/svm/svm.lesson.json";
 import missingData from "../data/generated/missing.json";
 import missingEn from "../i18n/en/missing.json";
 import missingLesson from "../lessons/missing/missing.lesson.json";
+import backpropData from "../data/generated/backprop.json";
+import backpropEn from "../i18n/en/backprop.json";
+import backpropLesson from "../lessons/backprop/backprop.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -154,6 +157,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: missingLesson,
     data: { missing: missingData },
     strings: { en: missingEn as Strings },
+  },
+  "ml.deep.backprop": {
+    lesson: backpropLesson,
+    data: { backprop: backpropData },
+    strings: { en: backpropEn as Strings },
   },
 };
 
