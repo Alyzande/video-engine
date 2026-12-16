@@ -193,12 +193,10 @@ New sectors this batch, to keep the range wide: manufacturing (machine maintenan
 1. Backpropagation: not a mobile game. Now online applications to a government service (civil service).
 2. Support vector machines: show the clearest visual, the points lifting into 3D for the kernel trick.
 
-## Still open
-
-1. **Sectors:** manufacturing (support vector machines) and insurance (missing data). Happy with these?
-2. **Missing data, scene 3:** name the textbook terms (missing completely at random, at random, not at random), or keep plain words as drafted?
-3. **Backpropagation:** one on-screen chain-rule equation, or formula-free as drafted?
-4. **Batch 8 proposal:** naive Bayes, encoding categories, and optimisers (SGD, momentum, Adam). OK?
+3. Sectors approved: manufacturing (support vector machines), insurance (missing data), civil service (backpropagation).
+4. Missing data: plain words; no textbook terms for the kinds of missingness.
+5. Backpropagation: no on-screen formula; the chain rule in words and arrows.
+6. Batch 8 approved: naive Bayes, encoding categories, optimisers (SGD, momentum, Adam).
 
 ## Original questions
 
