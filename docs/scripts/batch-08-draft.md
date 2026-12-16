@@ -190,7 +190,15 @@ New sectors this batch, to keep the range wide: telecoms (customer messages), re
 
 ---
 
-## Questions for you
+## Decisions (review)
+
+1. Sectors approved: telecoms help desk (naive Bayes), recruitment job adverts (encoding categories), water company demand (optimisers).
+2. Naive Bayes: keep the smoothing scene.
+3. Encoding categories: keep target encoding.
+4. Optimisers: the line saying real results vary is enough; no on-screen tag.
+5. Batch 9 approved: the normal distribution, ROC curves and AUC, convolutional neural networks (CNNs).
+
+## Original questions
 
 1. **Sectors:** a broadband help desk (naive Bayes), a recruitment agency's job adverts (encoding categories) and a water company's demand model (optimisers). Happy with these?
 2. **Naive Bayes, scene 5:** smoothing is a technical detail. Keep it, or drop it for a shorter video?
