@@ -13,7 +13,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
-| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ topics approved · scripts next. Confusion matrix goes beyond batch 2's four cells: several classes and the accuracy trap. |
+| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 📝 scripts with Alyzande for review: [batch-06-draft.md](scripts/batch-06-draft.md). Confusion matrix goes beyond batch 2's four cells: several classes and the accuracy trap. |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -71,7 +71,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 21. k-nearest neighbours ★ 🟡 (batch 5)
 22. Decision trees 🟡 (batch 3)
 23. Random forests 🟡 (batch 5)
-24. Gradient boosting (batch 6)
+24. Gradient boosting 📝 (batch 6)
 25. Support vector machines ○
 26. Naive Bayes ○
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
@@ -80,7 +80,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 30. Time series forecasting ★ ○
 
 *Evaluating models (5)*
-31. Confusion matrix (batch 6)
+31. Confusion matrix 📝 (batch 6)
 32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ ○
 34. Regression metrics: MAE, RMSE, R² ★ ○
@@ -94,7 +94,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 40. Anomaly detection ★ ○
 
 *Deep learning (5, reduced from 8)*: five topics confirmed
-41. The neuron, the perceptron and activation functions (batch 6)
+41. The neuron, the perceptron and activation functions 📝 (batch 6)
 42. Backpropagation ○
 43. Optimisers: SGD, momentum, Adam ★ ○
 44. Convolutional networks (CNNs) ○
