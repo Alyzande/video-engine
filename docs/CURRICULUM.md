@@ -45,6 +45,8 @@ Code-along versions (type 2) and the companion application series are scheduled 
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
+**Scripts stand alone:** no references to other videos ("coming up in this series", "as we saw in…", "…again"). Viewers usually see a few scattered videos, not the series in order. Name an idea if it helps ("that's overfitting"), but don't point to another video. Applies from batch 6 onwards; finished videos are not redone.
+
 ## Topics
 
 *Maths and statistics foundations (10)*

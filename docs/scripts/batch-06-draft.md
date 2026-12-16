@@ -113,7 +113,7 @@ Picks up from precision and recall (video 4), which introduced the four cells fo
 
 *Error on training days keeps falling; error on new days falls, then flattens and starts to rise. The best number of trees is marked.*
 
-11. Keep going too long and it starts fitting noise. That's overfitting again.
+11. Keep going too long and it starts fitting noise. That's overfitting.
 12. So we watch the error on validation data, and stop when it stops improving. This is called early stopping.
 
 **Scene 7 · Boosting vs a forest**
@@ -194,8 +194,7 @@ Picks up from precision and recall (video 4), which introduced the four cells fo
 *Summary card.*
 
 14. Recap: weigh the inputs, add a bias, pass it through an activation function. Stack neurons in layers for harder problems.
-15. Later in this series: how a whole network learns, with backpropagation.
-16. Follow for more machine learning, visualised.
+15. Follow for more machine learning, visualised.
 
 ---
 
@@ -214,5 +213,5 @@ Picks up from precision and recall (video 4), which introduced the four cells fo
 2. Confusion matrix: four classes (fox, badger, hedgehog, empty), a 4 × 4 grid.
 3. Gradient boosting: name the tools (XGBoost, LightGBM, CatBoost).
 4. The neuron: keep the XOR scene.
-5. The neuron, line 15: no answer given, so it now says "Later in this series" rather than "Next", since posting order mixes areas.
+5. No references to other videos in the series ("later", "as we saw", "again"): viewers usually see a few scattered videos. The neuron's trailer line is removed; gradient boosting says "That's overfitting." Applies to new videos only; finished videos are not redone.
 6. Batch 7 approved: support vector machines, missing data, backpropagation.
