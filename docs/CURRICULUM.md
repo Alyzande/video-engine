@@ -13,7 +13,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
-| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ scripts approved · confusion matrix rendered (14, awaiting review); gradient boosting next · [batch-06-draft.md](scripts/batch-06-draft.md) |
+| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ scripts approved · confusion matrix (14) and gradient boosting (15) rendered, awaiting review; the neuron next · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -77,7 +77,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 21. k-nearest neighbours ★ 🟡 (batch 5)
 22. Decision trees 🟡 (batch 3)
 23. Random forests 🟡 (batch 5)
-24. Gradient boosting 🛠 (batch 6)
+24. Gradient boosting 🟡 (batch 6)
 25. Support vector machines (batch 7)
 26. Naive Bayes ○
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)

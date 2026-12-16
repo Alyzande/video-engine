@@ -1,0 +1,113 @@
+1
+00:00:00,267 --> 00:00:03,800
+Here's a household's daily
+electricity use over 80 days,
+
+2
+00:00:03,800 --> 00:00:06,033
+against the outside temperature.
+
+3
+00:00:06,033 --> 00:00:09,533
+Can we predict tomorrow's use
+from the weather forecast?
+
+4
+00:00:10,100 --> 00:00:16,000
+Gradient boosting starts with the simplest
+guess: the average, 11.0 kilowatt-hours,
+
+5
+00:00:16,000 --> 00:00:16,933
+every day.
+
+6
+00:00:16,933 --> 00:00:21,533
+Then it looks at the errors: how
+far each day is from that guess.
+
+7
+00:00:22,300 --> 00:00:26,533
+The next model is a small decision
+tree, trained to predict those errors.
+
+8
+00:00:26,533 --> 00:00:30,767
+It learns, for example, that cold
+days use more than the average.
+
+9
+00:00:31,533 --> 00:00:36,533
+We add a small part of that tree's
+answer to the prediction. Here it's 0.1.
+
+10
+00:00:36,533 --> 00:00:39,567
+This fraction is called the learning rate.
+
+11
+00:00:39,567 --> 00:00:44,000
+Small steps are safer: no
+single tree gets to dominate.
+
+12
+00:00:44,767 --> 00:00:45,500
+Then repeat.
+
+13
+00:00:45,500 --> 00:00:50,867
+Each new tree learns the errors that are
+left, and the curve fits better and better.
+
+14
+00:00:50,867 --> 00:00:57,233
+After 28 trees, the average error
+falls from 2.2 to 0.7 kilowatt-hours.
+
+15
+00:00:58,200 --> 00:01:02,767
+Keep going too long and it starts
+fitting noise. That's overfitting.
+
+16
+00:01:03,000 --> 00:01:07,833
+So we watch the error on validation
+data, and stop when it stops improving.
+
+17
+00:01:07,833 --> 00:01:10,367
+This is called early stopping.
+
+18
+00:01:11,533 --> 00:01:15,233
+A random forest grows its trees
+independently and averages them.
+
+19
+00:01:15,233 --> 00:01:20,167
+Boosting grows them one after another,
+each fixing the last one's mistakes.
+
+20
+00:01:21,133 --> 00:01:24,400
+Libraries like XGBoost
+and LightGBM make it fast,
+
+21
+00:01:24,400 --> 00:01:28,633
+and it's often the strongest
+model for tables of data.
+
+22
+00:01:29,600 --> 00:01:35,700
+Recap: start with the average, fit a small
+tree to the errors, add a little of it,
+
+23
+00:01:35,700 --> 00:01:38,900
+repeat, and stop before it overfits.
+
+24
+00:01:38,900 --> 00:01:42,033
+Follow for more machine
+learning, visualised.

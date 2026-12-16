@@ -1,0 +1,185 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Gradient boosting",
+ "lesson.titleHighlight": "boosting",
+ "category": "Supervised learning",
+ "thumb.title": "Each tree fixes the last one's mistakes",
+ "thumb.highlight": "mistakes",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe boosting as a sequence of small trees, each fitted to the errors left by the ones before.",
+ "obj.2": "Explain the learning rate and why small steps help.",
+ "obj.3": "Use validation error and early stopping to choose the number of trees.",
+ "stage.hook": "The question",
+ "stage.definition": "Start simple",
+ "stage.principle": "A tree for the errors",
+ "stage.mechanism": "Add a little",
+ "stage.limitations": "When to stop",
+ "stage.application": "Boosting vs a forest",
+ "stage.configuration": "In practice",
+ "stage.summary": "Recap",
+ "axis.temp": "OUTSIDE TEMPERATURE (°C)",
+ "axis.kwh": "kWh / DAY",
+ "axis.errors": "ERRORS",
+ "axis.tree": "NEXT TREE",
+ "axis.ghost": "WHOLE TREE ADDED",
+ "axis.trees": "NUMBER OF TREES",
+ "axis.err": "AVERAGE ERROR (kWh)",
+ "hud.days": "DAYS",
+ "hud.average": "AVERAGE kWh",
+ "hud.trainErr": "AVG ERROR kWh",
+ "hud.lr": "LEARNING RATE",
+ "hud.trees": "TREES",
+ "hud.best": "BEST NO. OF TREES",
+ "eq.new": "new prediction",
+ "eq.old": "old",
+ "eq.tree": "tree",
+ "line.train": "Training days",
+ "line.val": "New days (validation)",
+ "line.best": "Stop here",
+ "ens.forest": "RANDOM FOREST",
+ "ens.forestNote": "Independent trees, side by side",
+ "ens.boost": "GRADIENT BOOSTING",
+ "ens.boostNote": "Small trees in a chain",
+ "ens.average": "AVERAGE",
+ "ens.plus": "fixes",
+ "card.tools.title": "Popular libraries",
+ "card.tools.tag": "TOOLS",
+ "card.tools.body": "XGBoost\nLightGBM\nCatBoost",
+ "card.use.title": "Where it shines",
+ "card.use.tag": "TABLES OF DATA",
+ "card.use.body": "Prices, risk,\ndemand, churn",
+ "s1.label": "The question",
+ "s1.title": "Gradient boosting",
+ "s1.highlight": "boosting",
+ "s1.c1": {
+  "say": "Here's a household's daily electricity use over {n} days, against the outside temperature.",
+  "emphasis": [
+   "electricity"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can we predict tomorrow's use from the weather forecast?",
+  "emphasis": [
+   "predict"
+  ]
+ },
+ "s2.label": "Start simple",
+ "s2.title": "Start with the average",
+ "s2.highlight": "average",
+ "s2.c3": {
+  "say": "Gradient boosting starts with the simplest guess: the average, {mean} kilowatt-hours, every day.",
+  "emphasis": [
+   "average"
+  ]
+ },
+ "s2.c4": {
+  "say": "Then it looks at the errors: how far each day is from that guess.",
+  "emphasis": [
+   "errors"
+  ]
+ },
+ "s3.label": "A tree for the errors",
+ "s3.title": "Fit a tree to the errors",
+ "s3.highlight": "errors",
+ "s3.c5": {
+  "say": "The next model is a small decision tree, trained to predict those errors.",
+  "emphasis": [
+   "errors"
+  ]
+ },
+ "s3.c6": {
+  "say": "It learns, for example, that cold days use more than the average.",
+  "emphasis": [
+   "cold"
+  ]
+ },
+ "s4.label": "Add a little",
+ "s4.title": "Add a little of it",
+ "s4.highlight": "a little",
+ "s4.c7": {
+  "say": "We add a small part of that tree's answer to the prediction. Here it's {learningRate}. This fraction is called the learning rate.",
+  "emphasis": [
+   "learning rate"
+  ]
+ },
+ "s4.c8": {
+  "say": "Small steps are safer: no single tree gets to dominate.",
+  "emphasis": [
+   "safer"
+  ]
+ },
+ "s5.label": "Repeat",
+ "s5.title": "Then repeat",
+ "s5.highlight": "repeat",
+ "s5.c9": {
+  "say": "Then repeat. Each new tree learns the errors that are left, and the curve fits better and better.",
+  "emphasis": [
+   "errors that are left"
+  ]
+ },
+ "s5.c10": {
+  "say": "After {nTrees} trees, the average error falls from {errStart} to {errEnd} kilowatt-hours.",
+  "emphasis": [
+   "{errEnd}"
+  ]
+ },
+ "s6.label": "When to stop",
+ "s6.title": "Know when to stop",
+ "s6.highlight": "stop",
+ "s6.c11": {
+  "say": "Keep going too long and it starts fitting noise. That's overfitting.",
+  "emphasis": [
+   "overfitting"
+  ]
+ },
+ "s6.c12": {
+  "say": "So we watch the error on validation data, and stop when it stops improving. This is called early stopping.",
+  "emphasis": [
+   "early stopping"
+  ]
+ },
+ "s7.label": "Boosting vs a forest",
+ "s7.title": "Side by side, or in a chain",
+ "s7.highlight": "in a chain",
+ "s7.c13": {
+  "say": "A random forest grows its trees independently and averages them. Boosting grows them one after another, each fixing the last one's mistakes.",
+  "emphasis": [
+   "one after another"
+  ]
+ },
+ "s8.label": "In practice",
+ "s8.title": "Gradient boosting in practice",
+ "s8.highlight": "in practice",
+ "s8.c14": {
+  "say": "Libraries like XGBoost and LightGBM make it fast, and it's often the strongest model for tables of data.",
+  "emphasis": [
+   "tables of data"
+  ]
+ },
+ "s9.label": "Recap",
+ "s9.title": "Gradient boosting in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Start with the average",
+ "s9.i2": "Fit a small tree to the errors",
+ "s9.i3": "Add a little of it (learning rate)",
+ "s9.i4": "Repeat",
+ "s9.i5": "Stop before it overfits",
+ "s9.c15": {
+  "say": "Recap: start with the average, fit a small tree to the errors, add a little of it, repeat, and stop before it overfits.",
+  "emphasis": [
+   "stop"
+  ]
+ },
+ "s9.c16": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Each tree fixes the last one's mistakes.\n\nThat's gradient boosting in one line. Here it predicts a household's daily electricity use from the outside temperature:\n\n→ Start with the average, 11.0 kWh, every day\n→ Fit a small decision tree to the errors, not to the usage\n→ Add a little of that tree's answer (the learning rate, here 0.1)\n→ Repeat: each new tree learns the errors that are left\n→ Watch the error on validation data and stop when it stops improving (early stopping)\n\nAfter 28 trees the average training error falls from 2.2 to 0.7 kWh. Keep going to 300 and the training error keeps falling, but the error on new days rises again. That's overfitting.\n\nA random forest grows its trees side by side and averages them. Boosting grows them in a chain, each one correcting the last. Libraries like XGBoost, LightGBM and CatBoost make it fast, and it's often the strongest model for tables of data.\n\nIllustrative data. Built with scikit-learn's GradientBoostingRegressor.\n\n#MachineLearning #DataScience #GradientBoosting #XGBoost #MLEngineering #Apprenticeship"
+}

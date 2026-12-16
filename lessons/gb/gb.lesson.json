@@ -1,0 +1,1018 @@
+{
+  "id": "ml.supervised.gb",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "ml.supervised.dtree",
+    "ml.supervised.forest"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "gb": "data/generated/gb.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Gradient-boosted trees",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html#gradient-boosted-trees"
+    },
+    {
+      "title": "Friedman, J. H. (2001). Greedy function approximation: a gradient boosting machine. Annals of Statistics 29(5)",
+      "url": "https://doi.org/10.1214/aos/1013203451"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c10",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:gb.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BoostView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:gb.points",
+            "curves": "$data:gb.curves",
+            "residualsByStage": "$data:gb.residualsByStage",
+            "rounds": "$data:gb.rounds",
+            "grid": "$data:gb.grid",
+            "domain": "$data:gb.config.domain",
+            "finalCurve": "$data:gb.bestCurve",
+            "learningRate": "$data:gb.learningRate",
+            "xTicks": [
+              0,
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.kwh",
+              "errors": "$t:axis.errors",
+              "tree": "$t:axis.tree",
+              "ghost": "$t:axis.ghost"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.days",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:gb.n"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "vars": {
+            "mean": {
+              "ref": "$data:gb.mean",
+              "format": "fixed1"
+            }
+          }
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BoostView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:gb.points",
+            "curves": "$data:gb.curves",
+            "residualsByStage": "$data:gb.residualsByStage",
+            "rounds": "$data:gb.rounds",
+            "grid": "$data:gb.grid",
+            "domain": "$data:gb.config.domain",
+            "finalCurve": "$data:gb.bestCurve",
+            "learningRate": "$data:gb.learningRate",
+            "xTicks": [
+              0,
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.kwh",
+              "errors": "$t:axis.errors",
+              "tree": "$t:axis.tree",
+              "ghost": "$t:axis.ghost"
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.average",
+            "format": "fixed1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:gb.mean"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.trainErr",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 0,
+            "x": 0,
+            "table": {
+              "x": "$data:gb.stageIndex",
+              "y": "$data:gb.trainErrShown"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s2.c3",
+          "offset": 0.6,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 1.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "b",
+          "at": "s2.c4",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "residT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c4",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BoostView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:gb.points",
+            "curves": "$data:gb.curves",
+            "residualsByStage": "$data:gb.residualsByStage",
+            "rounds": "$data:gb.rounds",
+            "grid": "$data:gb.grid",
+            "domain": "$data:gb.config.domain",
+            "finalCurve": "$data:gb.bestCurve",
+            "learningRate": "$data:gb.learningRate",
+            "xTicks": [
+              0,
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.kwh",
+              "errors": "$t:axis.errors",
+              "tree": "$t:axis.tree",
+              "ghost": "$t:axis.ghost"
+            },
+            "curveT": 1,
+            "residT": 1
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.trainErr",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 1,
+            "x": 0,
+            "table": {
+              "x": "$data:gb.stageIndex",
+              "y": "$data:gb.trainErrShown"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 0.2,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "lowerT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 1.8,
+          "dur": 1.0,
+          "tween": {
+            "treeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c7",
+          "vars": {
+            "learningRate": {
+              "ref": "$data:gb.learningRate",
+              "format": "fixed1"
+            }
+          }
+        },
+        {
+          "id": "s4.c8",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BoostView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:gb.points",
+            "curves": "$data:gb.curves",
+            "residualsByStage": "$data:gb.residualsByStage",
+            "rounds": "$data:gb.rounds",
+            "grid": "$data:gb.grid",
+            "domain": "$data:gb.config.domain",
+            "finalCurve": "$data:gb.bestCurve",
+            "learningRate": "$data:gb.learningRate",
+            "xTicks": [
+              0,
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.kwh",
+              "errors": "$t:axis.errors",
+              "tree": "$t:axis.tree",
+              "ghost": "$t:axis.ghost"
+            },
+            "curveT": 1,
+            "residT": 1,
+            "lowerT": 1,
+            "treeT": 1
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.trainErr",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 1,
+            "x": 0,
+            "table": {
+              "x": "$data:gb.stageIndex",
+              "y": "$data:gb.trainErrShown"
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.lr",
+            "format": "fixed1",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:gb.learningRate"
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 38,
+            "parts": [
+              {
+                "text": "$t:eq.new",
+                "colour": "#5FF0E8"
+              },
+              {
+                "text": " = "
+              },
+              {
+                "text": "$t:eq.old"
+              },
+              {
+                "text": " + "
+              },
+              {
+                "text": "0.1",
+                "colour": "#C6F26B"
+              },
+              {
+                "text": " × "
+              },
+              {
+                "text": "$t:eq.tree",
+                "colour": "#FFD36B"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s4.c7",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "ghostT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s4.c7",
+          "offset": 1.0,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "b",
+          "at": "s4.c7",
+          "offset": 2.2,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "stage": 1,
+            "ghostT": 0
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c7",
+          "offset": 2.2,
+          "dur": 1.6,
+          "tween": {
+            "x": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s4.c7",
+          "offset": 3.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "vars": {
+            "nShow": {
+              "ref": "$data:gb.config.showRounds",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s5.c10",
+          "hold": 1.0,
+          "vars": {
+            "nTrees": {
+              "ref": "$data:gb.bestRounds",
+              "format": "int"
+            },
+            "errStart": {
+              "ref": "$data:gb.errStart",
+              "format": "fixed1"
+            },
+            "errEnd": {
+              "ref": "$data:gb.errEnd",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BoostView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:gb.points",
+            "curves": "$data:gb.curves",
+            "residualsByStage": "$data:gb.residualsByStage",
+            "rounds": "$data:gb.rounds",
+            "grid": "$data:gb.grid",
+            "domain": "$data:gb.config.domain",
+            "finalCurve": "$data:gb.bestCurve",
+            "learningRate": "$data:gb.learningRate",
+            "xTicks": [
+              0,
+              10,
+              20,
+              30
+            ],
+            "yTicks": [
+              0,
+              5,
+              10,
+              15,
+              20,
+              25
+            ],
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.kwh",
+              "errors": "$t:axis.errors",
+              "tree": "$t:axis.tree",
+              "ghost": "$t:axis.ghost"
+            },
+            "curveT": 1,
+            "residT": 1,
+            "lowerT": 1,
+            "treeT": 1,
+            "stage": 1
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.trainErr",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 1,
+            "x": 1,
+            "table": {
+              "x": "$data:gb.stageIndex",
+              "y": "$data:gb.trainErrShown"
+            }
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.trees",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 1,
+            "x": 1,
+            "table": {
+              "x": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "y": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                28
+              ]
+            }
+          }
+        },
+        "hudE": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.trainErr",
+            "format": "fixed2",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:gb.errEnd"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s5.c9",
+          "offset": 0.3,
+          "dur": 6.0,
+          "ease": "inOutSine",
+          "tween": {
+            "stage": 12
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c9",
+          "offset": 0.3,
+          "dur": 6.0,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 12
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c9",
+          "offset": 0.3,
+          "dur": 6.0,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 12
+          }
+        },
+        {
+          "target": "b",
+          "at": "s5.c10",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "treeT": 0,
+            "lowerT": 0
+          }
+        },
+        {
+          "target": "b",
+          "at": "s5.c10",
+          "offset": 0.8,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "finalT": 1,
+            "residT": 0
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c10",
+          "offset": 0.8,
+          "dur": 0.1,
+          "tween": {
+            "x": 13
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c10",
+          "offset": 0.8,
+          "dur": 0.1,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "hudE",
+          "at": "s5.c10",
+          "offset": 1.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c11",
+          "hold": 0.6
+        },
+        {
+          "id": "s6.c12",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "LineChart",
+          "slot": "panel",
+          "props": {
+            "series": [
+              {
+                "points": "$data:gb.errPlotTrain",
+                "colour": "#5FF0E8",
+                "label": "$t:line.train"
+              },
+              {
+                "points": "$data:gb.errPlotVal",
+                "colour": "#FF7F7A",
+                "label": "$t:line.val"
+              }
+            ],
+            "xDomain": [
+              0,
+              300
+            ],
+            "yDomain": [
+              0,
+              2.4
+            ],
+            "xTicks": [
+              0,
+              100,
+              200,
+              300
+            ],
+            "xLabel": "$t:axis.trees",
+            "yLabel": "$t:axis.err",
+            "draw": 0,
+            "highlightX": "$data:gb.bestRounds",
+            "highlightT": 0,
+            "highlightSeries": 1,
+            "highlightLabel": "$t:line.best",
+            "padding": {
+              "top": 170,
+              "right": 60,
+              "bottom": 120,
+              "left": 96
+            }
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.best",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:gb.bestRounds"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 3.6,
+          "ease": "inOutSine",
+          "tween": {
+            "draw": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s6.c12",
+          "offset": 1.6,
+          "dur": 0.6,
+          "tween": {
+            "highlightT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s6.c12",
+          "offset": 2.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "EnsembleDiagram",
+          "slot": "panel",
+          "props": {
+            "forestT": 0,
+            "chainT": 0,
+            "labels": {
+              "forest": "$t:ens.forest",
+              "forestNote": "$t:ens.forestNote",
+              "boost": "$t:ens.boost",
+              "boostNote": "$t:ens.boostNote",
+              "average": "$t:ens.average",
+              "plus": "$t:ens.plus"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s7.c13",
+          "offset": 0.2,
+          "dur": 2.0,
+          "tween": {
+            "forestT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s7.c13",
+          "offset": 3.6,
+          "dur": 3.0,
+          "tween": {
+            "chainT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "configuration",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c14",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.tools.title",
+                "tag": "$t:card.tools.tag",
+                "body": "$t:card.tools.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.use.title",
+                "tag": "$t:card.use.tag",
+                "body": "$t:card.use.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s8.c14",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s8.c14",
+          "offset": 2.6,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c15",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c16",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4",
+              "$t:s9.i5"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c15",
+          "offset": 0.1,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -20,6 +20,9 @@ import logregLesson from "../lessons/logreg/logreg.lesson.json";
 import cmData from "../data/generated/cm.json";
 import cmEn from "../i18n/en/cm.json";
 import cmLesson from "../lessons/cm/cm.lesson.json";
+import gbData from "../data/generated/gb.json";
+import gbEn from "../i18n/en/gb.json";
+import gbLesson from "../lessons/gb/gb.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -122,6 +125,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: cmLesson,
     data: { cm: cmData },
     strings: { en: cmEn as Strings },
+  },
+  "ml.supervised.gb": {
+    lesson: gbLesson,
+    data: { gb: gbData },
+    strings: { en: gbEn as Strings },
   },
 };
 

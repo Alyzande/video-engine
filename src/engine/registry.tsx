@@ -24,6 +24,7 @@ import { FitsPlot } from "../components/charts/FitsPlot";
 import { KNNView } from "../components/charts/KNNView";
 import { FoldsView } from "../components/charts/FoldsView";
 import { ConfusionMatrix, PhotoGrid } from "../components/charts/CMParts";
+import { BoostView, EnsembleDiagram } from "../components/charts/GBParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
@@ -88,6 +89,8 @@ export const REGISTRY: Record<string, Renderer> = {
   ForestVote: (p, c) => <ForestVote {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ConfusionMatrix: (p, c) => <ConfusionMatrix {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   PhotoGrid: (p, c) => <PhotoGrid {...(p as any)} width={c.width} height={c.height} />,
+  BoostView: (p, c) => <BoostView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  EnsembleDiagram: (p, c) => <EnsembleDiagram {...(p as any)} width={c.width} height={c.height} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,

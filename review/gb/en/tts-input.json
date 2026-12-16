@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.supervised.gb",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Here's a household's daily electricity use over eighty days, against the outside temperature."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can we predict tomorrow's use from the weather forecast?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Gradient boosting starts with the simplest guess: the average, eleven point zero kilowatt-hours, every day."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Then it looks at the errors: how far each day is from that guess."
+  },
+  {
+   "id": "s3.c5",
+   "text": "The next model is a small decision tree, trained to predict those errors."
+  },
+  {
+   "id": "s3.c6",
+   "text": "It learns, for example, that cold days use more than the average."
+  },
+  {
+   "id": "s4.c7",
+   "text": "We add a small part of that tree's answer to the prediction. Here it's zero point one. This fraction is called the learning rate."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Small steps are safer: no single tree gets to dominate."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Then repeat. Each new tree learns the errors that are left, and the curve fits better and better."
+  },
+  {
+   "id": "s5.c10",
+   "text": "After twenty-eight trees, the average error falls from two point two to zero point seven kilowatt-hours."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Keep going too long and it starts fitting noise. That's overfitting."
+  },
+  {
+   "id": "s6.c12",
+   "text": "So we watch the error on validation data, and stop when it stops improving. This is called early stopping."
+  },
+  {
+   "id": "s7.c13",
+   "text": "A random forest grows its trees independently and averages them. Boosting grows them one after another, each fixing the last one's mistakes."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Libraries like XGBoost and LightGBM make it fast, and it's often the strongest model for tables of data."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Recap: start with the average, fit a small tree to the errors, add a little of it, repeat, and stop before it overfits."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
