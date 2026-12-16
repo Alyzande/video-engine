@@ -13,7 +13,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
-| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ scripts approved · building · [batch-06-draft.md](scripts/batch-06-draft.md) |
+| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ scripts approved · confusion matrix rendered (14, awaiting review); gradient boosting next · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -84,7 +84,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 30. Time series forecasting ★ ○
 
 *Evaluating models (5)*
-31. Confusion matrix 🛠 (batch 6)
+31. Confusion matrix 🟡 (batch 6)
 32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ ○
 34. Regression metrics: MAE, RMSE, R² ★ ○

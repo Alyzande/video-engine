@@ -1,0 +1,169 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Confusion matrix",
+ "lesson.titleHighlight": "Confusion",
+ "category": "Evaluating models",
+ "thumb.title": "Which mistakes is your model making?",
+ "thumb.highlight": "mistakes",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Read a multi-class confusion matrix: rows are the truth, columns the predictions.",
+ "obj.2": "Find recall along a row and precision down a column.",
+ "obj.3": "Spot the accuracy trap when one class dominates, and normalise rows for rare classes.",
+ "stage.hook": "The question",
+ "stage.definition": "The matrix",
+ "stage.principle": "Reading it",
+ "stage.mechanism": "The trap",
+ "stage.limitations": "A lazy model",
+ "stage.configuration": "Rare classes",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "cls.fox": "Fox",
+ "cls.badger": "Badger",
+ "cls.hedgehog": "Hedgehog",
+ "cls.empty": "Empty",
+ "axis.truth": "TRUE",
+ "axis.predicted": "PREDICTED",
+ "axis.recall": "RECALL",
+ "axis.precision": "PRECISION",
+ "hud.photos": "PHOTOS",
+ "hud.accuracy": "ACCURACY",
+ "hud.empty": "EMPTY FRAMES",
+ "hud.lazy": "LAZY MODEL",
+ "hud.lazyModel": "ALWAYS \"EMPTY\"",
+ "hud.rowPct": "ROWS AS %",
+ "eq.lazy": "90% accurate, 0 animals found",
+ "card.improve.title": "Where to improve",
+ "card.improve.tag": "MORE DATA",
+ "card.improve.body": "More night photos\nof badgers and\nhedgehogs",
+ "card.cost.title": "Which errors cost most",
+ "card.cost.tag": "COSTS",
+ "card.cost.body": "A missed rare animal\nvs a false alarm\nto check by hand",
+ "s2.label": "The matrix",
+ "s2.title": "Truth in rows, guesses in columns",
+ "s2.highlight": "guesses",
+ "s3.label": "Reading it",
+ "s3.title": "Exactly which mix-ups",
+ "s3.highlight": "mix-ups",
+ "s4.label": "The trap",
+ "s4.title": "Most frames are empty",
+ "s4.highlight": "empty",
+ "s5.label": "A lazy model",
+ "s5.title": "Accurate, and useless",
+ "s5.highlight": "useless",
+ "s6.label": "Rare classes",
+ "s6.title": "Show rows as percentages",
+ "s6.highlight": "percentages",
+ "s7.label": "In practice",
+ "s7.title": "What the matrix tells you",
+ "s7.highlight": "tells you",
+ "s8.label": "Recap",
+ "s8.title": "Confusion matrix in short",
+ "s8.highlight": "in short",
+ "s8.i1": "Rows are the truth, columns are the guesses",
+ "s8.i2": "The diagonal is correct; the rest are mix-ups",
+ "s8.i3": "Recall along a row, precision down a column",
+ "s8.i4": "Accuracy can hide a useless model",
+ "s1.c1": {
+  "say": "A wildlife charity's camera traps take thousands of photos a night. A model labels each one: fox, badger, hedgehog, or empty.",
+  "emphasis": [
+   "fox, badger, hedgehog, or empty"
+  ]
+ },
+ "s1.c2": {
+  "say": "It's {accuracy} accurate. Sounds great. But which mistakes is it making?",
+  "emphasis": [
+   "which mistakes"
+  ]
+ },
+ "s2.c3": {
+  "say": "A confusion matrix sorts every prediction into a grid. Each row is the true answer, each column is the model's guess.",
+  "emphasis": [
+   "row",
+   "column"
+  ]
+ },
+ "s2.c4": {
+  "say": "Correct answers land on the diagonal. Everything off the diagonal is a mistake.",
+  "emphasis": [
+   "diagonal"
+  ]
+ },
+ "s3.c5": {
+  "say": "Now you can see exactly which mix-ups happen. {badgerAsHedgehog} badgers were called hedgehogs: both are small, low and grey at night.",
+  "emphasis": [
+   "called hedgehogs"
+  ]
+ },
+ "s3.c6": {
+  "say": "Read along a row for recall: of all the real badgers, only {badgerRecall} were found.",
+  "emphasis": [
+   "recall"
+  ]
+ },
+ "s3.c7": {
+  "say": "Read down a column for precision: of everything called a hedgehog, {hedgehogPrecision} really were.",
+  "emphasis": [
+   "precision"
+  ]
+ },
+ "s4.c8": {
+  "say": "Here's the trap. {emptyShare} of the photos are empty.",
+  "emphasis": [
+   "the trap"
+  ]
+ },
+ "s4.c9": {
+  "say": "A useless model that always says \"empty\" scores {lazyAccuracy} accurate, and never finds a single animal.",
+  "emphasis": [
+   "never finds a single animal"
+  ]
+ },
+ "s5.c10": {
+  "say": "Its confusion matrix gives it away: one full column, and zero recall for every animal.",
+  "emphasis": [
+   "zero recall"
+  ]
+ },
+ "s5.c11": {
+  "say": "So when one class dominates, look at the matrix, not just the accuracy.",
+  "emphasis": [
+   "not just the accuracy"
+  ]
+ },
+ "s6.c12": {
+  "say": "With rare classes, show each row as percentages. Then a rare animal's mistakes are as easy to see as a common one's.",
+  "emphasis": [
+   "as percentages"
+  ]
+ },
+ "s7.c13": {
+  "say": "The matrix tells you where to improve: here, more night-time photos of badgers and hedgehogs.",
+  "emphasis": [
+   "where to improve"
+  ]
+ },
+ "s7.c14": {
+  "say": "And it lets you weigh mistakes by their cost, as we did in precision and recall.",
+  "emphasis": [
+   "by their cost"
+  ]
+ },
+ "s8.c15": {
+  "say": "Recap: rows are the truth, columns are the guesses, the diagonal is correct, and accuracy can hide a useless model.",
+  "emphasis": [
+   "hide a useless model"
+  ]
+ },
+ "s8.c16": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Which mistakes is your model making?\n\nA camera-trap model labels night photos as fox, badger, hedgehog or empty, and it's 95% accurate. Sounds great. The confusion matrix tells the real story.\n\nRows are the true animal, columns are the model's guess; the diagonal is correct, everything else is a mix-up. In the video:\n• 11 of 30 badgers were called hedgehogs (small, low and grey at night);\n• read along a row for recall: only 60% of badgers were found;\n• read down a column for precision: of everything called a hedgehog, only 45% really were.\n\nAnd the trap: 90% of the photos are empty. A model that always says \"empty\" is 90% accurate and never finds a single animal. Its matrix gives it away at once: one full column, zero recall for every animal.\n\nWhen one class dominates, look at the matrix, not just the accuracy, and show each row as percentages so rare classes are easy to read.\n\nThe photos are simulated for teaching; every number is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #ModelEvaluation #ConfusionMatrix #Apprenticeships"
+}

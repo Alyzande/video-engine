@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.cm",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A wildlife charity's camera traps take thousands of photos a night. A model labels each one: fox, badger, hedgehog, or empty."
+  },
+  {
+   "id": "s1.c2",
+   "text": "It's ninety-five percent accurate. Sounds great. But which mistakes is it making?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A confusion matrix sorts every prediction into a grid. Each row is the true answer, each column is the model's guess."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Correct answers land on the diagonal. Everything off the diagonal is a mistake."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Now you can see exactly which mix-ups happen. eleven badgers were called hedgehogs: both are small, low and grey at night."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Read along a row for recall: of all the real badgers, only sixty percent were found."
+  },
+  {
+   "id": "s3.c7",
+   "text": "Read down a column for precision: of everything called a hedgehog, forty-five percent really were."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Here's the trap. ninety percent of the photos are empty."
+  },
+  {
+   "id": "s4.c9",
+   "text": "A useless model that always says \"empty\" scores ninety percent accurate, and never finds a single animal."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Its confusion matrix gives it away: one full column, and zero recall for every animal."
+  },
+  {
+   "id": "s5.c11",
+   "text": "So when one class dominates, look at the matrix, not just the accuracy."
+  },
+  {
+   "id": "s6.c12",
+   "text": "With rare classes, show each row as percentages. Then a rare animal's mistakes are as easy to see as a common one's."
+  },
+  {
+   "id": "s7.c13",
+   "text": "The matrix tells you where to improve: here, more night-time photos of badgers and hedgehogs."
+  },
+  {
+   "id": "s7.c14",
+   "text": "And it lets you weigh mistakes by their cost, as we did in precision and recall."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Recap: rows are the truth, columns are the guesses, the diagonal is correct, and accuracy can hide a useless model."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

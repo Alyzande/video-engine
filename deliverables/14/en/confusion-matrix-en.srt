@@ -1,0 +1,116 @@
+1
+00:00:00,267 --> 00:00:05,433
+A wildlife charity's camera traps
+take thousands of photos a night.
+
+2
+00:00:05,433 --> 00:00:10,033
+A model labels each one: fox,
+badger, hedgehog, or empty.
+
+3
+00:00:10,033 --> 00:00:15,500
+It's 95% accurate. Sounds great.
+But which mistakes is it making?
+
+4
+00:00:16,067 --> 00:00:19,733
+A confusion matrix sorts
+every prediction into a grid.
+
+5
+00:00:19,733 --> 00:00:24,200
+Each row is the true answer,
+each column is the model's guess.
+
+6
+00:00:24,200 --> 00:00:29,767
+Correct answers land on the diagonal.
+Everything off the diagonal is a mistake.
+
+7
+00:00:30,533 --> 00:00:33,767
+Now you can see exactly
+which mix-ups happen.
+
+8
+00:00:33,767 --> 00:00:39,567
+11 badgers were called hedgehogs:
+both are small, low and grey at night.
+
+9
+00:00:40,600 --> 00:00:46,467
+Read along a row for recall: of all
+the real badgers, only 60% were found.
+
+10
+00:00:46,467 --> 00:00:53,000
+Read down a column for precision: of
+everything called a hedgehog, 45% really were.
+
+11
+00:00:53,967 --> 00:00:57,833
+Here's the trap. 90% of
+the photos are empty.
+
+12
+00:00:57,833 --> 00:01:02,000
+A useless model that always says
+"empty" scores 90% accurate,
+
+13
+00:01:02,000 --> 00:01:04,800
+and never finds a single animal.
+
+14
+00:01:05,567 --> 00:01:09,167
+Its confusion matrix gives
+it away: one full column,
+
+15
+00:01:09,167 --> 00:01:11,667
+and zero recall for every animal.
+
+16
+00:01:11,667 --> 00:01:16,767
+So when one class dominates, look at
+the matrix, not just the accuracy.
+
+17
+00:01:17,733 --> 00:01:20,833
+With rare classes, show
+each row as percentages.
+
+18
+00:01:20,833 --> 00:01:25,733
+Then a rare animal's mistakes are
+as easy to see as a common one's.
+
+19
+00:01:26,900 --> 00:01:29,667
+The matrix tells you
+where to improve: here,
+
+20
+00:01:29,667 --> 00:01:32,933
+more night-time photos
+of badgers and hedgehogs.
+
+21
+00:01:32,933 --> 00:01:38,200
+And it lets you weigh mistakes by their
+cost, as we did in precision and recall.
+
+22
+00:01:39,167 --> 00:01:44,567
+Recap: rows are the truth, columns are
+the guesses, the diagonal is correct,
+
+23
+00:01:44,567 --> 00:01:47,800
+and accuracy can hide a useless model.
+
+24
+00:01:47,800 --> 00:01:50,933
+Follow for more machine
+learning, visualised.

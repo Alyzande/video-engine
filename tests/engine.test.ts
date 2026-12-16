@@ -7,7 +7,7 @@ import { metricValue } from "../src/engine/registry";
 
 const { lesson, data, strings } = loadFromDisk("kmeans", "en");
 
-describe.each(["kmeans", "linreg", "gd", "pr", "dtree", "leak", "pca", "logreg", "scaling", "overfit", "knn", "forest", "cv"])("lesson definition: %s", (dir) => {
+describe.each(["kmeans", "linreg", "gd", "pr", "dtree", "leak", "pca", "logreg", "scaling", "overfit", "knn", "forest", "cv", "cm"])("lesson definition: %s", (dir) => {
   const { lesson, data, strings } = loadFromDisk(dir, "en");
   it("every element/action reference resolves and every action targets a real element and cue", () => {
     for (const s of lesson.scenes) {

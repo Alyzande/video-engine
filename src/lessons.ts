@@ -17,6 +17,9 @@ import pcaLesson from "../lessons/pca/pca.lesson.json";
 import logregData from "../data/generated/logreg.json";
 import logregEn from "../i18n/en/logreg.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
+import cmData from "../data/generated/cm.json";
+import cmEn from "../i18n/en/cm.json";
+import cmLesson from "../lessons/cm/cm.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -114,6 +117,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: cvLesson,
     data: { cv: cvData },
     strings: { en: cvEn as Strings },
+  },
+  "ml.evaluation.cm": {
+    lesson: cmLesson,
+    data: { cm: cmData },
+    strings: { en: cmEn as Strings },
   },
 };
 
