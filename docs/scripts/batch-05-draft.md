@@ -169,7 +169,7 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 *Five scores line up as dots, with their average and spread marked: {cvMean} ± {cvSd}.*
 
 7. You get {folds} scores instead of one. Their average, {cvMean}, is a steadier estimate.
-8. And their spread, plus or minus {cvSd}, tells you how much to trust it.
+8. And their spread, plus or minus {cvSd}, tells you how far to trust it.
 
 **Scene 5 · Tuning**
 
@@ -182,7 +182,7 @@ New sectors this batch, to keep the range wide: music streaming (songs and playl
 
 *The data splits once into a locked test box, then the remaining rows go through cross-validation. Only at the end does the box unlock: {testAcc}.*
 
-11. Before any of this, lock away a final test set, and use it once, at the very end.
+11. Before any of this, lock away a final test set. Use it only once, at the very end.
 
 **Scene 7 · Special cases**
 

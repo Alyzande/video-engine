@@ -12,7 +12,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
-| 5 | k-nearest neighbours · Random forests · Cross-validation | ✅ scripts approved · k-nearest neighbours and random forests rendered (awaiting review); cross-validation next · [batch-05-draft.md](scripts/batch-05-draft.md) |
+| 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ topics approved · scripts next. Confusion matrix goes beyond batch 2's four cells: several classes and the accuracy trap. |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -84,7 +84,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ ○
 34. Regression metrics: MAE, RMSE, R² ★ ○
-35. Cross-validation and tuning 🛠 (batch 5)
+35. Cross-validation and tuning 🟡 (batch 5)
 
 *Unsupervised learning (5)*
 36. K-means ✅

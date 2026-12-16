@@ -1,0 +1,183 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Cross-validation",
+ "lesson.titleHighlight": "Cross",
+ "category": "Evaluating models",
+ "thumb.title": "Don't trust one lucky split",
+ "thumb.highlight": "lucky split",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why one random train/test split gives a noisy score.",
+ "obj.2": "Run k-fold cross-validation and read its mean and spread; use it to tune a setting.",
+ "obj.3": "Keep a final test set; use stratified folds for rare classes and forward-in-time folds for time series.",
+ "stage.hook": "The question",
+ "stage.definition": "One split",
+ "stage.principle": "k-fold",
+ "stage.mechanism": "The result",
+ "stage.configuration": "Tuning",
+ "stage.application": "Special cases",
+ "stage.limitations": "The cost",
+ "stage.summary": "Recap",
+ "axis.visits": "Visits per month",
+ "axis.months": "Months as a member",
+ "axis.k": "k (neighbours)",
+ "axis.cvAcc": "Cross-validated accuracy",
+ "hud.renewed": "RENEWED",
+ "hud.cancelled": "CANCELLED",
+ "hud.lowest": "LOWEST",
+ "hud.highest": "HIGHEST",
+ "hud.mean": "MEAN",
+ "hud.sd": "SPREAD (SD)",
+ "hud.bestK": "BEST k",
+ "hud.cvAcc": "CV ACCURACY",
+ "hud.final": "FINAL TEST",
+ "hud.models": "MODELS TRAINED",
+ "row.split": "SPLIT",
+ "row.round": "ROUND",
+ "row.fold": "FOLD",
+ "legend.train": "TRAIN",
+ "legend.test": "TEST",
+ "legend.locked": "FINAL TEST",
+ "legend.fold": "TEST FOLD",
+ "legend.cancelled": "CANCELLED",
+ "legend.renewed": "RENEWED",
+ "legend.past": "PAST: TRAIN",
+ "legend.next": "NEXT: TEST",
+ "lock.label": "LOCKED",
+ "dp.folds": "5 FOLDS",
+ "dp.splits": "5 SINGLE SPLITS",
+ "dp.axis": "ACCURACY (%)",
+ "dp.mean": "MEAN",
+ "line.best": "best",
+ "grid.strat": "STRATIFIED FOLDS",
+ "grid.time": "OVER TIME",
+ "s2.label": "One split",
+ "s2.title": "One split is luck",
+ "s2.highlight": "luck",
+ "s3.label": "k-fold",
+ "s3.title": "Every fold takes a turn",
+ "s3.highlight": "takes a turn",
+ "s4.label": "The result",
+ "s4.title": "Five scores, not one",
+ "s4.highlight": "not one",
+ "s5.label": "Tuning",
+ "s5.title": "Choose settings on folds",
+ "s5.highlight": "on folds",
+ "s6.label": "Final test",
+ "s6.title": "Lock the test set away",
+ "s6.highlight": "Lock",
+ "s7.label": "Special cases",
+ "s7.title": "Rare classes and time",
+ "s7.highlight": "time",
+ "s8.label": "The cost",
+ "s8.title": "Five folds, five models",
+ "s8.highlight": "five models",
+ "s9.label": "Recap",
+ "s9.title": "Cross-validation in short",
+ "s9.highlight": "in short",
+ "s9.i1": "One split's score depends on luck",
+ "s9.i2": "k folds: each takes a turn as the test set",
+ "s9.i3": "Average the scores; the spread shows how much to trust them",
+ "s9.i4": "Tune on folds; keep a final test set locked away",
+ "s1.c1": {
+  "say": "A gym wants to predict which of its {n} members will renew their membership.",
+  "emphasis": [
+   "renew"
+  ]
+ },
+ "s1.c2": {
+  "say": "We hold back some members to test the model. But which ones?",
+  "emphasis": [
+   "which ones"
+  ]
+ },
+ "s2.c3": {
+  "say": "Split the data at random, and the score depends on which members landed in the test set.",
+  "emphasis": [
+   "which members"
+  ]
+ },
+ "s2.c4": {
+  "say": "Five different splits give anywhere from {accMin} to {accMax}. One split can be lucky, or unlucky.",
+  "emphasis": [
+   "lucky, or unlucky"
+  ]
+ },
+ "s3.c5": {
+  "say": "Cross-validation fixes this. Divide the data into {folds} equal parts, called folds.",
+  "emphasis": [
+   "folds"
+  ]
+ },
+ "s3.c6": {
+  "say": "Train on four, test on the fifth. Then rotate, until every fold has been the test set once.",
+  "emphasis": [
+   "rotate"
+  ]
+ },
+ "s4.c7": {
+  "say": "You get {folds} scores instead of one. Their average, {cvMean}, is a steadier estimate.",
+  "emphasis": [
+   "steadier"
+  ]
+ },
+ "s4.c8": {
+  "say": "And their spread, plus or minus {cvSd}, tells you how far to trust it.",
+  "emphasis": [
+   "how far to trust it"
+  ]
+ },
+ "s5.c9": {
+  "say": "It's also how we choose settings, like the k in k-nearest neighbours.",
+  "emphasis": [
+   "choose settings"
+  ]
+ },
+ "s5.c10": {
+  "say": "Try each value, cross-validate each one, and keep the best. Here, k equals {kBest}.",
+  "emphasis": [
+   "keep the best"
+  ]
+ },
+ "s6.c11": {
+  "say": "Before any of this, lock away a final test set. Use it only once, at the very end.",
+  "emphasis": [
+   "only once"
+  ]
+ },
+ "s7.c12": {
+  "say": "If one class is rare, use stratified folds, so each fold keeps the same mix.",
+  "emphasis": [
+   "same mix"
+  ]
+ },
+ "s7.c13": {
+  "say": "For data over time, never shuffle. Train on the past and test on the future, or you'll leak, as we saw in data leakage.",
+  "emphasis": [
+   "never shuffle"
+  ]
+ },
+ "s8.c14": {
+  "say": "The cost is time: {folds} folds means training {folds} models.",
+  "emphasis": [
+   "{folds} models"
+  ]
+ },
+ "s9.c15": {
+  "say": "Recap: rotate the test set, average the scores, tune on folds, and keep a final test set locked away.",
+  "emphasis": [
+   "locked away"
+  ]
+ },
+ "s9.c16": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Don't trust one lucky split.\n\nA gym wants to predict which members will renew. Hold back a random fifth of them to test the model and you get a score, but which fifth you hold back matters more than you'd think. In the video, five random splits of the same 200 members score anywhere from 73% to 93%.\n\nk-fold cross-validation fixes this:\n• divide the data into 5 folds;\n• train on four, test on the fifth, and rotate until every fold has been the test set once;\n• report the average (85% here) and the spread (± 3%).\n\nIt's also how you choose settings: cross-validate every k for k-nearest neighbours and keep the best (k = 25 here).\n\nThree rules of thumb:\n• lock away a final test set before any of this, and use it once, at the very end;\n• if one class is rare, use stratified folds so each fold keeps the same mix;\n• for data over time, never shuffle: train on the past, test on the future.\n\nThe cost: 5 folds means training 5 models.\n\nThe members are simulated for teaching; every number is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #ModelEvaluation #CrossValidation #Apprenticeships"
+}

@@ -22,6 +22,7 @@ import { LogitPanels } from "../components/charts/LogitPanels";
 import { ScaleView } from "../components/charts/ScaleView";
 import { FitsPlot } from "../components/charts/FitsPlot";
 import { KNNView } from "../components/charts/KNNView";
+import { FoldsView } from "../components/charts/FoldsView";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
@@ -84,6 +85,7 @@ export const REGISTRY: Record<string, Renderer> = {
   BootstrapBags: (p, c) => <BootstrapBags {...(p as any)} width={c.width} height={c.height} />,
   FeaturePicks: (p, c) => <FeaturePicks {...(p as any)} width={c.width} height={c.height} />,
   ForestVote: (p, c) => <ForestVote {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
   CardPair: (p, c) => <CardPair {...(p as any)} width={c.width} height={c.height} />,

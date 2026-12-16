@@ -24,3 +24,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 10 | Overfitting and the bias–variance trade-off | 🟡 [10/en](10/en) (awaiting review) | | | |
 | 11 | k-nearest neighbours | 🟡 [11/en](11/en) (awaiting review) | | | |
 | 12 | Random forests | 🟡 [12/en](12/en) (awaiting review) | | | |
+| 13 | Cross-validation | 🟡 [13/en](13/en) (awaiting review) | | | |

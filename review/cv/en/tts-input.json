@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.cv",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A gym wants to predict which of its two hundred and fifty members will renew their membership."
+  },
+  {
+   "id": "s1.c2",
+   "text": "We hold back some members to test the model. But which ones?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Split the data at random, and the score depends on which members landed in the test set."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Five different splits give anywhere from seventy-three percent to ninety-three percent. One split can be lucky, or unlucky."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Cross-validation fixes this. Divide the data into five equal parts, called folds."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Train on four, test on the fifth. Then rotate, until every fold has been the test set once."
+  },
+  {
+   "id": "s4.c7",
+   "text": "You get five scores instead of one. Their average, eighty-five percent, is a steadier estimate."
+  },
+  {
+   "id": "s4.c8",
+   "text": "And their spread, plus or minus three percent, tells you how far to trust it."
+  },
+  {
+   "id": "s5.c9",
+   "text": "It's also how we choose settings, like the k in k-nearest neighbours."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Try each value, cross-validate each one, and keep the best. Here, k equals twenty-five."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Before any of this, lock away a final test set. Use it only once, at the very end."
+  },
+  {
+   "id": "s7.c12",
+   "text": "If one class is rare, use stratified folds, so each fold keeps the same mix."
+  },
+  {
+   "id": "s7.c13",
+   "text": "For data over time, never shuffle. Train on the past and test on the future, or you'll leak, as we saw in data leakage."
+  },
+  {
+   "id": "s8.c14",
+   "text": "The cost is time: five folds means training five models."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Recap: rotate the test set, average the scores, tune on folds, and keep a final test set locked away."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+1
+00:00:00,267 --> 00:00:05,567
+A gym wants to predict which of its 250
+members will renew their membership.
+
+2
+00:00:05,567 --> 00:00:10,033
+We hold back some members to
+test the model. But which ones?
+
+3
+00:00:10,600 --> 00:00:12,200
+Split the data at random,
+
+4
+00:00:12,200 --> 00:00:16,367
+and the score depends on which
+members landed in the test set.
+
+5
+00:00:16,367 --> 00:00:21,200
+Five different splits give
+anywhere from 73% to 93%.
+
+6
+00:00:21,200 --> 00:00:25,067
+One split can be lucky, or unlucky.
+
+7
+00:00:26,033 --> 00:00:32,567
+Cross-validation fixes this. Divide the
+data into 5 equal parts, called folds.
+
+8
+00:00:32,567 --> 00:00:34,767
+Train on four, test on the fifth.
+
+9
+00:00:34,767 --> 00:00:39,133
+Then rotate, until every fold
+has been the test set once.
+
+10
+00:00:39,700 --> 00:00:45,867
+You get 5 scores instead of one. Their
+average, 85%, is a steadier estimate.
+
+11
+00:00:45,867 --> 00:00:51,267
+And their spread, plus or minus
+3%, tells you how far to trust it.
+
+12
+00:00:52,033 --> 00:00:56,767
+It's also how we choose settings,
+like the k in k-nearest neighbours.
+
+13
+00:00:56,767 --> 00:01:04,333
+Try each value, cross-validate each one,
+and keep the best. Here, k equals 25.
+
+14
+00:01:05,300 --> 00:01:11,667
+Before any of this, lock away a final test
+set. Use it only once, at the very end.
+
+15
+00:01:13,633 --> 00:01:19,567
+If one class is rare, use stratified
+folds, so each fold keeps the same mix.
+
+16
+00:01:19,567 --> 00:01:21,833
+For data over time, never shuffle.
+
+17
+00:01:21,833 --> 00:01:28,033
+Train on the past and test on the future,
+or you'll leak, as we saw in data leakage.
+
+18
+00:01:29,000 --> 00:01:33,700
+The cost is time: 5 folds
+means training 5 models.
+
+19
+00:01:34,667 --> 00:01:39,200
+Recap: rotate the test set,
+average the scores, tune on folds,
+
+20
+00:01:39,200 --> 00:01:42,500
+and keep a final test set locked away.
+
+21
+00:01:42,500 --> 00:01:45,833
+Follow for more machine
+learning, visualised.
