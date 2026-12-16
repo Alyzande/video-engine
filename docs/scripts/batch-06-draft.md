@@ -14,14 +14,14 @@ Picks up from precision and recall (video 4), which introduced the four cells fo
 
 **Scene 1 · The question**
 
-*A grid of camera-trap photos at night: fox, badger, deer, hedgehog, and many empty frames.*
+*A grid of camera-trap photos at night: fox, badger, hedgehog, and many empty frames.*
 
-1. A wildlife charity's camera traps take thousands of photos a night. A model labels each one: fox, badger, deer, hedgehog, or empty.
+1. A wildlife charity's camera traps take thousands of photos a night. A model labels each one: fox, badger, hedgehog, or empty.
 2. It's {accuracy} accurate. Sounds great. But which mistakes is it making?
 
 **Scene 2 · Building the matrix**
 
-*Photos drop one by one into a 5 × 5 grid: rows are the true animal, columns are the model's guess. Counts build up in each cell.*
+*Photos drop one by one into a 4 × 4 grid: rows are the true animal, columns are the model's guess. Counts build up in each cell.*
 
 3. A confusion matrix sorts every prediction into a grid. Each row is the true answer, each column is the model's guess.
 4. Correct answers land on the diagonal. Everything off the diagonal is a mistake.
@@ -194,7 +194,7 @@ Picks up from precision and recall (video 4), which introduced the four cells fo
 *Summary card.*
 
 14. Recap: weigh the inputs, add a bias, pass it through an activation function. Stack neurons in layers for harder problems.
-15. Next in the series: how a whole network learns, with backpropagation.
+15. Later in this series: how a whole network learns, with backpropagation.
 16. Follow for more machine learning, visualised.
 
 ---
@@ -207,3 +207,12 @@ Picks up from precision and recall (video 4), which introduced the four cells fo
 4. **The neuron, scene 7:** the "warm or humid, but not both" pattern is the classic XOR problem. Keep this scene, or save it for the backpropagation video?
 5. **The neuron, line 15:** it trails the next deep learning video ("Next in the series"). OK to trail, given the posting order is still mixed across areas?
 6. **Batch 7 proposal:** support vector machines, missing data, and backpropagation. OK?
+
+## Decisions (review)
+
+1. Sectors approved: camera traps, household electricity, greenhouse vent.
+2. Confusion matrix: four classes (fox, badger, hedgehog, empty), a 4 × 4 grid.
+3. Gradient boosting: name the tools (XGBoost, LightGBM, CatBoost).
+4. The neuron: keep the XOR scene.
+5. The neuron, line 15: no answer given, so it now says "Later in this series" rather than "Next", since posting order mixes areas.
+6. Batch 7 approved: support vector machines, missing data, backpropagation.
