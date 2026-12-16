@@ -23,6 +23,9 @@ import cmLesson from "../lessons/cm/cm.lesson.json";
 import gbData from "../data/generated/gb.json";
 import gbEn from "../i18n/en/gb.json";
 import gbLesson from "../lessons/gb/gb.lesson.json";
+import neuronData from "../data/generated/neuron.json";
+import neuronEn from "../i18n/en/neuron.json";
+import neuronLesson from "../lessons/neuron/neuron.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -130,6 +133,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: gbLesson,
     data: { gb: gbData },
     strings: { en: gbEn as Strings },
+  },
+  "ml.deep.neuron": {
+    lesson: neuronLesson,
+    data: { neuron: neuronData },
+    strings: { en: neuronEn as Strings },
   },
 };
 

@@ -1,0 +1,968 @@
+{
+  "id": "ml.deep.neuron",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.supervised.logreg"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "neuron": "data/generated/neuron.json"
+  },
+  "references": [
+    {
+      "title": "Rosenblatt, F. (1958). The perceptron: a probabilistic model for information storage and organization in the brain. Psychological Review 65(6)",
+      "url": "https://doi.org/10.1037/h0042519"
+    },
+    {
+      "title": "scikit-learn user guide: Perceptron",
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html#perceptron"
+    },
+    {
+      "title": "Goodfellow, Bengio and Courville (2016). Deep Learning, chapter 6: Deep feedforward networks",
+      "url": "https://www.deeplearningbook.org/contents/mlp.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c9",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:neuron.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "NeuronPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:neuron.points",
+            "domain": "$data:neuron.config.domain",
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.hum",
+              "open": "$t:legend.open",
+              "closed": "$t:legend.closed"
+            },
+            "xTicks": [
+              15,
+              20,
+              25,
+              30,
+              35
+            ],
+            "yTicks": [
+              40,
+              50,
+              60,
+              70,
+              80,
+              90
+            ],
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.hours",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:neuron.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.opened",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:neuron.nOpen"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 1.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 2.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "NeuronDiagram",
+          "slot": "panel",
+          "props": {
+            "inputs": [
+              {
+                "label": "$t:dia.temp",
+                "value": 30,
+                "unit": "°C"
+              },
+              {
+                "label": "$t:dia.hum",
+                "value": 70,
+                "unit": "%"
+              }
+            ],
+            "weights": [
+              "$data:neuron.diagram.wTemp",
+              "$data:neuron.diagram.wHum"
+            ],
+            "bias": "$data:neuron.diagram.bias",
+            "sum": "$data:neuron.diagram.sum",
+            "labels": {
+              "weight": "$t:dia.weight",
+              "bias": "$t:dia.bias",
+              "sum": "$t:dia.sum",
+              "activation": "$t:dia.activation",
+              "output": "$t:dia.output",
+              "open": "$t:dia.open",
+              "closed": "$t:dia.closed"
+            }
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 36,
+            "parts": [
+              {
+                "text": "$t:eq.sum",
+                "colour": "#E6F6F5"
+              },
+              {
+                "text": " = "
+              },
+              {
+                "text": "1",
+                "colour": "#5FF0E8"
+              },
+              {
+                "text": " × "
+              },
+              {
+                "text": "$t:eq.temp"
+              },
+              {
+                "text": " + "
+              },
+              {
+                "text": "0.35",
+                "colour": "#5FF0E8"
+              },
+              {
+                "text": " × "
+              },
+              {
+                "text": "$t:eq.hum"
+              },
+              {
+                "text": " − 51.5",
+                "colour": "#D7F27A"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "inputsT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 1.4,
+          "dur": 1.2,
+          "tween": {
+            "weightsT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 3.0,
+          "dur": 0.6,
+          "tween": {
+            "sumT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 3.8,
+          "dur": 0.6,
+          "tween": {
+            "biasT": 1
+          }
+        },
+        {
+          "target": "eq",
+          "at": "s2.c4",
+          "offset": 0.3,
+          "dur": 0.6,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "hold": 0.4
+        },
+        {
+          "id": "s3.c6",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "a": {
+          "type": "ActivationPlot",
+          "slot": "panel",
+          "props": {
+            "kinds": [
+              "step"
+            ],
+            "names": {
+              "step": "$t:fn.step",
+              "sigmoid": "$t:fn.sigmoid",
+              "relu": "$t:fn.relu"
+            },
+            "notes": {
+              "below": "$t:dia.closed",
+              "above": "$t:dia.open"
+            },
+            "axisLabel": "$t:axis.sum"
+          }
+        },
+        "d": {
+          "type": "NeuronDiagram",
+          "slot": "panel",
+          "props": {
+            "inputs": [
+              {
+                "label": "$t:dia.temp",
+                "value": 30,
+                "unit": "°C"
+              },
+              {
+                "label": "$t:dia.hum",
+                "value": 70,
+                "unit": "%"
+              }
+            ],
+            "weights": [
+              "$data:neuron.diagram.wTemp",
+              "$data:neuron.diagram.wHum"
+            ],
+            "bias": "$data:neuron.diagram.bias",
+            "sum": "$data:neuron.diagram.sum",
+            "labels": {
+              "weight": "$t:dia.weight",
+              "bias": "$t:dia.bias",
+              "sum": "$t:dia.sum",
+              "activation": "$t:dia.activation",
+              "output": "$t:dia.output",
+              "open": "$t:dia.open",
+              "closed": "$t:dia.closed"
+            },
+            "inputsT": 1,
+            "weightsT": 1,
+            "biasT": 1,
+            "sumT": 1,
+            "opacity": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.perceptron",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": ""
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "a",
+          "at": "s3.c5",
+          "offset": 0.3,
+          "dur": 1.4,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "a",
+          "at": "s3.c5",
+          "offset": 2.6,
+          "dur": 0.6,
+          "tween": {
+            "notesT": 1
+          }
+        },
+        {
+          "target": "a",
+          "at": "s3.c6",
+          "offset": 0.0,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "d",
+          "at": "s3.c6",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "d",
+          "at": "s3.c6",
+          "offset": 0.8,
+          "dur": 0.6,
+          "tween": {
+            "actT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s3.c6",
+          "offset": 1.6,
+          "dur": 0.6,
+          "tween": {
+            "outT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s3.c6",
+          "offset": 2.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c7",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "NeuronPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:neuron.points",
+            "domain": "$data:neuron.config.domain",
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.hum",
+              "open": "$t:legend.open",
+              "closed": "$t:legend.closed"
+            },
+            "xTicks": [
+              15,
+              20,
+              25,
+              30,
+              35
+            ],
+            "yTicks": [
+              40,
+              50,
+              60,
+              70,
+              80,
+              90
+            ],
+            "line": "$data:neuron.lineFinal"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s4.c7",
+          "offset": 0.8,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s4.c7",
+          "offset": 2.2,
+          "dur": 0.8,
+          "tween": {
+            "shadeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c8"
+        },
+        {
+          "id": "s5.c9",
+          "hold": 1.4,
+          "vars": {
+            "epochs": {
+              "ref": "$data:neuron.epochs",
+              "format": "int"
+            },
+            "accuracy": {
+              "ref": "$data:neuron.accuracy",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "NeuronPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:neuron.points",
+            "domain": "$data:neuron.config.domain",
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.hum",
+              "open": "$t:legend.open",
+              "closed": "$t:legend.closed"
+            },
+            "xTicks": [
+              15,
+              20,
+              25,
+              30,
+              35
+            ],
+            "yTicks": [
+              40,
+              50,
+              60,
+              70,
+              80,
+              90
+            ],
+            "snapshots": "$data:neuron.snapshots",
+            "step": 0,
+            "lineT": 1,
+            "shadeT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.pass",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "x": 0,
+            "table": {
+              "x": "$data:neuron.snapIndex",
+              "y": "$data:neuron.snapEpoch"
+            }
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wrong",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "x": 0,
+            "table": {
+              "x": "$data:neuron.snapIndex",
+              "y": "$data:neuron.snapWrong"
+            }
+          }
+        },
+        "hudA": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.right",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:neuron.accuracy"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s5.c8",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c8",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 0.4,
+          "dur": 0.6,
+          "tween": {
+            "wrongT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 1.0,
+          "dur": 5.0,
+          "ease": "inOutSine",
+          "tween": {
+            "step": 13
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c8",
+          "offset": 1.0,
+          "dur": 5.0,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 13
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c8",
+          "offset": 1.0,
+          "dur": 5.0,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 13
+          }
+        },
+        {
+          "target": "p",
+          "at": "s5.c9",
+          "offset": 0.0,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "step": 22
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s5.c9",
+          "offset": 0.0,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 22
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c9",
+          "offset": 0.0,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 22
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c9",
+          "offset": 3.2,
+          "dur": 0.3,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "hudA",
+          "at": "s5.c9",
+          "offset": 3.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "configuration",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c10"
+        },
+        {
+          "id": "s6.c11",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "a": {
+          "type": "ActivationPlot",
+          "slot": "panel",
+          "props": {
+            "kinds": [
+              "step",
+              "sigmoid",
+              "relu"
+            ],
+            "names": {
+              "step": "$t:fn.step",
+              "sigmoid": "$t:fn.sigmoid",
+              "relu": "$t:fn.relu"
+            },
+            "reveal": 0.3333333333333333
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "a",
+          "at": "s6.c10",
+          "offset": 0.4,
+          "dur": 1.4,
+          "tween": {
+            "reveal": 0.6666666666666666
+          }
+        },
+        {
+          "target": "a",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 1.4,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c12"
+        },
+        {
+          "id": "s7.c13",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "NeuronPlot",
+          "slot": "panel",
+          "props": {
+            "points": "$data:neuron.xorPoints",
+            "domain": "$data:neuron.config.domain",
+            "labels": {
+              "x": "$t:axis.temp",
+              "y": "$t:axis.hum",
+              "open": "$t:legend.open",
+              "closed": "$t:legend.closed"
+            },
+            "xTicks": [
+              15,
+              20,
+              25,
+              30,
+              35
+            ],
+            "yTicks": [
+              40,
+              50,
+              60,
+              70,
+              80,
+              90
+            ],
+            "line": "$data:neuron.xorBestLine",
+            "extraLines": "$data:neuron.xorHidden",
+            "band": "$data:neuron.xorHidden",
+            "reveal": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.oneLine",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:neuron.xorBestLineAccuracy"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.network",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:neuron.xorNetAccuracy"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s7.c12",
+          "offset": 0.1,
+          "dur": 1.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s7.c12",
+          "offset": 1.8,
+          "dur": 1.0,
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s7.c12",
+          "offset": 2.8,
+          "dur": 0.6,
+          "tween": {
+            "wrongT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s7.c12",
+          "offset": 3.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "p",
+          "at": "s7.c13",
+          "offset": 0.0,
+          "dur": 0.6,
+          "tween": {
+            "lineT": 0,
+            "wrongT": 0
+          }
+        },
+        {
+          "target": "p",
+          "at": "s7.c13",
+          "offset": 0.6,
+          "dur": 1.6,
+          "tween": {
+            "extraT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s7.c13",
+          "offset": 2.4,
+          "dur": 0.8,
+          "tween": {
+            "bandT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s7.c13",
+          "offset": 2.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c14",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c15",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c14",
+          "offset": 0.1,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "lesson": "ml.deep.neuron",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A grower opens the greenhouse vents when it gets too warm or too humid. Here are one hundred and twenty hours of their decisions."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can one artificial neuron learn when to open the vents?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A neuron takes its inputs, multiplies each by a weight, adds them up, and adds a bias."
+  },
+  {
+   "id": "s2.c4",
+   "text": "The weights say how much each input matters. The bias shifts the point where it switches on."
+  },
+  {
+   "id": "s3.c5",
+   "text": "The sum then goes through an activation function. The simplest is a step: below zero, keep the vents closed; above zero, open them."
+  },
+  {
+   "id": "s3.c6",
+   "text": "This is a perceptron, one of the first neural network ideas, from the one thousand nine hundred and fiftys."
+  },
+  {
+   "id": "s4.c7",
+   "text": "On a chart, a single neuron draws a straight line. Open on one side, closed on the other."
+  },
+  {
+   "id": "s5.c8",
+   "text": "It learns from mistakes. Each time it gets an hour wrong, it nudges the weights, and the line moves."
+  },
+  {
+   "id": "s5.c9",
+   "text": "After ten passes through the data, it gets ninety-seven percent of the hours right."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Modern networks use smoother activation functions. The sigmoid gives a probability; a sigmoid neuron is exactly logistic regression."
+  },
+  {
+   "id": "s6.c11",
+   "text": "ReLU, which keeps positive values and zeroes the rest, is the most common inside today's networks."
+  },
+  {
+   "id": "s7.c12",
+   "text": "But one neuron can only draw one straight line. Some patterns need more."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Connect neurons in layers, and the lines combine into curves and regions. That's a neural network."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Recap: weigh the inputs, add a bias, pass it through an activation function. Stack neurons in layers for harder problems."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "The neuron",
+ "lesson.titleHighlight": "neuron",
+ "category": "Deep learning",
+ "thumb.title": "The building block of neural networks",
+ "thumb.highlight": "neural networks",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe a neuron: weighted inputs, a bias, a sum and an activation function.",
+ "obj.2": "Explain that a single neuron draws a straight-line boundary and learns by nudging its weights after mistakes.",
+ "obj.3": "Compare step, sigmoid and ReLU activations, and see why some patterns need more than one neuron.",
+ "stage.hook": "The question",
+ "stage.definition": "Inside a neuron",
+ "stage.principle": "The activation function",
+ "stage.mechanism": "Learning",
+ "stage.configuration": "Smoother activations",
+ "stage.limitations": "One line is not enough",
+ "stage.summary": "Recap",
+ "axis.temp": "TEMPERATURE (°C)",
+ "axis.hum": "HUMIDITY (%)",
+ "axis.sum": "SUM",
+ "legend.open": "VENT OPENED",
+ "legend.closed": "KEPT CLOSED",
+ "hud.hours": "HOURS",
+ "hud.opened": "VENT OPENED",
+ "hud.perceptron": "PERCEPTRON · 1958",
+ "hud.pass": "PASS",
+ "hud.wrong": "WRONG HOURS",
+ "hud.right": "HOURS RIGHT",
+ "hud.oneLine": "ONE LINE",
+ "hud.network": "3 NEURONS",
+ "dia.temp": "TEMP",
+ "dia.hum": "HUMIDITY",
+ "dia.weight": "WEIGHT",
+ "dia.bias": "BIAS",
+ "dia.sum": "SUM",
+ "dia.activation": "STEP",
+ "dia.output": "OUTPUT",
+ "dia.open": "OPEN",
+ "dia.closed": "CLOSED",
+ "eq.sum": "sum",
+ "eq.temp": "temp",
+ "eq.hum": "humidity",
+ "fn.step": "Step",
+ "fn.sigmoid": "Sigmoid",
+ "fn.relu": "ReLU",
+ "s1.label": "The question",
+ "s1.title": "The neuron",
+ "s1.highlight": "neuron",
+ "s1.c1": {
+  "say": "A grower opens the greenhouse vents when it gets too warm or too humid. Here are {n} hours of their decisions.",
+  "emphasis": [
+   "vents"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can one artificial neuron learn when to open the vents?",
+  "emphasis": [
+   "one artificial neuron"
+  ]
+ },
+ "s2.label": "Inside a neuron",
+ "s2.title": "Inside a neuron",
+ "s2.highlight": "neuron",
+ "s2.c3": {
+  "say": "A neuron takes its inputs, multiplies each by a weight, adds them up, and adds a bias.",
+  "emphasis": [
+   "weight",
+   "bias"
+  ]
+ },
+ "s2.c4": {
+  "say": "The weights say how much each input matters. The bias shifts the point where it switches on.",
+  "emphasis": [
+   "weights"
+  ]
+ },
+ "s3.label": "The activation function",
+ "s3.title": "Then an activation function",
+ "s3.highlight": "activation",
+ "s3.c5": {
+  "say": "The sum then goes through an activation function. The simplest is a step: below zero, keep the vents closed; above zero, open them.",
+  "emphasis": [
+   "activation function"
+  ]
+ },
+ "s3.c6": {
+  "say": "This is a perceptron, one of the first neural network ideas, from the 1950s.",
+  "emphasis": [
+   "perceptron"
+  ]
+ },
+ "s4.label": "What it draws",
+ "s4.title": "One neuron, one straight line",
+ "s4.highlight": "straight line",
+ "s4.c7": {
+  "say": "On a chart, a single neuron draws a straight line. Open on one side, closed on the other.",
+  "emphasis": [
+   "straight line"
+  ]
+ },
+ "s5.label": "Learning",
+ "s5.title": "Learning from mistakes",
+ "s5.highlight": "mistakes",
+ "s5.c8": {
+  "say": "It learns from mistakes. Each time it gets an hour wrong, it nudges the weights, and the line moves.",
+  "emphasis": [
+   "mistakes"
+  ]
+ },
+ "s5.c9": {
+  "say": "After {epochs} passes through the data, it gets {accuracy} of the hours right.",
+  "emphasis": [
+   "{accuracy}"
+  ]
+ },
+ "s6.label": "Smoother activations",
+ "s6.title": "Smoother activations",
+ "s6.highlight": "Smoother",
+ "s6.c10": {
+  "say": "Modern networks use smoother activation functions. The sigmoid gives a probability; a sigmoid neuron is exactly logistic regression.",
+  "emphasis": [
+   "sigmoid"
+  ]
+ },
+ "s6.c11": {
+  "say": "ReLU, which keeps positive values and zeroes the rest, is the most common inside today's networks.",
+  "emphasis": [
+   "ReLU"
+  ]
+ },
+ "s7.label": "One line is not enough",
+ "s7.title": "One line is not enough",
+ "s7.highlight": "not enough",
+ "s7.c12": {
+  "say": "But one neuron can only draw one straight line. Some patterns need more.",
+  "emphasis": [
+   "one straight line"
+  ]
+ },
+ "s7.c13": {
+  "say": "Connect neurons in layers, and the lines combine into curves and regions. That's a neural network.",
+  "emphasis": [
+   "neural network"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "The neuron in short",
+ "s8.highlight": "in short",
+ "s8.i1": "Weigh the inputs, add a bias",
+ "s8.i2": "Pass the sum through an activation function",
+ "s8.i3": "One neuron draws one straight line",
+ "s8.i4": "Stack neurons in layers for harder problems",
+ "s8.c14": {
+  "say": "Recap: weigh the inputs, add a bias, pass it through an activation function. Stack neurons in layers for harder problems.",
+  "emphasis": [
+   "layers"
+  ]
+ },
+ "s8.c15": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "The building block of neural networks is surprisingly simple.\n\nOne artificial neuron, learning when a grower opens the greenhouse vents from 120 hours of temperature and humidity:\n\n→ Multiply each input by a weight and add them up\n→ Add a bias, which shifts the point where it switches on\n→ Pass the sum through an activation function. The simplest is a step: below zero, closed; above zero, open\n→ On a chart, that's a straight line: open on one side, closed on the other\n→ It learns from mistakes: each wrong hour nudges the weights and the line moves\n\nAfter 10 passes through the data it gets 97% of the hours right. This is the perceptron, from 1958.\n\nModern networks use smoother activations: the sigmoid (a sigmoid neuron is exactly logistic regression) and ReLU, the most common inside today's networks.\n\nBut one neuron can only draw one straight line. When the vents open if it's warm or humid but not both, the best single line gets 75% right. Three neurons in two layers get 99%. That's a neural network.\n\nIllustrative data. Cross-checked with scikit-learn's Perceptron.\n\n#MachineLearning #DeepLearning #NeuralNetworks #DataScience #MLEngineering #Apprenticeship"
+}

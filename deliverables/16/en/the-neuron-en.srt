@@ -1,0 +1,119 @@
+1
+00:00:00,267 --> 00:00:07,900
+A grower opens the greenhouse vents
+when it gets too warm or too humid.
+
+2
+00:00:07,900 --> 00:00:12,233
+Here are 120 hours of their decisions.
+
+3
+00:00:12,233 --> 00:00:16,800
+Can one artificial neuron
+learn when to open the vents?
+
+4
+00:00:17,367 --> 00:00:22,600
+A neuron takes its inputs, multiplies
+each by a weight, adds them up,
+
+5
+00:00:22,600 --> 00:00:24,033
+and adds a bias.
+
+6
+00:00:24,033 --> 00:00:26,967
+The weights say how
+much each input matters.
+
+7
+00:00:26,967 --> 00:00:30,700
+The bias shifts the point
+where it switches on.
+
+8
+00:00:31,467 --> 00:00:35,067
+The sum then goes through
+an activation function.
+
+9
+00:00:35,067 --> 00:00:41,600
+The simplest is a step: below zero, keep
+the vents closed; above zero, open them.
+
+10
+00:00:41,633 --> 00:00:47,467
+This is a perceptron, one of the first
+neural network ideas, from the 1950s.
+
+11
+00:00:48,233 --> 00:00:51,633
+On a chart, a single neuron
+draws a straight line.
+
+12
+00:00:51,633 --> 00:00:54,800
+Open on one side, closed on the other.
+
+13
+00:00:55,767 --> 00:00:57,233
+It learns from mistakes.
+
+14
+00:00:57,233 --> 00:01:02,067
+Each time it gets an hour wrong, it
+nudges the weights, and the line moves.
+
+15
+00:01:02,067 --> 00:01:07,600
+After 10 passes through the data,
+it gets 97% of the hours right.
+
+16
+00:01:08,967 --> 00:01:12,500
+Modern networks use smoother
+activation functions.
+
+17
+00:01:12,500 --> 00:01:18,433
+The sigmoid gives a probability; a sigmoid
+neuron is exactly logistic regression.
+
+18
+00:01:18,433 --> 00:01:21,733
+ReLU, which keeps positive
+values and zeroes the rest,
+
+19
+00:01:21,733 --> 00:01:24,967
+is the most common
+inside today's networks.
+
+20
+00:01:25,933 --> 00:01:30,933
+But one neuron can only draw one
+straight line. Some patterns need more.
+
+21
+00:01:30,933 --> 00:01:35,633
+Connect neurons in layers, and the
+lines combine into curves and regions.
+
+22
+00:01:35,633 --> 00:01:37,800
+That's a neural network.
+
+23
+00:01:38,967 --> 00:01:44,400
+Recap: weigh the inputs, add a bias,
+pass it through an activation function.
+
+24
+00:01:44,400 --> 00:01:48,067
+Stack neurons in layers
+for harder problems.
+
+25
+00:01:48,067 --> 00:01:51,267
+Follow for more machine
+learning, visualised.

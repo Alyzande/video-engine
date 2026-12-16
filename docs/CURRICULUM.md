@@ -1,6 +1,6 @@
 # Curriculum: 60 explainer videos (English first)
 
-Status: ✅ made · 🛠 building · 📝 script with Alyzande for review · ○ not started.
+Status: ✅ made · 🟡 rendered, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
 ★ = mostly reuses components that already exist.
 
 ## Pipeline
@@ -13,7 +13,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
-| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | ✅ scripts approved · confusion matrix (14) and gradient boosting (15) rendered, awaiting review; the neuron next · [batch-06-draft.md](scripts/batch-06-draft.md) |
+| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -100,7 +100,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 40. Anomaly detection ★ ○
 
 *Deep learning (5, reduced from 8)*: five topics confirmed
-41. The neuron, the perceptron and activation functions 🛠 (batch 6)
+41. The neuron, the perceptron and activation functions 🟡 (batch 6)
 42. Backpropagation (batch 7)
 43. Optimisers: SGD, momentum, Adam ★ ○
 44. Convolutional networks (CNNs) ○
