@@ -14,7 +14,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
-| 7 | Support vector machines · Missing data · Backpropagation | ✅ scripts approved · support vector machines next · [batch-07-draft.md](scripts/batch-07-draft.md) |
+| 7 | Support vector machines · Missing data · Backpropagation | ✅ scripts approved · support vector machines rendered (17, awaiting review); missing data next · [batch-07-draft.md](scripts/batch-07-draft.md) |
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -68,7 +68,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Preparing data (7)*
 11. Train/test splits and data leakage 🟡 (batch 3)
 12. Feature scaling ★ 🟡 (batch 4)
-13. Missing data 📝 (batch 7)
+13. Missing data 🛠 (batch 7)
 14. Encoding categories (batch 8)
 15. Outliers ★ ○
 16. Feature engineering ○
@@ -82,7 +82,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 22. Decision trees 🟡 (batch 3)
 23. Random forests 🟡 (batch 5)
 24. Gradient boosting 🟡 (batch 6)
-25. Support vector machines 🛠 (batch 7)
+25. Support vector machines 🟡 (batch 7)
 26. Naive Bayes (batch 8)
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
 28. Regularisation ○

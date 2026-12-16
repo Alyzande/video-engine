@@ -28,3 +28,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 14 | Confusion matrix | 🟡 [14/en](14/en) (awaiting review) | | | |
 | 15 | Gradient boosting | 🟡 [15/en](15/en) (awaiting review) | | | |
 | 16 | The neuron and activation functions | 🟡 [16/en](16/en) (awaiting review) | | | |
+| 17 | Support vector machines | 🟡 [17/en](17/en) (awaiting review) | | | |

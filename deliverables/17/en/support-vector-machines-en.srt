@@ -1,0 +1,129 @@
+1
+00:00:00,267 --> 00:00:02,500
+A factory monitors its motors.
+
+2
+00:00:02,500 --> 00:00:08,433
+Here are 60 readings of vibration and
+temperature, marked healthy or failing.
+
+3
+00:00:08,433 --> 00:00:13,433
+Lots of straight lines separate
+the two groups. Which one is best?
+
+4
+00:00:14,200 --> 00:00:19,033
+A support vector machine picks the line
+with the widest gap on either side.
+
+5
+00:00:19,033 --> 00:00:21,200
+This gap is called the margin.
+
+6
+00:00:21,200 --> 00:00:25,700
+Think of it as the widest street
+you can draw between the two groups.
+
+7
+00:00:25,700 --> 00:00:27,400
+A wide street leaves room.
+
+8
+00:00:27,400 --> 00:00:32,400
+New readings can land a little off
+and still fall on the right side.
+
+9
+00:00:33,767 --> 00:00:37,767
+Only the points on the edge of
+the street decide where it goes.
+
+10
+00:00:37,767 --> 00:00:41,300
+These are the support
+vectors, 3 of the 60 readings.
+
+11
+00:00:41,300 --> 00:00:44,700
+Move any other point, and nothing changes.
+
+12
+00:00:45,867 --> 00:00:51,067
+Real data overlaps, so the street is
+allowed to have a few points inside it.
+
+13
+00:00:51,067 --> 00:00:54,300
+A setting called C
+decides how strict to be.
+
+14
+00:00:54,300 --> 00:00:59,800
+A high C gives a narrow street with
+few training mistakes, and can overfit.
+
+15
+00:00:59,800 --> 00:01:03,100
+A low C gives a wider,
+more forgiving street.
+
+16
+00:01:03,100 --> 00:01:06,000
+Choose C with cross-validation.
+
+17
+00:01:07,167 --> 00:01:09,333
+Sometimes no straight line works:
+
+18
+00:01:09,333 --> 00:01:12,967
+here the failing readings
+surround the healthy ones.
+
+19
+00:01:12,967 --> 00:01:18,200
+The kernel trick lets the model work
+as if the data had an extra dimension.
+
+20
+00:01:18,200 --> 00:01:21,133
+Up there, a flat cut separates the groups.
+
+21
+00:01:21,133 --> 00:01:23,233
+Down here, it becomes a curve.
+
+22
+00:01:23,233 --> 00:01:26,700
+The most common choice is the RBF kernel.
+
+23
+00:01:27,867 --> 00:01:32,333
+Scale your features first, because
+the margin is measured in distances.
+
+24
+00:01:32,333 --> 00:01:36,333
+Support vector machines shine
+on small and medium data sets,
+
+25
+00:01:36,333 --> 00:01:39,133
+but get slow on millions of rows.
+
+26
+00:01:40,100 --> 00:01:45,867
+Recap: find the widest street between the
+classes, let the support vectors set it,
+
+27
+00:01:45,867 --> 00:01:51,200
+tune C for how strict to be, and
+use a kernel for curved boundaries.
+
+28
+00:01:51,200 --> 00:01:54,267
+Follow for more machine
+learning, visualised.

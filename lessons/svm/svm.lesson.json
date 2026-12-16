@@ -1,0 +1,749 @@
+{
+  "id": "ml.supervised.svm",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [
+    "ml.supervised.logreg"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "svm": "data/generated/svm.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Support Vector Machines",
+      "url": "https://scikit-learn.org/stable/modules/svm.html"
+    },
+    {
+      "title": "Cortes, C. and Vapnik, V. (1995). Support-vector networks. Machine Learning 20(3)",
+      "url": "https://doi.org/10.1007/BF00994018"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:svm.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "SVMView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:svm.points",
+            "domain": "$data:svm.domain",
+            "labels": {
+              "x": "$t:axis.vib",
+              "y": "$t:axis.temp",
+              "healthy": "$t:legend.healthy",
+              "failing": "$t:legend.failing"
+            },
+            "xTicks": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "yTicks": [
+              50,
+              60,
+              70,
+              80
+            ],
+            "reveal": 0,
+            "candidates": "$data:svm.candidates",
+            "f": "$data:svm.f"
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.readings",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:svm.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.failing",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:svm.nFailing"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 1.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 2.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s1.c2",
+          "offset": 0.1,
+          "dur": 2.4,
+          "ease": "linear",
+          "tween": {
+            "candT": 3
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "SVMView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:svm.points",
+            "domain": "$data:svm.domain",
+            "labels": {
+              "x": "$t:axis.vib",
+              "y": "$t:axis.temp",
+              "healthy": "$t:legend.healthy",
+              "failing": "$t:legend.failing"
+            },
+            "xTicks": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "yTicks": [
+              50,
+              60,
+              70,
+              80
+            ],
+            "candidates": "$data:svm.candidates",
+            "f": "$data:svm.f",
+            "candT": 3
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "candOutT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 0.6,
+          "dur": 1.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c3",
+          "offset": 2.0,
+          "dur": 2.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "streetT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "vars": {
+            "nSV": {
+              "ref": "$data:svm.nSV",
+              "format": "int"
+            },
+            "n": {
+              "ref": "$data:svm.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s3.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "SVMView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:svm.points",
+            "domain": "$data:svm.domain",
+            "labels": {
+              "x": "$t:axis.vib",
+              "y": "$t:axis.temp",
+              "healthy": "$t:legend.healthy",
+              "failing": "$t:legend.failing"
+            },
+            "xTicks": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "yTicks": [
+              50,
+              60,
+              70,
+              80
+            ],
+            "f": "$data:svm.f",
+            "lineT": 1,
+            "streetT": 1,
+            "sv": "$data:svm.sv",
+            "moves": [
+              "$data:svm.moveA"
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.sv",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:svm.nSV"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s3.c5",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "svT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s3.c5",
+          "offset": 1.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "v",
+          "at": "s3.c6",
+          "offset": 0.3,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "moveAT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "configuration",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "SVMView",
+          "slot": "panel",
+          "props": {
+            "points": "$data:svm.overlapPoints",
+            "domain": "$data:svm.domain",
+            "labels": {
+              "x": "$t:axis.vib",
+              "y": "$t:axis.temp",
+              "healthy": "$t:legend.healthy",
+              "failing": "$t:legend.failing"
+            },
+            "xTicks": [
+              2,
+              4,
+              6,
+              8
+            ],
+            "yTicks": [
+              50,
+              60,
+              70,
+              80
+            ],
+            "f": "$data:svm.high.f",
+            "f2": "$data:svm.low.f",
+            "reveal": 0
+          }
+        },
+        "hudL1": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.strict",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": ""
+          }
+        },
+        "hudL2": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.forgiving",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": ""
+          }
+        },
+        "hudR1": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.inside",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:svm.high.inside"
+          }
+        },
+        "hudR2": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.inside",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:svm.low.inside"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s4.c7",
+          "offset": 0.1,
+          "dur": 1.2,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s4.c7",
+          "offset": 1.6,
+          "dur": 1.0,
+          "tween": {
+            "lineT": 1,
+            "streetT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s4.c7",
+          "offset": 2.8,
+          "dur": 0.5,
+          "tween": {
+            "insideT": 1
+          }
+        },
+        {
+          "target": "hudL1",
+          "at": "s4.c7",
+          "offset": 2.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR1",
+          "at": "s4.c7",
+          "offset": 3.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudL1",
+          "at": "s4.c8",
+          "offset": 4.6,
+          "dur": 0.3,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "hudR1",
+          "at": "s4.c8",
+          "offset": 4.6,
+          "dur": 0.3,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "v",
+          "at": "s4.c8",
+          "offset": 4.6,
+          "dur": 2.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "blendT": 1
+          }
+        },
+        {
+          "target": "hudL2",
+          "at": "s4.c8",
+          "offset": 5.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR2",
+          "at": "s4.c8",
+          "offset": 6.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c9"
+        },
+        {
+          "id": "s5.c10",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "l": {
+          "type": "SVMLift",
+          "slot": "panel",
+          "props": {
+            "points": "$data:svm.ringPoints",
+            "plane": "$data:svm.ringPlane",
+            "circle": "$data:svm.ringCircle",
+            "labels": {
+              "x": "$t:axis.vibScaled",
+              "y": "$t:axis.tempScaled",
+              "healthy": "$t:legend.healthy",
+              "failing": "$t:legend.failing",
+              "height": "$t:axis.height"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.bestLine",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:svm.ringBestLineAccuracy"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.circle",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:svm.ringLiftAccuracy"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "l",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 2.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "l",
+          "at": "s5.c10",
+          "offset": 0.3,
+          "dur": 2.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "liftT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s5.c10",
+          "offset": 5.6,
+          "dur": 0.8,
+          "tween": {
+            "planeT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s5.c10",
+          "offset": 8.4,
+          "dur": 1.8,
+          "ease": "inOutCubic",
+          "tween": {
+            "liftT": 0
+          }
+        },
+        {
+          "target": "l",
+          "at": "s5.c10",
+          "offset": 9.6,
+          "dur": 0.8,
+          "tween": {
+            "circleT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c10",
+          "offset": 10.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c11"
+        },
+        {
+          "id": "s6.c12",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.scale.title",
+                "tag": "$t:card.scale.tag",
+                "body": "$t:card.scale.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.size.title",
+                "tag": "$t:card.size.tag",
+                "body": "$t:card.size.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s6.c12",
+          "offset": 0.1,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "summary",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c14",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s7.i1",
+              "$t:s7.i2",
+              "$t:s7.i3",
+              "$t:s7.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s7.c13",
+          "offset": 0.1,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

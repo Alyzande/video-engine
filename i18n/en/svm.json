@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Support vector machines",
+ "lesson.titleHighlight": "Support vector",
+ "category": "Supervised learning",
+ "thumb.title": "Find the widest gap between the classes",
+ "thumb.highlight": "widest gap",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe the margin: the widest street between two classes.",
+ "obj.2": "Identify support vectors and explain why only they set the boundary.",
+ "obj.3": "Explain the C setting for overlapping data and the kernel trick for curved boundaries.",
+ "stage.hook": "The question",
+ "stage.definition": "The widest street",
+ "stage.principle": "Support vectors",
+ "stage.configuration": "Soft margins",
+ "stage.mechanism": "The kernel trick",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "axis.vib": "VIBRATION (mm/s)",
+ "axis.temp": "TEMPERATURE (°C)",
+ "axis.vibScaled": "VIBRATION (SCALED)",
+ "axis.tempScaled": "TEMPERATURE (SCALED)",
+ "axis.height": "HEIGHT = DISTANCE² FROM CENTRE",
+ "legend.healthy": "HEALTHY",
+ "legend.failing": "FAILING",
+ "hud.readings": "READINGS",
+ "hud.failing": "FAILING",
+ "hud.sv": "SUPPORT VECTORS",
+ "hud.strict": "STRICT · C = 100",
+ "hud.forgiving": "FORGIVING · C = 0.1",
+ "hud.inside": "IN THE STREET",
+ "hud.bestLine": "BEST STRAIGHT LINE",
+ "hud.circle": "CIRCLE",
+ "card.scale.title": "Scale features first",
+ "card.scale.tag": "DISTANCES",
+ "card.scale.body": "The margin is\nmeasured in distances,\nso units matter",
+ "card.size.title": "Where it fits",
+ "card.size.tag": "DATA SIZE",
+ "card.size.body": "Small to medium data,\nmany columns.\nSlow on millions of rows",
+ "s1.label": "The question",
+ "s1.title": "Support vector machines",
+ "s1.highlight": "Support vector",
+ "s1.c1": {
+  "say": "A factory monitors its motors. Here are {n} readings of vibration and temperature, marked healthy or failing.",
+  "emphasis": [
+   "healthy",
+   "failing"
+  ]
+ },
+ "s1.c2": {
+  "say": "Lots of straight lines separate the two groups. Which one is best?",
+  "emphasis": [
+   "Which one is best"
+  ]
+ },
+ "s2.label": "The widest street",
+ "s2.title": "The widest street",
+ "s2.highlight": "widest",
+ "s2.c3": {
+  "say": "A support vector machine picks the line with the widest gap on either side. This gap is called the margin.",
+  "emphasis": [
+   "margin"
+  ]
+ },
+ "s2.c4": {
+  "say": "Think of it as the widest street you can draw between the two groups. A wide street leaves room. New readings can land a little off and still fall on the right side.",
+  "emphasis": [
+   "widest street"
+  ]
+ },
+ "s3.label": "Support vectors",
+ "s3.title": "Only the edges matter",
+ "s3.highlight": "edges",
+ "s3.c5": {
+  "say": "Only the points on the edge of the street decide where it goes. These are the support vectors, {nSV} of the {n} readings.",
+  "emphasis": [
+   "support vectors"
+  ]
+ },
+ "s3.c6": {
+  "say": "Move any other point, and nothing changes.",
+  "emphasis": [
+   "nothing changes"
+  ]
+ },
+ "s4.label": "Soft margins",
+ "s4.title": "How strict to be",
+ "s4.highlight": "strict",
+ "s4.c7": {
+  "say": "Real data overlaps, so the street is allowed to have a few points inside it. A setting called C decides how strict to be.",
+  "emphasis": [
+   "C"
+  ]
+ },
+ "s4.c8": {
+  "say": "A high C gives a narrow street with few training mistakes, and can overfit. A low C gives a wider, more forgiving street. Choose C with cross-validation.",
+  "emphasis": [
+   "narrow",
+   "wider"
+  ]
+ },
+ "s5.label": "The kernel trick",
+ "s5.title": "The kernel trick",
+ "s5.highlight": "kernel trick",
+ "s5.c9": {
+  "say": "Sometimes no straight line works: here the failing readings surround the healthy ones.",
+  "emphasis": [
+   "surround"
+  ]
+ },
+ "s5.c10": {
+  "say": "The kernel trick lets the model work as if the data had an extra dimension. Up there, a flat cut separates the groups. Down here, it becomes a curve. The most common choice is the RBF kernel.",
+  "emphasis": [
+   "extra dimension",
+   "curve"
+  ]
+ },
+ "s6.label": "In practice",
+ "s6.title": "Support vector machines in practice",
+ "s6.highlight": "in practice",
+ "s6.c11": {
+  "say": "Scale your features first, because the margin is measured in distances.",
+  "emphasis": [
+   "Scale"
+  ]
+ },
+ "s6.c12": {
+  "say": "Support vector machines shine on small and medium data sets, but get slow on millions of rows.",
+  "emphasis": [
+   "small and medium"
+  ]
+ },
+ "s7.label": "Recap",
+ "s7.title": "Support vector machines in short",
+ "s7.highlight": "in short",
+ "s7.i1": "Find the widest street between the classes",
+ "s7.i2": "Support vectors set where it goes",
+ "s7.i3": "C decides how strict to be",
+ "s7.i4": "A kernel gives curved boundaries",
+ "s7.c13": {
+  "say": "Recap: find the widest street between the classes, let the support vectors set it, tune C for how strict to be, and use a kernel for curved boundaries.",
+  "emphasis": [
+   "widest street"
+  ]
+ },
+ "s7.c14": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Lots of lines separate two groups. Which one is best?\n\nA support vector machine picks the one with the widest gap either side: the widest street you can draw between the classes. Here, 60 readings from a factory's motors, vibration against temperature, healthy or failing:\n\n→ The gap either side of the line is the margin\n→ Only the points on the edge of the street decide where it goes. These are the support vectors: 3 of the 60 readings. Move any other point and nothing changes\n→ Real data overlaps, so a setting called C decides how strict to be. Here C = 100 gives a narrow street with 6 readings inside it; C = 0.1 gives a street about 4× wider with 39 inside. Choose C with cross-validation\n→ When the failing readings surround the healthy ones, no straight line works (the best gets 72%). Lift each point by its distance from the centre and a flat cut separates them. Back on the chart, that's a circle. That's the idea behind the kernel trick; the RBF kernel is the most common choice\n\nScale your features first: the margin is measured in distances. SVMs shine on small and medium data sets but get slow on millions of rows.\n\nIllustrative data. Fitted with scikit-learn's SVC.\n\n#MachineLearning #DataScience #SVM #PredictiveMaintenance #MLEngineering #Apprenticeship"
+}

@@ -26,6 +26,9 @@ import gbLesson from "../lessons/gb/gb.lesson.json";
 import neuronData from "../data/generated/neuron.json";
 import neuronEn from "../i18n/en/neuron.json";
 import neuronLesson from "../lessons/neuron/neuron.lesson.json";
+import svmData from "../data/generated/svm.json";
+import svmEn from "../i18n/en/svm.json";
+import svmLesson from "../lessons/svm/svm.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -138,6 +141,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: neuronLesson,
     data: { neuron: neuronData },
     strings: { en: neuronEn as Strings },
+  },
+  "ml.supervised.svm": {
+    lesson: svmLesson,
+    data: { svm: svmData },
+    strings: { en: svmEn as Strings },
   },
 };
 

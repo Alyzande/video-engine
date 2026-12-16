@@ -26,6 +26,7 @@ import { FoldsView } from "../components/charts/FoldsView";
 import { ConfusionMatrix, PhotoGrid } from "../components/charts/CMParts";
 import { BoostView, EnsembleDiagram } from "../components/charts/GBParts";
 import { ActivationPlot, NeuronDiagram, NeuronPlot } from "../components/charts/NeuronParts";
+import { SVMLift, SVMView } from "../components/charts/SVMParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
@@ -95,6 +96,8 @@ export const REGISTRY: Record<string, Renderer> = {
   NeuronPlot: (p, c) => <NeuronPlot {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NeuronDiagram: (p, c) => <NeuronDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ActivationPlot: (p, c) => <ActivationPlot {...(p as any)} width={c.width} height={c.height} />,
+  SVMView: (p, c) => <SVMView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SVMLift: (p, c) => <SVMLift {...(p as any)} width={c.width} height={c.height} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,

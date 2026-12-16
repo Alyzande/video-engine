@@ -197,6 +197,7 @@ New sectors this batch, to keep the range wide: manufacturing (machine maintenan
 4. Missing data: plain words; no textbook terms for the kinds of missingness.
 5. Backpropagation: no on-screen formula; the chain rule in words and arrows.
 6. Batch 8 approved: naive Bayes, encoding categories, optimisers (SGD, momentum, Adam).
+7. Built: two lines re-worded for pace (same meaning): support vector machines line 4 ("A wide street leaves room. New readings can land a little off and still fall on the right side.") and line 10 ("Up there, a flat cut separates the groups. Down here, it becomes a curve.").
 
 ## Original questions
 

@@ -13,7 +13,7 @@ const WRONG = series[1].colour;
 const SIGNAL = colours.accent.signal;
 
 /** Keep the part of a polygon where a·x + c·y + d > 0 (Sutherland–Hodgman, one edge). */
-function clipHalf(poly: number[][], [a, c, d]: Vec): number[][] {
+export function clipHalf(poly: number[][], [a, c, d]: Vec): number[][] {
   const f = (p: number[]) => a * p[0] + c * p[1] + d;
   const out: number[][] = [];
   for (let i = 0; i < poly.length; i++) {
@@ -29,7 +29,7 @@ function clipHalf(poly: number[][], [a, c, d]: Vec): number[][] {
 }
 const neg = (l: Vec) => [-l[0], -l[1], -l[2]];
 /** Line through the domain rectangle, as two end points (or null if it misses). */
-function segment(l: Vec, dom: { x: Vec; y: Vec }): number[][] | null {
+export function segment(l: Vec, dom: { x: Vec; y: Vec }): number[][] | null {
   const rect = [[dom.x[0], dom.y[0]], [dom.x[1], dom.y[0]], [dom.x[1], dom.y[1]], [dom.x[0], dom.y[1]]];
   const pts: number[][] = [];
   const f = (p: number[]) => l[0] * p[0] + l[1] * p[1] + l[2];

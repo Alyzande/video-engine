@@ -1,0 +1,63 @@
+{
+ "lesson": "ml.supervised.svm",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A factory monitors its motors. Here are sixty readings of vibration and temperature, marked healthy or failing."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Lots of straight lines separate the two groups. Which one is best?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "A support vector machine picks the line with the widest gap on either side. This gap is called the margin."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Think of it as the widest street you can draw between the two groups. A wide street leaves room. New readings can land a little off and still fall on the right side."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Only the points on the edge of the street decide where it goes. These are the support vectors, three of the sixty readings."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Move any other point, and nothing changes."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Real data overlaps, so the street is allowed to have a few points inside it. A setting called C decides how strict to be."
+  },
+  {
+   "id": "s4.c8",
+   "text": "A high C gives a narrow street with few training mistakes, and can overfit. A low C gives a wider, more forgiving street. Choose C with cross-validation."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Sometimes no straight line works: here the failing readings surround the healthy ones."
+  },
+  {
+   "id": "s5.c10",
+   "text": "The kernel trick lets the model work as if the data had an extra dimension. Up there, a flat cut separates the groups. Down here, it becomes a curve. The most common choice is the RBF kernel."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Scale your features first, because the margin is measured in distances."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Support vector machines shine on small and medium data sets, but get slow on millions of rows."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Recap: find the widest street between the classes, let the support vectors set it, tune C for how strict to be, and use a kernel for curved boundaries."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
