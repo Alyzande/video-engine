@@ -1,0 +1,873 @@
+{
+  "id": "ml.data.missing",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [
+    "ml.data.leak"
+  ],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "missing": "data/generated/missing.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Imputation of missing values",
+      "url": "https://scikit-learn.org/stable/modules/impute.html"
+    },
+    {
+      "title": "Little, R. J. A. and Rubin, D. B. (2019). Statistical Analysis with Missing Data, 3rd edition. Wiley",
+      "url": "https://doi.org/10.1002/9781119482260"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c6",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:missing.n",
+              "format": "int"
+            },
+            "missingShare": {
+              "ref": "$data:missing.missingShare",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "AppTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:missing.rows",
+            "headers": {
+              "age": "$t:col.age",
+              "car": "$t:col.car",
+              "area": "$t:col.area",
+              "income": "$t:col.income",
+              "flag": "$t:col.flag"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.apps",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:missing.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.blank",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:missing.missingShare"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 1.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "t",
+          "at": "s1.c1",
+          "offset": 3.2,
+          "dur": 0.6,
+          "tween": {
+            "blankT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 3.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "vars": {
+            "missingShare": {
+              "ref": "$data:missing.missingShare",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "AppTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:missing.rows",
+            "headers": {
+              "age": "$t:col.age",
+              "car": "$t:col.car",
+              "area": "$t:col.area",
+              "income": "$t:col.income",
+              "flag": "$t:col.flag"
+            },
+            "blankT": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.kept",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:missing.nKept"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.lost",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:missing.missingShare"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s2.c3",
+          "offset": 0.6,
+          "dur": 1.4,
+          "ease": "inOutCubic",
+          "tween": {
+            "dropT": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s2.c3",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c3",
+          "offset": 2.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "vars": {
+            "meanAnswered": {
+              "ref": "$data:missing.meanAnswered",
+              "format": "int"
+            },
+            "meanTrue": {
+              "ref": "$data:missing.meanTrue",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s3.c6",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "IncomeHist",
+          "slot": "panel",
+          "props": {
+            "edges": "$data:missing.edges",
+            "histTrue": "$data:missing.histTrue",
+            "histAnswered": "$data:missing.histAnswered",
+            "histFilled": "$data:missing.histFilled",
+            "histImputed": "$data:missing.histImputed",
+            "labels": {
+              "x": "$t:hist.x",
+              "y": "$t:hist.y",
+              "true": "$t:hist.true",
+              "answered": "$t:hist.answered",
+              "filled": "$t:hist.filled",
+              "imputed": "$t:hist.imputed"
+            },
+            "markers": [
+              {
+                "value": 31100.0,
+                "label": "$t:mark.answered",
+                "colour": "#5FF0E8",
+                "level": 0
+              },
+              {
+                "value": 36000.0,
+                "label": "$t:mark.true",
+                "colour": "#A3B3E6",
+                "level": 1
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s3.c5",
+          "offset": 0.2,
+          "dur": 1.0,
+          "tween": {
+            "answeredT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s3.c5",
+          "offset": 1.4,
+          "dur": 1.0,
+          "tween": {
+            "trueT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s3.c5",
+          "offset": 3.4,
+          "dur": 1.4,
+          "tween": {
+            "markersT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "limitations",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "AppTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:missing.rows",
+            "headers": {
+              "age": "$t:col.age",
+              "car": "$t:col.car",
+              "area": "$t:col.area",
+              "income": "$t:col.income",
+              "flag": "$t:col.flag"
+            },
+            "blankT": 1,
+            "fill": "mean"
+          }
+        },
+        "h": {
+          "type": "IncomeHist",
+          "slot": "panel",
+          "props": {
+            "edges": "$data:missing.edges",
+            "histTrue": "$data:missing.histTrue",
+            "histAnswered": "$data:missing.histAnswered",
+            "histFilled": "$data:missing.histFilled",
+            "histImputed": "$data:missing.histImputed",
+            "labels": {
+              "x": "$t:hist.x",
+              "y": "$t:hist.y",
+              "true": "$t:hist.true",
+              "answered": "$t:hist.answered",
+              "filled": "$t:hist.filled",
+              "imputed": "$t:hist.imputed"
+            },
+            "trueT": 1,
+            "answeredT": 1,
+            "opacity": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.sdTrue",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:missing.sdTrue"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.sdFilled",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:missing.sdFilled"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c7",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "fillT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c8",
+          "offset": 0.0,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "h",
+          "at": "s4.c8",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "h",
+          "at": "s4.c8",
+          "offset": 1.0,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "filledT": 1,
+            "yMax": 380
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s4.c8",
+          "offset": 2.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s4.c8",
+          "offset": 3.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "mechanism",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "hold": 1.6
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "AppTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:missing.rows",
+            "headers": {
+              "age": "$t:col.age",
+              "car": "$t:col.car",
+              "area": "$t:col.area",
+              "income": "$t:col.income",
+              "flag": "$t:col.flag"
+            },
+            "blankT": 1,
+            "fill": "imputed"
+          }
+        },
+        "h": {
+          "type": "IncomeHist",
+          "slot": "panel",
+          "props": {
+            "edges": "$data:missing.edges",
+            "histTrue": "$data:missing.histTrue",
+            "histAnswered": "$data:missing.histAnswered",
+            "histFilled": "$data:missing.histFilled",
+            "histImputed": "$data:missing.histImputed",
+            "labels": {
+              "x": "$t:hist.x",
+              "y": "$t:hist.y",
+              "true": "$t:hist.true",
+              "answered": "$t:hist.answered",
+              "filled": "$t:hist.filled",
+              "imputed": "$t:hist.imputed"
+            },
+            "trueT": 1,
+            "filledT": 1,
+            "yMax": 380,
+            "opacity": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.sdTrue",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:missing.sdTrue"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.sdImputed",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:missing.sdImputed"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s5.c9",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "fillT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s5.c9",
+          "offset": 3.4,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "h",
+          "at": "s5.c9",
+          "offset": 3.6,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "h",
+          "at": "s5.c9",
+          "offset": 4.2,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "imputedT": 1,
+            "yMax": 190
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 5.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c9",
+          "offset": 6.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "configuration",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s6.c10",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "AppTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:missing.rows",
+            "headers": {
+              "age": "$t:col.age",
+              "car": "$t:col.car",
+              "area": "$t:col.area",
+              "income": "$t:col.income",
+              "flag": "$t:col.flag"
+            },
+            "blankT": 1
+          }
+        },
+        "bars": {
+          "type": "BarCompare",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "opacity": 0,
+            "show": "percent",
+            "max": 0.16,
+            "bars": [
+              {
+                "label": "$t:bar.blank",
+                "value": "$data:missing.claimRateMissing",
+                "colour": "lime"
+              },
+              {
+                "label": "$t:bar.answered",
+                "value": "$data:missing.claimRateAnswered",
+                "colour": "dusk"
+              }
+            ]
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.claimRate",
+            "format": "int",
+            "colour": "lime",
+            "opacity": 0,
+            "value": ""
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s6.c10",
+          "offset": 0.4,
+          "dur": 1.0,
+          "tween": {
+            "flagT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c10",
+          "offset": 4.4,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "bars",
+          "at": "s6.c10",
+          "offset": 4.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "bars",
+          "at": "s6.c10",
+          "offset": 4.8,
+          "dur": 1.2,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s6.c10",
+          "offset": 4.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c11",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "ImputeFlow",
+          "slot": "panel",
+          "props": {
+            "nTrain": "$data:missing.nTrain",
+            "nTest": "$data:missing.nTest",
+            "labels": {
+              "train": "$t:flow.train",
+              "test": "$t:flow.test",
+              "imputer": "$t:flow.imputer",
+              "learn": "$t:flow.learn",
+              "apply": "$t:flow.apply",
+              "value": "$t:flow.value"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s7.c11",
+          "offset": 0.2,
+          "dur": 0.6,
+          "tween": {
+            "trainT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c11",
+          "offset": 1.2,
+          "dur": 1.0,
+          "tween": {
+            "learnT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c11",
+          "offset": 3.0,
+          "dur": 1.0,
+          "tween": {
+            "applyT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c11",
+          "offset": 5.2,
+          "dur": 0.6,
+          "tween": {
+            "crossT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "application",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c12",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.why.title",
+                "tag": "$t:card.why.tag",
+                "body": "$t:card.why.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.trees.title",
+                "tag": "$t:card.trees.tag",
+                "body": "$t:card.trees.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s8.c12",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s8.c12",
+          "offset": 2.4,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s9",
+      "stage": "summary",
+      "labelKey": "s9.label",
+      "titleKey": "s9.title",
+      "titleHighlightKey": "s9.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s9.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s9.c14",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s9.i1",
+              "$t:s9.i2",
+              "$t:s9.i3",
+              "$t:s9.i4",
+              "$t:s9.i5"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s9.c13",
+          "offset": 0.1,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Missing data",
+ "lesson.titleHighlight": "Missing",
+ "category": "Preparing data",
+ "thumb.title": "Blank cells can quietly bias your model",
+ "thumb.highlight": "bias",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why dropping rows or filling in the average can bias a model when blanks aren't random.",
+ "obj.2": "Describe imputation from similar records and a missing-value flag.",
+ "obj.3": "Fit imputation on training data only, to avoid leakage.",
+ "stage.hook": "The question",
+ "stage.definition": "Drop the rows?",
+ "stage.principle": "Why it's blank",
+ "stage.limitations": "Pitfalls",
+ "stage.mechanism": "Predict the blanks",
+ "stage.configuration": "Keep a flag",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "col.age": "AGE",
+ "col.car": "CAR VALUE",
+ "col.area": "AREA",
+ "col.income": "INCOME",
+ "col.flag": "MISSING",
+ "hist.x": "ANNUAL INCOME",
+ "hist.y": "APPLICANTS",
+ "hist.true": "Everyone (true)",
+ "hist.answered": "Answered",
+ "hist.filled": "Blanks = average",
+ "hist.imputed": "Blanks predicted",
+ "mark.answered": "ANSWERED £31,100",
+ "mark.true": "TRUE £36,000",
+ "hud.apps": "APPLICATIONS",
+ "hud.blank": "INCOME BLANK",
+ "hud.kept": "ROWS LEFT",
+ "hud.lost": "LOST",
+ "hud.sdTrue": "TRUE SPREAD £",
+ "hud.sdFilled": "SPREAD NOW £",
+ "hud.sdImputed": "SPREAD NOW £",
+ "hud.claimRate": "CLAIM RATE",
+ "bar.blank": "Income left blank",
+ "bar.answered": "Income answered",
+ "flow.train": "TRAINING",
+ "flow.test": "TEST",
+ "flow.imputer": "FILL-IN VALUES",
+ "flow.learn": "learn",
+ "flow.apply": "apply",
+ "flow.value": "from training rows",
+ "card.why.title": "Ask why it's blank",
+ "card.why.tag": "FIRST",
+ "card.why.body": "Who skips the\nquestion, and why?\nIt changes the fix",
+ "card.trees.title": "Models that cope",
+ "card.trees.tag": "BUILT IN",
+ "card.trees.body": "LightGBM, XGBoost,\nscikit-learn's\nHistGradientBoosting",
+ "s1.label": "The question",
+ "s1.title": "Missing data",
+ "s1.highlight": "Missing",
+ "s1.c1": {
+  "say": "A car insurer has {n} applications. {missingShare} of them left the income box blank.",
+  "emphasis": [
+   "blank"
+  ]
+ },
+ "s1.c2": {
+  "say": "What should we do with the blanks?",
+  "emphasis": [
+   "blanks"
+  ]
+ },
+ "s2.label": "Drop the rows?",
+ "s2.title": "Drop the rows?",
+ "s2.highlight": "Drop",
+ "s2.c3": {
+  "say": "The quickest fix is to drop every row with a blank. We'd lose {missingShare} of our data.",
+  "emphasis": [
+   "drop"
+  ]
+ },
+ "s2.c4": {
+  "say": "Worse, the rows that are left might not represent everyone.",
+  "emphasis": [
+   "represent everyone"
+  ]
+ },
+ "s3.label": "Why it's blank matters",
+ "s3.title": "Why it's blank matters",
+ "s3.highlight": "Why",
+ "s3.c5": {
+  "say": "Here, higher earners skip the question more often. So the average income of people who answered is £{meanAnswered}, but the true average is £{meanTrue}.",
+  "emphasis": [
+   "higher earners"
+  ]
+ },
+ "s3.c6": {
+  "say": "When the reason for a blank is linked to the missing value itself, dropping rows gives a biased picture.",
+  "emphasis": [
+   "biased"
+  ]
+ },
+ "s4.label": "Fill with the average?",
+ "s4.title": "Fill with the average?",
+ "s4.highlight": "average",
+ "s4.c7": {
+  "say": "Another quick fix is to fill each blank with the average or the median. We keep every row.",
+  "emphasis": [
+   "average"
+  ]
+ },
+ "s4.c8": {
+  "say": "But every blank gets the same number. The spread shrinks, and links to other columns get weaker.",
+  "emphasis": [
+   "same number"
+  ]
+ },
+ "s5.label": "Predict the blanks",
+ "s5.title": "Predict the blanks",
+ "s5.highlight": "Predict",
+ "s5.c9": {
+  "say": "Better: predict each blank from the other columns, for example from similar applicants. This is called imputation.",
+  "emphasis": [
+   "imputation"
+  ]
+ },
+ "s6.label": "Keep a flag",
+ "s6.title": "Keep a flag",
+ "s6.highlight": "flag",
+ "s6.c10": {
+  "say": "Also add a column that records which values were blank. The fact that someone skipped a question can itself be useful to the model.",
+  "emphasis": [
+   "useful"
+  ]
+ },
+ "s7.label": "Avoid leakage",
+ "s7.title": "Learn from training data only",
+ "s7.highlight": "training data only",
+ "s7.c11": {
+  "say": "Learn the fill-in values from the training data only, then apply them to the test data. Otherwise information leaks from the test set.",
+  "emphasis": [
+   "training data only"
+  ]
+ },
+ "s8.label": "In practice",
+ "s8.title": "Missing data in practice",
+ "s8.highlight": "in practice",
+ "s8.c12": {
+  "say": "Always ask why data is missing. And some tree-based models can handle blanks directly.",
+  "emphasis": [
+   "why"
+  ]
+ },
+ "s9.label": "Recap",
+ "s9.title": "Missing data in short",
+ "s9.highlight": "in short",
+ "s9.i1": "Blanks are rarely random",
+ "s9.i2": "Dropping rows or filling the average can bias",
+ "s9.i3": "Predict the blanks from other columns",
+ "s9.i4": "Keep a flag for which were blank",
+ "s9.i5": "Learn fill-in values from training data only",
+ "s9.c13": {
+  "say": "Recap: blanks are rarely random. Dropping rows or filling in the average can bias your model. Predict the blanks, keep a flag, and learn from training data only.",
+  "emphasis": [
+   "rarely random"
+  ]
+ },
+ "s9.c14": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Blank cells can quietly bias your model.\n\nA car insurer has 1,000 applications. 24% left the income box blank. What should we do with the blanks?\n\n→ Drop those rows? We lose 24% of the data, and here higher earners skip the question more often. The people who answered average £31,100; the true average is £36,000\n→ Fill each blank with the average? We keep every row, but every blank gets the same number. The spread shrinks from £17,800 to £11,500, and links to other columns get weaker\n→ Better: predict each blank from the other columns, for example from similar applicants (imputation)\n→ Add a column that records which values were blank. Here, applicants who skipped the question claim more often (14% vs 10%)\n→ Learn the fill-in values from the training data only, then apply them to the test data. Otherwise information leaks from the test set\n\nAlways ask why data is missing. And some tree-based models (LightGBM, XGBoost, scikit-learn's HistGradientBoosting) can handle blanks directly.\n\nIllustrative data. Imputation with scikit-learn's KNNImputer.\n\n#MachineLearning #DataScience #DataQuality #Insurance #MLEngineering #Apprenticeship"
+}

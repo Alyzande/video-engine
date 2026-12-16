@@ -29,3 +29,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 15 | Gradient boosting | 🟡 [15/en](15/en) (awaiting review) | | | |
 | 16 | The neuron and activation functions | 🟡 [16/en](16/en) (awaiting review) | | | |
 | 17 | Support vector machines | 🟡 [17/en](17/en) (awaiting review) | | | |
+| 18 | Missing data | 🟡 [18/en](18/en) (awaiting review) | | | |

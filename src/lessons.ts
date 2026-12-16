@@ -29,6 +29,9 @@ import neuronLesson from "../lessons/neuron/neuron.lesson.json";
 import svmData from "../data/generated/svm.json";
 import svmEn from "../i18n/en/svm.json";
 import svmLesson from "../lessons/svm/svm.lesson.json";
+import missingData from "../data/generated/missing.json";
+import missingEn from "../i18n/en/missing.json";
+import missingLesson from "../lessons/missing/missing.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -146,6 +149,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: svmLesson,
     data: { svm: svmData },
     strings: { en: svmEn as Strings },
+  },
+  "ml.data.missing": {
+    lesson: missingLesson,
+    data: { missing: missingData },
+    strings: { en: missingEn as Strings },
   },
 };
 
