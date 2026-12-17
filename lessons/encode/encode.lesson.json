@@ -1,0 +1,658 @@
+{
+  "id": "ml.data.encode",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "encode": "data/generated/encode.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Encoding categorical features",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html#encoding-categorical-features"
+    },
+    {
+      "title": "scikit-learn user guide: Target encoder",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html#target-encoder"
+    },
+    {
+      "title": "Micci-Barreca (2001). A preprocessing scheme for high-cardinality categorical attributes in classification and prediction problems. SIGKDD Explorations 3(1)",
+      "url": "https://doi.org/10.1145/507533.507538"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c7",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:encode.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "AdvertFeed",
+          "slot": "panel",
+          "props": {
+            "adverts": "$data:encode.feed",
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.adverts",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:encode.n"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 4.2,
+          "dur": 0.8,
+          "tween": {
+            "wordT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "CodeBars",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:encode.regions",
+            "line": "$data:encode.regionLine",
+            "labels": {
+              "line": "$t:code.line",
+              "avg": "$t:code.avg"
+            },
+            "reveal": 0,
+            "focusA": [
+              0,
+              1,
+              2
+            ],
+            "focusB": [
+              6,
+              11
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s2.c3",
+          "offset": 0.1,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c3",
+          "offset": 1.2,
+          "dur": 0.8,
+          "tween": {
+            "codeT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c4",
+          "offset": 0.4,
+          "dur": 0.5,
+          "tween": {
+            "focusAT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c4",
+          "offset": 4.5,
+          "dur": 0.5,
+          "tween": {
+            "focusAT": 0,
+            "focusBT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c4",
+          "offset": 7.2,
+          "dur": 0.4,
+          "tween": {
+            "focusBT": 0
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c4",
+          "offset": 7.3,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "lineT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "CodeBars",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:encode.seniority",
+            "line": "$data:encode.seniorityLine",
+            "labels": {
+              "line": "$t:code.line",
+              "avg": "$t:code.avg"
+            },
+            "reveal": 0,
+            "codeT": 0,
+            "lineColour": "lime"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s3.c5",
+          "offset": 0.1,
+          "dur": 1.2,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s3.c5",
+          "offset": 3.2,
+          "dur": 0.6,
+          "tween": {
+            "codeT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s3.c5",
+          "offset": 4.2,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "lineT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c6"
+        },
+        {
+          "id": "s4.c7",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "OneHotTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:encode.onehotRows",
+            "shorts": "$data:encode.regionShorts",
+            "maeNumbered": "$data:encode.maeNumbered",
+            "maeOnehot": "$data:encode.maeOnehot",
+            "labels": {
+              "region": "$t:oh.region",
+              "error": "$t:oh.error",
+              "numbered": "$t:oh.numbered",
+              "onehot": "$t:oh.onehot"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c6",
+          "offset": 0.1,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c6",
+          "offset": 1.6,
+          "dur": 2.4,
+          "ease": "linear",
+          "tween": {
+            "splitT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c7",
+          "offset": 2.0,
+          "dur": 0.6,
+          "tween": {
+            "errT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c8",
+          "vars": {
+            "nTitles": {
+              "ref": "$data:encode.nTitles",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s5.c9"
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "TitleCounts",
+          "slot": "panel",
+          "props": {
+            "counts": "$data:encode.titleCounts",
+            "rareBelow": "$data:encode.rareBelow",
+            "reveal": 0,
+            "labels": {
+              "axis": "$t:tc.axis",
+              "rare": "$t:tc.rare",
+              "common": "$t:tc.common"
+            }
+          }
+        },
+        "s": {
+          "type": "ShrinkView",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:encode.shrink",
+            "overall": "$data:encode.overall",
+            "newTitle": "$data:encode.newTitle",
+            "newValue": "$data:encode.newTitleValue",
+            "labels": {
+              "adverts": "$t:sh.adverts",
+              "one": "$t:sh.one",
+              "avg": "$t:sh.avg",
+              "train": "$t:sh.train",
+              "never": "$t:sh.never"
+            },
+            "reveal": 0,
+            "opacity": 0,
+            "newT": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.titles",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:encode.nTitles"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.rare",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:encode.nRare"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s5.c8",
+          "offset": 0.1,
+          "dur": 1.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s5.c8",
+          "offset": 0.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "c",
+          "at": "s5.c8",
+          "offset": 6.4,
+          "dur": 0.6,
+          "tween": {
+            "rareT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c8",
+          "offset": 6.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "c",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "hud",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "hudR",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "s",
+          "at": "s5.c9",
+          "offset": 0.6,
+          "dur": 0.3,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "s",
+          "at": "s5.c9",
+          "offset": 0.6,
+          "dur": 1.4,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s6.c10",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ShrinkView",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:encode.shrink",
+            "overall": "$data:encode.overall",
+            "newTitle": "$data:encode.newTitle",
+            "newValue": "$data:encode.newTitleValue",
+            "labels": {
+              "adverts": "$t:sh.adverts",
+              "one": "$t:sh.one",
+              "avg": "$t:sh.avg",
+              "train": "$t:sh.train",
+              "never": "$t:sh.never"
+            },
+            "reveal": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s6.c10",
+          "offset": 0.4,
+          "dur": 0.5,
+          "tween": {
+            "trainT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c10",
+          "offset": 4.8,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "shrinkT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c11",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ShrinkView",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:encode.shrink",
+            "overall": "$data:encode.overall",
+            "newTitle": "$data:encode.newTitle",
+            "newValue": "$data:encode.newTitleValue",
+            "labels": {
+              "adverts": "$t:sh.adverts",
+              "one": "$t:sh.one",
+              "avg": "$t:sh.avg",
+              "train": "$t:sh.train",
+              "never": "$t:sh.never"
+            },
+            "reveal": 1,
+            "trainT": 1,
+            "shrinkT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s7.c11",
+          "offset": 2.8,
+          "dur": 0.8,
+          "tween": {
+            "newT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c12",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c12",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+1
+00:00:00,267 --> 00:00:05,133
+A recruitment agency wants to predict
+the salary for 3,000 job adverts.
+
+2
+00:00:05,133 --> 00:00:10,633
+Most of the columns are words, not
+numbers: region, contract type, seniority.
+
+3
+00:00:10,633 --> 00:00:16,067
+Models need numbers. How do we
+turn categories into numbers?
+
+4
+00:00:16,633 --> 00:00:21,933
+The quick fix is to number them: North
+East is 1, London is 2, and so on.
+
+5
+00:00:21,933 --> 00:00:26,500
+But now the model thinks London sits
+between the North East and the North West,
+
+6
+00:00:26,500 --> 00:00:29,233
+and that the South West
+is "bigger" than Wales.
+
+7
+00:00:29,233 --> 00:00:32,433
+The numbers invent an
+order that isn't there.
+
+8
+00:00:33,400 --> 00:00:36,500
+Numbering is fine when the order is real.
+
+9
+00:00:36,500 --> 00:00:39,600
+Junior, mid and senior can be 1, 2 and 3.
+
+10
+00:00:39,600 --> 00:00:42,600
+This is called ordinal encoding.
+
+11
+00:00:43,567 --> 00:00:47,733
+For categories with no order,
+give each one its own column:
+
+12
+00:00:47,733 --> 00:00:50,833
+1 if the advert is in
+that region, 0 if not.
+
+13
+00:00:50,833 --> 00:00:52,833
+This is one-hot encoding.
+
+14
+00:00:52,833 --> 00:00:55,233
+Now no region is "bigger" than another,
+
+15
+00:00:55,233 --> 00:00:59,033
+and the model learns a
+separate effect for each one.
+
+16
+00:01:00,400 --> 00:01:03,633
+But job title has 119 different values.
+
+17
+00:01:03,633 --> 00:01:10,667
+One-hot would add 119 columns, and rare
+titles have too few adverts to learn from.
+
+18
+00:01:10,667 --> 00:01:12,600
+One option is target encoding:
+
+19
+00:01:12,600 --> 00:01:16,300
+replace each title with the
+average salary for that title.
+
+20
+00:01:16,867 --> 00:01:22,133
+Work out those averages from training
+data only, or the column leaks the answer.
+
+21
+00:01:22,133 --> 00:01:25,367
+And pull rare titles
+towards the overall average:
+
+22
+00:01:25,367 --> 00:01:28,333
+two adverts are not enough to trust.
+
+23
+00:01:29,500 --> 00:01:32,067
+And plan for categories you've never seen:
+
+24
+00:01:32,067 --> 00:01:37,633
+a new job title next month needs a sensible
+default, such as the overall average.
+
+25
+00:01:38,800 --> 00:01:44,300
+Recap: number categories only when the
+order is real, one-hot encode the rest,
+
+26
+00:01:44,300 --> 00:01:48,900
+use target encoding for many
+categories, fit it on training data,
+
+27
+00:01:48,900 --> 00:01:51,000
+and plan for new ones.
+
+28
+00:01:51,000 --> 00:01:54,133
+Follow for more machine
+learning, visualised.

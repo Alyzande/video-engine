@@ -1,0 +1,59 @@
+{
+ "lesson": "ml.data.encode",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A recruitment agency wants to predict the salary for three thousand job adverts. Most of the columns are words, not numbers: region, contract type, seniority."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Models need numbers. How do we turn categories into numbers?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "The quick fix is to number them: North East is one London is two and so on."
+  },
+  {
+   "id": "s2.c4",
+   "text": "But now the model thinks London sits between the North East and the North West, and that the South West is \"bigger\" than Wales. The numbers invent an order that isn't there."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Numbering is fine when the order is real. Junior, mid and senior can be one two and three. This is called ordinal encoding."
+  },
+  {
+   "id": "s4.c6",
+   "text": "For categories with no order, give each one its own column: one if the advert is in that region, zero if not. This is one-hot encoding."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Now no region is \"bigger\" than another, and the model learns a separate effect for each one."
+  },
+  {
+   "id": "s5.c8",
+   "text": "But job title has one hundred and nineteen different values. One-hot would add one hundred and nineteen columns, and rare titles have too few adverts to learn from."
+  },
+  {
+   "id": "s5.c9",
+   "text": "One option is target encoding: replace each title with the average salary for that title."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Work out those averages from training data only, or the column leaks the answer. And pull rare titles towards the overall average: two adverts are not enough to trust."
+  },
+  {
+   "id": "s7.c11",
+   "text": "And plan for categories you've never seen: a new job title next month needs a sensible default, such as the overall average."
+  },
+  {
+   "id": "s8.c12",
+   "text": "Recap: number categories only when the order is real, one-hot encode the rest, use target encoding for many categories, fit it on training data, and plan for new ones."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
