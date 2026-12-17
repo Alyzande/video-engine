@@ -1,0 +1,640 @@
+{
+  "id": "ml.stats.normal",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "normal": "data/generated/normal.json"
+  },
+  "references": [
+    {
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods: Normal distribution",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm"
+    },
+    {
+      "title": "SciPy reference: scipy.stats.norm",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.norm.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c8",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "target": {
+              "ref": "$data:normal.target",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.8,
+          "vars": {
+            "n": {
+              "ref": "$data:normal.n",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BellHist",
+          "slot": "panel",
+          "props": {
+            "weights": "$data:normal.weights",
+            "hist": "$data:normal.hist",
+            "mean": "$data:normal.mean",
+            "sd": "$data:normal.sd",
+            "within": [
+              "$data:normal.within1",
+              "$data:normal.within2",
+              "$data:normal.within3"
+            ],
+            "limit": "$data:normal.limit",
+            "newMean": "$data:normal.newMean",
+            "shareUnder": "$data:normal.shareUnder",
+            "newShareUnder": "$data:normal.newShareUnder",
+            "labels": {
+              "x": "$t:bell.x",
+              "mean": "$t:bell.mean",
+              "sd": "$t:bell.sd",
+              "within": "$t:bell.within",
+              "under": "$t:bell.under",
+              "unit": "$t:bell.unit"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.loaves",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:normal.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.target",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:normal.target"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 1.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 0.6,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c2",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "b",
+          "at": "s1.c2",
+          "offset": 2.6,
+          "dur": 1.4,
+          "tween": {
+            "curveT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c3"
+        },
+        {
+          "id": "s2.c4",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "NudgeWalks",
+          "slot": "panel",
+          "props": {
+            "walks": "$data:normal.walks",
+            "reveal": 0,
+            "labels": {
+              "start": "$t:walk.start",
+              "nudges": "$t:walk.nudges",
+              "x": "$t:bell.x"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s2.c3",
+          "offset": 0.4,
+          "dur": 12.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 1.0,
+          "vars": {
+            "mean": {
+              "ref": "$data:normal.mean",
+              "format": "fixed1"
+            },
+            "sd": {
+              "ref": "$data:normal.sd",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BellHist",
+          "slot": "panel",
+          "props": {
+            "weights": "$data:normal.weights",
+            "hist": "$data:normal.hist",
+            "mean": "$data:normal.mean",
+            "sd": "$data:normal.sd",
+            "within": [
+              "$data:normal.within1",
+              "$data:normal.within2",
+              "$data:normal.within3"
+            ],
+            "limit": "$data:normal.limit",
+            "newMean": "$data:normal.newMean",
+            "shareUnder": "$data:normal.shareUnder",
+            "newShareUnder": "$data:normal.newShareUnder",
+            "labels": {
+              "x": "$t:bell.x",
+              "mean": "$t:bell.mean",
+              "sd": "$t:bell.sd",
+              "within": "$t:bell.within",
+              "under": "$t:bell.under",
+              "unit": "$t:bell.unit"
+            },
+            "curveT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 2.4,
+          "dur": 0.5,
+          "tween": {
+            "meanT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 4.6,
+          "dur": 0.5,
+          "tween": {
+            "histO": 0.25
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 4.8,
+          "dur": 1.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "sdMul": 1.6
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 5.9,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "sdMul": 0.75
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c5",
+          "offset": 7.2,
+          "dur": 0.8,
+          "ease": "inOutCubic",
+          "tween": {
+            "sdMul": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c6",
+          "offset": 0.0,
+          "dur": 0.5,
+          "tween": {
+            "histO": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s3.c6",
+          "offset": 2.6,
+          "dur": 0.5,
+          "tween": {
+            "sdT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 1.2,
+          "vars": {
+            "within1": {
+              "ref": "$data:normal.within1",
+              "format": "percent1"
+            },
+            "within2": {
+              "ref": "$data:normal.within2",
+              "format": "percent1"
+            },
+            "within3": {
+              "ref": "$data:normal.within3",
+              "format": "percent1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BellHist",
+          "slot": "panel",
+          "props": {
+            "weights": "$data:normal.weights",
+            "hist": "$data:normal.hist",
+            "mean": "$data:normal.mean",
+            "sd": "$data:normal.sd",
+            "within": [
+              "$data:normal.within1",
+              "$data:normal.within2",
+              "$data:normal.within3"
+            ],
+            "limit": "$data:normal.limit",
+            "newMean": "$data:normal.newMean",
+            "shareUnder": "$data:normal.shareUnder",
+            "newShareUnder": "$data:normal.newShareUnder",
+            "labels": {
+              "x": "$t:bell.x",
+              "mean": "$t:bell.mean",
+              "sd": "$t:bell.sd",
+              "within": "$t:bell.within",
+              "under": "$t:bell.under",
+              "unit": "$t:bell.unit"
+            },
+            "curveT": 1,
+            "histO": 0.35
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s4.c7",
+          "offset": 0.8,
+          "dur": 1.0,
+          "tween": {
+            "bandT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s4.c7",
+          "offset": 4.6,
+          "dur": 0.8,
+          "tween": {
+            "bandT": 2
+          }
+        },
+        {
+          "target": "b",
+          "at": "s4.c7",
+          "offset": 6.6,
+          "dur": 0.8,
+          "tween": {
+            "bandT": 3
+          }
+        },
+        {
+          "target": "b",
+          "at": "s4.c8",
+          "offset": 0.6,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "shareT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "application",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "vars": {
+            "limit": {
+              "ref": "$data:normal.limit",
+              "format": "int"
+            },
+            "shareUnder": {
+              "ref": "$data:normal.shareUnder",
+              "format": "percent1"
+            },
+            "newMean": {
+              "ref": "$data:normal.newMean",
+              "format": "int"
+            },
+            "newShareUnder": {
+              "ref": "$data:normal.newShareUnder",
+              "format": "percent1"
+            }
+          }
+        },
+        {
+          "id": "s5.c10",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BellHist",
+          "slot": "panel",
+          "props": {
+            "weights": "$data:normal.weights",
+            "hist": "$data:normal.hist",
+            "mean": "$data:normal.mean",
+            "sd": "$data:normal.sd",
+            "within": [
+              "$data:normal.within1",
+              "$data:normal.within2",
+              "$data:normal.within3"
+            ],
+            "limit": "$data:normal.limit",
+            "newMean": "$data:normal.newMean",
+            "shareUnder": "$data:normal.shareUnder",
+            "newShareUnder": "$data:normal.newShareUnder",
+            "labels": {
+              "x": "$t:bell.x",
+              "mean": "$t:bell.mean",
+              "sd": "$t:bell.sd",
+              "within": "$t:bell.within",
+              "under": "$t:bell.under",
+              "unit": "$t:bell.unit"
+            },
+            "curveT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s5.c9",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "limitT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s5.c9",
+          "offset": 7.6,
+          "dur": 0.5,
+          "tween": {
+            "histO": 0
+          }
+        },
+        {
+          "target": "b",
+          "at": "s5.c9",
+          "offset": 8.0,
+          "dur": 2.4,
+          "ease": "inOutCubic",
+          "tween": {
+            "shiftT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "limitations",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c11",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SkewHist",
+          "slot": "panel",
+          "props": {
+            "waits": "$data:normal.waits",
+            "reveal": 0,
+            "labels": {
+              "x": "$t:skew.x",
+              "over": "$t:skew.over",
+              "data": "$t:skew.data",
+              "curve": "$t:skew.curve",
+              "negative": "$t:skew.negative"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s6.c11",
+          "offset": 0.2,
+          "dur": 1.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c11",
+          "offset": 2.2,
+          "dur": 1.2,
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c11",
+          "offset": 6.8,
+          "dur": 0.6,
+          "tween": {
+            "tailT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "summary",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s7.c12",
+          "hold": 0.3
+        },
+        {
+          "id": "s7.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s7.i1",
+              "$t:s7.i2",
+              "$t:s7.i3",
+              "$t:s7.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s7.c12",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -54,6 +54,8 @@ export function formatNumber(v: number, format: string, lang: string): string {
       return v.toLocaleString(locale, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     case "percent0":
       return (v * 100).toLocaleString(locale, { maximumFractionDigits: 0 }) + (lang === "fr" || lang === "de" || lang === "ru" ? " %" : "%");
+    case "percent1":
+      return (v * 100).toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + (lang === "fr" || lang === "de" || lang === "ru" ? " %" : "%");
     case "fixed1":
     default:
       return v.toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 1 });

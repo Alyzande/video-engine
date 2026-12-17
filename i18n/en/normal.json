@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "The normal distribution",
+ "lesson.titleHighlight": "normal distribution",
+ "category": "Maths and statistics",
+ "thumb.title": "Why so much data makes a bell",
+ "thumb.highlight": "a bell",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why adding up many small, independent effects gives a bell-shaped (normal) distribution.",
+ "obj.2": "Describe a normal distribution by its mean and standard deviation, and apply the 68–95–99.7 rule.",
+ "obj.3": "Use the curve to choose a setting, and recognise data with long tails where it fails.",
+ "stage.hook": "The question",
+ "stage.definition": "Why a bell?",
+ "stage.principle": "Two numbers",
+ "stage.mechanism": "68–95–99.7",
+ "stage.application": "Using it",
+ "stage.limitations": "Where it breaks",
+ "stage.summary": "Recap",
+ "hud.loaves": "LOAVES",
+ "hud.target": "TARGET (g)",
+ "bell.x": "LOAF WEIGHT (g)",
+ "bell.mean": "MEAN",
+ "bell.sd": "SD",
+ "bell.within": "SD",
+ "bell.under": "UNDER LIMIT",
+ "bell.unit": "g",
+ "walk.start": "TARGET 800 g",
+ "walk.nudges": "20 SMALL NUDGES ↓",
+ "skew.x": "WAIT AT THE COUNTER (minutes)",
+ "skew.over": "WAITS OVER 10 MIN",
+ "skew.data": "DATA",
+ "skew.curve": "BELL CURVE",
+ "skew.negative": "NEGATIVE\nWAITS?",
+ "s1.label": "The question",
+ "s1.title": "The normal distribution",
+ "s1.highlight": "normal distribution",
+ "s1.c1": {
+  "say": "A bakery weighs every loaf. The target is {target} grams, but no two loaves come out the same.",
+  "emphasis": [
+   "no two loaves"
+  ]
+ },
+ "s1.c2": {
+  "say": "Plot {n} loaf weights and a shape appears: a bell.",
+  "emphasis": [
+   "a bell"
+  ]
+ },
+ "s2.label": "Why a bell?",
+ "s2.title": "Many small nudges",
+ "s2.highlight": "small nudges",
+ "s2.c3": {
+  "say": "Each loaf's weight is the result of many small nudges: a little more dough, a slightly longer bake. Most nudges cancel out, so most loaves land near the middle.",
+  "emphasis": [
+   "cancel out"
+  ]
+ },
+ "s2.c4": {
+  "say": "Only rarely do they all push the same way. Add up many small, independent effects and you get this shape: the normal distribution.",
+  "emphasis": [
+   "normal distribution"
+  ]
+ },
+ "s3.label": "Two numbers",
+ "s3.title": "Mean and spread",
+ "s3.highlight": "spread",
+ "s3.c5": {
+  "say": "Two numbers describe it completely: the mean, where the peak sits, and the standard deviation, how wide it spreads.",
+  "emphasis": [
+   "standard deviation"
+  ]
+ },
+ "s3.c6": {
+  "say": "Here the mean is {mean} grams and the standard deviation is {sd} grams.",
+  "emphasis": [
+   "{sd} grams"
+  ]
+ },
+ "s4.label": "68–95–99.7",
+ "s4.title": "How much falls where",
+ "s4.highlight": "falls where",
+ "s4.c7": {
+  "say": "About 68% of loaves fall within one standard deviation of the mean, 95% within two, and 99.7% within three.",
+  "emphasis": [
+   "68%"
+  ]
+ },
+ "s4.c8": {
+  "say": "In this bakery's data: {within1}, {within2} and {within3}.",
+  "emphasis": [
+   "{within1}"
+  ]
+ },
+ "s5.label": "Using it",
+ "s5.title": "From goal to setting",
+ "s5.highlight": "setting",
+ "s5.c9": {
+  "say": "The bakery wants almost no loaf under {limit} grams. Today, {shareUnder} are. Raising the target to {newMean} grams brings that down to about {newShareUnder}.",
+  "emphasis": [
+   "{newShareUnder}"
+  ]
+ },
+ "s5.c10": {
+  "say": "That's how the curve turns a goal into a setting.",
+  "emphasis": [
+   "a setting"
+  ]
+ },
+ "s6.label": "Where it breaks",
+ "s6.title": "Not everything is normal",
+ "s6.highlight": "Not everything",
+ "s6.c11": {
+  "say": "Not everything is normal. Waiting times, incomes and house prices have long tails, and a bell curve would badly underestimate the extremes. Always plot the data first.",
+  "emphasis": [
+   "plot the data first"
+  ]
+ },
+ "s7.label": "Recap",
+ "s7.title": "The bell in short",
+ "s7.highlight": "in short",
+ "s7.i1": "Many small effects add up to a bell",
+ "s7.i2": "Mean: the centre. Standard deviation: the spread",
+ "s7.i3": "68% within 1 SD, 95% within 2, 99.7% within 3",
+ "s7.i4": "Check the shape before you trust it",
+ "s7.c12": {
+  "say": "Recap: many small effects add up to a bell, the mean and standard deviation describe it, and 68, 95, 99.7 tells you how much falls where. Check the shape before you trust it.",
+  "emphasis": [
+   "Check the shape"
+  ]
+ },
+ "s7.c13": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Why so much data makes a bell.\n\nA bakery weighs every loaf. The target is 800 g, but no two loaves come out the same. Plot 1,000 weights and a bell appears.\n\n→ Each weight is the sum of many small nudges (a bit more dough, a slightly longer bake). Most cancel out; only rarely do they all push the same way. Add up many small, independent effects and you get the normal distribution\n→ Two numbers describe it: the mean (799.8 g) and the standard deviation (8.0 g)\n→ 68–95–99.7: within 1, 2 and 3 standard deviations of the mean. In this data: 67.7%, 95.7%, 99.8%\n→ Using it: 11.5% of loaves are under 790 g today. Raise the target to 810 g and the curve says that falls to about 0.6%\n→ Where it breaks: waiting times, incomes and house prices have long tails. Here, 1.2% of counter waits are over 10 minutes; a bell curve with the same mean and spread predicts 0.2%. It even predicts some waits below zero\n\nAlways plot the data before you trust the bell.\n\nIllustrative data. Each loaf's weight is simulated as the sum of 20 small, uniform nudges; nothing is drawn from a normal distribution.\n\n#Statistics #DataScience #MachineLearning #FoodManufacturing #MLEngineering #Apprenticeship"
+}

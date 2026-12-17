@@ -181,7 +181,15 @@ New sectors this batch, to keep the range wide: food production (a bakery), char
 
 ---
 
-## Questions for review
+## Decisions (review)
+
+1. Sectors approved: a bakery (normal distribution), a charity's appeal letters (ROC and AUC), an archive digitising record cards (CNNs).
+2. Normal distribution: the minimum weight stays a plain quality target; no mention of weight law.
+3. ROC: keep the money step (letter cost and average gift).
+4. CNNs: use the real scikit-learn digits; train the small network here.
+5. Batch 10 approved: imbalanced classes, attention and transformers (with embeddings), correlation vs causation.
+
+## Original questions
 
 1. **Sectors:** a bakery's loaf weights (normal distribution), a charity's appeal letters (ROC and AUC) and an archive digitising handwritten record cards (CNNs). Happy with these?
 2. **Normal distribution, scene 5:** the line at {limit} grams is a made-up quality target. Bakeries in the UK also follow legal weight rules; I'd keep this as a plain quality target and not mention the law. OK?

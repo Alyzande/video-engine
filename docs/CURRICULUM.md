@@ -16,7 +16,8 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | 🟡 all three rendered (deliverables 17–19, awaiting review) · [batch-07-draft.md](scripts/batch-07-draft.md) |
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | ✅ all rendered (20–22, awaiting review) · [batch-08-draft.md](scripts/batch-08-draft.md) |
-| 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 📝 scripts with Alyzande for review · [batch-09-draft.md](scripts/batch-09-draft.md) |
+| 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | ✅ scripts approved · normal distribution rendered (23, awaiting review) · ROC curves next · [batch-09-draft.md](scripts/batch-09-draft.md) |
+| 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -49,6 +50,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Naive Bayes | broadband help-desk messages: billing or fault? | Telecoms |
 | Encoding categories | job adverts: region, contract, seniority, job title → salary | Recruitment |
 | Optimisers | water company: tomorrow's demand (the error landscape) | Water supply |
+| The normal distribution | bakery loaf weights; counter waiting times (skewed) | Food production |
+| ROC curves and AUC | charity winter appeal: which supporters to write to | Charity fundraising |
+| CNNs | handwritten digits on archive record cards (real scikit-learn digits) | Archives and heritage |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -59,9 +63,9 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Maths and statistics foundations (10)*
 1. Mean, median and spread ○
-2. The normal distribution 📝 (batch 9)
+2. The normal distribution 🟡 (batch 9)
 3. Probability and Bayes' theorem ○
-4. Correlation vs causation ★ ○
+4. Correlation vs causation ★ ○ (batch 10)
 5. Sampling and the central limit theorem ○
 6. Hypothesis tests and p-values ○
 7. Confidence intervals ○
@@ -76,7 +80,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 14. Encoding categories 🟡 (batch 8)
 15. Outliers ★ ○
 16. Feature engineering ○
-17. Imbalanced classes ○
+17. Imbalanced classes ○ (batch 10)
 
 *Supervised learning (13)*
 18. Linear regression ★ 🟡 (batch 2)
@@ -96,7 +100,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Evaluating models (5)*
 31. Confusion matrix 🟡 (batch 6)
 32. Precision, recall and F1 🟡 (batch 2)
-33. ROC curves and AUC ★ 📝 (batch 9)
+33. ROC curves and AUC ★ 🛠 (batch 9)
 34. Regression metrics: MAE, RMSE, R² ★ ○
 35. Cross-validation and tuning 🟡 (batch 5)
 
@@ -111,8 +115,8 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 41. The neuron, the perceptron and activation functions 🟡 (batch 6)
 42. Backpropagation 🟡 (batch 7)
 43. Optimisers: SGD, momentum, Adam ★ 🟡 (batch 8)
-44. Convolutional networks (CNNs) 📝 (batch 9)
-45. Attention and transformers (with embeddings) ○
+44. Convolutional networks (CNNs) (batch 9)
+45. Attention and transformers (with embeddings) ○ (batch 10)
 
 *Language models (4)*
 46. Tokenisation ○

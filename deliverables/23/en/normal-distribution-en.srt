@@ -1,0 +1,125 @@
+1
+00:00:00,267 --> 00:00:02,333
+A bakery weighs every loaf.
+
+2
+00:00:02,333 --> 00:00:07,200
+The target is 800 grams, but no
+two loaves come out the same.
+
+3
+00:00:07,200 --> 00:00:12,167
+Plot 1,000 loaf weights and
+a shape appears: a bell.
+
+4
+00:00:12,933 --> 00:00:18,867
+Each loaf's weight is the result of
+many small nudges: a little more dough,
+
+5
+00:00:18,867 --> 00:00:20,700
+a slightly longer bake.
+
+6
+00:00:20,700 --> 00:00:25,667
+Most nudges cancel out, so most
+loaves land near the middle.
+
+7
+00:00:25,667 --> 00:00:29,000
+Only rarely do they all push the same way.
+
+8
+00:00:29,000 --> 00:00:33,933
+Add up many small, independent
+effects and you get this shape:
+
+9
+00:00:33,933 --> 00:00:36,467
+the normal distribution.
+
+10
+00:00:37,433 --> 00:00:42,900
+Two numbers describe it completely:
+the mean, where the peak sits,
+
+11
+00:00:42,900 --> 00:00:47,100
+and the standard deviation,
+how wide it spreads.
+
+12
+00:00:47,100 --> 00:00:55,833
+Here the mean is 799.8 grams and
+the standard deviation is 8.0 grams.
+
+13
+00:00:56,800 --> 00:01:03,600
+About 68% of loaves fall within one standard
+deviation of the mean, 95% within two,
+
+14
+00:01:03,600 --> 00:01:05,733
+and 99.7% within three.
+
+15
+00:01:05,733 --> 00:01:14,700
+In this bakery's data:
+67.7%, 95.7% and 99.8%.
+
+16
+00:01:15,867 --> 00:01:23,033
+The bakery wants almost no loaf
+under 790 grams. Today, 11.5% are.
+
+17
+00:01:23,033 --> 00:01:30,133
+Raising the target to 810 grams
+brings that down to about 0.6%.
+
+18
+00:01:30,133 --> 00:01:35,500
+That's how the curve turns
+a goal into a setting.
+
+19
+00:01:36,867 --> 00:01:38,833
+Not everything is normal.
+
+20
+00:01:38,833 --> 00:01:43,200
+Waiting times, incomes and
+house prices have long tails,
+
+21
+00:01:43,200 --> 00:01:47,567
+and a bell curve would badly
+underestimate the extremes.
+
+22
+00:01:47,567 --> 00:01:50,300
+Always plot the data first.
+
+23
+00:01:51,667 --> 00:01:55,433
+Recap: many small
+effects add up to a bell,
+
+24
+00:01:55,433 --> 00:02:00,333
+the mean and standard deviation
+describe it, and 68, 95,
+
+25
+00:02:00,333 --> 00:02:03,500
+99.7 tells you how much falls where.
+
+26
+00:02:03,500 --> 00:02:07,167
+Check the shape before you trust it.
+
+27
+00:02:07,167 --> 00:02:11,967
+Follow for more machine
+learning, visualised.

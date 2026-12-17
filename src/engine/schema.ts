@@ -42,7 +42,7 @@ export const CueSchema = z.object({
   hold: z.number().min(0).default(0),
   /** Placeholders used in the cue text, bound to data so spoken numbers always match the maths. */
   vars: z
-    .record(z.string(), z.object({ ref: z.string(), format: z.enum(["int", "fixed1", "fixed2", "percent0"]).default("fixed1") }))
+    .record(z.string(), z.object({ ref: z.string(), format: z.enum(["int", "fixed1", "fixed2", "percent0", "percent1"]).default("fixed1") }))
     .default({}),
 });
 

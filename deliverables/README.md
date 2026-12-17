@@ -34,3 +34,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 20 | Naive Bayes | 🟡 [20/en](20/en) (awaiting review) | | | |
 | 21 | Encoding categories | 🟡 [21/en](21/en) (awaiting review) | | | |
 | 22 | Optimisers: SGD, momentum, Adam | 🟡 [22/en](22/en) (awaiting review) | | | |
+| 23 | The normal distribution | 🟡 [23/en](23/en) (awaiting review) | | | |

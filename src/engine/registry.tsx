@@ -31,6 +31,7 @@ import { AppTable, ImputeFlow, IncomeHist } from "../components/charts/MissingPa
 import { BackpropNet, BigNet } from "../components/charts/BackpropParts";
 import { MessageFeed, SmoothView, WordShares, WordTug } from "../components/charts/NBParts";
 import { ValleyView } from "../components/charts/OptimParts";
+import { BellHist, NudgeWalks, SkewHist } from "../components/charts/NormalParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
@@ -118,6 +119,9 @@ export const REGISTRY: Record<string, Renderer> = {
   TitleCounts: (p, c) => <TitleCounts {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ShrinkView: (p, c) => <ShrinkView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ValleyView: (p, c) => <ValleyView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BellHist: (p, c) => <BellHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,
