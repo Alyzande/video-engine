@@ -1,0 +1,59 @@
+{
+ "lesson": "ml.deep.optim",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A water company trains a model to predict tomorrow's demand. Training means finding the weights with the lowest error: the bottom of this valley."
+  },
+  {
+   "id": "s1.c2",
+   "text": "The optimiser decides how to step downhill. Different optimisers take very different paths."
+  },
+  {
+   "id": "s2.c3",
+   "text": "The simplest: measure the slope and step downhill. The step size is the learning rate."
+  },
+  {
+   "id": "s3.c4",
+   "text": "With lots of data, measuring the slope on every example is slow. Stochastic gradient descent uses a small random batch for each step: here, thirty-two days instead of all seven hundred and thirty. The steps are noisier, but much cheaper."
+  },
+  {
+   "id": "s4.c5",
+   "text": "In a long, narrow valley, it zigzags from side to side and crawls along the floor. Turning up the learning rate makes the zigzag worse."
+  },
+  {
+   "id": "s5.c6",
+   "text": "Momentum works like a ball rolling downhill. Each step keeps some of the previous direction."
+  },
+  {
+   "id": "s5.c7",
+   "text": "The side-to-side moves cancel out, and the steady move along the valley builds up speed."
+  },
+  {
+   "id": "s6.c8",
+   "text": "Adam goes further. It keeps momentum, and also gives every weight its own step size, based on how big its recent slopes have been."
+  },
+  {
+   "id": "s6.c9",
+   "text": "It's the usual first choice for neural networks, because it works well with little tuning."
+  },
+  {
+   "id": "s7.c10",
+   "text": "From the same start, after sixty steps, plain SGD reaches an error of two point nine megalitres a day, momentum two point four, and Adam one point six, close to the best possible, one point six."
+  },
+  {
+   "id": "s8.c11",
+   "text": "Start with Adam, but still tune the learning rate. Some teams switch to SGD with momentum when it generalises better. Real results vary from problem to problem."
+  },
+  {
+   "id": "s9.c12",
+   "text": "Recap: SGD steps downhill on small batches, momentum smooths the path, and Adam adds a step size for every weight."
+  },
+  {
+   "id": "s9.c13",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

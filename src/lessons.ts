@@ -41,6 +41,9 @@ import nbayesLesson from "../lessons/nbayes/nbayes.lesson.json";
 import encodeData from "../data/generated/encode.json";
 import encodeEn from "../i18n/en/encode.json";
 import encodeLesson from "../lessons/encode/encode.lesson.json";
+import optimData from "../data/generated/optim.json";
+import optimEn from "../i18n/en/optim.json";
+import optimLesson from "../lessons/optim/optim.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -178,6 +181,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: encodeLesson,
     data: { encode: encodeData },
     strings: { en: encodeEn as Strings },
+  },
+  "ml.deep.optim": {
+    lesson: optimLesson,
+    data: { optim: optimData },
+    strings: { en: optimEn as Strings },
   },
 };
 

@@ -1,0 +1,151 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Optimisers",
+ "lesson.titleHighlight": "Optimisers",
+ "category": "Deep learning",
+ "thumb.title": "Same model, smarter steps",
+ "thumb.highlight": "smarter steps",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe gradient descent and stochastic gradient descent (SGD) as steps downhill on an error landscape.",
+ "obj.2": "Explain why momentum helps in long, narrow valleys.",
+ "obj.3": "Explain how Adam gives each weight its own step size, and why it is a common first choice.",
+ "stage.hook": "The question",
+ "stage.definition": "Gradient descent",
+ "stage.principle": "Stochastic gradient descent",
+ "stage.limitations": "The narrow valley",
+ "stage.mechanism": "Smarter steps",
+ "stage.configuration": "Head to head",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "hud.days": "DAYS OF DATA",
+ "hud.error": "ERROR (Ml/d)",
+ "hud.batch": "DAYS PER STEP",
+ "v.x": "WEIGHT ON RAINFALL",
+ "v.y": "WEIGHT ON TEMPERATURE",
+ "v.best": "LOWEST ERROR",
+ "v.legend": "ERROR AFTER 60 STEPS (Ml/d)",
+ "leg.sgd": "SGD",
+ "leg.mom": "Momentum",
+ "leg.adam": "Adam",
+ "card.adam.title": "Start with Adam",
+ "card.adam.tag": "DEFAULT",
+ "card.adam.body": "Works with little\ntuning. Still tune\nthe learning rate",
+ "card.mom.title": "SGD + momentum",
+ "card.mom.tag": "ALTERNATIVE",
+ "card.mom.body": "Some teams switch\nwhen it generalises\nbetter",
+ "s1.label": "The question",
+ "s1.title": "Optimisers",
+ "s1.highlight": "Optimisers",
+ "s1.c1": {
+  "say": "A water company trains a model to predict tomorrow's demand. Training means finding the weights with the lowest error: the bottom of this valley.",
+  "emphasis": [
+   "bottom of this valley"
+  ]
+ },
+ "s1.c2": {
+  "say": "The optimiser decides how to step downhill. Different optimisers take very different paths.",
+  "emphasis": [
+   "optimiser"
+  ]
+ },
+ "s2.label": "Gradient descent",
+ "s2.title": "Step downhill",
+ "s2.highlight": "downhill",
+ "s2.c3": {
+  "say": "The simplest: measure the slope and step downhill. The step size is the learning rate.",
+  "emphasis": [
+   "learning rate"
+  ]
+ },
+ "s3.label": "Stochastic gradient descent",
+ "s3.title": "Small random batches",
+ "s3.highlight": "random batches",
+ "s3.c4": {
+  "say": "With lots of data, measuring the slope on every example is slow. Stochastic gradient descent uses a small random batch for each step: here, {batchSize} days instead of all {n}. The steps are noisier, but much cheaper.",
+  "emphasis": [
+   "small random batch"
+  ]
+ },
+ "s4.label": "The narrow valley",
+ "s4.title": "Zigzag and crawl",
+ "s4.highlight": "Zigzag",
+ "s4.c5": {
+  "say": "In a long, narrow valley, it zigzags from side to side and crawls along the floor. Turning up the learning rate makes the zigzag worse.",
+  "emphasis": [
+   "zigzag worse"
+  ]
+ },
+ "s5.label": "Smarter steps",
+ "s5.title": "Momentum",
+ "s5.highlight": "Momentum",
+ "s5.c6": {
+  "say": "Momentum works like a ball rolling downhill. Each step keeps some of the previous direction.",
+  "emphasis": [
+   "ball rolling"
+  ]
+ },
+ "s5.c7": {
+  "say": "The side-to-side moves cancel out, and the steady move along the valley builds up speed.",
+  "emphasis": [
+   "builds up speed"
+  ]
+ },
+ "s6.label": "Smarter steps",
+ "s6.title": "Adam",
+ "s6.highlight": "Adam",
+ "s6.c8": {
+  "say": "Adam goes further. It keeps momentum, and also gives every weight its own step size, based on how big its recent slopes have been.",
+  "emphasis": [
+   "its own step size"
+  ]
+ },
+ "s6.c9": {
+  "say": "It's the usual first choice for neural networks, because it works well with little tuning.",
+  "emphasis": [
+   "first choice"
+  ]
+ },
+ "s7.label": "Head to head",
+ "s7.title": "Same start, same batches",
+ "s7.highlight": "same batches",
+ "s7.c10": {
+  "say": "From the same start, after {steps} steps, plain SGD reaches an error of {errSGD} megalitres a day, momentum {errMomentum}, and Adam {errAdam}, close to the best possible, {best}.",
+  "emphasis": [
+   "{errAdam}"
+  ]
+ },
+ "s8.label": "In practice",
+ "s8.title": "Which one to use",
+ "s8.highlight": "Which one",
+ "s8.c11": {
+  "say": "Start with Adam, but still tune the learning rate. Some teams switch to SGD with momentum when it generalises better. Real results vary from problem to problem.",
+  "emphasis": [
+   "Start with Adam"
+  ]
+ },
+ "s9.label": "Recap",
+ "s9.title": "Optimisers in short",
+ "s9.highlight": "in short",
+ "s9.i1": "SGD: step downhill on small batches",
+ "s9.i2": "Momentum: keep some of the last step",
+ "s9.i3": "Adam: a step size for every weight",
+ "s9.i4": "Start with Adam; tune the learning rate",
+ "s9.c12": {
+  "say": "Recap: SGD steps downhill on small batches, momentum smooths the path, and Adam adds a step size for every weight.",
+  "emphasis": [
+   "step size for every weight"
+  ]
+ },
+ "s9.c13": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Same model, smarter steps.\n\nA water company trains a model to predict tomorrow's demand. Training means finding the weights with the lowest error: the bottom of a valley. The optimiser decides how to step downhill.\n\n→ Gradient descent: measure the slope, step downhill. The step size is the learning rate\n→ Stochastic gradient descent (SGD): measure the slope on a small random batch (32 days instead of all 730). Noisier steps, but much cheaper\n→ In a long, narrow valley, SGD zigzags from side to side and crawls along the floor. A bigger learning rate makes the zigzag worse\n→ Momentum: each step keeps some of the previous direction. The side-to-side moves cancel out and the move along the valley builds up speed\n→ Adam: momentum plus a step size for every weight, based on how big its recent slopes have been\n\nFrom the same start, on the same batches, after 60 steps: SGD 2.9, momentum 2.4, Adam 1.6 megalitres a day of error (best possible 1.6).\n\nStart with Adam, but still tune the learning rate. Some teams switch to SGD with momentum when it generalises better. This valley was chosen to show the differences clearly: real results vary from problem to problem.\n\nIllustrative data. Update rules match scikit-learn's SGD and Adam optimisers.\n\n#MachineLearning #DeepLearning #Optimisation #Adam #WaterIndustry #MLEngineering #Apprenticeship"
+}

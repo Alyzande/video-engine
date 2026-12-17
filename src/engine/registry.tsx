@@ -30,6 +30,7 @@ import { SVMLift, SVMView } from "../components/charts/SVMParts";
 import { AppTable, ImputeFlow, IncomeHist } from "../components/charts/MissingParts";
 import { BackpropNet, BigNet } from "../components/charts/BackpropParts";
 import { MessageFeed, SmoothView, WordShares, WordTug } from "../components/charts/NBParts";
+import { ValleyView } from "../components/charts/OptimParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
@@ -116,6 +117,7 @@ export const REGISTRY: Record<string, Renderer> = {
   OneHotTable: (p, c) => <OneHotTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   TitleCounts: (p, c) => <TitleCounts {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ShrinkView: (p, c) => <ShrinkView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ValleyView: (p, c) => <ValleyView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,

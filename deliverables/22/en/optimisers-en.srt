@@ -1,0 +1,140 @@
+1
+00:00:00,267 --> 00:00:04,000
+A water company trains a model
+to predict tomorrow's demand.
+
+2
+00:00:04,000 --> 00:00:09,467
+Training means finding the weights with the
+lowest error: the bottom of this valley.
+
+3
+00:00:09,467 --> 00:00:12,400
+The optimiser decides
+how to step downhill.
+
+4
+00:00:12,400 --> 00:00:16,200
+Different optimisers take
+very different paths.
+
+5
+00:00:16,767 --> 00:00:20,267
+The simplest: measure the
+slope and step downhill.
+
+6
+00:00:20,267 --> 00:00:23,300
+The step size is the learning rate.
+
+7
+00:00:24,267 --> 00:00:29,367
+With lots of data, measuring the
+slope on every example is slow.
+
+8
+00:00:29,367 --> 00:00:35,267
+Stochastic gradient descent uses a
+small random batch for each step: here,
+
+9
+00:00:35,267 --> 00:00:37,433
+32 days instead of all 730.
+
+10
+00:00:37,433 --> 00:00:41,233
+The steps are noisier, but much cheaper.
+
+11
+00:00:42,200 --> 00:00:47,433
+In a long, narrow valley, it zigzags from
+side to side and crawls along the floor.
+
+12
+00:00:47,433 --> 00:00:51,367
+Turning up the learning
+rate makes the zigzag worse.
+
+13
+00:00:52,533 --> 00:00:55,467
+Momentum works like a
+ball rolling downhill.
+
+14
+00:00:55,467 --> 00:00:58,800
+Each step keeps some of
+the previous direction.
+
+15
+00:00:58,800 --> 00:01:00,867
+The side-to-side moves cancel out,
+
+16
+00:01:00,867 --> 00:01:04,700
+and the steady move along
+the valley builds up speed.
+
+17
+00:01:05,667 --> 00:01:06,900
+Adam goes further.
+
+18
+00:01:06,900 --> 00:01:11,300
+It keeps momentum, and also gives
+every weight its own step size,
+
+19
+00:01:11,300 --> 00:01:14,567
+based on how big its
+recent slopes have been.
+
+20
+00:01:14,567 --> 00:01:17,100
+It's the usual first
+choice for neural networks,
+
+21
+00:01:17,100 --> 00:01:19,867
+because it works well with little tuning.
+
+22
+00:01:20,833 --> 00:01:24,133
+From the same start, after 60 steps,
+
+23
+00:01:24,133 --> 00:01:31,400
+plain SGD reaches an error of 2.9 megalitres
+a day, momentum 2.4, and Adam 1.6,
+
+24
+00:01:31,400 --> 00:01:34,933
+close to the best possible, 1.6.
+
+25
+00:01:36,500 --> 00:01:39,767
+Start with Adam, but still
+tune the learning rate.
+
+26
+00:01:39,767 --> 00:01:44,067
+Some teams switch to SGD with
+momentum when it generalises better.
+
+27
+00:01:44,067 --> 00:01:47,433
+Real results vary from problem to problem.
+
+28
+00:01:48,600 --> 00:01:54,200
+Recap: SGD steps downhill on small
+batches, momentum smooths the path,
+
+29
+00:01:54,200 --> 00:01:58,200
+and Adam adds a step
+size for every weight.
+
+30
+00:01:58,200 --> 00:02:01,433
+Follow for more machine
+learning, visualised.
