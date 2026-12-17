@@ -1,0 +1,7 @@
+{
+ "transcript": "Real datasets can have hundreds of columns, and many say almost the same thing, like a person's height and arm span. Can we keep the story, and drop the repetition? Look for the direction where the data spreads out the most. That's the first principal component. Project every point onto that line, and one number replaces two. Here, it keeps ninety-six percent of the variation. The second component is at right angles to the first, and captures what's left. Together, they describe the data fully, just from a better angle. Now take images of handwritten digits: eight by eight pixels, so sixty-four columns. The first few components carry most of the information. Here, ten components keep seventy-four percent of it. Squash it down to two components, and you can finally see it, and spot groups. Like K-means, PCA is sensitive to units. Pounds swamp percentages. Standardise your features first. The catch: each component is a blend of the original columns, so it's harder to explain. And PCA only finds straight-line patterns. Recap: find the directions of most spread, keep the top few, and scale first. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 7,
+ "lesson": "pca",
+ "file": "deliverables/7/en/principal-component-analysis-en.mp4"
+}

@@ -1,0 +1,7 @@
+{
+ "transcript": "Here are 120 parcel deliveries. Some arrived on time, some were late. Can we find simple rules that tell them apart? A decision tree asks one yes-or-no question at a time. It tries every possible cut, and keeps the one that best separates the groups. Best means the groups on each side are as pure as possible. A common measure is Gini impurity: zero means one colour only. Then it repeats on each side, asking a new question. Each answer adds a branch, and the plot becomes a set of rectangles. To predict, follow the questions from the top. More than 30.3 km, and more than 35 stops? Likely to be late. Keep splitting, and the tree can carve a box for every single delivery. It scores 100% on the data it learned from, and only 78% on new deliveries. That's overfitting: it memorised the noise. Limit the depth, or require a minimum number of deliveries per leaf. Here, a depth of two works best on new data. Trees are easy to explain, and need no feature scaling. But a single tree is unstable: small changes in the data can change it a lot. Forests fix that, in another video. Recap: ask the question that best separates the groups, repeat, and stop before it memorises. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 5,
+ "lesson": "dtree",
+ "file": "deliverables/5/en/decision-trees-en.mp4"
+}

@@ -1,0 +1,7 @@
+{
+ "transcript": "Imagine 1,000 card payments, and 10 of them are fraud. A model that says never fraud is 99% accurate, and completely useless. So split the predictions four ways. Fraud caught: true positives. Good payments flagged: false positives. Fraud missed: false negatives. And good payments left alone: true negatives. Precision asks: of the payments we flagged, how many really were fraud? Here, 8 of 14: 57%. Recall asks: of all the fraud, how much did we catch? Here, 8 of 10: 80%. The model gives each payment a risk score, and we choose the cut-off. Lower it, and we catch more fraud, but flag more good customers. Raise it, and we flag fewer good customers, but miss more fraud. You can't usually max out both. This curve shows the trade-off. A spam filter needs high precision, so real emails aren't binned. Screening for a common condition, like diabetes, needs high recall: a false alarm means a second test, but a missed case goes untreated. To sum up both in one number, use the F1 score, a balance of the two. Here, F1 is 0.67. Recap: accuracy can mislead when one class is rare. Check precision and recall, and choose the cut-off for the cost of each mistake. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 4,
+ "lesson": "pr",
+ "file": "deliverables/4/en/precision-and-recall-en.mp4"
+}

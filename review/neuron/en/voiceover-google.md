@@ -15,7 +15,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 3 | `s2.c3` | A neuron takes its inputs, multiplies each by a weight, adds them up, and adds a bias. |
 | 4 | `s2.c4` | The weights say how much each input matters. The bias shifts the point where it switches on. |
 | 5 | `s3.c5` | The sum then goes through an activation function. The simplest is a step: below zero, keep the vents closed; above zero, open them. |
-| 6 | `s3.c6` | This is a perceptron, one of the first neural network ideas, from the one thousand nine hundred and fiftys. |
+| 6 | `s3.c6` | This is a perceptron, one of the first neural network ideas, from the nineteen fifties. |
 | 7 | `s4.c7` | On a chart, a single neuron draws a straight line. Open on one side, closed on the other. |
 | 8 | `s5.c8` | It learns from mistakes. Each time it gets an hour wrong, it nudges the weights, and the line moves. |
 | 9 | `s5.c9` | After ten passes through the data, it gets ninety-seven percent of the hours right. |

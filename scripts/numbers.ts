@@ -16,3 +16,30 @@ export function numberWordsEnGB(s: string): string {
   if (d) words += " point " + d.split("").map((c) => ONES[+c]).join(" ");
   return words;
 }
+
+/** A decade such as 1950s → "nineteen fifties". */
+function decadeEnGB(y: number): string {
+  const tensWord = (n: number) => (n === 0 ? "hundreds" : TENS[Math.floor(n / 10)].replace(/y$/, "ies"));
+  const hi = Math.floor(y / 100), lo = y % 100;
+  if (hi === 20 && lo === 0) return "two thousands";
+  if (lo === 10) return under1000(hi) + " tens";
+  return under1000(hi) + " " + tensWord(lo);
+}
+
+/**
+ * A line of narration as it should be read aloud (English): money ("£31,100" → "thirty-one thousand
+ * one hundred pounds"), decades ("1950s" → "nineteen fifties"), percentages and plain numbers.
+ * The voice drops symbols such as £ when they sit before a number written in words, so they are
+ * spelled out here.
+ */
+export function speakEnGB(t: string): string {
+  return t
+    .replace(/£(\d[\d,]*(?:\.\d+)?)/g, (_, m) => {
+      const [pounds, pence] = m.replace(/,/g, "").split(".");
+      const p = numberWordsEnGB(pounds) + (pounds === "1" ? " pound" : " pounds");
+      return pence && +pence ? `${p} ${numberWordsEnGB(String(+pence.padEnd(2, "0").slice(0, 2)))} pence` : p;
+    })
+    .replace(/\b(1[0-9]|20)(\d0)s\b/g, (m) => decadeEnGB(parseInt(m, 10)))
+    .replace(/(\d[\d,]*(?:\.\d+)?)%/g, (_, m) => numberWordsEnGB(m) + " percent")
+    .replace(/\d[\d,]*(\.\d+)?/g, (m) => numberWordsEnGB(m));
+}

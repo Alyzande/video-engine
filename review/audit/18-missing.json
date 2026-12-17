@@ -1,0 +1,7 @@
+{
+ "transcript": "A car insurer has 1,000 applications. 24% of them left the income box blank. What should we do with the blanks? The quickest fix is to drop every row with a blank. We'd lose 24% of our data. Worse, the rows that are left might not represent everyone. Here, higher earners skip the question more often. So the average income of people who answered is £31,100, but the true average is £36,000. When the reason for a blank is linked to the missing value itself, dropping rows gives a biased picture. Another quick fix is to fill each blank with the average or the median. We keep every row. But every blank gets the same number. The spread shrinks, and links to other columns get weaker. Better: predict each blank from the other columns, for example from similar applicants. This is called imputation. Also add a column that records which values were blank. The fact that someone skipped a question can itself be useful to the model. Learn the fill-in values from the training data only, then apply them to the test data. Otherwise information leaks from the test set. Always ask why data is missing. And some tree-based models can handle blanks directly. Recap: blanks are rarely random. Dropping rows or filling in the average can bias your model. Predict the blanks, keep a flag, and learn from training data only. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 18,
+ "lesson": "missing",
+ "file": "deliverables/18/en/missing-data-en.mp4"
+}

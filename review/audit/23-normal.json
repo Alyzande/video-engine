@@ -1,0 +1,7 @@
+{
+ "transcript": "A bakery weighs every loaf. The target is 800 grams, but no two loaves come out the same. Plot 1,000 loaf weights and a shape appears: a bell. Each loaf's weight is the result of many small nudges: a little more dough, a slightly longer bake. Most nudges cancel out, so most loaves land near the middle. Only rarely do they all push the same way. Add up many small, independent effects and you get this shape: the normal distribution. Two numbers describe it completely: the mean, where the peak sits, and the standard deviation, how wide it spreads. Here the mean is 799.8 grams and the standard deviation is 8.0 grams. About 68% of loaves fall within one standard deviation of the mean, 95% within two, and 99.7% within three. In this bakery's data: 67.7%, 95.7% and 99.8%. The bakery wants almost no loaf under 790 grams. Today, 11.5% are. Raising the target to 810 grams brings that down to about 0.6%. That's how the curve turns a goal into a setting. Not everything is normal. Waiting times, incomes and house prices have long tails, and a bell curve would badly underestimate the extremes. Always plot the data first. Recap: many small effects add up to a bell, the mean and standard deviation describe it, and 68 95 99.7 tells you how much falls where. Check the shape before you trust it. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 23,
+ "lesson": "normal",
+ "file": "deliverables/23/en/normal-distribution-en.mp4"
+}

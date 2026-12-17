@@ -1,0 +1,7 @@
+{
+ "transcript": "Linear regression has a formula for the best line. Most models don't. So how do they learn? Plot the error for every possible slope, and you get a valley. The best slope is at the bottom. Start anywhere. You can't see the whole valley, but you can feel which way is downhill. That steepness is the gradient. Take a step downhill, in proportion to the gradient. Then measure again. Near the bottom the ground flattens, so the steps get smaller on their own. The step size is set by the learning rate. Too small, and it takes forever. Too large, and it overshoots and can fly off. With two settings, the valley becomes a bowl, and the path heads for the lowest point. After thirty-two steps, its slope is within 0.01 pounds per square metre of the exact answer from the formula. If one feature is measured in much bigger units than the other, the bowl gets stretched and the path zigzags. Scale your features, and it heads straight down. With millions of rows, models estimate the gradient from a small random batch. Each step is a bit noisy, but much cheaper. Recap: measure the gradient, step downhill, repeat. Choose the learning rate with care, and scale your features. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 3,
+ "lesson": "gd",
+ "file": "deliverables/3/en/gradient-descent-en.mp4"
+}

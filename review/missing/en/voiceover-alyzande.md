@@ -58,7 +58,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 3 · Why it's blank matters
 
-**5.** Here, higher earners skip the question more often. So the average income of people who answered is £thirty-one thousand one hundred but the true average is £thirty-six thousand.  <sub>`s3.c5`</sub>
+**5.** Here, higher earners skip the question more often. So the average income of people who answered is thirty-one thousand one hundred pounds but the true average is thirty-six thousand pounds.  <sub>`s3.c5`</sub>
 
 ⏸
 

@@ -13,14 +13,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { buildTimeline } from "../src/engine/timeline";
 import { loadFromDisk, ROOT } from "./lib";
-import { numberWordsEnGB } from "./numbers";
+import { speakEnGB } from "./numbers";
 
 const [lessonDir = "kmeans", lang = "en"] = process.argv.slice(2);
 const FPS = 30;
 const { lesson, data, strings } = loadFromDisk(lessonDir, lang);
 const tl = buildTimeline(lesson, strings, data, lang, FPS);
 
-const spell = (t: string) => (lang === "en" ? t.replace(/(\d[\d,]*(?:\.\d+)?)%/g, (_, m) => numberWordsEnGB(m) + " percent").replace(/\d[\d,]*(\.\d+)?/g, (m) => numberWordsEnGB(m)) : t);
+const spell = (t: string) => (lang === "en" ? speakEnGB(t) : t);
 
 // ---------- pronunciation notes (only shown when the term appears) ----------
 const NOTES: Record<string, [RegExp, string][]> = {

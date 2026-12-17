@@ -1,0 +1,7 @@
+{
+ "transcript": "A café records its ice-cream sales and the temperature each day. How complex should a model of this be? A straight line is too simple. It misses the bend, on the training days and on new days alike. That's underfitting, also called high bias. A very flexible curve gets close to every training point. It's chasing the noise. On new days it does worse. That's overfitting, also called high variance. In between, a model captures the pattern and ignores the noise. As a model gets more complex, its training error keeps falling. But error on new days falls, then rises again. The best model sits at the bottom of the U. Variance means the model changes a lot with the sample. Refit the flexible curve on new days, and it swings about. The straight line barely moves, but it's wrong in the same way every time. That's bias. To fix overfitting: get more data, use a simpler model, or add regularisation, which penalises extreme curves. To fix underfitting: use a more flexible model, or give it better features. With 150 days instead of 15 even the flexible curve calms down. Recap: too simple means bias, too flexible means variance, and error on new data shows you where the balance lies. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 10,
+ "lesson": "overfit",
+ "file": "deliverables/10/en/overfitting-and-the-bias-variance-trade-off-en.mp4"
+}

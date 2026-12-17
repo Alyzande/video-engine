@@ -70,7 +70,16 @@ def problems(heard: str, script: str) -> list[str]:
     surplus = len(_words(heard)) - len(_words(script))
     if surplus >= 3:
         out.append(f"{surplus} extra words")
+    # A clipped start: the first word of the line is missing (skip numbers, which may be written as digits).
+    sw, hw = _words(script), _words(heard)
+    if sw and hw and sw[0].isalpha() and sw[0] not in NUMBER_WORDS and sw[0] != hw[0] and sw[0] not in hw[:2]:
+        out.append(f'first word "{sw[0]}" missing')
     return out
+
+
+NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+                   "sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred "
+                   "thousand point".split())
 
 
 def _words(s: str) -> list[str]:

@@ -1,0 +1,7 @@
+{
+ "transcript": "Here are 300 flights, with the hour they left, the wind speed, and how busy the airport was, and whether each one was delayed. Can we predict which flights will be late? A decision tree is a good start, but it's fragile. Change the data a little, and you can get a very different tree. That's high variance, the same problem we saw in overfitting. A random forest grows many trees, each on a different random sample of the rows, drawn with replacement. This is called bootstrapping. Each sample leaves out about a third of the rows. There's a second dose of randomness. At each split, a tree may only choose from a random few of the features. That stops every tree from relying on the same strong feature, so the trees disagree in useful ways. To predict, every tree votes. 78 of 100 trees say this flight will be delayed, so the forest says delayed. For numbers, it averages the trees instead. Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets 76% of new flights right. The forest gets 82%. Adding more trees doesn't cause overfitting. The accuracy just levels off. The rows each tree never saw give a free test score, called the out-of-bag estimate. Here it's 80%, close to the real test score. The cost: you lose the single readable tree. A forest is harder to explain, and slower to run. Recap: random rows, random features, many trees, one vote. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 12,
+ "lesson": "forest",
+ "file": "deliverables/12/en/random-forests-en.mp4"
+}

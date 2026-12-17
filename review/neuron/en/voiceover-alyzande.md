@@ -62,7 +62,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸
 
-**6.** This is a perceptron, one of the first neural network ideas, from the one thousand nine hundred and fiftys.  <sub>`s3.c6`</sub>
+**6.** This is a perceptron, one of the first neural network ideas, from the nineteen fifties.  <sub>`s3.c6`</sub>
 
 ⏸⏸
 

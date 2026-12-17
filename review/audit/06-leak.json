@@ -1,0 +1,7 @@
+{
+ "transcript": "A model scores ninety-nine percent in testing, then fails in the real world. What went wrong? A model must be judged on data it has never seen. So before training, set aside a test set, and don't touch it. A model can fit its training data perfectly, and still fail on new data. The test set is how you find out. Data leakage is when information from the test set, or from the future, sneaks into training. The model looks brilliant, because it has seen the answers. A common leak: scaling, or filling gaps, using statistics from all the data, test set included. Fit those steps on the training data only, then apply them to the test data. With time series, a random split lets the model learn from the future. Split by date instead: train on the past, test on what came after. Sometimes a feature only exists because of the outcome, like the date an account closed, when you're predicting who leaves. Ask of every feature: would I really know this at the moment of prediction? Tune your model on a separate validation set, and touch the test set once, at the end. Recap: split first, fit preprocessing on training data only, split time by date, and question every feature. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 6,
+ "lesson": "leak",
+ "file": "deliverables/6/en/train-test-splits-and-data-leakage-en.mp4"
+}

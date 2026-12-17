@@ -1,0 +1,7 @@
+{
+ "transcript": "A government service wants to spot online applications that will need a follow-up, so staff can help sooner. This small neural network has nine weights, all set at random. How does it learn which weights to change? First, one application's data flows forward through the network. It predicts 0.28. This application did need a follow-up. The loss measures how wrong that is: here, 1.26. To improve, we need to know how much each weight is to blame. That's the gradient: how much the loss changes if we nudge that weight. Backpropagation starts at the output and works backwards, layer by layer. Each layer passes the blame back to the layer before, multiplied by its own local slope. This is the chain rule from calculus. Then every weight takes a small step in the direction that lowers the loss. The step size is the learning rate. Run the same application through again, and the prediction rises from 0.28 to 0.49. Repeat for every application, many times over. The loss falls from 0.68 to 0.42. One backward pass gives the gradient for every weight, for about the cost of a forward pass. That's what makes networks with billions of weights trainable. Libraries like PyTorch and TensorFlow do it automatically. Recap: run forward to make a prediction, measure the loss, pass the blame backwards with the chain rule, and nudge every weight. Repeat. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 19,
+ "lesson": "backprop",
+ "file": "deliverables/19/en/backpropagation-en.mp4"
+}

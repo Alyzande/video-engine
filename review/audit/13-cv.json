@@ -1,0 +1,7 @@
+{
+ "transcript": "A gym wants to predict which of its 250 members will renew their membership. We hold back some members to test the model. But which ones? Split the data at random, and the score depends on which members landed in the test set. Five different splits give anywhere from 73% to 93%. One split can be lucky, or unlucky. Cross-validation fixes this. Divide the data into five equal parts, called folds. Train on four, test on the fifth. Then rotate, until every fold has been the test set once. You get five scores instead of one. Their average, 85%, is a steadier estimate. And their spread, plus or minus 3%, tells you how far to trust it. It's also how we choose settings, like the k in k-nearest neighbours. Try each value, cross-validate each one, and keep the best. Here, k equals 25. Before any of this, lock away a final test set. Use it only once, at the very end. If one class is rare, use stratified folds, so each fold keeps the same mix. For data over time, never shuffle. Train on the past and test on the future, or you'll leak, as we saw in data leakage. The cost is time: five folds means training five models. Recap: rotate the test set, average the scores, tune on folds, and keep a final test set locked away. Follow for more machine learning, visualised.",
+ "differences": [],
+ "video": 13,
+ "lesson": "cv",
+ "file": "deliverables/13/en/cross-validation-en.mp4"
+}

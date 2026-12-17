@@ -14,7 +14,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 2 | `s1.c2` | What should we do with the blanks? |
 | 3 | `s2.c3` | The quickest fix is to drop every row with a blank. We'd lose twenty-four percent of our data. |
 | 4 | `s2.c4` | Worse, the rows that are left might not represent everyone. |
-| 5 | `s3.c5` | Here, higher earners skip the question more often. So the average income of people who answered is £thirty-one thousand one hundred but the true average is £thirty-six thousand. |
+| 5 | `s3.c5` | Here, higher earners skip the question more often. So the average income of people who answered is thirty-one thousand one hundred pounds but the true average is thirty-six thousand pounds. |
 | 6 | `s3.c6` | When the reason for a blank is linked to the missing value itself, dropping rows gives a biased picture. |
 | 7 | `s4.c7` | Another quick fix is to fill each blank with the average or the median. We keep every row. |
 | 8 | `s4.c8` | But every blank gets the same number. The spread shrinks, and links to other columns get weaker. |
