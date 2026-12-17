@@ -3,6 +3,7 @@ Google Gemini text-to-speech narration (Gemini API, generativelanguage.googleapi
 
     python3 audio/tts_google.py audition --lang en                # one line in each shortlisted voice
     python3 audio/tts_google.py render --lesson kmeans --lang en --voice-name Sulafat
+    python3 audio/tts_google.py repair --lesson kmeans --lang en --voice-name Sulafat --ids s2.c3
 
 The API key is never read here: the environment's network proxy adds the
 X-Goog-Api-Key header to requests for generativelanguage.googleapis.com.
@@ -14,6 +15,10 @@ human script, numbers already spelled out), silence trimmed, the SAME gain appli
 clip so the whole video sits at -16 LUFS, padded like the human clips, then written with a
 manifest to public/audio/<lang>/<lesson>/google/. Synthesised clips are cached by text+voice,
 so re-running after a script edit only pays for the changed lines.
+
+Listen-back: every clip is transcribed (audio/check_transcript.py) and any line where the voice
+said something not in the script (markup or the style tag read aloud) is re-voiced on its own.
+repair: re-voice just the named lines of a rendered lesson, keeping the rest of the take.
 """
 from __future__ import annotations
 
@@ -35,6 +40,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import split_take as st  # noqa: E402
+import check_transcript as ct  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = "gemini-3.8-flash-tts"
@@ -86,6 +92,18 @@ def synthesize(text: str, voice: str, lang: str, model: str = MODEL, refresh: bo
     return st.read_raw(cached)  # decodes and resamples 24 kHz → 48 kHz mono
 
 
+def _wav_bytes(x: np.ndarray, rate: int = 16000) -> bytes:
+    """16-bit mono WAV of a clip, resampled for the transcription request."""
+    y = np.interp(np.arange(0, len(x), st.SR / rate), np.arange(len(x)), x)
+    buf = io.BytesIO()
+    with wave.open(buf, "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(rate)
+        w.writeframes(np.clip(np.round(y * 32767), -32768, 32767).astype("<i2").tobytes())
+    return buf.getvalue()
+
+
 def trim(x: np.ndarray) -> np.ndarray:
     db = st.frame_db(x)
     on = np.flatnonzero(db > db.max() - 40)
@@ -104,8 +122,10 @@ def loudness(x: np.ndarray) -> float:
 
 def block_clips(cues: list[dict], voice: str, lang: str) -> list[np.ndarray] | None:
     """Whole script in ONE request (consistent delivery, ~30 s, no rate-limit waits), split at the
-    '[long pause]' breaks with the same splitter as a human take. None if the split looks wrong."""
-    prompt = f"{STYLE[lang]}\n\n" + "\n\n[long pause]\n\n".join(c["text"] for c in cues)
+    gaps between lines with the same splitter as a human take. None if the split looks wrong."""
+    # Lines are separated by blank lines only. A bracketed "[long pause]" cue was read out loud by
+    # the model, so no markup goes between lines; the splitter finds the natural gaps instead.
+    prompt = f"{STYLE[lang]}\n\n" + "\n\n".join(c["text"] for c in cues)
     for attempt in range(4):
         x = synthesize(prompt, voice, lang, raw_prompt=True, refresh=attempt > 0)
         for min_gap in (0.5, 0.35):  # the model's line breaks are shorter than a human's deliberate pauses
@@ -150,6 +170,19 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
             warnings.append(f"{c['id']}: length {ratio:.2f}× expected after retries — listen to this line")
         print(f"  {i:2}/{len(cues)} {c['id']} {len(y) / st.SR:.2f}s", flush=True)
         raw.append(y)
+    # Listen back: transcribe every clip and redo, one line at a time, any clip where the voice said
+    # something that isn't in the script (e.g. markup read aloud). Still wrong after two tries → warning.
+    for i, c in enumerate(cues):
+        for attempt in range(3):
+            heard = ct.transcribe_wav(_wav_bytes(raw[i]))
+            issues = ct.problems(heard, c["text"])
+            if not issues:
+                break
+            print(f"  {c['id']}: {', '.join(issues)}: heard \u201c{heard}\u201d", flush=True)
+            if attempt < 2:  # second redo without the style tag, which some lines make the model read aloud
+                raw[i] = trim(synthesize(c["text"], voice, lang, refresh=attempt > 0, raw_prompt=attempt == 1))
+        else:
+            warnings.append(f"{c['id']}: transcript still differs from the script ({', '.join(issues)}) — listen to this line")
     gap = np.zeros(int(0.5 * st.SR), dtype=np.float32)
     gain = 10 ** ((target - loudness(np.concatenate([np.concatenate([r, gap]) for r in raw]))) / 20)
     ceiling = 10 ** (-1.5 / 20)
@@ -169,6 +202,40 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
     print(f"{len(cues)} clips → {out.relative_to(ROOT)}  ({meta})")
     for w in warnings:
         print("  ⚠", w)
+
+
+def repair(lesson: str, lang: str, voice: str, ids: list[str], pre: float = 0.10, post: float = 0.20) -> None:
+    """Re-voice only the named lines of an already rendered lesson (one request per line), checked
+    by transcription, at the loudness of the clip each replaces, so the rest of the take is kept."""
+    review = ROOT / "review" / lesson / lang
+    cues = {c["id"]: c for c in json.loads((review / "tts-input.json").read_text())["cues"]}
+    out = ROOT / "public" / "audio" / lang / lesson / "google"
+    manifest = json.loads((out / "manifest.json").read_text())
+    ceiling = 10 ** (-1.5 / 20)
+    for cid in ids:
+        c = cues[cid]
+        old = trim(st.read_raw(out / f"{cid}.wav"))
+        for attempt in range(4):
+            # Two tries with the style tag, then without it: some lines make the model read the tag aloud.
+            y = trim(synthesize(c["text"], voice, lang, refresh=attempt in (1, 3), raw_prompt=attempt >= 2))
+            heard = ct.transcribe_wav(_wav_bytes(y))
+            issues = ct.problems(heard, c["text"])
+            if not issues:
+                break
+            print(f"  {cid} attempt {attempt + 1}: {', '.join(issues)}: heard \u201c{heard}\u201d", flush=True)
+        else:
+            raise SystemExit(f"{cid}: still differs from the script after 4 tries")
+        gain = 10 ** ((loudness(old) - loudness(y)) / 20)
+        y = np.clip(y * gain, -ceiling, ceiling)
+        y = np.concatenate([np.zeros(int(pre * st.SR), np.float32), y, np.zeros(int(post * st.SR), np.float32)])
+        st.write_wav(out / f"{cid}.wav", y)
+        manifest[cid]["durationSec"] = round(len(y) / st.SR, 3)
+        print(f"  {cid}: {len(old) / st.SR:.2f}s → {len(y) / st.SR:.2f}s, heard \u201c{heard}\u201d", flush=True)
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=1) + "\n")
+    meta_path = review / "tts-google.json"
+    meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
+    meta["repaired"] = sorted(set(meta.get("repaired", []) + ids))
+    meta_path.write_text(json.dumps(meta, indent=1) + "\n")
 
 
 def audition(lang: str, line: str | None) -> None:
@@ -196,9 +263,16 @@ def main() -> int:
     r.add_argument("--lang", default="en")
     r.add_argument("--voice-name", required=True)
     r.add_argument("--mode", choices=["block", "lines"], default="block", help="block: whole script in one request (default); lines: one request per line")
+    f = sub.add_parser("repair", help="re-voice only some lines of a rendered lesson")
+    f.add_argument("--lesson", required=True)
+    f.add_argument("--lang", default="en")
+    f.add_argument("--voice-name", required=True)
+    f.add_argument("--ids", required=True, help="comma-separated cue ids, e.g. s2.c3,s5.c9")
     args = ap.parse_args()
     if args.cmd == "audition":
         audition(args.lang, args.line)
+    elif args.cmd == "repair":
+        repair(args.lesson, args.lang, args.voice_name, args.ids.split(","))
     else:
         render(args.lesson, args.lang, args.voice_name, args.mode)
     return 0

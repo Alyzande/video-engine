@@ -1,0 +1,107 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Here are forty songs from a streaming app, by tempo and energy, each in a workout or a chill playlist.",
+  "heard": "Here are 40 songs from a streaming app by tempo and energy, each in a workout or a chill playlist.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s1.c2",
+  "script": "A new song arrives. Which playlist should it go in?",
+  "heard": "A new song arrives. Which playlist should it go in?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c3",
+  "script": "k-nearest neighbours has a simple answer: find the five songs closest to it, and let them vote.",
+  "heard": "k-nearest neighbors has a simple answer. Find the five songs closest to it, and let them vote.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c4",
+  "script": "four of the five are workout songs. So the new song joins the workout playlist.",
+  "heard": "Four of the five are workout songs, so the new song joins the workout playlist.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c5",
+  "script": "There's no training step. The model just remembers every example, and does all its work when a question arrives.",
+  "heard": "There's no training step. The model just remembers every example and does all its work when a question arrives.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c6",
+  "script": "Closeness is measured by distance, so scale your features first.",
+  "heard": "Closeness is measured by distance, so scale your features first.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c7",
+  "script": "In raw units, tempo swamps energy, and the neighbours are the wrong songs. We covered this in feature scaling.",
+  "heard": "In raw units, tempo swamps energy, and the neighbors are the wrong songs. We covered this in feature scaling.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c8",
+  "script": "The choice of k matters. With k equals one, every song counts, even odd ones, and the border is jagged. That's overfitting.",
+  "heard": "The choice of k matters. With k = 1, every song counts, even odd ones, and the border is jagged. That's overfitting.",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s5.c9",
+  "script": "With a very large k, the border is too smooth and misses real detail. That's underfitting.",
+  "heard": "With a very large k, the border is too smooth and misses real detail. That's underfitting.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c10",
+  "script": "Pick an odd k for two classes to avoid ties, and choose its value with cross-validation, coming up in this series.",
+  "heard": "Pick an odd k for two classes to avoid ties and choose its value with cross-validation, coming up in this series.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c11",
+  "script": "It can predict numbers too. Average the neighbours' ratings, and the new song is predicted three point eight stars.",
+  "heard": "It can predict numbers, too. Average the neighbors' ratings, and the new song is predicted 3.8 stars.",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s7.c12",
+  "script": "The catch: each prediction measures the distance to every stored example. With millions of songs, that's slow without clever indexing.",
+  "heard": "The catch, each prediction measures the distance to every stored example, with millions of songs, that's slow without clever indexing.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c13",
+  "script": "You'll find the idea behind \"more like this\" recommendations, and in filling in missing values from similar rows.",
+  "heard": "You'll find the idea behind more like this recommendations and in filling in missing values from similar rows",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c14",
+  "script": "Recap: remember the examples, scale the features, find the k nearest, and let them vote.",
+  "heard": "Recap, remember the examples, scale the features, find the k nearest, and let them vote.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c15",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "suspect": [],
+  "wordSurplus": 0
+ }
+]

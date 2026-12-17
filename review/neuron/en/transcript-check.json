@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A grower opens the greenhouse vents when it gets too warm or too humid. Here are one hundred and twenty hours of their decisions.",
+  "heard": "A grower opens the greenhouse vents when it gets too warm or too humid. Here are 120 hours of their decisions.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Can one artificial neuron learn when to open the vents?",
+  "heard": "Can one artificial neuron learn when to open the vents?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "A neuron takes its inputs, multiplies each by a weight, adds them up, and adds a bias.",
+  "heard": "A neuron takes its inputs, multiplies each by a weight, adds them up, and adds a bias,",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "The weights say how much each input matters. The bias shifts the point where it switches on.",
+  "heard": "The weights say how much each input matters. The bias shifts the point where it switches on.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "The sum then goes through an activation function. The simplest is a step: below zero, keep the vents closed; above zero, open them.",
+  "heard": "The sum then goes through an activation function. The simplest is a step. Below zero, keep the vents closed. Above zero, open them.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "This is a perceptron, one of the first neural network ideas, from the one thousand nine hundred and fiftys.",
+  "heard": "This is a perceptron, one of the first neural network ideas from the 1950s.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "On a chart, a single neuron draws a straight line. Open on one side, closed on the other.",
+  "heard": "On a chart, a single neuron draws a straight line, open on one side, closed on the other.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "It learns from mistakes. Each time it gets an hour wrong, it nudges the weights, and the line moves.",
+  "heard": "It learns from mistakes. Each time it gets an answer wrong, it nudges the weights, and the line moves.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "After ten passes through the data, it gets ninety-seven percent of the hours right.",
+  "heard": "After ten passes through the data, it gets 97% of the hours right",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Modern networks use smoother activation functions. The sigmoid gives a probability; a sigmoid neuron is exactly logistic regression.",
+  "heard": "Modern networks use smoother activation functions. The sigmoid gives probability, a sigmoid neuron is exactly logistic regression.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "ReLU, which keeps positive values and zeroes the rest, is the most common inside today's networks.",
+  "heard": "ReLU, which keeps positive values and zeroes the rest, is the most common inside today's networks.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "But one neuron can only draw one straight line. Some patterns need more.",
+  "heard": "But one neuron can only draw one straight line. Some patterns need more.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Connect neurons in layers, and the lines combine into curves and regions. That's a neural network.",
+  "heard": "Connect neurons in layers, and the lines combine into curves and regions. That's a neural network.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Recap: weigh the inputs, add a bias, pass it through an activation function. Stack neurons in layers for harder problems.",
+  "heard": "Recap. Weigh the inputs, add a bias, pass it through an activation function, stack neurons in layers for harder problems.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualised.",
+  "issues": []
+ }
+]

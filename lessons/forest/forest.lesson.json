@@ -269,21 +269,21 @@
         {
           "target": "t0",
           "at": "s2.c3",
-          "offset": 2.6,
+          "offset": 3.3,
           "dur": 0.4,
           "macro": "fadeOut"
         },
         {
           "target": "t1",
           "at": "s2.c3",
-          "offset": 2.8,
+          "offset": 3.5,
           "dur": 0.5,
           "macro": "fadeIn"
         },
         {
           "target": "hud",
           "at": "s2.c3",
-          "offset": 2.6,
+          "offset": 3.3,
           "dur": 0.4,
           "tween": {
             "x": 1

@@ -1,137 +1,137 @@
 1
-00:00:00,267 --> 00:00:05,333
+00:00:00,267 --> 00:00:03,867
 A broadband provider gets
 2,000 customer messages a day.
 
 2
-00:00:05,333 --> 00:00:11,267
+00:00:03,867 --> 00:00:08,167
 Each one needs to reach the
 billing team or the technical team.
 
 3
-00:00:11,267 --> 00:00:14,533
+00:00:08,167 --> 00:00:11,433
 Can a model route them
 from the words alone?
 
 4
-00:00:15,100 --> 00:00:17,167
+00:00:12,000 --> 00:00:14,067
 Some words are strong clues.
 
 5
-00:00:17,167 --> 00:00:23,033
+00:00:14,067 --> 00:00:19,933
 "Refund" turns up in 20% of billing
 messages, but only 4% of fault messages.
 
 6
-00:00:23,033 --> 00:00:29,233
+00:00:19,933 --> 00:00:26,133
 Naive Bayes learns, for every word, how
 often it appears in each kind of message.
 
 7
-00:00:30,000 --> 00:00:33,667
+00:00:26,900 --> 00:00:30,567
 For a new message, it starts
 with how common each kind is.
 
 8
-00:00:33,667 --> 00:00:35,700
+00:00:30,567 --> 00:00:32,600
 Then each word tips the balance,
 
 9
-00:00:35,700 --> 00:00:39,567
+00:00:32,600 --> 00:00:36,467
 by how much more likely it is
 in one kind than the other.
 
 10
-00:00:39,567 --> 00:00:42,500
+00:00:36,467 --> 00:00:39,400
 Here, "charged" pulls towards billing,
 
 11
-00:00:42,500 --> 00:00:46,667
+00:00:39,400 --> 00:00:43,567
 but "router" and "dropping"
 pull harder towards fault.
 
 12
-00:00:46,667 --> 00:00:48,867
+00:00:43,567 --> 00:00:45,767
 Fault wins, with 89%.
 
 13
-00:00:50,233 --> 00:00:54,500
+00:00:47,133 --> 00:00:51,400
 It's called naive because it treats
 every word as a separate clue,
 
 14
-00:00:54,500 --> 00:00:56,500
+00:00:51,400 --> 00:00:53,400
 as if words didn't go together.
 
 15
-00:00:56,500 --> 00:01:01,900
+00:00:53,400 --> 00:00:58,800
 "Router" and "dropping" often appear
 together, so it counts that evidence twice.
 
 16
-00:01:01,900 --> 00:01:04,367
+00:00:58,800 --> 00:01:01,267
 That makes its
 probabilities too confident,
 
 17
-00:01:04,367 --> 00:01:08,033
+00:01:01,267 --> 00:01:04,933
 but it still picks the right
 team surprisingly often.
 
 18
-00:01:09,000 --> 00:01:13,900
+00:01:05,900 --> 00:01:10,800
 One catch: a word never seen in billing
 messages would get a chance of zero,
 
 19
-00:01:13,900 --> 00:01:16,033
+00:01:10,800 --> 00:01:12,933
 and wipe out all the other clues.
 
 20
-00:01:16,033 --> 00:01:18,500
+00:01:12,933 --> 00:01:15,400
 So we add a small count to every word.
 
 21
-00:01:18,500 --> 00:01:20,700
+00:01:15,400 --> 00:01:17,600
 This is called smoothing.
 
 22
-00:01:22,067 --> 00:01:25,567
+00:01:18,967 --> 00:01:22,467
 On messages it hasn't seen,
 it routes 94% correctly,
 
 23
-00:01:25,567 --> 00:01:28,833
+00:01:22,467 --> 00:01:25,733
 and it trains in a fraction of a second.
 
 24
-00:01:30,200 --> 00:01:34,933
+00:01:27,100 --> 00:01:31,833
 Naive Bayes is a fast, simple
 first model for text, like routing,
 
 25
-00:01:34,933 --> 00:01:36,700
+00:01:31,833 --> 00:01:33,600
 tagging or spam filters.
 
 26
-00:01:36,700 --> 00:01:39,567
+00:01:33,600 --> 00:01:36,467
 Try it before anything heavier.
 
 27
-00:01:40,733 --> 00:01:44,800
+00:01:37,633 --> 00:01:41,700
 Recap: learn how often each
 word appears in each class,
 
 28
-00:01:44,800 --> 00:01:49,800
+00:01:41,700 --> 00:01:46,700
 start from how common each class
 is, let every word tip the balance,
 
 29
-00:01:49,800 --> 00:01:52,833
+00:01:46,700 --> 00:01:49,733
 and smooth so no word scores zero.
 
 30
-00:01:52,833 --> 00:01:56,167
+00:01:49,733 --> 00:01:53,067
 Follow for more machine
 learning, visualised.

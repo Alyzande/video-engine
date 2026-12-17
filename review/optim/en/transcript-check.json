@@ -1,0 +1,80 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A water company trains a model to predict tomorrow's demand. Training means finding the weights with the lowest error: the bottom of this valley.",
+  "heard": "A water company trains a model to predict tomorrow's demand. Training means finding the weights with the lowest error, the bottom of this valley.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "The optimiser decides how to step downhill. Different optimisers take very different paths.",
+  "heard": "The optimizer decides how to step downhill. Different optimizers take very different paths.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "The simplest: measure the slope and step downhill. The step size is the learning rate.",
+  "heard": "the simplest, measure the slope, and step down hill. The step size is the learning rate",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "With lots of data, measuring the slope on every example is slow. Stochastic gradient descent uses a small random batch for each step: here, thirty-two days instead of all seven hundred and thirty. The steps are noisier, but much cheaper.",
+  "heard": "With lots of data, measuring the slope on every example is slow. Stochastic gradient descent uses a small, random batch for each step, here 32 days instead of all 730. The steps are noisier, but much cheaper.",
+  "issues": []
+ },
+ {
+  "id": "s4.c5",
+  "script": "In a long, narrow valley, it zigzags from side to side and crawls along the floor. Turning up the learning rate makes the zigzag worse.",
+  "heard": "In a long narrow valley, it zigzags from side to side and crawls along the floor. Turning up the learning rate makes the zigzag worse.",
+  "issues": []
+ },
+ {
+  "id": "s5.c6",
+  "script": "Momentum works like a ball rolling downhill. Each step keeps some of the previous direction.",
+  "heard": "Momentum works like a ball rolling downhill, each step keeps some of the previous direction.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "The side-to-side moves cancel out, and the steady move along the valley builds up speed.",
+  "heard": "The side-to-side moves cancel out, and the steady move along the valley builds up speed.",
+  "issues": []
+ },
+ {
+  "id": "s6.c8",
+  "script": "Adam goes further. It keeps momentum, and also gives every weight its own step size, based on how big its recent slopes have been.",
+  "heard": "Adam goes further. It keeps momentum, and also gives every weight its own step size, based on how big its recent slopes have been.",
+  "issues": []
+ },
+ {
+  "id": "s6.c9",
+  "script": "It's the usual first choice for neural networks, because it works well with little tuning.",
+  "heard": "It's the usual first choice for neural networks, because it works well with little tuning.",
+  "issues": []
+ },
+ {
+  "id": "s7.c10",
+  "script": "From the same start, after sixty steps, plain SGD reaches an error of two point nine megalitres a day, momentum two point four, and Adam one point six, close to the best possible, one point six.",
+  "heard": "From the same start, after 60 steps, plain SGD reaches an error of 2.9 megaliters a day, momentum 2.4, and Adam 1.6, close to the best possible 1.6.",
+  "issues": []
+ },
+ {
+  "id": "s8.c11",
+  "script": "Start with Adam, but still tune the learning rate. Some teams switch to SGD with momentum when it generalises better. Real results vary from problem to problem.",
+  "heard": "Start with Adam, but still tune the learning rate. Some teams switch to SGD with momentum when it generalizes better. Real results vary from problem to problem.",
+  "issues": []
+ },
+ {
+  "id": "s9.c12",
+  "script": "Recap: SGD steps downhill on small batches, momentum smooths the path, and Adam adds a step size for every weight.",
+  "heard": "Recap: SGD steps downhill on small batches, momentum smooths the path, and Adam adds a step size for every weight.",
+  "issues": []
+ },
+ {
+  "id": "s9.c13",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

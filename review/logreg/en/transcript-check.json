@@ -1,0 +1,121 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Here are one hundred shots at goal, and whether each one went in.",
+  "heard": "Here are 100 shots at goal, and whether each one went in.",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s1.c2",
+  "script": "Can we predict the chance a shot scores, from how far out it was taken?",
+  "heard": "Can we predict the chance a shot scores from how far out it was taken?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c3",
+  "script": "A straight line doesn't work. Far out, it predicts a chance below zero, which is impossible.",
+  "heard": "A straight line doesn't work. Far out, it predicts a chance below zero, which is impossible,",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c4",
+  "script": "Logistic regression bends the line into an S-shaped curve that always stays between zero and one.",
+  "heard": "Logistic regression bends the line into an S-shaped curve that always stays between zero and one.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c5",
+  "script": "The curve is called the sigmoid.",
+  "heard": "The curve is called the sigmoid",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c6",
+  "script": "Read it like this: a shot from eight metres scores about sixty-five percent of the time.",
+  "heard": "Read it like this: A shot from 8 meters scores about 65% of the time.",
+  "suspect": [],
+  "wordSurplus": -2
+ },
+ {
+  "id": "s5.c7",
+  "script": "Training adjusts the curve to give high chances to the shots that scored, and low chances to the misses.",
+  "heard": "training adjusts the curve to give high chances to the shots that scored and low chances to the misses",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c8",
+  "script": "Confident wrong answers are punished hardest. This penalty is called log loss.",
+  "heard": "confident wrong answers are punished hardest. This penalty is called log loss.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c9",
+  "script": "Inside, it's still a straight line, a weighted sum of the inputs. The sigmoid squeezes it into a probability.",
+  "heard": "Inside, it's still a straight line, a weighted sum of the inputs. The sigmoid squeezes it into a probability.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c10",
+  "script": "Each extra metre multiplies the odds of scoring by zero point eight three.",
+  "heard": "Each extra meter multiplies the odds of scoring by 0.83.",
+  "suspect": [],
+  "wordSurplus": -2
+ },
+ {
+  "id": "s7.c11",
+  "script": "To make a yes-or-no call, pick a cut-off. At fifty percent, shots from inside eleven point two metres are predicted goals.",
+  "heard": "To make a yes or no call, pick a cut-off. At 50%, shots from inside 11.2 meters are predicted goals.",
+  "suspect": [],
+  "wordSurplus": -2
+ },
+ {
+  "id": "s7.c12",
+  "script": "Choose the cut-off the way we did for precision and recall: by the cost of each mistake.",
+  "heard": "Choose the cutoff the way we did for precision and recall by the cost of each mistake.",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s8.c13",
+  "script": "With two inputs, like distance and angle, the boundary between goals and misses becomes a straight line.",
+  "heard": "With two inputs, like distance and angle, the boundary between goals and misses becomes a straight line.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c14",
+  "script": "That's why logistic regression is called a linear classifier.",
+  "heard": "That's why logistic regression is called a linear classifier.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c15",
+  "script": "It's the idea behind expected goals in football, and it's used to score loan applications, because its weights are easy to explain.",
+  "heard": "It's the idea behind expected goals in football, and it's used to score loan applications, because it's way too easy to explain.",
+  "suspect": [],
+  "wordSurplus": 1
+ },
+ {
+  "id": "s10.c16",
+  "script": "Recap: a straight line inside, a sigmoid outside, trained with log loss, and a cut-off to decide.",
+  "heard": "Recap, a straight line inside, a sigmoid outside, trained with log loss, and a cutoff to decide.",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s10.c17",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "suspect": [],
+  "wordSurplus": 0
+ }
+]

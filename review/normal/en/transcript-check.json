@@ -1,0 +1,80 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A bakery weighs every loaf. The target is eight hundred grams, but no two loaves come out the same.",
+  "heard": "A bakery weighs every loaf. The target is 800 grams, but no two loaves come out the same.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Plot one thousand loaf weights and a shape appears: a bell.",
+  "heard": "Plot 1,000 loaf weights, and a shape appears, a bell.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Each loaf's weight is the result of many small nudges: a little more dough, a slightly longer bake. Most nudges cancel out, so most loaves land near the middle.",
+  "heard": "Each loaf's weight is the result of many small nudges, a little more dough, a slightly longer bake. Most nudges cancel out, so most loaves land near the middle",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Only rarely do they all push the same way. Add up many small, independent effects and you get this shape: the normal distribution.",
+  "heard": "Only rarely do they all push the same way. Add up many small independent effects, and you get this shape, the normal distribution.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Two numbers describe it completely: the mean, where the peak sits, and the standard deviation, how wide it spreads.",
+  "heard": "two numbers describe it completely, the mean, where the peak sits, and the standard deviation, how wide it spreads.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Here the mean is seven hundred and ninety-nine point eight grams and the standard deviation is eight point zero grams.",
+  "heard": "Here, the mean is 799.8 g, and the standard deviation is 8.0 g.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "About sixty-eight percent of loaves fall within one standard deviation of the mean, ninety-five percent within two, and ninety-nine point seven percent within three.",
+  "heard": "About 68% of loaves fall within one standard deviation of the mean, 95% within two, and 99.7% within three.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "In this bakery's data: sixty-seven point seven percent, ninety-five point seven percent and ninety-nine point eight percent.",
+  "heard": "In this bakery's data, 67.7%, 95.7%, and 99.8%,",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "The bakery wants almost no loaf under seven hundred and ninety grams. Today, eleven point five percent are. Raising the target to eight hundred and ten grams brings that down to about zero point six percent.",
+  "heard": "The bakery wants almost no loaf under 790 grams. Today, 11.5% are. Raising the target to 810 grams brings that down to about 0.6%.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "That's how the curve turns a goal into a setting.",
+  "heard": "That's how the curve turns a goal into a setting",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Not everything is normal. Waiting times, incomes and house prices have long tails, and a bell curve would badly underestimate the extremes. Always plot the data first.",
+  "heard": "Not everything is normal. Waiting times, incomes, and house prices have long tails, and a bell curve would badly underestimate the extremes. Always plot the data first.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Recap: many small effects add up to a bell, the mean and standard deviation describe it, and sixty-eight ninety-five ninety-nine point seven tells you how much falls where. Check the shape before you trust it.",
+  "heard": "Recap. Many small effects add up to a bell. The mean and standard deviation describe it. And 68-95-99.7 tells you how much falls where. Check the shape before you trust it.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A car insurer has one thousand applications. twenty-four percent of them left the income box blank.",
+  "heard": "A car insurer has 1,000 applications. 24% of them left the income box blank",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "What should we do with the blanks?",
+  "heard": "What should we do with the blanks?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "The quickest fix is to drop every row with a blank. We'd lose twenty-four percent of our data.",
+  "heard": "quickest fix is to drop every row with a blank. We'd lose 24% of our data.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Worse, the rows that are left might not represent everyone.",
+  "heard": "Worse, the rows that are left might not represent everyone.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Here, higher earners skip the question more often. So the average income of people who answered is £thirty-one thousand one hundred but the true average is £thirty-six thousand.",
+  "heard": "Here, higher earners skip the question more often, so the average income of people who answered is 31,100, but the true average is 36,000.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "When the reason for a blank is linked to the missing value itself, dropping rows gives a biased picture.",
+  "heard": "When the reason for a blank is linked to the missing value itself, dropping rows gives a biased picture.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Another quick fix is to fill each blank with the average or the median. We keep every row.",
+  "heard": "Another quick fix is to fill each blank with the average or the median, we keep every row,",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "But every blank gets the same number. The spread shrinks, and links to other columns get weaker.",
+  "heard": "that every blank gets the same number, the spreads shrinks, and links to other columns get weaker",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Better: predict each blank from the other columns, for example from similar applicants. This is called imputation.",
+  "heard": "Better, predict each blank from the other columns, for example, from similar applicants. This is called imputation.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Also add a column that records which values were blank. The fact that someone skipped a question can itself be useful to the model.",
+  "heard": "Also, add a column that records which values were blank. The fact that someone skipped a question can itself be useful to the model.",
+  "issues": []
+ },
+ {
+  "id": "s7.c11",
+  "script": "Learn the fill-in values from the training data only, then apply them to the test data. Otherwise information leaks from the test set.",
+  "heard": "Learn the fill-in values from the training data only, then apply them to the test data. Otherwise, information leaks from the test set.",
+  "issues": []
+ },
+ {
+  "id": "s8.c12",
+  "script": "Always ask why data is missing. And some tree-based models can handle blanks directly.",
+  "heard": "Always ask why data is missing, and some tree-based models can handle blanks directly.",
+  "issues": []
+ },
+ {
+  "id": "s9.c13",
+  "script": "Recap: blanks are rarely random. Dropping rows or filling in the average can bias your model. Predict the blanks, keep a flag, and learn from training data only.",
+  "heard": "Recap: blanks are rarely random. Dropping rows or filling in the average can bias your model. Predict the blanks, keep a flag, and learn from training data only.",
+  "issues": []
+ },
+ {
+  "id": "s9.c14",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

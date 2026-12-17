@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Imagine one thousand card payments, and ten of them are fraud.",
+  "heard": "Imagine 1,000 card payments and 10 of them are fraud.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "A model that says \"never fraud\" is ninety-nine percent accurate, and completely useless.",
+  "heard": "A model that says, \"Never fraud,\" is 99% accurate, and completely useless.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "So split the predictions four ways.",
+  "heard": "So split the predictions four ways",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Fraud caught: true positives. Good payments flagged: false positives.",
+  "heard": "fraud caught, true positives, good payments flagged, false positives.",
+  "issues": []
+ },
+ {
+  "id": "s2.c5",
+  "script": "Fraud missed: false negatives. And good payments left alone: true negatives.",
+  "heard": "Fraud missed, false negatives, and good payments left alone, true negatives.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Precision asks: of the payments we flagged, how many really were fraud?",
+  "heard": "Precision asks, of the payments we flagged, how many really were fraud?",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Here, eight of fourteen: fifty-seven percent.",
+  "heard": "Yeah, 8 of 14. 57%.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Recall asks: of all the fraud, how much did we catch?",
+  "heard": "Recall asks: of all the fraud, how much did we catch?",
+  "issues": []
+ },
+ {
+  "id": "s4.c9",
+  "script": "Here, eight of ten: eighty percent.",
+  "heard": "Here, eight of ten, eighty percent.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "The model gives each payment a risk score, and we choose the cut-off.",
+  "heard": "The model gives each payment a risk score and we choose the cut off.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Lower it, and we catch more fraud, but flag more good customers.",
+  "heard": "Lower it, and we catch more fraud, but flag more good customers.",
+  "issues": []
+ },
+ {
+  "id": "s5.c12",
+  "script": "Raise it, and we flag fewer good customers, but miss more fraud.",
+  "heard": "Raise it and we flag fewer good customers, but miss more fraud.",
+  "issues": []
+ },
+ {
+  "id": "s6.c13",
+  "script": "You can't usually max out both. This curve shows the trade-off.",
+  "heard": "You can't usually max out both. This curve shows the trade-off.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "A spam filter needs high precision, so real emails aren't binned.",
+  "heard": "A spam filter needs high precision, so real emails aren't binned.",
+  "issues": []
+ },
+ {
+  "id": "s7.c15",
+  "script": "Screening for a common condition, like diabetes, needs high recall: a false alarm means a second test, but a missed case goes untreated.",
+  "heard": "Screening for a common condition, like diabetes, needs high recall. A false alarm means a second test, but a missed case goes untreated.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "To sum up both in one number, use the Fone score, a balance of the two.",
+  "heard": "To sum up both in one number, use the F1 score, a balance of the two.",
+  "issues": []
+ },
+ {
+  "id": "s8.c17",
+  "script": "Here, Fone is zero point six seven.",
+  "heard": "Here, F1 is 0.67.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Recap: accuracy can mislead when one class is rare.",
+  "heard": "Recap. Accuracy can mislead when one class is rare.",
+  "issues": []
+ },
+ {
+  "id": "s9.c19",
+  "script": "Check precision and recall, and choose the cut-off for the cost of each mistake.",
+  "heard": "check precision and recall and choose the cutoff for the cost of each mistake",
+  "issues": []
+ },
+ {
+  "id": "s9.c20",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

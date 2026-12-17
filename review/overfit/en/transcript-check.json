@@ -1,0 +1,98 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A café records its ice-cream sales and the temperature each day.",
+  "heard": "A cafe records its ice cream sales and the temperature each day.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "How complex should a model of this be?",
+  "heard": "How complex should a model of this be?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "A straight line is too simple. It misses the bend, on the training days and on new days alike.",
+  "heard": "A straight line is too simple. It misses the bend, on the training days and on new days alike.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "That's underfitting, also called high bias.",
+  "heard": "That's underfitting, also called high bias.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "A very flexible curve gets close to every training point. It's chasing the noise.",
+  "heard": "A very flexible curve gets close to every training point. It's chasing the noise.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "On new days it does worse. That's overfitting, also called high variance.",
+  "heard": "On new days, it does worse. That's overfitting, also called high variance.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "In between, a model captures the pattern and ignores the noise.",
+  "heard": "In between, a model captures the pattern and ignores the noise.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "As a model gets more complex, its training error keeps falling.",
+  "heard": "As a model gets more complex, its training error keeps falling,",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "But error on new days falls, then rises again. The best model sits at the bottom of the U.",
+  "heard": "But error on new days falls then rises again. The best model sits at the bottom of the U.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Variance means the model changes a lot with the sample. Refit the flexible curve on new days, and it swings about.",
+  "heard": "Variance means the model changes a lot with the sample. Refit the flexible curve on new days and it swings about.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "The straight line barely moves, but it's wrong in the same way every time. That's bias.",
+  "heard": "The straight line barely moves, but it's wrong in the same way every time. That's bias.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "To fix overfitting: get more data, use a simpler model, or add regularisation, which penalises extreme curves.",
+  "heard": "To fix over-fitting, get more data, use a simpler model, or add regularization, which penalizes extreme curves.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "To fix underfitting: use a more flexible model, or give it better features.",
+  "heard": "To fix underfitting, use a more flexible model or give it better features.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "With one hundred and fifty days instead of fifteen even the flexible curve calms down.",
+  "heard": "With 150 days instead of 15, even the flexible curve calms down.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Recap: too simple means bias, too flexible means variance, and error on new data shows you where the balance lies.",
+  "heard": "Recap: Too simple means bias, too flexible means variance, and error on new data shows you where the balance lies.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

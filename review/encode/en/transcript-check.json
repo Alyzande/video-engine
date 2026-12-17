@@ -1,0 +1,93 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A recruitment agency wants to predict the salary for three thousand job adverts. Most of the columns are words, not numbers: region, contract type, seniority.",
+  "heard": "A recruitment agency wants to predict the salary for 3,000 job adverts. Most of the columns are words, not numbers: region, contract type, seniority,",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s1.c2",
+  "script": "Models need numbers. How do we turn categories into numbers?",
+  "heard": "Models need numbers. How do we turn categories into numbers?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c3",
+  "script": "The quick fix is to number them: North East is one London is two and so on.",
+  "heard": "The quick fix is to number them. North East is one, London is two, and so on.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c4",
+  "script": "But now the model thinks London sits between the North East and the North West, and that the South West is \"bigger\" than Wales. The numbers invent an order that isn't there.",
+  "heard": "But now the model thinks London sits between the North East and the North West, and that the South West is bigger than Wales. The numbers invent an order that isn't there.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c5",
+  "script": "Numbering is fine when the order is real. Junior, mid and senior can be one two and three. This is called ordinal encoding.",
+  "heard": "Numbering is fine when the order is real. Junior, mid, and senior can be 1, 2, and 3. This is called ordinal encoding.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c6",
+  "script": "For categories with no order, give each one its own column: one if the advert is in that region, zero if not. This is one-hot encoding.",
+  "heard": "For categories with no order, give each one its own column, one if the advert is in that region, zero if not. This is one-hot encoding.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c7",
+  "script": "Now no region is \"bigger\" than another, and the model learns a separate effect for each one.",
+  "heard": "Now, no region is bigger than another, and the model learns a separate effect for each one.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c8",
+  "script": "But job title has one hundred and nineteen different values. One-hot would add one hundred and nineteen columns, and rare titles have too few adverts to learn from.",
+  "heard": "but job title has 119 different values. One-hot would add 119 columns, and rare titles have too few adverts to learn from,",
+  "suspect": [],
+  "wordSurplus": -6
+ },
+ {
+  "id": "s5.c9",
+  "script": "One option is target encoding: replace each title with the average salary for that title.",
+  "heard": "One option is target encoding: replace each title with the average salary for that title.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c10",
+  "script": "Work out those averages from training data only, or the column leaks the answer. And pull rare titles towards the overall average: two adverts are not enough to trust.",
+  "heard": "Work out those averages from training data only, or the column leaks the answer. And pull rare titles towards the overall average. Two adverts are not enough to trust.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s7.c11",
+  "script": "And plan for categories you've never seen: a new job title next month needs a sensible default, such as the overall average.",
+  "heard": "and plan for categories you've never seen. A new job title next month needs a sensible default, such as the overall average,",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c12",
+  "script": "Recap: number categories only when the order is real, one-hot encode the rest, use target encoding for many categories, fit it on training data, and plan for new ones.",
+  "heard": "Recap: Number categories only when the order is real, one-hot encode the rest, use target encoding for many categories, fit it on training data, and plan for new ones.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c13",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "suspect": [],
+  "wordSurplus": 0
+ }
+]

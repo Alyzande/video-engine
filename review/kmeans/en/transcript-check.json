@@ -1,0 +1,205 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Here are sixty data points. None of them has a label.",
+  "heard": "Here are 60 data points. None of them has a label.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s1.c2",
+  "script": "Can an algorithm find the groups on its own?",
+  "heard": "Can an algorithm find the grapes on its own?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c1",
+  "script": "K-means splits data into K clusters, each with a centre, called a centroid.",
+  "heard": "K-means splits data into K clusters, each with a center, called a centroid.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c3",
+  "script": "The goal: keep every point close to its centroid, by minimising the total squared distance.",
+  "heard": "The goal, keep every point close to its centroid by minimizing the total squared distance.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c1",
+  "script": "First, choose K. Here, it's three.",
+  "heard": "First choose K. Here it's three.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c2",
+  "script": "Then place three centroids at random.",
+  "heard": "then place three centroids at random",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c3",
+  "script": "Libraries use a smarter start, k-means plus plus, but random shows the idea.",
+  "heard": "Libraries use a smarter start, K-means++, but random shows the idea.",
+  "suspect": [],
+  "wordSurplus": -2
+ },
+ {
+  "id": "s4.c1",
+  "script": "Step one, assign: each point joins its nearest centroid.",
+  "heard": "step 1, assign. Each point joins its nearest centroid.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c2",
+  "script": "Dashed lines mark each centroid's territory.",
+  "heard": "Dashed lines mark each centroid's territory.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c1",
+  "script": "Step two, update: each centroid moves to the mean of its points.",
+  "heard": "Step two, update. Each centroid moves to the mean of its points.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c2",
+  "script": "The total squared distance drops from four hundred and seven to two hundred and forty-nine.",
+  "heard": "The total squared distance drops from 407 to 249.",
+  "suspect": [],
+  "wordSurplus": -7
+ },
+ {
+  "id": "s6.c1",
+  "script": "Then repeat: points switch clusters, and the centroids follow.",
+  "heard": "Then repeat, points switch clusters and the centroids follow.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c2",
+  "script": "Each round, fewer points move.",
+  "heard": "Each round, fewer points move.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c3",
+  "script": "In round four nothing changes: the algorithm has converged.",
+  "heard": "In round four, nothing changes. The algorithm has converged.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s7.c1",
+  "script": "But how do we choose K?",
+  "heard": "How do we choose K?",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s7.c2",
+  "script": "Here's the same data with K from one to six.",
+  "heard": "Here's the same data with k from one to six.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s7.c3",
+  "script": "More clusters always fit tighter, so the lowest distance isn't the answer.",
+  "heard": "More clusters always fit tighter, so the lowest distance isn't the answer.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c1",
+  "script": "Plot the total squared distance for each K.",
+  "heard": "Plot the total squared distance for each K.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c2",
+  "script": "It falls steeply, then levels off.",
+  "heard": "It falls steeply, then levels off.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c3",
+  "script": "The bend, or elbow, at K equals three is a good choice.",
+  "heard": "The bend or elbow at k equals 3 is a good choice.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c4",
+  "script": "Real data is rarely this tidy: treat the elbow as a guide, not a rule.",
+  "heard": "Real data is rarely this tidy. Treat the elbow as a guide, not a rule.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c1",
+  "script": "In practice, cluster customers by visits per month and spend per visit,",
+  "heard": "In practice, cluster customers by visits per month and spend per visit",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c2",
+  "script": "and three segments emerge: occasional visitors, loyal regulars and high spenders.",
+  "heard": "And three segments emerge: occasional visitors, loyal regulars, and high spenders.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s10.c1",
+  "script": "One catch: K-means compares raw distances.",
+  "heard": "One catch: K-means compares raw distances,",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s10.c2",
+  "script": "Unscaled, spend in pounds swamps visits, and the segments come out wrong. Standardise first, and they're found.",
+  "heard": "Unscaled, spend in pounds swamps visits and the segments come out wrong. Standardize first and they're found.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s10.c4",
+  "script": "It's also pulled by outliers, and expects round clusters of similar size.",
+  "heard": "It's also pulled by outliers, and expects round clusters of similar size. Recap.",
+  "suspect": [],
+  "wordSurplus": 1
+ },
+ {
+  "id": "s11.c1",
+  "script": "Recap: choose K, assign, update, and repeat until nothing changes.",
+  "heard": "choose K, assign, update, and repeat until nothing changes.",
+  "suspect": [],
+  "wordSurplus": -1
+ },
+ {
+  "id": "s11.c2",
+  "script": "Scale your features, and choose K with care.",
+  "heard": "Scale your features and choose K with care",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s11.c3",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "suspect": [],
+  "wordSurplus": 0
+ }
+]

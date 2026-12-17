@@ -1,0 +1,98 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Here are three hundred flights, with the hour they left, the wind speed and how busy the airport was, and whether each one was delayed.",
+  "heard": "Here are 300 flights, with the hour they left, the wind speed, and how busy the airport was, and whether each one was delayed.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Can we predict which flights will be late?",
+  "heard": "Can we predict which flights will be late?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "A decision tree is a good start, but it's fragile. Change the data a little, and you can get a very different tree.",
+  "heard": "A decision tree is a good start, but it's fragile. Change the data a little, and you can get a very different tree.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "That's high variance, the same problem we saw in overfitting.",
+  "heard": "That's high variance, the same problem we saw in overfitting.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "A random forest grows many trees, each on a different random sample of the rows, drawn with replacement.",
+  "heard": "A random forest grows many trees, each on a different random sample of the rows, drawn with replacement.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "This is called bootstrapping. Each sample leaves out about a third of the rows.",
+  "heard": "This is called bootstrapping. Each sample leaves out about a third of the rows.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features.",
+  "heard": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways.",
+  "heard": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "To predict, every tree votes. seventy-eight of one hundred trees say this flight will be delayed, so the forest says delayed.",
+  "heard": "To predict, every tree votes. 78 of 100 trees say this flight will be delayed, so the forest says delayed.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "For numbers, it averages the trees instead.",
+  "heard": "For numbers, it averages the trees instead.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets seventy-six percent of new flights right. The forest gets eighty-two percent.",
+  "heard": "Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets 76% of new flights right, the forest gets 82%.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Adding more trees doesn't cause overfitting. The accuracy just levels off.",
+  "heard": "Adding more trees doesn't cause over-fitting, the accuracy just levels off",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "The rows each tree never saw give a free test score, called the out-of-bag estimate. Here it's eighty percent, close to the real test score.",
+  "heard": "The rows each tree never saw give a free test score called the out of bag estimate. Here it's 80%, close to the real test score.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "The cost: you lose the single readable tree. A forest is harder to explain, and slower to run.",
+  "heard": "The cost? You lose the single readable tree. A forest is harder to explain and slower to run,",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Recap: random rows, random features, many trees, one vote.",
+  "heard": "Recap. Random rows, random features, many trees, one vote.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualised",
+  "issues": []
+ }
+]

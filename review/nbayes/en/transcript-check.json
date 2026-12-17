@@ -1,0 +1,80 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A broadband provider gets two thousand customer messages a day. Each one needs to reach the billing team or the technical team.",
+  "heard": "A broadband provider gets 2,000 customer messages a day. Each one needs to reach the billing team or the technical team.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Can a model route them from the words alone?",
+  "heard": "Can a model route them from the words alone?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Some words are strong clues. \"Refund\" turns up in twenty percent of billing messages, but only four percent of fault messages.",
+  "heard": "Some words are strong clues. Refund turns up in 20% of billing messages, but only 4% of fault messages.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Naive Bayes learns, for every word, how often it appears in each kind of message.",
+  "heard": "Naive Bayes learns for every word how often it appears in each kind of message",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "For a new message, it starts with how common each kind is. Then each word tips the balance, by how much more likely it is in one kind than the other.",
+  "heard": "For a new message, it starts with how common each kind is, then each word tips the balance by how much more likely it is in one kind than the other.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Here, \"charged\" pulls towards billing, but \"router\" and \"dropping\" pull harder towards fault. Fault wins, with eighty-nine percent.",
+  "heard": "Here, charged pulls towards billing, but router and dropping pull harder towards fault. Fault wins with 89%.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "It's called naive because it treats every word as a separate clue, as if words didn't go together. \"Router\" and \"dropping\" often appear together, so it counts that evidence twice.",
+  "heard": "It's called naive because it treats every word as a separate clue, as if words didn't go together. Router and dropping often appear together, so it counts that evidence twice.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "That makes its probabilities too confident, but it still picks the right team surprisingly often.",
+  "heard": "That makes its probabilities too confident, but it still picks the right team surprisingly often.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "One catch: a word never seen in billing messages would get a chance of zero, and wipe out all the other clues. So we add a small count to every word. This is called smoothing.",
+  "heard": "One catch: a word never seen in billing messages would get a chance of zero and wipe out all the other clues. So we add a small count to every word. This is called smoothing.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "On messages it hasn't seen, it routes ninety-four percent correctly, and it trains in a fraction of a second.",
+  "heard": "On messages it hasn't seen, it routes 94% correctly, and it trains in a fraction of a second.",
+  "issues": []
+ },
+ {
+  "id": "s7.c11",
+  "script": "Naive Bayes is a fast, simple first model for text, like routing, tagging or spam filters. Try it before anything heavier.",
+  "heard": "Naive Bayes is a fast, simple first model for text, like routing, tagging, or spam filters. Try it before anything heavier.",
+  "issues": []
+ },
+ {
+  "id": "s8.c12",
+  "script": "Recap: learn how often each word appears in each class, start from how common each class is, let every word tip the balance, and smooth so no word scores zero.",
+  "heard": "Recap. Learn how often each word appears in each class, start from how common each class is, let every word tip the balance, and smooth, so no words score zero.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

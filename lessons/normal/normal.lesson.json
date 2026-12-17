@@ -189,7 +189,7 @@
           "target": "w",
           "at": "s2.c3",
           "offset": 0.4,
-          "dur": 12.0,
+          "dur": 10.0,
           "ease": "linear",
           "tween": {
             "reveal": 1
@@ -259,7 +259,7 @@
         {
           "target": "b",
           "at": "s3.c5",
-          "offset": 2.4,
+          "offset": 1.9,
           "dur": 0.5,
           "tween": {
             "meanT": 1
@@ -268,7 +268,7 @@
         {
           "target": "b",
           "at": "s3.c5",
-          "offset": 4.6,
+          "offset": 3.4,
           "dur": 0.5,
           "tween": {
             "histO": 0.25
@@ -277,7 +277,7 @@
         {
           "target": "b",
           "at": "s3.c5",
-          "offset": 4.8,
+          "offset": 3.6,
           "dur": 1.0,
           "ease": "inOutCubic",
           "tween": {
@@ -287,8 +287,8 @@
         {
           "target": "b",
           "at": "s3.c5",
-          "offset": 5.9,
-          "dur": 1.2,
+          "offset": 4.7,
+          "dur": 1.1,
           "ease": "inOutCubic",
           "tween": {
             "sdMul": 0.75
@@ -297,7 +297,7 @@
         {
           "target": "b",
           "at": "s3.c5",
-          "offset": 7.2,
+          "offset": 5.9,
           "dur": 0.8,
           "ease": "inOutCubic",
           "tween": {
@@ -506,7 +506,7 @@
         {
           "target": "b",
           "at": "s5.c9",
-          "offset": 7.6,
+          "offset": 6.8,
           "dur": 0.5,
           "tween": {
             "histO": 0
@@ -515,7 +515,7 @@
         {
           "target": "b",
           "at": "s5.c9",
-          "offset": 8.0,
+          "offset": 7.2,
           "dur": 2.4,
           "ease": "inOutCubic",
           "tween": {
@@ -579,7 +579,7 @@
         {
           "target": "s",
           "at": "s6.c11",
-          "offset": 6.8,
+          "offset": 5.8,
           "dur": 0.6,
           "tween": {
             "tailT": 1

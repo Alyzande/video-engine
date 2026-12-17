@@ -1,0 +1,86 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A factory monitors its motors. Here are sixty readings of vibration and temperature, marked healthy or failing.",
+  "heard": "A factory monitors its motors. Here are 60 readings of vibration and temperature marked healthy or failing.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Lots of straight lines separate the two groups. Which one is best?",
+  "heard": "Lots of straight lines separate the two groups. Which one is best?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "A support vector machine picks the line with the widest gap on either side. This gap is called the margin.",
+  "heard": "A support vector machine picks the line with the widest gap on either side. This gap is called the margin.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Think of it as the widest street you can draw between the two groups. A wide street leaves room. New readings can land a little off and still fall on the right side.",
+  "heard": "Think of it as the widest street you can draw between the two groups. A wide street leaves room. New readings can land a little off and still fall on the right side.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Only the points on the edge of the street decide where it goes. These are the support vectors, three of the sixty readings.",
+  "heard": "Only the points on the edge of the street decide where it goes. These are the support vectors, three of the sixty readings,",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Move any other point, and nothing changes.",
+  "heard": "Move any other point, and nothing changes.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Real data overlaps, so the street is allowed to have a few points inside it. A setting called C decides how strict to be.",
+  "heard": "Real data overlaps, so the street is allowed to have a few points inside it. A setting called C decides how strict to be.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "A high C gives a narrow street with few training mistakes, and can overfit. A low C gives a wider, more forgiving street. Choose C with cross-validation.",
+  "heard": "A high C gives a narrow street with few training mistakes, and can overfit. A low C gives a wider, more forgiving street. Choose C with cross-validation.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Sometimes no straight line works: here the failing readings surround the healthy ones.",
+  "heard": "Sometimes no straight line works. Here, the failing readings surround the healthy ones.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "The kernel trick lets the model work as if the data had an extra dimension. Up there, a flat cut separates the groups. Down here, it becomes a curve. The most common choice is the RBF kernel.",
+  "heard": "The kernel trick lets the model work as if the data had an extra dimension. Up there, a flat cut separates the groups. Down here, it becomes a curve. The most common choice is the RBF kernel.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Scale your features first, because the margin is measured in distances.",
+  "heard": "Scale your features first, because the margin is measured in distances,",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Support vector machines shine on small and medium data sets, but get slow on millions of rows.",
+  "heard": "Support vector machines shine on small and medium datasets, but get slow on millions of rows.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Recap: find the widest street between the classes, let the support vectors set it, tune C for how strict to be, and use a kernel for curved boundaries.",
+  "heard": "Recap. Find the widest street between the classes, let the support vectors set it, tune C for how strict to be, and use a kernel for curved boundaries.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

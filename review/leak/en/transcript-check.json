@@ -1,0 +1,121 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A model scores ninety-nine percent in testing, then fails in the real world.",
+  "heard": "A model scores 99% in testing, then fails in the real world.",
+  "suspect": [],
+  "wordSurplus": -2
+ },
+ {
+  "id": "s1.c2",
+  "script": "What went wrong?",
+  "heard": "What went wrong?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c3",
+  "script": "A model must be judged on data it has never seen.",
+  "heard": "A model must be judged on data it has never seen,",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c4",
+  "script": "So before training, set aside a test set, and don't touch it.",
+  "heard": "So before training, set aside a test set and don't touch it.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c5",
+  "script": "A model can fit its training data perfectly, and still fail on new data.",
+  "heard": "A model can fit its training data perfectly and still fail on new data.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c6",
+  "script": "The test set is how you find out.",
+  "heard": "The test set is how you find out.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c7",
+  "script": "Data leakage is when information from the test set, or from the future, sneaks into training.",
+  "heard": "Data leakage is when information from the test set or from the future sneaks into training.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c8",
+  "script": "The model looks brilliant, because it has seen the answers.",
+  "heard": "The model looks brilliant, because it has seen the answers.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c9",
+  "script": "A common leak: scaling, or filling gaps, using statistics from all the data, test set included.",
+  "heard": "A common leak, scaling or filling gaps using statistics from all the data, test set included.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c10",
+  "script": "Fit those steps on the training data only, then apply them to the test data.",
+  "heard": "Fit those steps on the training data only, then apply them to the test data.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c11",
+  "script": "With time series, a random split lets the model learn from the future.",
+  "heard": "With time series, a random split lets the model learn from the future.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c12",
+  "script": "Split by date instead: train on the past, test on what came after.",
+  "heard": "Split by date instead, train on the past, test on what came after.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s7.c13",
+  "script": "Sometimes a feature only exists because of the outcome, like the date an account closed, when you're predicting who leaves.",
+  "heard": "Sometimes a feature only exists because of the outcome, like the date an account closed, when you're predicting who leaves.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s7.c14",
+  "script": "Ask of every feature: would I really know this at the moment of prediction?",
+  "heard": "ask of every feature, would I really know this at the moment of prediction?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c15",
+  "script": "Tune your model on a separate validation set, and touch the test set once, at the end.",
+  "heard": "Tune your model on a separate validation set, and touch the test set once at the end.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c16",
+  "script": "Recap: split first, fit preprocessing on training data only, split time by date, and question every feature.",
+  "heard": "Recap. Split first, fit preprocessing on training data only, split time by date, and question every feature.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c17",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "suspect": [],
+  "wordSurplus": 0
+ }
+]

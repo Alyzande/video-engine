@@ -1,0 +1,135 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Linear regression has a formula for the best line.",
+  "heard": "Linear regression has a formula for the best line",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s1.c2",
+  "script": "Most models don't. So how do they learn?",
+  "heard": "Most models don't. So how do they learn?",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c3",
+  "script": "Plot the error for every possible slope, and you get a valley.",
+  "heard": "Plot the error for every possible slope and you get a valley.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s2.c4",
+  "script": "The best slope is at the bottom.",
+  "heard": "The best slope is at the bottom.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c5",
+  "script": "Start anywhere. You can't see the whole valley, but you can feel which way is downhill.",
+  "heard": "Start anywhere. You can't see the whole valley, but you can feel which way is downhill.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s3.c6",
+  "script": "That steepness is the gradient.",
+  "heard": "That steepness is the gradient.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c7",
+  "script": "Take a step downhill, in proportion to the gradient. Then measure again.",
+  "heard": "Take a step downhill in proportion to the gradient, then measure again.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s4.c8",
+  "script": "Near the bottom the ground flattens, so the steps get smaller on their own.",
+  "heard": "Near the bottom, the ground flattens, so the steps get smaller on their own.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c9",
+  "script": "The step size is set by the learning rate.",
+  "heard": "The step size is set by the learning rate",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s5.c10",
+  "script": "Too small, and it takes forever. Too large, and it overshoots and can fly off.",
+  "heard": "Too small and it takes forever. Too large and it overshoots and can fly off.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c11",
+  "script": "With two settings, the valley becomes a bowl, and the path heads for the lowest point.",
+  "heard": "With two settings, the valley becomes a bowl, and the path heads for the lowest point",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s6.c12",
+  "script": "After thirty-two steps, its slope is within zero point zero one pounds per square metre of the exact answer from the formula.",
+  "heard": "After 32 steps, its slope is within 0.01 pounds per square meter of the exact answer from the formula.",
+  "suspect": [],
+  "wordSurplus": -3
+ },
+ {
+  "id": "s7.c13",
+  "script": "If one feature is measured in much bigger units than the other, the bowl gets stretched and the path zigzags.",
+  "heard": "If one feature is measured in much bigger units than the other, the bowl gets stretched and the path zigzags.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s7.c14",
+  "script": "Scale your features, and it heads straight down.",
+  "heard": "scale your features, and it heads straight down.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c15",
+  "script": "With millions of rows, models estimate the gradient from a small random batch.",
+  "heard": "With millions of rows, models estimate the gradient from a small random batch,",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s8.c16",
+  "script": "Each step is a bit noisy, but much cheaper.",
+  "heard": "Each step is a bit noisy, but much cheaper.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c17",
+  "script": "Recap: measure the gradient, step downhill, repeat.",
+  "heard": "Recap: measure the gradient, step downhill, repeat.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c18",
+  "script": "Choose the learning rate with care, and scale your features.",
+  "heard": "Choose the learning rate with care and scale your features.",
+  "suspect": [],
+  "wordSurplus": 0
+ },
+ {
+  "id": "s9.c19",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "suspect": [],
+  "wordSurplus": 0
+ }
+]
