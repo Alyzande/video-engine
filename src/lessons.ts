@@ -35,6 +35,9 @@ import missingLesson from "../lessons/missing/missing.lesson.json";
 import backpropData from "../data/generated/backprop.json";
 import backpropEn from "../i18n/en/backprop.json";
 import backpropLesson from "../lessons/backprop/backprop.lesson.json";
+import nbayesData from "../data/generated/nbayes.json";
+import nbayesEn from "../i18n/en/nbayes.json";
+import nbayesLesson from "../lessons/nbayes/nbayes.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -162,6 +165,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: backpropLesson,
     data: { backprop: backpropData },
     strings: { en: backpropEn as Strings },
+  },
+  "ml.supervised.nbayes": {
+    lesson: nbayesLesson,
+    data: { nbayes: nbayesData },
+    strings: { en: nbayesEn as Strings },
   },
 };
 

@@ -1,0 +1,653 @@
+{
+  "id": "ml.supervised.nbayes",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    130
+  ],
+  "data": {
+    "nbayes": "data/generated/nbayes.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide: Naive Bayes",
+      "url": "https://scikit-learn.org/stable/modules/naive_bayes.html"
+    },
+    {
+      "title": "Manning, Raghavan and Schütze (2008). Introduction to Information Retrieval, chapter 13: Text classification and Naive Bayes",
+      "url": "https://nlp.stanford.edu/IR-book/html/htmledition/naive-bayes-text-classification-1.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c6",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:nbayes.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.6
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "MessageFeed",
+          "slot": "panel",
+          "props": {
+            "messages": "$data:nbayes.feed",
+            "labels": {
+              "billing": "$t:cls.billing",
+              "fault": "$t:cls.fault"
+            },
+            "reveal": 0
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.perDay",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:nbayes.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.billing",
+            "format": "percent0",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:nbayes.shareBilling"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 0.2,
+          "dur": 2.4,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hud",
+          "at": "s1.c1",
+          "offset": 1.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 4.0,
+          "dur": 0.8,
+          "tween": {
+            "tagT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 4.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "vars": {
+            "pRefundBilling": {
+              "ref": "$data:nbayes.pRefundBilling",
+              "format": "percent0"
+            },
+            "pRefundFault": {
+              "ref": "$data:nbayes.pRefundFault",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s2.c4",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "WordShares",
+          "slot": "panel",
+          "props": {
+            "bars": "$data:nbayes.bars",
+            "labels": {
+              "billing": "$t:share.billing",
+              "fault": "$t:share.fault"
+            },
+            "reveal": 0,
+            "highlight": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s2.c3",
+          "offset": 2.6,
+          "dur": 0.5,
+          "tween": {
+            "highlightT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s2.c4",
+          "offset": 0.2,
+          "dur": 0.5,
+          "tween": {
+            "highlightT": 0
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c5",
+          "vars": {
+            "shareBilling": {
+              "ref": "$data:nbayes.shareBilling",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s3.c6",
+          "hold": 1.4,
+          "vars": {
+            "pFault": {
+              "ref": "$data:nbayes.pFault",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "WordTug",
+          "slot": "panel",
+          "props": {
+            "words": "$data:nbayes.contrib",
+            "prior": "$data:nbayes.priorLogOdds",
+            "pair": [
+              5,
+              7
+            ],
+            "labels": {
+              "billing": "$t:cls.billing",
+              "fault": "$t:cls.fault",
+              "start": "$t:tug.start",
+              "chance": "$t:tug.chance",
+              "pair": "$t:tug.pair"
+            },
+            "reveal": 0
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 0,
+            "size": 34,
+            "parts": [
+              {
+                "text": "“I was charged twice and my router keeps dropping”",
+                "colour": "#E6F6F5"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "eq",
+          "at": "s3.c5",
+          "offset": 0.1,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "t",
+          "at": "s3.c5",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s3.c5",
+          "offset": 1.6,
+          "dur": 0.6,
+          "tween": {
+            "priorT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s3.c5",
+          "offset": 4.0,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "stepT": 5
+          }
+        },
+        {
+          "target": "t",
+          "at": "s3.c6",
+          "offset": 0.4,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "stepT": 8
+          }
+        },
+        {
+          "target": "t",
+          "at": "s3.c6",
+          "offset": 4.6,
+          "dur": 0.5,
+          "tween": {
+            "probT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "limitations",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s4.c7"
+        },
+        {
+          "id": "s4.c8",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "WordTug",
+          "slot": "panel",
+          "props": {
+            "words": "$data:nbayes.contrib",
+            "prior": "$data:nbayes.priorLogOdds",
+            "pair": [
+              5,
+              7
+            ],
+            "labels": {
+              "billing": "$t:cls.billing",
+              "fault": "$t:cls.fault",
+              "start": "$t:tug.start",
+              "chance": "$t:tug.chance",
+              "pair": "$t:tug.pair"
+            },
+            "stepT": 8,
+            "priorT": 1,
+            "probT": 1
+          }
+        },
+        "eq": {
+          "type": "Equation",
+          "slot": "sub",
+          "props": {
+            "opacity": 1,
+            "size": 34,
+            "parts": [
+              {
+                "text": "“I was charged twice and my router keeps dropping”",
+                "colour": "#E6F6F5"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c7",
+          "offset": 2.0,
+          "dur": 0.8,
+          "tween": {
+            "pairT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SmoothView",
+          "slot": "panel",
+          "props": {
+            "smooth": "$data:nbayes.smooth",
+            "reveal": 0,
+            "labels": {
+              "billing": "$t:smooth.billing",
+              "fault": "$t:smooth.fault",
+              "seen": "$t:smooth.seen",
+              "outOf": "$t:smooth.outOf",
+              "chance": "$t:smooth.chance",
+              "wipe": "$t:smooth.wipe",
+              "plusOne": "$t:smooth.plusOne"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s5.c9",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s5.c9",
+          "offset": 3.0,
+          "dur": 0.6,
+          "tween": {
+            "wipeT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s5.c9",
+          "offset": 7.4,
+          "dur": 1.0,
+          "tween": {
+            "smoothT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c10",
+          "hold": 1.4,
+          "vars": {
+            "accuracy": {
+              "ref": "$data:nbayes.accuracy",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "MessageFeed",
+          "slot": "panel",
+          "props": {
+            "messages": "$data:nbayes.feed",
+            "labels": {
+              "billing": "$t:cls.billing",
+              "fault": "$t:cls.fault"
+            },
+            "tagT": 1
+          }
+        },
+        "hud": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.test",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:nbayes.nTest"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.accuracy",
+            "format": "percent0",
+            "colour": "lime",
+            "opacity": 0,
+            "value": "$data:nbayes.accuracy"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hud",
+          "at": "s6.c10",
+          "offset": 0.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "f",
+          "at": "s6.c10",
+          "offset": 0.8,
+          "dur": 1.2,
+          "tween": {
+            "predT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s6.c10",
+          "offset": 2.2,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "application",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c11",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.fast.title",
+                "tag": "$t:card.fast.tag",
+                "body": "$t:card.fast.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.conf.title",
+                "tag": "$t:card.conf.tag",
+                "body": "$t:card.conf.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s7.c11",
+          "offset": 0.2,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s7.c11",
+          "offset": 3.0,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c12",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c12",
+          "offset": 0.1,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

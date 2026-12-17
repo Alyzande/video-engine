@@ -1,0 +1,156 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Naive Bayes",
+ "lesson.titleHighlight": "Naive Bayes",
+ "category": "Supervised learning",
+ "thumb.title": "Spot the words that give it away",
+ "thumb.highlight": "give it away",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe how naive Bayes learns how often each word appears in each class.",
+ "obj.2": "Combine a class's starting share with each word's pull to classify a message.",
+ "obj.3": "Explain the 'naive' assumption and why smoothing is needed.",
+ "stage.hook": "The question",
+ "stage.definition": "Words as clues",
+ "stage.principle": "Combine the clues",
+ "stage.limitations": "Why naive?",
+ "stage.configuration": "Smoothing",
+ "stage.application": "In practice",
+ "stage.summary": "Recap",
+ "cls.billing": "BILLING",
+ "cls.fault": "FAULT",
+ "hud.perDay": "MESSAGES A DAY",
+ "hud.billing": "BILLING",
+ "hud.test": "HELD-BACK MESSAGES",
+ "hud.accuracy": "ROUTED RIGHT",
+ "share.billing": "Billing messages",
+ "share.fault": "Fault messages",
+ "tug.start": "start",
+ "tug.chance": "",
+ "tug.pair": "COUNTED AS TWO CLUES",
+ "smooth.billing": "BILLING",
+ "smooth.fault": "FAULT",
+ "smooth.seen": "seen",
+ "smooth.outOf": "times in",
+ "smooth.chance": "CHANCE PER WORD",
+ "smooth.wipe": "A zero wipes out every other clue",
+ "smooth.plusOne": "+1",
+ "card.fast.title": "A fast first model",
+ "card.fast.tag": "TEXT",
+ "card.fast.body": "Routing, tagging,\nspam filters.\nTrains in a blink",
+ "card.conf.title": "Too confident",
+ "card.conf.tag": "CAUTION",
+ "card.conf.body": "Pick the class,\nbut don't read its\nprobabilities as exact",
+ "s1.label": "The question",
+ "s1.title": "Naive Bayes",
+ "s1.highlight": "Naive Bayes",
+ "s1.c1": {
+  "say": "A broadband provider gets {n} customer messages a day. Each one needs to reach the billing team or the technical team.",
+  "emphasis": [
+   "billing",
+   "technical"
+  ]
+ },
+ "s1.c2": {
+  "say": "Can a model route them from the words alone?",
+  "emphasis": [
+   "words alone"
+  ]
+ },
+ "s2.label": "Words as clues",
+ "s2.title": "Words as clues",
+ "s2.highlight": "clues",
+ "s2.c3": {
+  "say": "Some words are strong clues. \"Refund\" turns up in {pRefundBilling} of billing messages, but only {pRefundFault} of fault messages.",
+  "emphasis": [
+   "Refund"
+  ]
+ },
+ "s2.c4": {
+  "say": "Naive Bayes learns, for every word, how often it appears in each kind of message.",
+  "emphasis": [
+   "every word"
+  ]
+ },
+ "s3.label": "Combine the clues",
+ "s3.title": "Combine the clues",
+ "s3.highlight": "Combine",
+ "s3.c5": {
+  "say": "For a new message, it starts with how common each kind is. Then each word tips the balance, by how much more likely it is in one kind than the other.",
+  "emphasis": [
+   "tips the balance"
+  ]
+ },
+ "s3.c6": {
+  "say": "Here, \"charged\" pulls towards billing, but \"router\" and \"dropping\" pull harder towards fault. Fault wins, with {pFault}.",
+  "emphasis": [
+   "Fault wins"
+  ]
+ },
+ "s4.label": "Why \"naive\"?",
+ "s4.title": "Why \"naive\"?",
+ "s4.highlight": "naive",
+ "s4.c7": {
+  "say": "It's called naive because it treats every word as a separate clue, as if words didn't go together. \"Router\" and \"dropping\" often appear together, so it counts that evidence twice.",
+  "emphasis": [
+   "separate clue"
+  ]
+ },
+ "s4.c8": {
+  "say": "That makes its probabilities too confident, but it still picks the right team surprisingly often.",
+  "emphasis": [
+   "too confident"
+  ]
+ },
+ "s5.label": "Words it's never seen",
+ "s5.title": "Words it's never seen",
+ "s5.highlight": "never seen",
+ "s5.c9": {
+  "say": "One catch: a word never seen in billing messages would get a chance of zero, and wipe out all the other clues. So we add a small count to every word. This is called smoothing.",
+  "emphasis": [
+   "smoothing"
+  ]
+ },
+ "s6.label": "How well it does",
+ "s6.title": "How well it does",
+ "s6.highlight": "well",
+ "s6.c10": {
+  "say": "On messages it hasn't seen, it routes {accuracy} correctly, and it trains in a fraction of a second.",
+  "emphasis": [
+   "{accuracy}"
+  ]
+ },
+ "s7.label": "In practice",
+ "s7.title": "Naive Bayes in practice",
+ "s7.highlight": "in practice",
+ "s7.c11": {
+  "say": "Naive Bayes is a fast, simple first model for text, like routing, tagging or spam filters. Try it before anything heavier.",
+  "emphasis": [
+   "first model"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Naive Bayes in short",
+ "s8.highlight": "in short",
+ "s8.i1": "Learn how often each word appears in each class",
+ "s8.i2": "Start from how common each class is",
+ "s8.i3": "Let every word tip the balance",
+ "s8.i4": "Smooth, so no word scores zero",
+ "s8.c12": {
+  "say": "Recap: learn how often each word appears in each class, start from how common each class is, let every word tip the balance, and smooth so no word scores zero.",
+  "emphasis": [
+   "tip the balance"
+  ]
+ },
+ "s8.c13": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "Spot the words that give it away.\n\nA broadband provider's help desk gets 2,000 messages a day. Each needs to reach the billing team or the technical team. Naive Bayes routes them from the words alone:\n\n→ Some words are strong clues: \"refund\" turns up in 20% of billing messages but only 4% of fault messages\n→ For a new message, start with how common each kind is (43% are billing), then let each word tip the balance\n→ \"I was charged twice and my router keeps dropping\": \"charged\" pulls towards billing, but \"router\" and \"dropping\" pull harder. Fault wins, with 89%\n→ It's \"naive\" because it treats every word as a separate clue. \"Router\" and \"dropping\" often appear together, so it counts that evidence twice: its probabilities are too confident\n→ A word never seen in billing messages would score zero and wipe out every other clue, so we add a small count to every word (smoothing)\n\nOn messages it hasn't seen, it routes 94% correctly. The misses are mostly messages that raise both a billing and a fault issue. It trains in a fraction of a second: a fast, simple first model for text.\n\nIllustrative data. Built with scikit-learn's MultinomialNB.\n\n#MachineLearning #DataScience #NLP #NaiveBayes #Telecoms #MLEngineering #Apprenticeship"
+}

@@ -1,0 +1,59 @@
+{
+ "lesson": "ml.supervised.nbayes",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A broadband provider gets two thousand customer messages a day. Each one needs to reach the billing team or the technical team."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Can a model route them from the words alone?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Some words are strong clues. \"Refund\" turns up in twenty percent of billing messages, but only four percent of fault messages."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Naive Bayes learns, for every word, how often it appears in each kind of message."
+  },
+  {
+   "id": "s3.c5",
+   "text": "For a new message, it starts with how common each kind is. Then each word tips the balance, by how much more likely it is in one kind than the other."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Here, \"charged\" pulls towards billing, but \"router\" and \"dropping\" pull harder towards fault. Fault wins, with eighty-nine percent."
+  },
+  {
+   "id": "s4.c7",
+   "text": "It's called naive because it treats every word as a separate clue, as if words didn't go together. \"Router\" and \"dropping\" often appear together, so it counts that evidence twice."
+  },
+  {
+   "id": "s4.c8",
+   "text": "That makes its probabilities too confident, but it still picks the right team surprisingly often."
+  },
+  {
+   "id": "s5.c9",
+   "text": "One catch: a word never seen in billing messages would get a chance of zero, and wipe out all the other clues. So we add a small count to every word. This is called smoothing."
+  },
+  {
+   "id": "s6.c10",
+   "text": "On messages it hasn't seen, it routes ninety-four percent correctly, and it trains in a fraction of a second."
+  },
+  {
+   "id": "s7.c11",
+   "text": "Naive Bayes is a fast, simple first model for text, like routing, tagging or spam filters. Try it before anything heavier."
+  },
+  {
+   "id": "s8.c12",
+   "text": "Recap: learn how often each word appears in each class, start from how common each class is, let every word tip the balance, and smooth so no word scores zero."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

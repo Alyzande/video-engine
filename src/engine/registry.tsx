@@ -29,6 +29,7 @@ import { ActivationPlot, NeuronDiagram, NeuronPlot } from "../components/charts/
 import { SVMLift, SVMView } from "../components/charts/SVMParts";
 import { AppTable, ImputeFlow, IncomeHist } from "../components/charts/MissingParts";
 import { BackpropNet, BigNet } from "../components/charts/BackpropParts";
+import { MessageFeed, SmoothView, WordShares, WordTug } from "../components/charts/NBParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
 import { LineChart } from "../components/charts/LineChart";
@@ -105,6 +106,10 @@ export const REGISTRY: Record<string, Renderer> = {
   ImputeFlow: (p, c) => <ImputeFlow {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BackpropNet: (p, c) => <BackpropNet {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BigNet: (p, c) => <BigNet {...(p as any)} width={c.width} height={c.height} />,
+  MessageFeed: (p, c) => <MessageFeed {...(p as any)} width={c.width} height={c.height} />,
+  WordShares: (p, c) => <WordShares {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  WordTug: (p, c) => <WordTug {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SmoothView: (p, c) => <SmoothView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   KNNView: (p, c) => <KNNView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FitsPlot: (p, c) => <FitsPlot {...(p as any)} width={c.width} height={c.height} idPrefix={c.idPrefix} />,

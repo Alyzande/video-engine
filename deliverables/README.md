@@ -31,3 +31,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 17 | Support vector machines | 🟡 [17/en](17/en) (awaiting review) | | | |
 | 18 | Missing data | 🟡 [18/en](18/en) (awaiting review) | | | |
 | 19 | Backpropagation | 🟡 [19/en](19/en) (awaiting review) | | | |
+| 20 | Naive Bayes | 🟡 [20/en](20/en) (awaiting review) | | | |

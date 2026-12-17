@@ -1,0 +1,188 @@
+{
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "config": {
+  "seed": 20261223,
+  "n": 2000,
+  "shareBilling": 0.42,
+  "mixedShare": 0.12,
+  "mixedMainBilling": 0.5,
+  "testShare": 0.25,
+  "alpha": 1.0,
+  "example": "I was charged twice and my router keeps dropping",
+  "barWords": [
+   "refund",
+   "charged",
+   "bill",
+   "payment",
+   "router",
+   "slow",
+   "dropping",
+   "wifi"
+  ],
+  "smoothWord": "flashing",
+  "feed": 7
+ },
+ "n": 2000,
+ "nTrain": 1500,
+ "nTest": 500,
+ "shareBilling": 0.4305,
+ "accuracy": 0.938,
+ "accuracyClear": 1.0,
+ "nMixedTest": 53,
+ "bars": [
+  {
+   "word": "refund",
+   "billing": 0.202786,
+   "fault": 0.043326
+  },
+  {
+   "word": "charged",
+   "billing": 0.23839,
+   "fault": 0.023419
+  },
+  {
+   "word": "bill",
+   "billing": 0.145511,
+   "fault": 0.015222
+  },
+  {
+   "word": "payment",
+   "billing": 0.21517,
+   "fault": 0.017564
+  },
+  {
+   "word": "router",
+   "billing": 0.013932,
+   "fault": 0.192037
+  },
+  {
+   "word": "slow",
+   "billing": 0.01548,
+   "fault": 0.059719
+  },
+  {
+   "word": "dropping",
+   "billing": 0.040248,
+   "fault": 0.118267
+  },
+  {
+   "word": "wifi",
+   "billing": 0.03096,
+   "fault": 0.161593
+  }
+ ],
+ "pRefundBilling": 0.202786,
+ "pRefundFault": 0.043326,
+ "example": "I was charged twice and my router keeps dropping",
+ "contrib": [
+  {
+   "word": "was",
+   "llr": 0.255904
+  },
+  {
+   "word": "charged",
+   "llr": -2.228507
+  },
+  {
+   "word": "twice",
+   "llr": -0.372024
+  },
+  {
+   "word": "and",
+   "llr": -0.343717
+  },
+  {
+   "word": "my",
+   "llr": -0.528937
+  },
+  {
+   "word": "router",
+   "llr": 2.573756
+  },
+  {
+   "word": "keeps",
+   "llr": 1.405045
+  },
+  {
+   "word": "dropping",
+   "llr": 1.099532
+  }
+ ],
+ "priorLogOdds": 0.279132,
+ "cumLogOdds": [
+  0.279132,
+  0.535036,
+  -1.693471,
+  -2.065495,
+  -2.409212,
+  -2.938149,
+  -0.364393,
+  1.040653,
+  2.140185
+ ],
+ "pFault": 0.894748,
+ "pFaultModel": 0.894748,
+ "smooth": {
+  "word": "flashing",
+  "countBilling": 0,
+  "countFault": 69,
+  "totalBilling": 4252,
+  "totalFault": 5375,
+  "vocab": 99,
+  "rawBilling": 0.0,
+  "rawFault": 0.012837,
+  "smoothBilling": 0.00023,
+  "smoothFault": 0.012788
+ },
+ "pDropGivenRouter": 0.27439,
+ "pDrop": 0.118267,
+ "feed": [
+  {
+   "text": "The engineer did not turn up this week",
+   "label": "fault",
+   "pred": "fault",
+   "mixed": false
+  },
+  {
+   "text": "Please change my payment date",
+   "label": "billing",
+   "pred": "billing",
+   "mixed": false
+  },
+  {
+   "text": "No internet since yesterday",
+   "label": "fault",
+   "pred": "fault",
+   "mixed": false
+  },
+  {
+   "text": "Speed is far below what I pay for",
+   "label": "fault",
+   "pred": "fault",
+   "mixed": false
+  },
+  {
+   "text": "The connection drops every evening",
+   "label": "fault",
+   "pred": "fault",
+   "mixed": false
+  },
+  {
+   "text": "I was charged twice and pages will not load every evening",
+   "label": "billing",
+   "pred": "fault",
+   "mixed": true
+  },
+  {
+   "text": "The broadband is really slow and I was charged twice",
+   "label": "billing",
+   "pred": "fault",
+   "mixed": true
+  }
+ ],
+ "vocabSize": 99
+}
