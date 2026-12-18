@@ -1,6 +1,6 @@
 # Deliverables
 
-Finished files ready to post, one numbered folder per video in posting order (1 = K-means, already posted), with a subfolder per language:
+Finished files ready to post, one numbered folder per video in posting order (1–3 already posted), with a subfolder per language:
 
 - `<video-name>-<lang>.mp4`: the video (1080×1920, 30 fps, Google voice, captions burned in)
 - `<video-name>-<lang>-thumbnail.png`: optional cover image
@@ -12,9 +12,9 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
-| 1 | K-means | ✅ [1/en](1/en) | | | |
-| 2 | Linear regression | 🟡 [2/en](2/en) (awaiting review) | | | |
-| 3 | Gradient descent | 🟡 [3/en](3/en) (awaiting review) | | | |
+| 1 | K-means | ✅ [1/en](1/en) (posted) | | | |
+| 2 | Linear regression | ✅ [2/en](2/en) (posted) | | | |
+| 3 | Gradient descent | ✅ [3/en](3/en) (posted) | | | |
 | 4 | Precision and recall | 🟡 [4/en](4/en) (awaiting review) | | | |
 | 5 | Decision trees | 🟡 [5/en](5/en) (awaiting review) | | | |
 | 6 | Train/test splits and data leakage | 🟡 [6/en](6/en) (awaiting review) | | | |

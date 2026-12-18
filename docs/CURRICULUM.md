@@ -9,7 +9,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | Batch | Videos | Status |
 |---|---|---|
 | 1 | K-means | ✅ |
-| 2 | Linear regression · Gradient descent · Precision and recall | 🟡 all three rendered (deliverables, awaiting review) |
+| 2 | Linear regression · Gradient descent · Precision and recall | ✅ linear regression and gradient descent approved and posted (2–3) · 🟡 precision and recall awaiting review (4) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
@@ -83,8 +83,8 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 17. Imbalanced classes ○ (batch 10)
 
 *Supervised learning (13)*
-18. Linear regression ★ 🟡 (batch 2)
-19. Gradient descent ★ 🟡 (batch 2)
+18. Linear regression ★ ✅ (batch 2)
+19. Gradient descent ★ ✅ (batch 2)
 20. Logistic regression 🟡 (batch 4)
 21. k-nearest neighbours ★ 🟡 (batch 5)
 22. Decision trees 🟡 (batch 3)
