@@ -74,6 +74,9 @@ import tokeniseLesson from "../lessons/tokenise/tokenise.lesson.json";
 import timeseriesData from "../data/generated/timeseries.json";
 import timeseriesEn from "../i18n/en/timeseries.json";
 import timeseriesLesson from "../lessons/timeseries/timeseries.lesson.json";
+import driftData from "../data/generated/drift.json";
+import driftEn from "../i18n/en/drift.json";
+import driftLesson from "../lessons/drift/drift.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -266,6 +269,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: timeseriesLesson,
     data: { timeseries: timeseriesData },
     strings: { en: timeseriesEn as Strings },
+  },
+  "ml.production.drift": {
+    lesson: driftLesson,
+    data: { drift: driftData },
+    strings: { en: driftEn as Strings },
   },
 };
 

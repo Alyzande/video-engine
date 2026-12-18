@@ -1,0 +1,154 @@
+1
+00:00:00,267 --> 00:00:04,633
+A food delivery app uses a model
+to estimate delivery times.
+
+2
+00:00:04,633 --> 00:00:08,133
+At launch, it was out by
+3.6 minutes on average.
+
+3
+00:00:08,133 --> 00:00:10,600
+Six months later, it's out by 7.1.
+
+4
+00:00:10,600 --> 00:00:14,167
+Nothing in the code changed. So what did?
+
+5
+00:00:14,933 --> 00:00:15,933
+The world moved.
+
+6
+00:00:15,933 --> 00:00:18,100
+The app expanded into a new suburb,
+
+7
+00:00:18,100 --> 00:00:22,333
+so orders now travel further than
+anything the model saw in training.
+
+8
+00:00:22,333 --> 00:00:27,100
+That's data drift: the inputs no
+longer look like the training data.
+
+9
+00:00:28,267 --> 00:00:29,500
+You can measure it.
+
+10
+00:00:29,500 --> 00:00:33,833
+For each input, compare this month's
+values with the training data.
+
+11
+00:00:33,833 --> 00:00:37,667
+A drift score, like the population
+stability index, or PSI,
+
+12
+00:00:37,667 --> 00:00:41,067
+shows which inputs have
+shifted, and by how much.
+
+13
+00:00:41,067 --> 00:00:48,700
+Here, distance scores 0.74. Anything
+over 0.25 usually means a real shift.
+
+14
+00:00:49,867 --> 00:00:54,033
+Sometimes the inputs look the
+same, but the relationship changes.
+
+15
+00:00:54,033 --> 00:00:57,733
+A new low-traffic scheme makes
+trips in the centre slower:
+
+16
+00:00:57,733 --> 00:01:01,067
+three kilometres now takes
+about 31 minutes, not 26.
+
+17
+00:01:01,067 --> 00:01:06,733
+That's concept drift, and you only see
+it when the real delivery times come in.
+
+18
+00:01:07,900 --> 00:01:12,067
+So monitor four things: the
+inputs, the predictions,
+
+19
+00:01:12,067 --> 00:01:15,333
+the errors once the real outcomes arrive,
+
+20
+00:01:15,333 --> 00:01:19,500
+and the business numbers
+the model is there to help.
+
+21
+00:01:19,500 --> 00:01:23,433
+Here, late deliveries rose from 2% to 24%.
+
+22
+00:01:24,600 --> 00:01:27,867
+When drift hurts accuracy,
+retrain on recent data.
+
+23
+00:01:27,867 --> 00:01:33,033
+Here, retraining on the last three months
+brings the error back to 3.6 minutes.
+
+24
+00:01:33,033 --> 00:01:37,967
+Many teams retrain on a schedule,
+with alerts to trigger it early.
+
+25
+00:01:39,133 --> 00:01:41,533
+Watch out: not every drift matters.
+
+26
+00:01:41,533 --> 00:01:46,533
+A promo campaign set off an alert,
+but the model barely uses promo codes.
+
+27
+00:01:46,533 --> 00:01:49,733
+Tie alerts to what
+affects the predictions.
+
+28
+00:01:49,733 --> 00:01:53,000
+And when outcomes arrive
+late, like loan defaults,
+
+29
+00:01:53,000 --> 00:01:56,433
+input drift may be your
+only early warning.
+
+30
+00:01:57,600 --> 00:02:00,567
+Recap: models decay as the world changes.
+
+31
+00:02:00,567 --> 00:02:05,200
+Measure drift, watch the inputs,
+the predictions and the errors,
+
+32
+00:02:05,200 --> 00:02:07,700
+and retrain on recent data.
+
+33
+00:02:07,700 --> 00:02:10,800
+Follow for more machine
+learning, visualised.

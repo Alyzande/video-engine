@@ -39,6 +39,7 @@ import { DepositChart, PenaltyScale, PenaltyView, StrengthCurve, WeightBars } fr
 import { CheckoutSplit, PMisreadings, ShuffleHist, TestGrid } from "../components/charts/HypothesisParts";
 import { LetterTrap, MergeSteps, ReviewCard, SubwordView, TokenCost, TokenIds, TwoOptions } from "../components/charts/TokeniseParts";
 import { Decompose, FanChart, FeatureTable, ForecastZoom, HireSeries, WalkForward } from "../components/charts/TimeseriesParts";
+import { ConceptView, DistanceHist, ErrorTrend, MonitorBoard, PsiBars, WatchOut } from "../components/charts/DriftParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -172,6 +173,12 @@ export const REGISTRY: Record<string, Renderer> = {
   FeatureTable: (p, c) => <FeatureTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   WalkForward: (p, c) => <WalkForward {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FanChart: (p, c) => <FanChart {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ErrorTrend: (p, c) => <ErrorTrend {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DistanceHist: (p, c) => <DistanceHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PsiBars: (p, c) => <PsiBars {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ConceptView: (p, c) => <ConceptView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  MonitorBoard: (p, c) => <MonitorBoard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  WatchOut: (p, c) => <WatchOut {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

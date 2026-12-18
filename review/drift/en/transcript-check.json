@@ -1,0 +1,70 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A food delivery app uses a model to estimate delivery times. At launch, it was out by three point six minutes on average. Six months later, it's out by seven point one. Nothing in the code changed. So what did?",
+  "heard": "A food delivery app uses a model to estimate delivery times. At launch, it was out by 3.6 minutes on average. Six months later, it's out by 7.1. Nothing in the code changed, so what did?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "The world moved. The app expanded into a new suburb, so orders now travel further than anything the model saw in training. That's data drift: the inputs no longer look like the training data.",
+  "heard": "The world moved. The app expanded into a new suburb, so orders now travel further than anything the model saw in training. That's data drift. The inputs no longer look like the training data,",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "You can measure it. For each input, compare this month's values with the training data. A drift score, like the population stability index, or PSI, shows which inputs have shifted, and by how much.",
+  "heard": "You can measure it. For each input, compare this month's values with the training data. A drift score, like the population stability index, or PSI, shows which inputs have shifted, and by how much,",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "Here, distance scores zero point seven four. Anything over zero point two five usually means a real shift.",
+  "heard": "Here, distance scores 0.74. Anything over 0.25 usually means a real shift.",
+  "issues": []
+ },
+ {
+  "id": "s4.c5",
+  "script": "Sometimes the inputs look the same, but the relationship changes. A new low-traffic scheme makes trips in the centre slower: three kilometres now takes about thirty-one minutes, not twenty-six. That's concept drift, and you only see it when the real delivery times come in.",
+  "heard": "Sometimes the inputs look the same, but the relationship changes. A new low-traffic scheme makes trips in the center slower. 3 km now takes about 31 minutes, not 26. That's concept drift, and you only see it when the real delivery times come in.",
+  "issues": []
+ },
+ {
+  "id": "s5.c6",
+  "script": "So monitor four things: the inputs, the predictions, the errors once the real outcomes arrive, and the business numbers the model is there to help. Here, late deliveries rose from two percent to twenty-four percent.",
+  "heard": "So, monitor four things: the inputs, the predictions, the errors once the real outcomes arrive, and the business numbers the model is there to help. Here, late deliveries rose from 2% to 24%.",
+  "issues": [
+   "dropped \"for\""
+  ]
+ },
+ {
+  "id": "s6.c7",
+  "script": "When drift hurts accuracy, retrain on recent data. Here, retraining on the last three months brings the error back to three point six minutes. Many teams retrain on a schedule, with alerts to trigger it early.",
+  "heard": "When drift hurts accuracy, retrain on recent data. Here, retraining on the last 3 months brings the error back to 3.6 minutes. Many teams retrain on a schedule, with alerts to trigger it early.",
+  "issues": []
+ },
+ {
+  "id": "s7.c8",
+  "script": "Watch out: not every drift matters. A promo campaign set off an alert, but the model barely uses promo codes. Tie alerts to what affects the predictions.",
+  "heard": "Watch out, not every drift matters. A promo campaign set off an alert, but the model barely uses promo codes. Tie alerts to what affects the predictions.",
+  "issues": []
+ },
+ {
+  "id": "s7.c9",
+  "script": "And when outcomes arrive late, like loan defaults, input drift may be your only early warning.",
+  "heard": "And when outcomes arrive late, like loan defaults, input drift may be your only early warning.",
+  "issues": []
+ },
+ {
+  "id": "s8.c10",
+  "script": "Recap: models decay as the world changes. Measure drift, watch the inputs, the predictions and the errors, and retrain on recent data.",
+  "heard": "Recap. Models decay as the world changes. Measure drift, watch the inputs, the predictions, and the errors, and retrain on recent data.",
+  "issues": []
+ },
+ {
+  "id": "s8.c11",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

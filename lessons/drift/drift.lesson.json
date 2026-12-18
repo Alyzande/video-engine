@@ -1,0 +1,521 @@
+{
+  "id": "ml.production.drift",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "drift": "data/generated/drift.json"
+  },
+  "references": [
+    {
+      "title": "Huyen (2022), Designing Machine Learning Systems, chapter 8: Data Distribution Shifts and Monitoring, O'Reilly",
+      "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/"
+    },
+    {
+      "title": "Yurdakul (2018), Statistical properties of population stability index, Western Michigan University",
+      "url": "https://scholarworks.wmich.edu/dissertations/3208/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s1",
+    "cue": "s1.c1",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "maeLaunch": {
+              "ref": "$data:drift.maeLaunch",
+              "format": "fixed1"
+            },
+            "maeNow": {
+              "ref": "$data:drift.maeNow",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ErrorTrend",
+          "slot": "panel",
+          "props": {
+            "mae": "$data:drift.maeWeekly",
+            "maeOld": "$data:drift.maeOld",
+            "maeNew": "$data:drift.maeNew",
+            "eta": "$data:drift.eta",
+            "maeLaunch": "$data:drift.maeLaunch",
+            "maeNow": "$data:drift.maeNow",
+            "maeRetrained": "$data:drift.maeRetrained",
+            "labels": {
+              "eta": "$t:et.eta",
+              "min": "$t:et.min",
+              "y": "$t:et.y",
+              "week": "$t:et.week",
+              "launch": "$t:et.launch",
+              "now": "$t:et.now",
+              "old": "$t:et.old",
+              "retrained": "$t:et.retrained",
+              "retrain": "$t:et.retrain"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s1.c1",
+          "offset": 0.5,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "e",
+          "at": "s1.c1",
+          "offset": 7.0,
+          "dur": 0.6,
+          "tween": {
+            "marksT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "DistanceHist",
+          "slot": "panel",
+          "props": {
+            "train": "$data:drift.histTrain",
+            "now": "$data:drift.histNow",
+            "maxTrainKm": "$data:drift.maxTrainKm",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:dh.title",
+              "train": "$t:dh.train",
+              "now": "$t:dh.now",
+              "km": "$t:dh.km",
+              "longest": "$t:dh.longest",
+              "suburb": "$t:dh.suburb"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s2.c2",
+          "offset": 2.0,
+          "dur": 1.2,
+          "tween": {
+            "nowT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3"
+        },
+        {
+          "id": "s3.c4",
+          "hold": 1.2,
+          "vars": {
+            "psiDistance": {
+              "ref": "$data:drift.psiDistance",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PsiBars",
+          "slot": "panel",
+          "props": {
+            "drift": "$data:drift.drift",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:ps.title",
+              "stable": "$t:ps.stable",
+              "look": "$t:ps.look",
+              "shifted": "$t:ps.shifted",
+              "names": {
+                "distance": "$t:ps.distance",
+                "hour": "$t:ps.hour",
+                "basket": "$t:ps.basket",
+                "promo": "$t:ps.promo"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s3.c3",
+          "offset": 2.0,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c5",
+          "hold": 1.2,
+          "vars": {
+            "before": {
+              "ref": "$data:drift.concept.minAt3Before",
+              "format": "int"
+            },
+            "after": {
+              "ref": "$data:drift.concept.minAt3After",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "ConceptView",
+          "slot": "panel",
+          "props": {
+            "concept": "$data:drift.concept",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:cv.title",
+              "x": "$t:cv.x",
+              "before": "$t:cv.before",
+              "after": "$t:cv.after",
+              "same": "$t:cv.same"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s4.c5",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s4.c5",
+          "offset": 5.0,
+          "dur": 1.0,
+          "tween": {
+            "afterT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c6",
+          "hold": 1.2,
+          "vars": {
+            "lateLaunch": {
+              "ref": "$data:drift.lateLaunch",
+              "format": "int"
+            },
+            "lateNow": {
+              "ref": "$data:drift.lateNow",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MonitorBoard",
+          "slot": "panel",
+          "props": {
+            "psi": "$data:drift.weeklyPsi.distance",
+            "pred": "$data:drift.predMean",
+            "mae": "$data:drift.maeWeekly",
+            "late": "$data:drift.lateShare",
+            "reveal": 0,
+            "labels": {
+              "inputs": "$t:mb.inputs",
+              "preds": "$t:mb.preds",
+              "errors": "$t:mb.errors",
+              "business": "$t:mb.business",
+              "inputsSub": "$t:mb.inputsSub",
+              "predsSub": "$t:mb.predsSub",
+              "errorsSub": "$t:mb.errorsSub",
+              "businessSub": "$t:mb.businessSub"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s5.c6",
+          "offset": 1.5,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 4
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c7",
+          "hold": 1.2,
+          "vars": {
+            "maeRetrained": {
+              "ref": "$data:drift.maeRetrained",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ErrorTrend",
+          "slot": "panel",
+          "props": {
+            "mae": "$data:drift.maeWeekly",
+            "maeOld": "$data:drift.maeOld",
+            "maeNew": "$data:drift.maeNew",
+            "eta": "$data:drift.eta",
+            "maeLaunch": "$data:drift.maeLaunch",
+            "maeNow": "$data:drift.maeNow",
+            "maeRetrained": "$data:drift.maeRetrained",
+            "labels": {
+              "eta": "$t:et.eta",
+              "min": "$t:et.min",
+              "y": "$t:et.y",
+              "week": "$t:et.week",
+              "launch": "$t:et.launch",
+              "now": "$t:et.now",
+              "old": "$t:et.old",
+              "retrained": "$t:et.retrained",
+              "retrain": "$t:et.retrain"
+            },
+            "marksT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s6.c7",
+          "offset": 2.5,
+          "dur": 1.5,
+          "tween": {
+            "retrainT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c8"
+        },
+        {
+          "id": "s7.c9",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "WatchOut",
+          "slot": "panel",
+          "props": {
+            "promoPsi": "$data:drift.weeklyPsi.promo",
+            "promoUse": "$data:drift.promoUse",
+            "distPsi": "$data:drift.weeklyPsi.distance",
+            "mae": "$data:drift.maeWeekly",
+            "lagWeeks": 8,
+            "labels": {
+              "promoTitle": "$t:wo.promoTitle",
+              "alert": "$t:wo.alert",
+              "use": "$t:wo.use",
+              "min": "$t:wo.min",
+              "lateTitle": "$t:wo.lateTitle",
+              "drift": "$t:wo.drift",
+              "error": "$t:wo.error",
+              "waiting": "$t:wo.waiting"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s7.c8",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c9",
+          "offset": 0.5,
+          "dur": 0.8,
+          "tween": {
+            "bT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c10",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c11",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c10",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

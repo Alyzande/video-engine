@@ -1,0 +1,162 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Monitoring and data drift",
+ "lesson.titleHighlight": "data drift",
+ "category": "ML in production",
+ "thumb.title": "It worked at launch. Then it didn't.",
+ "thumb.highlight": "Then it didn't.",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a deployed model's accuracy decays when the world changes, even if the code does not.",
+ "obj.2": "Tell data drift from concept drift, and measure input drift with the population stability index (PSI).",
+ "obj.3": "Monitor inputs, predictions, errors and business numbers, retrain on recent data, and tie alerts to what matters.",
+ "stage.hook": "The question",
+ "stage.definition": "The world moved",
+ "stage.principle": "Measure drift",
+ "stage.mechanism": "When the rules change",
+ "stage.configuration": "What to monitor",
+ "stage.application": "Retrain",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "et.eta": "Arrives in",
+ "et.min": "min",
+ "et.y": "AVERAGE ERROR (MINUTES)",
+ "et.week": "WEEK",
+ "et.launch": "LAUNCH",
+ "et.now": "NOW",
+ "et.old": "old model",
+ "et.retrained": "RETRAINED",
+ "et.retrain": "RETRAIN",
+ "dh.title": "DISTANCE PER ORDER",
+ "dh.train": "Training",
+ "dh.now": "This month",
+ "dh.km": "KM",
+ "dh.longest": "longest trip in training",
+ "dh.suburb": "NEW SUBURB",
+ "ps.title": "DRIFT SCORE (PSI), THIS MONTH VS TRAINING",
+ "ps.distance": "DISTANCE",
+ "ps.hour": "TIME OF DAY",
+ "ps.basket": "BASKET SIZE",
+ "ps.promo": "PROMO CODE",
+ "ps.stable": "stable",
+ "ps.look": "look",
+ "ps.shifted": "shifted",
+ "cv.title": "CENTRE TRIPS: MINUTES",
+ "cv.x": "DISTANCE (KM)",
+ "cv.before": "BEFORE",
+ "cv.after": "AFTER THE SCHEME",
+ "cv.same": "Distances unchanged: PSI",
+ "mb.inputs": "INPUTS",
+ "mb.preds": "PREDICTIONS",
+ "mb.errors": "ERRORS",
+ "mb.business": "BUSINESS",
+ "mb.inputsSub": "drift score, distance",
+ "mb.predsSub": "average estimate, min",
+ "mb.errorsSub": "average error, min",
+ "mb.businessSub": "late deliveries",
+ "wo.promoTitle": "DRIFT SCORE: PROMO CODE",
+ "wo.alert": "CAMPAIGN ALERT",
+ "wo.use": "Effect on estimates:",
+ "wo.min": "min",
+ "wo.lateTitle": "IF OUTCOMES ARRIVED 8 WEEKS LATE",
+ "wo.drift": "INPUT DRIFT",
+ "wo.error": "ERROR",
+ "wo.waiting": "outcomes not in yet",
+ "s1.label": "The question",
+ "s1.title": "Monitoring and data drift",
+ "s1.highlight": "data drift",
+ "s1.c1": {
+  "say": "A food delivery app uses a model to estimate delivery times. At launch, it was out by {maeLaunch} minutes on average. Six months later, it's out by {maeNow}. Nothing in the code changed. So what did?",
+  "emphasis": [
+   "Nothing in the code changed"
+  ]
+ },
+ "s2.label": "The world moved",
+ "s2.title": "Data drift",
+ "s2.highlight": "drift",
+ "s2.c2": {
+  "say": "The world moved. The app expanded into a new suburb, so orders now travel further than anything the model saw in training. That's data drift: the inputs no longer look like the training data.",
+  "emphasis": [
+   "data drift"
+  ]
+ },
+ "s3.label": "Measure drift",
+ "s3.title": "A drift score per input",
+ "s3.highlight": "drift score",
+ "s3.c3": {
+  "say": "You can measure it. For each input, compare this month's values with the training data. A drift score, like the population stability index, or PSI, shows which inputs have shifted, and by how much.",
+  "emphasis": [
+   "population stability index"
+  ]
+ },
+ "s3.c4": {
+  "say": "Here, distance scores {psiDistance}. Anything over 0.25 usually means a real shift.",
+  "emphasis": [
+   "{psiDistance}"
+  ]
+ },
+ "s4.label": "When the rules change",
+ "s4.title": "Concept drift",
+ "s4.highlight": "Concept",
+ "s4.c5": {
+  "say": "Sometimes the inputs look the same, but the relationship changes. A new low-traffic scheme makes trips in the centre slower: three kilometres now takes about {after} minutes, not {before}. That's concept drift, and you only see it when the real delivery times come in.",
+  "emphasis": [
+   "concept drift"
+  ]
+ },
+ "s5.label": "What to monitor",
+ "s5.title": "Watch four things",
+ "s5.highlight": "four things",
+ "s5.c6": {
+  "say": "So monitor four things: the inputs, the predictions, the errors once the real outcomes arrive, and the business numbers the model is there to help. Here, late deliveries rose from {lateLaunch}% to {lateNow}%.",
+  "emphasis": [
+   "four things"
+  ]
+ },
+ "s6.label": "Retrain",
+ "s6.title": "Retrain on recent data",
+ "s6.highlight": "recent data",
+ "s6.c7": {
+  "say": "When drift hurts accuracy, retrain on recent data. Here, retraining on the last three months brings the error back to {maeRetrained} minutes. Many teams retrain on a schedule, with alerts to trigger it early.",
+  "emphasis": [
+   "retrain on recent data"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Not every drift matters",
+ "s7.highlight": "matters",
+ "s7.c8": {
+  "say": "Watch out: not every drift matters. A promo campaign set off an alert, but the model barely uses promo codes. Tie alerts to what affects the predictions.",
+  "emphasis": [
+   "not every drift matters"
+  ]
+ },
+ "s7.c9": {
+  "say": "And when outcomes arrive late, like loan defaults, input drift may be your only early warning.",
+  "emphasis": [
+   "early warning"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Models decay as the world changes",
+ "s8.i2": "Data drift: the inputs shift; concept drift: the rules do",
+ "s8.i3": "Watch inputs, predictions, errors and business numbers",
+ "s8.i4": "Retrain on recent data; alert on what matters",
+ "s8.c10": {
+  "say": "Recap: models decay as the world changes. Measure drift, watch the inputs, the predictions and the errors, and retrain on recent data.",
+  "emphasis": [
+   "retrain on recent data"
+  ]
+ },
+ "s8.c11": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "It worked at launch. Then it didn't.\n\nA food delivery app uses a model to estimate delivery times. At launch it was out by 3.6 minutes on average. Six months later: 7.1. Nothing in the code changed.\n\n→ Data drift: the app expanded into a new suburb, so orders now travel further than anything in the training data. The model (gradient-boosted trees) can't extrapolate past the longest trips it saw\n→ Measure it per input with a drift score such as the population stability index (PSI). Distance scores 0.73 this month; time of day, basket size and promo codes are all under 0.01. Rule of thumb: under 0.1 stable, over 0.25 a real shift\n→ Concept drift: the inputs look the same but the relationship changes. A low-traffic scheme in the centre means 3 km now takes about 31 minutes, not 26. You only see it when real delivery times come in\n→ Monitor four things: inputs, predictions, errors once outcomes arrive, and the business numbers. Late deliveries (10+ minutes over the estimate) rose from 2% to 24%\n→ Retrain on recent data. Retraining on the last three months brings the error back to 3.6 minutes (the old model: 6.8)\n→ Not every drift matters: a promo campaign set off an alert, but the model barely uses promo codes. Tie alerts to what affects predictions. And when outcomes arrive late (loan defaults), input drift may be your only early warning\n\nIllustrative data: the orders, the suburb, the traffic scheme and the campaign are simulated for this video. The model was trained on 8,000 pre-launch orders and scored on 1,200 orders a week.\n\n#MachineLearning #MLOps #DataDrift #ModelMonitoring #DataScience #MLEngineering #Apprenticeship"
+}
