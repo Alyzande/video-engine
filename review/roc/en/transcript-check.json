@@ -1,0 +1,96 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A charity can afford to post its winter appeal to only some of its four thousand supporters. A model scores each one: how likely are they to give?",
+  "heard": "A charity can afford to post its winter appeal to only some of its 4,000 supporters. A model scores each one. How likely are they to give?",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "But where should it draw the line?",
+  "heard": "But where should it draw the line?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Pick a threshold, and you get one trade-off. At a score of zero point two, the charity reaches sixty-three percent of the people who would give, but thirteen percent of the people who won't also get a letter.",
+  "heard": "Pick a threshold and you get one trade off. At a score of 0.2, the charity reaches 63% of the people who would give, but 13% of the people who won't also get a letter.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "Slide the threshold down and both go up: more givers reached, but more letters wasted.",
+  "heard": "Slide the threshold down and both go up. More givers reached, but more letters wasted.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Plot every threshold at once and you get the ROC curve.",
+  "heard": "plot every threshold at once, and you get the ROC curve.",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "A model that guesses at random follows the diagonal. A perfect model goes straight up to the top-left corner. The closer to that corner, the better.",
+  "heard": "A model that guesses at random follows the diagonal. A perfect model goes straight up to the top left corner. The closer to that corner, the better.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "The area under the curve, or AUC, sums it up in one number. Here it's zero point eight five.",
+  "heard": "The area under the curve, or AUC, sums it up in one number.",
+  "issues": [
+   "dropped \"here it\""
+  ]
+ },
+ {
+  "id": "s5.c8",
+  "script": "It has a neat meaning: pick one giver and one non-giver at random, and the model scores the giver higher eighty-five percent of the time. Random guessing scores zero point five.",
+  "heard": "Here, it's 0.85. It has a neat meaning: pick one giver and one non-giver at random, and the model scores the giver higher 85% of the time.",
+  "issues": [
+   "added \"here it\"",
+   "dropped \"random guessing scores\""
+  ]
+ },
+ {
+  "id": "s6.c9",
+  "script": "The curve doesn't choose the threshold for you. If a letter costs two pounds and the average gift is fifteen pounds, the best point is the one that raises the most money: here, writing to the top twenty-seven percent of supporters.",
+  "heard": "The curve doesn't choose the threshold for you. If a letter costs two pounds and the average gift is 15 pounds, the best point is the one that raises the most money. Here, writing to the top 27% of supporters",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "That raises three thousand seven hundred and ninety-nine pounds after postage. Writing to everyone would raise just one hundred and fifteen pounds.",
+  "heard": "So that raises £3,799 after postage. Writing to everyone would raise just £115.",
+  "issues": [
+   "added \"so\""
+  ]
+ },
+ {
+  "id": "s7.c11",
+  "script": "Watch out: AUC looks at every threshold, but you'll only use one. Two models can share an AUC and still differ where it matters.",
+  "heard": "Watch out. AUC looks at every threshold, but you'll only use one. Two models can share an AUC, and still differ where it matters.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "And when givers are rare, check precision too.",
+  "heard": "And when givers are rare, check precision, too.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Recap: each threshold is a trade-off, the ROC curve shows them all, AUC is the chance a giver outranks a non-giver, and the costs pick the point.",
+  "heard": "Recap. Each threshold is a trade-off, the ROC curve shows them all. AUC is the chance a giver outranks a non-giver, and the costs pick the point.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": [
+   "dropped \"visualised\"",
+   "added \"visualized\""
+  ]
+ }
+]

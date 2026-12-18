@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import difflib
 import json
 import re
 import subprocess
@@ -63,18 +64,32 @@ def transcribe_wav(wav: bytes) -> str:
 
 
 def problems(heard: str, script: str) -> list[str]:
-    """Reasons a clip looks wrong: markup words read out, or several extra words."""
+    """Reasons a clip looks wrong: markup words read out, words added or dropped at either end (a block
+    split in the wrong place), or a run of several words added or dropped in the middle."""
     out = []
     if not SUSPECT.search(script):
         out += [f'said "{w}"' for w in SUSPECT.findall(heard)]
-    surplus = len(_words(heard)) - len(_words(script))
-    if surplus >= 3:
-        out.append(f"{surplus} extra words")
-    # A clipped start: the first word of the line is missing (skip numbers, which may be written as digits).
-    sw, hw = _words(script), _words(heard)
-    if sw and hw and sw[0].isalpha() and sw[0] not in NUMBER_WORDS and sw[0] != hw[0] and sw[0] not in hw[:2]:
-        out.append(f'first word "{sw[0]}" missing')
+    # Compare words with numbers, units and "and" removed: the transcriber writes numbers as digits.
+    sw, hw = _plain(script), _plain(heard)
+    ops = difflib.SequenceMatcher(a=sw, b=hw, autojunk=False).get_opcodes()
+    for tag, i1, i2, j1, j2 in ops:
+        if tag == "equal":
+            continue
+        at_edge = i1 == 0 or i2 == len(sw)
+        dropped, added = sw[i1:i2], hw[j1:j2]
+        if at_edge or len(dropped) >= 3 or len(added) >= 3:
+            if dropped:
+                out.append(f'dropped "{" ".join(dropped)}"')
+            if added:
+                out.append(f'added "{" ".join(added)}"')
     return out
+
+
+def _plain(s: str) -> list[str]:
+    return [w for w in _words(s) if not w.isdigit() and w not in NUMBER_WORDS and w not in UNIT_WORDS]
+
+
+UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s"}
 
 
 NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
@@ -83,7 +98,8 @@ NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven
 
 
 def _words(s: str) -> list[str]:
-    return re.findall(r"[a-z0-9]+", s.lower())
+    # -ise and -ize spellings count as the same word.
+    return [re.sub(r"iz(e|ed|es|ing|ation)$", r"is\1", w) for w in re.findall(r"[a-z0-9]+", s.lower())]
 
 
 def check(lesson: str, lang: str) -> list[dict]:

@@ -14,6 +14,8 @@ describe("numberWordsEnGB", () => {
   it("spells out money, decades and percentages in narration", () => {
     expect(speak("is £31,100 but")).toBe("is thirty-one thousand one hundred pounds but");
     expect(speak("costs £1")).toBe("costs one pound");
+    expect(speak("gift is £15, the best")).toBe("gift is fifteen pounds, the best");
+    expect(speak("of 4,000, then 12, and 3%, ok")).toBe("of four thousand, then twelve, and three percent, ok");
     expect(speak("costs £2.50")).toBe("costs two pounds fifty pence");
     expect(speak("from the 1950s.")).toBe("from the nineteen fifties.");
     expect(speak("in the 2000s")).toBe("in the two thousands");

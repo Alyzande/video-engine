@@ -2,113 +2,97 @@
  {
   "id": "s1.c1",
   "script": "A wildlife charity's camera traps take thousands of photos a night. A model labels each one: fox, badger, hedgehog, or empty.",
-  "heard": "A wildlife charity's camera traps take thousands of photos a night. A model labels each one, fox, badger, hedgehog or empty.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "A wildlife charity's camera traps take thousands of photos a night. A model labels each one: fox, badger, hedgehog, or empty.",
+  "issues": []
  },
  {
   "id": "s1.c2",
   "script": "It's ninety-five percent accurate. Sounds great. But which mistakes is it making?",
-  "heard": "It's 95% accurate. Sounds great, but which mistakes is it making?",
-  "suspect": [],
-  "wordSurplus": -2
+  "heard": "It's 95% accurate. Sounds great. But which mistakes is it making?",
+  "issues": []
  },
  {
   "id": "s2.c3",
   "script": "A confusion matrix sorts every prediction into a grid. Each row is the true answer, each column is the model's guess.",
   "heard": "A confusion matrix sorts every prediction into a grid. Each row is the true answer, each column is the model's guess.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s2.c4",
   "script": "Correct answers land on the diagonal. Everything off the diagonal is a mistake.",
-  "heard": "Correct answers land on the diagonal. Everything off the diagonal is a mistake.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Correct answers land on the diagonal, everything off the diagonal is a mistake.",
+  "issues": []
  },
  {
   "id": "s3.c5",
   "script": "Now you can see exactly which mix-ups happen. eleven badgers were called hedgehogs: both are small, low and grey at night.",
   "heard": "Now you can see exactly which mix-ups happen. 11 badgers were called hedgehogs, both are small, low, and grey at night,",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s3.c6",
   "script": "Read along a row for recall: of all the real badgers, only sixty percent were found.",
   "heard": "Read along a row for recall. Of all the real badgers, only 60% were found.",
-  "suspect": [],
-  "wordSurplus": -1
+  "issues": []
  },
  {
   "id": "s3.c7",
   "script": "Read down a column for precision: of everything called a hedgehog, forty-five percent really were.",
   "heard": "Read down a column for precision. Of everything called a hedgehog, 45% really were.",
-  "suspect": [],
-  "wordSurplus": -2
+  "issues": []
  },
  {
   "id": "s4.c8",
   "script": "Here's the trap. ninety percent of the photos are empty.",
-  "heard": "Here's the trap: 90% of the photos are empty.",
-  "suspect": [],
-  "wordSurplus": -1
+  "heard": "Here's the trap. 90% of the photos are empty.",
+  "issues": []
  },
  {
   "id": "s4.c9",
   "script": "A useless model that always says \"empty\" scores ninety percent accurate, and never finds a single animal.",
   "heard": "A useless model that always says empty scores 90% accurate and never finds a single animal.",
-  "suspect": [],
-  "wordSurplus": -1
+  "issues": []
  },
  {
   "id": "s5.c10",
   "script": "Its confusion matrix gives it away: one full column, and zero recall for every animal.",
-  "heard": "Its confusion matrix gives it away: one full column, and zero recall for every animal.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "its confusion matrix gives it away. One full column and zero recall for every animal.",
+  "issues": []
  },
  {
   "id": "s5.c11",
   "script": "So when one class dominates, look at the matrix, not just the accuracy.",
   "heard": "So when one class dominates, look at the matrix, not just the accuracy.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s6.c12",
   "script": "With rare classes, show each row as percentages. Then a rare animal's mistakes are as easy to see as a common one's.",
   "heard": "With rare classes, show each row as percentages. Then a rare animal's mistakes are as easy to see as a common one's.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s7.c13",
   "script": "The matrix tells you where to improve: here, more night-time photos of badgers and hedgehogs.",
-  "heard": "The matrix tells you where to improve. Here, more nighttime photos of badgers and hedgehogs",
-  "suspect": [],
-  "wordSurplus": -1
+  "heard": "The matrix tells you where to improve. Here, more nighttime photos of badgers and hedgehogs,",
+  "issues": []
  },
  {
   "id": "s7.c14",
   "script": "And it lets you weigh mistakes by their cost, as we did in precision and recall.",
-  "heard": "And it lets you weigh mistakes by their cost, as we did in precision and recall,",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "and it lets you weigh mistakes by their cost as we did in precision and recall",
+  "issues": []
  },
  {
   "id": "s8.c15",
   "script": "Recap: rows are the truth, columns are the guesses, the diagonal is correct, and accuracy can hide a useless model.",
-  "heard": "Recap: rows are the truth, columns are the guesses, the diagonal is correct, and accuracy can hide a useless model.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Recap. Rows are the truth, columns are the guesses. The diagonal is correct, and accuracy can hide a useless model.",
+  "issues": []
  },
  {
   "id": "s8.c16",
   "script": "Follow for more machine learning, visualised.",
   "heard": "Follow for more machine learning visualized.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  }
 ]

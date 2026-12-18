@@ -1,0 +1,927 @@
+{
+  "id": "ml.evaluation.roc",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    140
+  ],
+  "data": {
+    "roc": "data/generated/roc.json"
+  },
+  "references": [
+    {
+      "title": "Fawcett (2006), An introduction to ROC analysis, Pattern Recognition Letters 27(8)",
+      "url": "https://doi.org/10.1016/j.patrec.2005.10.010"
+    },
+    {
+      "title": "scikit-learn user guide: Receiver operating characteristic (ROC)",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#roc-metrics"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c6",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "vars": {
+            "n": {
+              "ref": "$data:roc.n",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s1.c2",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ScoreHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:roc.hist",
+            "grid": "$data:roc.grid",
+            "nPos": "$data:roc.nPos",
+            "nNeg": "$data:roc.nNeg",
+            "labels": {
+              "x": "$t:hist.x",
+              "givers": "$t:hist.givers",
+              "nonGivers": "$t:hist.nonGivers",
+              "sent": "$t:hist.sent",
+              "cut": "$t:hist.cut"
+            },
+            "reveal": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.supporters",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:roc.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.gave",
+            "format": "int",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:roc.nPos"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 3.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "h",
+          "at": "s1.c1",
+          "offset": 4.0,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 5.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "h",
+          "at": "s1.c2",
+          "offset": 0.1,
+          "dur": 0.4,
+          "tween": {
+            "cutT": 1,
+            "q": 0.06
+          }
+        },
+        {
+          "target": "h",
+          "at": "s1.c2",
+          "offset": 0.5,
+          "dur": 1.2,
+          "ease": "inOutSine",
+          "tween": {
+            "q": 0.45
+          }
+        },
+        {
+          "target": "h",
+          "at": "s1.c2",
+          "offset": 1.7,
+          "dur": 1.0,
+          "ease": "inOutSine",
+          "tween": {
+            "q": 0.1945
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c3",
+          "hold": 1.0,
+          "vars": {
+            "t1": {
+              "ref": "$data:roc.t1",
+              "format": "fixed1"
+            },
+            "tpr1": {
+              "ref": "$data:roc.tpr1",
+              "format": "percent0"
+            },
+            "fpr1": {
+              "ref": "$data:roc.fpr1",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ScoreHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:roc.hist",
+            "grid": "$data:roc.grid",
+            "nPos": "$data:roc.nPos",
+            "nNeg": "$data:roc.nNeg",
+            "labels": {
+              "x": "$t:hist.x",
+              "givers": "$t:hist.givers",
+              "nonGivers": "$t:hist.nonGivers",
+              "sent": "$t:hist.sent",
+              "cut": "$t:hist.cut"
+            },
+            "cutT": 1,
+            "q": 0.1945
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.reached",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "table": "$data:roc.tprTable",
+            "x": 0.1945
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wasted",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "table": "$data:roc.fprTable",
+            "x": 0.1945
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s2.c3",
+          "offset": 5.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c3",
+          "offset": 8.6,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c4"
+        },
+        {
+          "id": "s3.c5",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ScoreHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:roc.hist",
+            "grid": "$data:roc.grid",
+            "nPos": "$data:roc.nPos",
+            "nNeg": "$data:roc.nNeg",
+            "labels": {
+              "x": "$t:hist.x",
+              "givers": "$t:hist.givers",
+              "nonGivers": "$t:hist.nonGivers",
+              "sent": "$t:hist.sent",
+              "cut": "$t:hist.cut"
+            },
+            "cutT": 1,
+            "q": 0.1945
+          }
+        },
+        "r": {
+          "type": "RocPlot",
+          "slot": "panel",
+          "props": {
+            "grid": "$data:roc.grid",
+            "roc": "$data:roc.roc",
+            "auc": "$data:roc.auc",
+            "best": "$data:roc.best",
+            "cost": "$data:roc.cost",
+            "gift": "$data:roc.gift",
+            "models": "$data:roc.models",
+            "labels": {
+              "x": "$t:roc.x",
+              "y": "$t:roc.y",
+              "random": "$t:roc.random",
+              "perfect": "$t:roc.perfect",
+              "auc": "$t:roc.auc",
+              "cut": "$t:roc.cut",
+              "cost": "$t:roc.cost",
+              "gift": "$t:roc.gift",
+              "top": "$t:roc.top",
+              "net": "$t:roc.net",
+              "all": "$t:roc.all",
+              "a": "$t:roc.a",
+              "b": "$t:roc.b",
+              "aAhead": "$t:roc.aAhead",
+              "bAhead": "$t:roc.bAhead",
+              "prec": "$t:roc.prec"
+            },
+            "q": 0,
+            "traceT": 1,
+            "dotT": 1,
+            "opacity": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.reached",
+            "format": "percent0",
+            "colour": "aqua",
+            "opacity": 0,
+            "table": "$data:roc.tprTable",
+            "x": 0.1945
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.wasted",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "table": "$data:roc.fprTable",
+            "x": 0.1945
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s3.c4",
+          "offset": 0,
+          "dur": 0.3,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c4",
+          "offset": 0,
+          "dur": 0.3,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "h",
+          "at": "s3.c4",
+          "offset": 0.5,
+          "dur": 3.5,
+          "ease": "inOutSine",
+          "tween": {
+            "q": 0.55
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c4",
+          "offset": 0.5,
+          "dur": 3.5,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 0.55
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c4",
+          "offset": 0.5,
+          "dur": 3.5,
+          "ease": "inOutSine",
+          "tween": {
+            "x": 0.55
+          }
+        },
+        {
+          "target": "h",
+          "at": "s3.c5",
+          "offset": 0,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "r",
+          "at": "s3.c5",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c5",
+          "offset": 0.2,
+          "dur": 0.01,
+          "tween": {
+            "x": 0
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c5",
+          "offset": 0.2,
+          "dur": 0.01,
+          "tween": {
+            "x": 0
+          }
+        },
+        {
+          "target": "r",
+          "at": "s3.c5",
+          "offset": 0.6,
+          "dur": 3.2,
+          "ease": "linear",
+          "tween": {
+            "q": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c5",
+          "offset": 0.6,
+          "dur": 3.2,
+          "ease": "linear",
+          "tween": {
+            "x": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c5",
+          "offset": 0.6,
+          "dur": 3.2,
+          "ease": "linear",
+          "tween": {
+            "x": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s3.c5",
+          "offset": 3.9,
+          "dur": 0.4,
+          "tween": {
+            "dotT": 0
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RocPlot",
+          "slot": "panel",
+          "props": {
+            "grid": "$data:roc.grid",
+            "roc": "$data:roc.roc",
+            "auc": "$data:roc.auc",
+            "best": "$data:roc.best",
+            "cost": "$data:roc.cost",
+            "gift": "$data:roc.gift",
+            "models": "$data:roc.models",
+            "labels": {
+              "x": "$t:roc.x",
+              "y": "$t:roc.y",
+              "random": "$t:roc.random",
+              "perfect": "$t:roc.perfect",
+              "auc": "$t:roc.auc",
+              "cut": "$t:roc.cut",
+              "cost": "$t:roc.cost",
+              "gift": "$t:roc.gift",
+              "top": "$t:roc.top",
+              "net": "$t:roc.net",
+              "all": "$t:roc.all",
+              "a": "$t:roc.a",
+              "b": "$t:roc.b",
+              "aAhead": "$t:roc.aAhead",
+              "bAhead": "$t:roc.bAhead",
+              "prec": "$t:roc.prec"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s4.c6",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "diagT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s4.c6",
+          "offset": 3.4,
+          "dur": 0.8,
+          "tween": {
+            "perfectT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c7",
+          "vars": {
+            "auc": {
+              "ref": "$data:roc.auc",
+              "format": "fixed2"
+            }
+          }
+        },
+        {
+          "id": "s5.c8",
+          "hold": 1.2,
+          "vars": {
+            "aucPct": {
+              "ref": "$data:roc.auc",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RocPlot",
+          "slot": "panel",
+          "props": {
+            "grid": "$data:roc.grid",
+            "roc": "$data:roc.roc",
+            "auc": "$data:roc.auc",
+            "best": "$data:roc.best",
+            "cost": "$data:roc.cost",
+            "gift": "$data:roc.gift",
+            "models": "$data:roc.models",
+            "labels": {
+              "x": "$t:roc.x",
+              "y": "$t:roc.y",
+              "random": "$t:roc.random",
+              "perfect": "$t:roc.perfect",
+              "auc": "$t:roc.auc",
+              "cut": "$t:roc.cut",
+              "cost": "$t:roc.cost",
+              "gift": "$t:roc.gift",
+              "top": "$t:roc.top",
+              "net": "$t:roc.net",
+              "all": "$t:roc.all",
+              "a": "$t:roc.a",
+              "b": "$t:roc.b",
+              "aAhead": "$t:roc.aAhead",
+              "bAhead": "$t:roc.bAhead",
+              "prec": "$t:roc.prec"
+            },
+            "diagT": 1
+          }
+        },
+        "p": {
+          "type": "PairsView",
+          "slot": "panel",
+          "props": {
+            "pairs": "$data:roc.showPairs",
+            "share": "$data:roc.pairMC",
+            "total": "$data:roc.pairs",
+            "reveal": 0,
+            "opacity": 0,
+            "labels": {
+              "giver": "$t:pairs.giver",
+              "nonGiver": "$t:pairs.nonGiver",
+              "higher": "$t:pairs.higher",
+              "of": "$t:pairs.of",
+              "x": "$t:pairs.x"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s5.c7",
+          "offset": 0.8,
+          "dur": 1.0,
+          "tween": {
+            "aucT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c8",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 0.6,
+          "dur": 4.4,
+          "ease": "linear",
+          "tween": {
+            "reveal": 8
+          }
+        },
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 6.0,
+          "dur": 0.6,
+          "tween": {
+            "tallyT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c9",
+          "vars": {
+            "cost": {
+              "ref": "$data:roc.cost",
+              "format": "int"
+            },
+            "gift": {
+              "ref": "$data:roc.gift",
+              "format": "int"
+            },
+            "shareSent": {
+              "ref": "$data:roc.best.shareSent",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s6.c10",
+          "hold": 1.2,
+          "vars": {
+            "net": {
+              "ref": "$data:roc.best.net",
+              "format": "int"
+            },
+            "netAll": {
+              "ref": "$data:roc.best.netAll",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RocPlot",
+          "slot": "panel",
+          "props": {
+            "grid": "$data:roc.grid",
+            "roc": "$data:roc.roc",
+            "auc": "$data:roc.auc",
+            "best": "$data:roc.best",
+            "cost": "$data:roc.cost",
+            "gift": "$data:roc.gift",
+            "models": "$data:roc.models",
+            "labels": {
+              "x": "$t:roc.x",
+              "y": "$t:roc.y",
+              "random": "$t:roc.random",
+              "perfect": "$t:roc.perfect",
+              "auc": "$t:roc.auc",
+              "cut": "$t:roc.cut",
+              "cost": "$t:roc.cost",
+              "gift": "$t:roc.gift",
+              "top": "$t:roc.top",
+              "net": "$t:roc.net",
+              "all": "$t:roc.all",
+              "a": "$t:roc.a",
+              "b": "$t:roc.b",
+              "aAhead": "$t:roc.aAhead",
+              "bAhead": "$t:roc.bAhead",
+              "prec": "$t:roc.prec"
+            },
+            "diagT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s6.c9",
+          "offset": 2.6,
+          "dur": 0.4,
+          "tween": {
+            "bestT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s6.c9",
+          "offset": 4.8,
+          "dur": 0.4,
+          "tween": {
+            "bestT": 2
+          }
+        },
+        {
+          "target": "r",
+          "at": "s6.c9",
+          "offset": 7.4,
+          "dur": 0.5,
+          "tween": {
+            "bestT": 3
+          }
+        },
+        {
+          "target": "r",
+          "at": "s6.c10",
+          "offset": 0.3,
+          "dur": 0.4,
+          "tween": {
+            "bestT": 4
+          }
+        },
+        {
+          "target": "r",
+          "at": "s6.c10",
+          "offset": 5.0,
+          "dur": 0.4,
+          "tween": {
+            "bestT": 5
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c11"
+        },
+        {
+          "id": "s7.c12",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RocPlot",
+          "slot": "panel",
+          "props": {
+            "grid": "$data:roc.grid",
+            "roc": "$data:roc.roc",
+            "auc": "$data:roc.auc",
+            "best": "$data:roc.best",
+            "cost": "$data:roc.cost",
+            "gift": "$data:roc.gift",
+            "models": "$data:roc.models",
+            "labels": {
+              "x": "$t:roc.x",
+              "y": "$t:roc.y",
+              "random": "$t:roc.random",
+              "perfect": "$t:roc.perfect",
+              "auc": "$t:roc.auc",
+              "cut": "$t:roc.cut",
+              "cost": "$t:roc.cost",
+              "gift": "$t:roc.gift",
+              "top": "$t:roc.top",
+              "net": "$t:roc.net",
+              "all": "$t:roc.all",
+              "a": "$t:roc.a",
+              "b": "$t:roc.b",
+              "aAhead": "$t:roc.aAhead",
+              "bAhead": "$t:roc.bAhead",
+              "prec": "$t:roc.prec"
+            },
+            "diagT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s7.c11",
+          "offset": 4.6,
+          "dur": 0.6,
+          "tween": {
+            "mainO": 0
+          }
+        },
+        {
+          "target": "r",
+          "at": "s7.c11",
+          "offset": 4.8,
+          "dur": 0.8,
+          "tween": {
+            "modelsT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s7.c11",
+          "offset": 7.8,
+          "dur": 0.8,
+          "tween": {
+            "aheadT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s7.c12",
+          "offset": 0.4,
+          "dur": 0.6,
+          "tween": {
+            "precT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c13",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c14",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c13",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

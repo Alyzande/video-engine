@@ -47,6 +47,9 @@ import optimLesson from "../lessons/optim/optim.lesson.json";
 import normalData from "../data/generated/normal.json";
 import normalEn from "../i18n/en/normal.json";
 import normalLesson from "../lessons/normal/normal.lesson.json";
+import rocData from "../data/generated/roc.json";
+import rocEn from "../i18n/en/roc.json";
+import rocLesson from "../lessons/roc/roc.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -194,6 +197,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: normalLesson,
     data: { normal: normalData },
     strings: { en: normalEn as Strings },
+  },
+  "ml.evaluation.roc": {
+    lesson: rocLesson,
+    data: { roc: rocData },
+    strings: { en: rocEn as Strings },
   },
 };
 

@@ -32,6 +32,7 @@ import { BackpropNet, BigNet } from "../components/charts/BackpropParts";
 import { MessageFeed, SmoothView, WordShares, WordTug } from "../components/charts/NBParts";
 import { ValleyView } from "../components/charts/OptimParts";
 import { BellHist, NudgeWalks, SkewHist } from "../components/charts/NormalParts";
+import { PairsView, RocPlot, ScoreHist } from "../components/charts/RocParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
 import { BootstrapBags, FeaturePicks, FlightBoard, ForestVote } from "../components/charts/ForestParts";
 import { CardPair } from "../components/ui/CardPair";
@@ -120,6 +121,9 @@ export const REGISTRY: Record<string, Renderer> = {
   ShrinkView: (p, c) => <ShrinkView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ValleyView: (p, c) => <ValleyView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BellHist: (p, c) => <BellHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ScoreHist: (p, c) => <ScoreHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  RocPlot: (p, c) => <RocPlot {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PairsView: (p, c) => <PairsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

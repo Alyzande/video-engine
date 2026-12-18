@@ -3,112 +3,96 @@
   "id": "s1.c1",
   "script": "A gym wants to predict which of its two hundred and fifty members will renew their membership.",
   "heard": "A gym wants to predict which of its 250 members will renew their membership.",
-  "suspect": [],
-  "wordSurplus": -3
+  "issues": []
  },
  {
   "id": "s1.c2",
   "script": "We hold back some members to test the model. But which ones?",
   "heard": "We hold back some members to test the model, but which ones?",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s2.c3",
   "script": "Split the data at random, and the score depends on which members landed in the test set.",
-  "heard": "Split the data at random, and the score depends on which members landed in the test set.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "split the data at random, and the score depends on which members landed in the test set",
+  "issues": []
  },
  {
   "id": "s2.c4",
   "script": "Five different splits give anywhere from seventy-three percent to ninety-three percent. One split can be lucky, or unlucky.",
-  "heard": "Five different splits give anywhere from 73% to 93%. One split can be lucky or unlucky.",
-  "suspect": [],
-  "wordSurplus": -4
+  "heard": "Five different splits give anywhere from 73% to 93%. One split can be lucky, or unlucky.",
+  "issues": []
  },
  {
   "id": "s3.c5",
   "script": "Cross-validation fixes this. Divide the data into five equal parts, called folds.",
-  "heard": "Cross-validation fixes this. Divide the data into five equal parts called folds.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Cross-validation fixes this. Divide the data into five equal parts, called folds.",
+  "issues": []
  },
  {
   "id": "s3.c6",
   "script": "Train on four, test on the fifth. Then rotate, until every fold has been the test set once.",
-  "heard": "Train on four, test on the fifth, then rotate, until every fold has been the test set once.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "train on four, test on the fifth, then rotate, until every fold has been the test set once.",
+  "issues": []
  },
  {
   "id": "s4.c7",
   "script": "You get five scores instead of one. Their average, eighty-five percent, is a steadier estimate.",
   "heard": "You get five scores instead of one. Their average, 85%, is a steadier estimate.",
-  "suspect": [],
-  "wordSurplus": -2
+  "issues": []
  },
  {
   "id": "s4.c8",
   "script": "And their spread, plus or minus three percent, tells you how far to trust it.",
   "heard": "And their spread, plus or minus 3%, tells you how far to trust it.",
-  "suspect": [],
-  "wordSurplus": -1
+  "issues": []
  },
  {
   "id": "s5.c9",
   "script": "It's also how we choose settings, like the k in k-nearest neighbours.",
-  "heard": "It's also how we choose settings, like the K in K nearest neighbors.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "It's also how we choose settings, like the k in k-nearest neighbors.",
+  "issues": []
  },
  {
   "id": "s5.c10",
   "script": "Try each value, cross-validate each one, and keep the best. Here, k equals twenty-five.",
-  "heard": "Try each value, cross-validate each one, and keep the best. Here, k equals 25.",
-  "suspect": [],
-  "wordSurplus": -1
+  "heard": "Try each value, cross-validate each one, and keep the best. Here, K = 25",
+  "issues": []
  },
  {
   "id": "s6.c11",
   "script": "Before any of this, lock away a final test set. Use it only once, at the very end.",
   "heard": "Before any of this, lock away a final test set. Use it only once at the very end.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s7.c12",
   "script": "If one class is rare, use stratified folds, so each fold keeps the same mix.",
   "heard": "If one class is rare, use stratified folds, so each fold keeps the same mix.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s7.c13",
   "script": "For data over time, never shuffle. Train on the past and test on the future, or you'll leak, as we saw in data leakage.",
-  "heard": "For data over time, never shuffle. Train on the past, and test on the future. Or you'll leak, as we saw in data leakage.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "For data over time, never shuffle. Train on the past, and test on the future, or you'll leak, as we saw in data leakage.",
+  "issues": []
  },
  {
   "id": "s8.c14",
   "script": "The cost is time: five folds means training five models.",
-  "heard": "The cost is time. Five folds means training five models",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "The cost is time. Five folds means training five models.",
+  "issues": []
  },
  {
   "id": "s9.c15",
   "script": "Recap: rotate the test set, average the scores, tune on folds, and keep a final test set locked away.",
-  "heard": "Recap. Rotate the test set, average the scores, tune on folds, and keep a final test set locked away.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Recap, rotate the test set, average the scores, tune on folds, and keep a final test set locked away.",
+  "issues": []
  },
  {
   "id": "s9.c16",
   "script": "Follow for more machine learning, visualised.",
-  "heard": "Follow for more machine learning visualised",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
  }
 ]

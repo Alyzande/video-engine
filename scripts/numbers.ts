@@ -26,6 +26,9 @@ function decadeEnGB(y: number): string {
   return under1000(hi) + " " + tensWord(lo);
 }
 
+// A number with thousands commas ("31,100") or none; a comma after the number is punctuation, not part of it.
+const NUM = String.raw`(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?`;
+
 /**
  * A line of narration as it should be read aloud (English): money ("£31,100" → "thirty-one thousand
  * one hundred pounds"), decades ("1950s" → "nineteen fifties"), percentages and plain numbers.
@@ -34,12 +37,12 @@ function decadeEnGB(y: number): string {
  */
 export function speakEnGB(t: string): string {
   return t
-    .replace(/£(\d[\d,]*(?:\.\d+)?)/g, (_, m) => {
+    .replace(new RegExp(`£(${NUM})`, "g"), (_, m) => {
       const [pounds, pence] = m.replace(/,/g, "").split(".");
       const p = numberWordsEnGB(pounds) + (pounds === "1" ? " pound" : " pounds");
       return pence && +pence ? `${p} ${numberWordsEnGB(String(+pence.padEnd(2, "0").slice(0, 2)))} pence` : p;
     })
     .replace(/\b(1[0-9]|20)(\d0)s\b/g, (m) => decadeEnGB(parseInt(m, 10)))
-    .replace(/(\d[\d,]*(?:\.\d+)?)%/g, (_, m) => numberWordsEnGB(m) + " percent")
-    .replace(/\d[\d,]*(\.\d+)?/g, (m) => numberWordsEnGB(m));
+    .replace(new RegExp(`(${NUM})%`, "g"), (_, m) => numberWordsEnGB(m) + " percent")
+    .replace(new RegExp(NUM, "g"), (m) => numberWordsEnGB(m));
 }

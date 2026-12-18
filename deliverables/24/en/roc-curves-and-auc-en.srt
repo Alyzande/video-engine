@@ -1,0 +1,129 @@
+1
+00:00:00,267 --> 00:00:06,733
+A charity can afford to post its winter
+appeal to only some of its 4,000 supporters.
+
+2
+00:00:06,733 --> 00:00:11,067
+A model scores each one:
+how likely are they to give?
+
+3
+00:00:11,067 --> 00:00:13,700
+But where should it draw the line?
+
+4
+00:00:14,467 --> 00:00:17,833
+Pick a threshold, and
+you get one trade-off.
+
+5
+00:00:17,833 --> 00:00:23,367
+At a score of 0.2, the charity reaches
+63% of the people who would give,
+
+6
+00:00:23,367 --> 00:00:27,800
+but 13% of the people who
+won't also get a letter.
+
+7
+00:00:28,767 --> 00:00:33,133
+Slide the threshold down and
+both go up: more givers reached,
+
+8
+00:00:33,133 --> 00:00:35,067
+but more letters wasted.
+
+9
+00:00:35,067 --> 00:00:40,000
+Plot every threshold at once
+and you get the ROC curve.
+
+10
+00:00:40,967 --> 00:00:44,133
+A model that guesses at
+random follows the diagonal.
+
+11
+00:00:44,133 --> 00:00:47,567
+A perfect model goes straight
+up to the top-left corner.
+
+12
+00:00:47,567 --> 00:00:50,500
+The closer to that corner, the better.
+
+13
+00:00:51,667 --> 00:00:59,267
+The area under the curve, or AUC, sums
+it up in one number. Here it's 0.85.
+
+14
+00:00:59,267 --> 00:01:05,267
+It has a neat meaning: pick one
+giver and one non-giver at random,
+
+15
+00:01:05,267 --> 00:01:10,167
+and the model scores the
+giver higher 85% of the time.
+
+16
+00:01:10,167 --> 00:01:13,200
+Random guessing scores 0.5.
+
+17
+00:01:14,367 --> 00:01:17,867
+The curve doesn't choose
+the threshold for you.
+
+18
+00:01:17,867 --> 00:01:21,533
+If a letter costs £2 and
+the average gift is £15,
+
+19
+00:01:21,533 --> 00:01:25,933
+the best point is the one that
+raises the most money: here,
+
+20
+00:01:25,933 --> 00:01:28,933
+writing to the top 27% of supporters.
+
+21
+00:01:28,933 --> 00:01:39,500
+That raises £3,799 after postage. Writing
+to everyone would raise just £115.
+
+22
+00:01:40,667 --> 00:01:45,933
+Watch out: AUC looks at every
+threshold, but you'll only use one.
+
+23
+00:01:45,933 --> 00:01:51,200
+Two models can share an AUC and
+still differ where it matters.
+
+24
+00:01:51,200 --> 00:01:54,767
+And when givers are rare,
+check precision too.
+
+25
+00:01:56,133 --> 00:02:01,267
+Recap: each threshold is a trade-off,
+the ROC curve shows them all,
+
+26
+00:02:01,267 --> 00:02:07,700
+AUC is the chance a giver outranks a
+non-giver, and the costs pick the point.
+
+27
+00:02:07,700 --> 00:02:11,000
+Follow for more machine
+learning, visualised.

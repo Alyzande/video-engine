@@ -1,0 +1,168 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "ROC curves and AUC",
+ "lesson.titleHighlight": "ROC curves",
+ "category": "Evaluating models",
+ "thumb.title": "One model, every threshold",
+ "thumb.highlight": "every threshold",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain how one classification threshold trades the share of positives found against the share of negatives wrongly flagged.",
+ "obj.2": "Read an ROC curve and interpret AUC as the chance a random positive is ranked above a random negative.",
+ "obj.3": "Choose an operating threshold from costs and benefits, and recognise what a single AUC hides.",
+ "stage.hook": "The question",
+ "stage.definition": "One threshold",
+ "stage.principle": "Every threshold",
+ "stage.mechanism": "Reading the curve",
+ "stage.configuration": "AUC",
+ "stage.application": "Choosing the point",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "hud.supporters": "SUPPORTERS",
+ "hud.gave": "GAVE",
+ "hud.reached": "GIVERS REACHED",
+ "hud.wasted": "NON-GIVERS MAILED",
+ "hist.x": "MODEL SCORE →",
+ "hist.givers": "GIVERS",
+ "hist.nonGivers": "NON-GIVERS",
+ "hist.sent": "LETTERS SENT →",
+ "hist.cut": "CUT-OFF",
+ "roc.x": "NON-GIVERS MAILED →",
+ "roc.y": "GIVERS REACHED →",
+ "roc.random": "RANDOM GUESSING",
+ "roc.perfect": "PERFECT",
+ "roc.auc": "AUC",
+ "roc.cut": "CUT-OFF",
+ "roc.cost": "COST PER\nLETTER",
+ "roc.gift": "AVERAGE\nGIFT",
+ "roc.top": "WRITE TO\nTOP",
+ "roc.net": "RAISED AFTER\nPOSTAGE",
+ "roc.all": "WRITE TO\nEVERYONE",
+ "roc.a": "A: GIVING\nHISTORY",
+ "roc.b": "B: DIRECT\nDEBIT, EVENTS",
+ "roc.aAhead": "A AHEAD",
+ "roc.bAhead": "B AHEAD",
+ "roc.prec": "FEW GIVERS?\nCHECK\nPRECISION TOO",
+ "pairs.giver": "GIVER",
+ "pairs.nonGiver": "NON-GIVER",
+ "pairs.higher": "GIVER SCORED HIGHER",
+ "pairs.of": "OF",
+ "pairs.x": "MODEL SCORE →",
+ "s1.label": "The question",
+ "s1.title": "ROC curves and AUC",
+ "s1.highlight": "ROC curves",
+ "s1.c1": {
+  "say": "A charity can afford to post its winter appeal to only some of its {n} supporters. A model scores each one: how likely are they to give?",
+  "emphasis": [
+   "only some"
+  ]
+ },
+ "s1.c2": {
+  "say": "But where should it draw the line?",
+  "emphasis": [
+   "draw the line"
+  ]
+ },
+ "s2.label": "One threshold",
+ "s2.title": "One cut-off, one trade-off",
+ "s2.highlight": "one trade-off",
+ "s2.c3": {
+  "say": "Pick a threshold, and you get one trade-off. At a score of {t1}, the charity reaches {tpr1} of the people who would give, but {fpr1} of the people who won't also get a letter.",
+  "emphasis": [
+   "one trade-off"
+  ]
+ },
+ "s3.label": "Every threshold",
+ "s3.title": "Slide the cut-off",
+ "s3.highlight": "Slide",
+ "s3.c4": {
+  "say": "Slide the threshold down and both go up: more givers reached, but more letters wasted.",
+  "emphasis": [
+   "both go up"
+  ]
+ },
+ "s3.c5": {
+  "say": "Plot every threshold at once and you get the ROC curve.",
+  "emphasis": [
+   "ROC curve"
+  ]
+ },
+ "s4.label": "Reading the curve",
+ "s4.title": "Aim for the corner",
+ "s4.highlight": "the corner",
+ "s4.c6": {
+  "say": "A model that guesses at random follows the diagonal. A perfect model goes straight up to the top-left corner. The closer to that corner, the better.",
+  "emphasis": [
+   "top-left corner"
+  ]
+ },
+ "s5.label": "AUC",
+ "s5.title": "Area under the curve",
+ "s5.highlight": "Area",
+ "s5.c7": {
+  "say": "The area under the curve, or AUC, sums it up in one number. Here it's {auc}.",
+  "emphasis": [
+   "one number"
+  ]
+ },
+ "s5.c8": {
+  "say": "It has a neat meaning: pick one giver and one non-giver at random, and the model scores the giver higher {aucPct} of the time. Random guessing scores 0.5.",
+  "emphasis": [
+   "scores the giver higher"
+  ]
+ },
+ "s6.label": "Choosing the point",
+ "s6.title": "Let the costs choose",
+ "s6.highlight": "costs",
+ "s6.c9": {
+  "say": "The curve doesn't choose the threshold for you. If a letter costs £{cost} and the average gift is £{gift}, the best point is the one that raises the most money: here, writing to the top {shareSent} of supporters.",
+  "emphasis": [
+   "raises the most money"
+  ]
+ },
+ "s6.c10": {
+  "say": "That raises £{net} after postage. Writing to everyone would raise just £{netAll}.",
+  "emphasis": [
+   "just"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Same AUC, different models",
+ "s7.highlight": "different",
+ "s7.c11": {
+  "say": "Watch out: AUC looks at every threshold, but you'll only use one. Two models can share an AUC and still differ where it matters.",
+  "emphasis": [
+   "only use one"
+  ]
+ },
+ "s7.c12": {
+  "say": "And when givers are rare, check precision too.",
+  "emphasis": [
+   "precision"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Each threshold is a trade-off",
+ "s8.i2": "The ROC curve shows them all",
+ "s8.i3": "AUC: chance a giver outranks a non-giver",
+ "s8.i4": "Costs pick the point",
+ "s8.c13": {
+  "say": "Recap: each threshold is a trade-off, the ROC curve shows them all, AUC is the chance a giver outranks a non-giver, and the costs pick the point.",
+  "emphasis": [
+   "costs pick the point"
+  ]
+ },
+ "s8.c14": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "One model, every threshold.\n\nA charity can afford to post its winter appeal to only some of its 4,000 supporters. A model scores how likely each one is to give. But where should it draw the line?\n\n→ Each threshold is one trade-off. At a score of 0.2, the charity reaches 63% of the people who would give, and 13% of the people who won't also get a letter\n→ Slide the threshold and both shares move together. Plot every threshold and you get the ROC curve: share of givers reached (up) against share of non-givers mailed (across)\n→ Random guessing follows the diagonal; a perfect model hugs the top-left corner\n→ AUC, the area under the curve, sums it up in one number: 0.85 here. It's the chance that a random giver gets a higher score than a random non-giver (we checked: 85% of 10,000 random pairs). Random guessing scores 0.5\n→ The curve doesn't pick the threshold. With letters at £2 and an average gift of £15, the best cut-off writes to the top 27% and raises £3,799 after postage. Writing to everyone raises £115\n→ Watch out: two models can share an AUC (0.75 vs 0.74 here) and still differ where it matters. One finds more givers in a small mailing, the other in a large one. When positives are rare, check precision too\n\nPick the threshold for the decision you're actually making.\n\nIllustrative data. Supporters and gifts are simulated; the model is a logistic regression, scored with scikit-learn's roc_curve and roc_auc_score.\n\n#MachineLearning #DataScience #ModelEvaluation #Charity #MLEngineering #Apprenticeship"
+}

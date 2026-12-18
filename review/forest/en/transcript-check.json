@@ -2,7 +2,7 @@
  {
   "id": "s1.c1",
   "script": "Here are three hundred flights, with the hour they left, the wind speed and how busy the airport was, and whether each one was delayed.",
-  "heard": "Here are 300 flights, with the hour they left, the wind speed, and how busy the airport was, and whether each one was delayed.",
+  "heard": "Here are 300 flights with the hour they left, the wind speed, and how busy the airport was, and whether each one was delayed.",
   "issues": []
  },
  {
@@ -20,7 +20,7 @@
  {
   "id": "s2.c4",
   "script": "That's high variance, the same problem we saw in overfitting.",
-  "heard": "That's high variance, the same problem we saw in overfitting.",
+  "heard": "That's high variance. The same problem we saw in overfitting.",
   "issues": []
  },
  {
@@ -38,25 +38,25 @@
  {
   "id": "s4.c7",
   "script": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features.",
-  "heard": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features",
+  "heard": "There's a second dose of randomness. At each split, a tree may only choose from a random few of the features,",
   "issues": []
  },
  {
   "id": "s4.c8",
   "script": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways.",
-  "heard": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways",
+  "heard": "That stops every tree from relying on the same strong feature, so the trees disagree in useful ways,",
   "issues": []
  },
  {
   "id": "s5.c9",
   "script": "To predict, every tree votes. seventy-eight of one hundred trees say this flight will be delayed, so the forest says delayed.",
-  "heard": "To predict, every tree votes. 78 of 100 trees say this flight will be delayed, so the forest says delayed.",
+  "heard": "To predict, every tree votes. 78 of 100 trees say this flight will be delayed, so the forest says, delayed.",
   "issues": []
  },
  {
   "id": "s5.c10",
   "script": "For numbers, it averages the trees instead.",
-  "heard": "For numbers, it averages the trees instead.",
+  "heard": "for numbers, it averages the trees instead.",
   "issues": []
  },
  {
@@ -68,19 +68,19 @@
  {
   "id": "s6.c12",
   "script": "Adding more trees doesn't cause overfitting. The accuracy just levels off.",
-  "heard": "Adding more trees doesn't cause over-fitting, the accuracy just levels off",
+  "heard": "Adding more trees doesn't cause overfitting, the accuracy just levels off.",
   "issues": []
  },
  {
   "id": "s7.c13",
   "script": "The rows each tree never saw give a free test score, called the out-of-bag estimate. Here it's eighty percent, close to the real test score.",
-  "heard": "The rows each tree never saw give a free test score called the out of bag estimate. Here it's 80%, close to the real test score.",
+  "heard": "The rows each tree never saw give a free test score, called the out-of-bag estimate. Here, it's 80%, close to the real test score.",
   "issues": []
  },
  {
   "id": "s8.c14",
   "script": "The cost: you lose the single readable tree. A forest is harder to explain, and slower to run.",
-  "heard": "The cost? You lose the single readable tree. A forest is harder to explain and slower to run,",
+  "heard": "The cost? You lose the single readable tree. A forest is harder to explain, and slower to run,",
   "issues": []
  },
  {
@@ -92,7 +92,7 @@
  {
   "id": "s9.c16",
   "script": "Follow for more machine learning, visualised.",
-  "heard": "Follow for more machine learning visualised",
+  "heard": "Follow for more machine learning visualized.",
   "issues": []
  }
 ]

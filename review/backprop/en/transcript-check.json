@@ -3,98 +3,84 @@
   "id": "s1.c1",
   "script": "A government service wants to spot online applications that will need a follow-up, so staff can help sooner. This small neural network has nine weights, all set at random.",
   "heard": "A government service wants to spot online applications that will need a follow-up, so staff can help sooner. This small neural network has nine weights, all set at random.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s1.c2",
   "script": "How does it learn which weights to change?",
   "heard": "How does it learn which weights to change?",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s2.c3",
   "script": "First, one application's data flows forward through the network. It predicts zero point two eight. This application did need a follow-up.",
   "heard": "First, one application's data flows forward through the network. It predicts 0.28. This application did need a follow-up.",
-  "suspect": [],
-  "wordSurplus": -2
+  "issues": []
  },
  {
   "id": "s2.c4",
   "script": "The loss measures how wrong that is: here, one point two six.",
-  "heard": "The loss measures how wrong that is. Here, 1.26.",
-  "suspect": [],
-  "wordSurplus": -2
+  "heard": "The loss measures how wrong that is. Here, 1.26",
+  "issues": []
  },
  {
   "id": "s3.c5",
   "script": "To improve, we need to know how much each weight is to blame. That's the gradient: how much the loss changes if we nudge that weight.",
-  "heard": "to improve, we need to know how much each weight is to blame. That's the gradient, how much the loss changes if we nudge that weight.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "To improve, we need to know how much each weight is to blame. That's the gradient, how much the loss changes if we nudge that weight.",
+  "issues": []
  },
  {
   "id": "s4.c6",
   "script": "Backpropagation starts at the output and works backwards, layer by layer.",
   "heard": "Backpropagation starts at the output and works backwards, layer by layer.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s4.c7",
   "script": "Each layer passes the blame back to the layer before, multiplied by its own local slope. This is the chain rule from calculus.",
-  "heard": "Each layer passes the blame back to the layer before, multiplied by its own local slope. This is the chain rule from calculus,",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Each layer passes the blame back to the layer before multiplied by its own local slope. This is the chain rule from calculus",
+  "issues": []
  },
  {
   "id": "s5.c8",
   "script": "Then every weight takes a small step in the direction that lowers the loss. The step size is the learning rate.",
-  "heard": "Then, every weight takes a small step in the direction that lowers the loss. The step size is the learning rate",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Then, every weight takes a small step in the direction that lowers the loss. The step size is the learning rate.",
+  "issues": []
  },
  {
   "id": "s5.c9",
   "script": "Run the same application through again, and the prediction rises from zero point two eight to zero point four nine.",
   "heard": "Run the same application through again and the prediction rises from 0.28 to 0.49.",
-  "suspect": [],
-  "wordSurplus": -4
+  "issues": []
  },
  {
   "id": "s6.c10",
   "script": "Repeat for every application, many times over. The loss falls from zero point six eight to zero point four two.",
   "heard": "Repeat for every application, many times over. The loss falls from 0.68 to 0.42.",
-  "suspect": [],
-  "wordSurplus": -4
+  "issues": []
  },
  {
   "id": "s7.c11",
   "script": "One backward pass gives the gradient for every weight, for about the cost of a forward pass. That's what makes networks with billions of weights trainable.",
-  "heard": "One backward pass gives the gradient for every weight for about the cost of a forward pass. That's what makes networks with billions of weights trainable.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "One backward pass gives the gradient for every weight, for about the cost of a forward pass. That's what makes networks with billions of weights trainable.",
+  "issues": []
  },
  {
   "id": "s7.c12",
   "script": "Libraries like PyTorch and TensorFlow do it automatically.",
-  "heard": "Libraries like PyTorch and TensorFlow do it automatically.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Libraries like PyTorch and TensorFlow do it automatically",
+  "issues": []
  },
  {
   "id": "s8.c13",
   "script": "Recap: run forward to make a prediction, measure the loss, pass the blame backwards with the chain rule, and nudge every weight. Repeat.",
   "heard": "Recap, run forward to make a prediction, measure the loss, pass the blame backwards with the chain rule, and nudge every weight. Repeat.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s8.c14",
   "script": "Follow for more machine learning, visualised.",
-  "heard": "Follow for more machine learning visualised.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
  }
 ]

@@ -2,134 +2,115 @@
  {
   "id": "s1.c1",
   "script": "Here are one hundred and twenty parcel deliveries. Some arrived on time, some were late.",
-  "heard": "Here are 120 parcel deliveries, some arrived on time, some were late.",
-  "suspect": [],
-  "wordSurplus": -3
+  "heard": "Here are 120 parcel deliveries. Some arrived on time, some were late.",
+  "issues": []
  },
  {
   "id": "s1.c2",
   "script": "Can we find simple rules that tell them apart?",
-  "heard": "Can we find simple rules that tell them apart,",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Can we find simple rules that tell them apart?",
+  "issues": []
  },
  {
   "id": "s2.c3",
   "script": "A decision tree asks one yes-or-no question at a time.",
-  "heard": "A decision tree asks one yes or no question at a time",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "A decision tree asks one yes-or-no question at a time.",
+  "issues": []
  },
  {
   "id": "s2.c4",
   "script": "It tries every possible cut, and keeps the one that best separates the groups.",
   "heard": "It tries every possible cut and keeps the one that best separates the groups.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s3.c5",
   "script": "\"Best\" means the groups on each side are as pure as possible.",
-  "heard": "Best means the groups on each side are as pure as possible.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "best means the groups on each side are as pure as possible",
+  "issues": []
  },
  {
   "id": "s3.c6",
   "script": "A common measure is Gini impurity: zero means one colour only.",
-  "heard": "A common measure is Gini impurity. Zero means one color only.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "A common measure is Gini impurity. Zero means one color only",
+  "issues": []
  },
  {
   "id": "s4.c7",
   "script": "Then it repeats on each side, asking a new question.",
   "heard": "Then it repeats on each side, asking a new question.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s4.c8",
   "script": "Each answer adds a branch, and the plot becomes a set of rectangles.",
   "heard": "Each answer adds a branch, and the plot becomes a set of rectangles.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s5.c9",
   "script": "To predict, follow the questions from the top.",
-  "heard": "To predict, follow the questions from the top.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "To predict, follow the questions from the top",
+  "issues": []
  },
  {
   "id": "s5.c10",
   "script": "More than thirty point three kilometres, and more than thirty-five stops? Likely to be late.",
-  "heard": "More than 30.3 km and more than 35 stops, likely to be late.",
-  "suspect": [],
-  "wordSurplus": -2
+  "heard": "More than 30.3 kilometers and more than 35 stops, likely to be late.",
+  "issues": []
  },
  {
   "id": "s6.c11",
   "script": "Keep splitting, and the tree can carve a box for every single delivery.",
-  "heard": "Keep splitting, and the tree can carve a box for every single delivery.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Keep splitting and the tree can carve a box for every single delivery.",
+  "issues": []
  },
  {
   "id": "s6.c12",
   "script": "It scores one hundred percent on the data it learned from, and only seventy-eight percent on new deliveries.",
   "heard": "It scores 100% on the data it learned from, and only 78% on new deliveries.",
-  "suspect": [],
-  "wordSurplus": -4
+  "issues": []
  },
  {
   "id": "s6.c13",
   "script": "That's overfitting: it memorised the noise.",
-  "heard": "That's overfitting. It memorized the noise,",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "That's over fitting. It memorized the noise",
+  "issues": []
  },
  {
   "id": "s7.c14",
   "script": "Limit the depth, or require a minimum number of deliveries per leaf.",
-  "heard": "limit the depth, or require a minimum number of deliveries per leaf",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Limit the depth, or require a minimum number of deliveries per leaf.",
+  "issues": []
  },
  {
   "id": "s7.c15",
   "script": "Here, a depth of two works best on new data.",
   "heard": "Here, a depth of two works best on new data.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s8.c16",
   "script": "Trees are easy to explain, and need no feature scaling.",
   "heard": "Trees are easy to explain and need no feature scaling",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  },
  {
   "id": "s8.c17",
   "script": "But a single tree is unstable: small changes in the data can change it a lot. Forests fix that, in another video.",
-  "heard": "But a single tree is unstable. Small changes in the data can change it a lot. Forests fix that. In another video.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "But a single tree is unstable. Small changes in the data can change it a lot. Forests fix that, in another video.",
+  "issues": []
  },
  {
   "id": "s9.c18",
   "script": "Recap: ask the question that best separates the groups, repeat, and stop before it memorises.",
-  "heard": "Recap: ask the question that best separates the groups, repeat, and stop before it memorizes.",
-  "suspect": [],
-  "wordSurplus": 0
+  "heard": "Recap. Ask the question that best separates the groups. Repeat and stop before it memorizes.",
+  "issues": []
  },
  {
   "id": "s9.c19",
   "script": "Follow for more machine learning, visualised.",
   "heard": "Follow for more machine learning visualized.",
-  "suspect": [],
-  "wordSurplus": 0
+  "issues": []
  }
 ]
