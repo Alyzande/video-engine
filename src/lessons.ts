@@ -62,6 +62,9 @@ import attentionLesson from "../lessons/attention/attention.lesson.json";
 import causationData from "../data/generated/causation.json";
 import causationEn from "../i18n/en/causation.json";
 import causationLesson from "../lessons/causation/causation.lesson.json";
+import regularisationData from "../data/generated/regularisation.json";
+import regularisationEn from "../i18n/en/regularisation.json";
+import regularisationLesson from "../lessons/regularisation/regularisation.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -234,6 +237,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: causationLesson,
     data: { causation: causationData },
     strings: { en: causationEn as Strings },
+  },
+  "ml.supervised.regularisation": {
+    lesson: regularisationLesson,
+    data: { regularisation: regularisationData },
+    strings: { en: regularisationEn as Strings },
   },
 };
 

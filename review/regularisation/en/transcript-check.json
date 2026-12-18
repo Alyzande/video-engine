@@ -1,0 +1,74 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A building society wants to predict how much its savers will deposit next month. It has seventy-two months of history, and forty economic indicators for each one.",
+  "heard": "A building society wants to predict how much its savers will deposit next month. It has 72 months of history and 40 economic indicators for each one.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Train a straight-line model on the first forty-eight months, using every column. On those months, it's out by just one point one million pounds. On the twenty-four months it hasn't seen, it's out by fourteen point one million: worse than just guessing the average.",
+  "heard": "Train a straight-line model on the first 48 months, using every column. On those months, it's out by just £1.1 million. On the 24 months it hasn't seen, it's out by 14.1 million, worse than just guessing the average.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "With so many columns and so few months, the model can tune its weights to fit the noise. Look at them: huge, and pulling in opposite directions.",
+  "heard": "With so many columns and so few months, the model can tune its weights to fit the noise. Look at them. Huge, and pulling in opposite directions.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "Regularisation adds a cost for big weights. The model now has to balance two things: fitting the data, and keeping its weights small. A single setting, the strength, controls how hard that pull is.",
+  "heard": "Regularization adds a cost for big weights. The model now has to balance two things: fitting the data and keeping its weights small. A single setting, the strength, controls how hard that pull is.",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "Ridge regression penalises the squared weights. Turn up the strength, and every weight shrinks. The swings calm down, and the error on new months falls to three point four million.",
+  "heard": "Ridge regression penalizes the squared weights. Turn up the strength and every weight shrinks. The swings calm down, and the error on new months falls to 3.4 million.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "Lasso penalises the size of the weights instead. As it gets stronger, many weights hit exactly zero. Here it keeps only nine of the forty columns, including the four that really drive deposits, and the error falls to two point two million.",
+  "heard": "Lasso penalizes the size of the weights instead. As it gets stronger, many weights hit exactly zero. Here, it keeps only nine of the 40 columns, including the four that really drive deposits, and the error falls to 2.2 million.",
+  "issues": []
+ },
+ {
+  "id": "s6.c8",
+  "script": "Too little, and you still overfit. Too much, and the model ignores the data and just predicts the average.",
+  "heard": "Too little, and you still overfit. Too much, and the model ignores the data, and just predicts the average.",
+  "issues": []
+ },
+ {
+  "id": "s6.c9",
+  "script": "So pick the strength with cross-validation: try a range, and keep the one with the lowest error on held-out data.",
+  "heard": "So pick the strength with cross validation. Try a range and keep the one with the lowest error on held-out data.",
+  "issues": []
+ },
+ {
+  "id": "s7.c10",
+  "script": "Watch out: the penalty treats every weight the same. A savings rate is measured in percent, so it needs a big weight and pays a big penalty. House prices are in pounds, so the weight is tiny, and gets off lightly.",
+  "heard": "Watch out: the penalty treats every weight the same. A savings rate is measured in percent, so it needs a big weight, and pays a big penalty. House prices are in pounds, so the weight is tiny, and gets off lightly.",
+  "issues": []
+ },
+ {
+  "id": "s7.c11",
+  "script": "So put your columns on the same scale first.",
+  "heard": "So put your columns on the same scale first",
+  "issues": []
+ },
+ {
+  "id": "s8.c12",
+  "script": "Recap: regularisation adds a cost for big weights. Ridge shrinks them all, lasso sets many to zero, and cross-validation picks the strength. Scale your data first.",
+  "heard": "Recap: Regularization adds a cost for big weights, ridge shrinks them all, lasso sets many to zero, and cross-validation picks the strength. Scale your data first.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualised",
+  "issues": []
+ }
+]

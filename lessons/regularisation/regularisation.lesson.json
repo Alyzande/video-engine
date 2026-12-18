@@ -1,0 +1,606 @@
+{
+  "id": "ml.supervised.regularisation",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "regularisation": "data/generated/regularisation.json"
+  },
+  "references": [
+    {
+      "title": "Hoerl and Kennard (1970), Ridge regression: biased estimation for nonorthogonal problems, Technometrics",
+      "url": "https://doi.org/10.1080/00401706.1970.10488634"
+    },
+    {
+      "title": "Tibshirani (1996), Regression shrinkage and selection via the lasso, JRSS B",
+      "url": "https://doi.org/10.1111/j.2517-6161.1996.tb02080.x"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nMonths": {
+              "ref": "$data:regularisation.nMonths",
+              "format": "int"
+            },
+            "nFeatures": {
+              "ref": "$data:regularisation.nFeatures",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "DepositChart",
+          "slot": "panel",
+          "props": {
+            "deposits": "$data:regularisation.deposits",
+            "nTrain": "$data:regularisation.nTrain",
+            "nFeatures": "$data:regularisation.nFeatures",
+            "nTrue": "$data:regularisation.nTrue",
+            "pred": "$data:regularisation.pred",
+            "errs": {
+              "train": "$data:regularisation.trainErr",
+              "test": "$data:regularisation.testErr"
+            },
+            "labels": {
+              "y": "$t:dc.y",
+              "months": "$t:dc.months",
+              "train": "$t:dc.train",
+              "test": "$t:dc.test",
+              "indicators": "$t:dc.indicators",
+              "model": "$t:dc.model",
+              "err": "$t:dc.err",
+              "trainErr": "$t:dc.trainErr",
+              "testErr": "$t:dc.testErr"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 0.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 6.0,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "chipsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "vars": {
+            "nTrain": {
+              "ref": "$data:regularisation.nTrain",
+              "format": "int"
+            },
+            "trainErr": {
+              "ref": "$data:regularisation.trainErr",
+              "format": "fixed1"
+            },
+            "nTest": {
+              "ref": "$data:regularisation.nTest",
+              "format": "int"
+            },
+            "testErr": {
+              "ref": "$data:regularisation.testErr",
+              "format": "fixed1"
+            }
+          }
+        },
+        {
+          "id": "s2.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "DepositChart",
+          "slot": "panel",
+          "props": {
+            "deposits": "$data:regularisation.deposits",
+            "nTrain": "$data:regularisation.nTrain",
+            "nFeatures": "$data:regularisation.nFeatures",
+            "nTrue": "$data:regularisation.nTrue",
+            "pred": "$data:regularisation.pred",
+            "errs": {
+              "train": "$data:regularisation.trainErr",
+              "test": "$data:regularisation.testErr"
+            },
+            "labels": {
+              "y": "$t:dc.y",
+              "months": "$t:dc.months",
+              "train": "$t:dc.train",
+              "test": "$t:dc.test",
+              "indicators": "$t:dc.indicators",
+              "model": "$t:dc.model",
+              "err": "$t:dc.err",
+              "trainErr": "$t:dc.trainErr",
+              "testErr": "$t:dc.testErr"
+            },
+            "chipsT": 0
+          }
+        },
+        "b": {
+          "type": "WeightBars",
+          "slot": "panel",
+          "props": {
+            "nTrue": "$data:regularisation.nTrue",
+            "labels": {
+              "title": "$t:wb.title",
+              "own": "$t:wb.own",
+              "rival": "$t:wb.rival",
+              "wage": "$t:wb.wage",
+              "house": "$t:wb.house",
+              "others": "$t:wb.others",
+              "strength": "$t:wb.strength",
+              "err": "$t:wb.err",
+              "kept": "$t:wb.kept",
+              "of": "$t:wb.of"
+            },
+            "weights": "$data:regularisation.olsW",
+            "opacity": 0,
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 0.6,
+          "tween": {
+            "splitT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s2.c2",
+          "offset": 4.0,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "predT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "b",
+          "at": "s2.c3",
+          "offset": 0.5,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "b",
+          "at": "s2.c3",
+          "offset": 6.3,
+          "dur": 1.2,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c4",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PenaltyView",
+          "slot": "panel",
+          "props": {
+            "penalty": "$data:regularisation.penalty",
+            "reveal": 0,
+            "labels": {
+              "formula": "$t:pv.formula",
+              "fit": "$t:pv.fit",
+              "pen": "$t:pv.pen",
+              "plain": "$t:pv.plain",
+              "reg": "$t:pv.reg",
+              "total": "$t:pv.total"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s3.c4",
+          "offset": 0.8,
+          "dur": 1.2,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c4",
+          "offset": 7.0,
+          "dur": 1.2,
+          "ease": "outCubic",
+          "tween": {
+            "ridgeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c6",
+          "hold": 1.2,
+          "vars": {
+            "testErrRidge": {
+              "ref": "$data:regularisation.testErrRidge",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "WeightBars",
+          "slot": "panel",
+          "props": {
+            "nTrue": "$data:regularisation.nTrue",
+            "labels": {
+              "title": "$t:wb.title",
+              "own": "$t:wb.own",
+              "rival": "$t:wb.rival",
+              "wage": "$t:wb.wage",
+              "house": "$t:wb.house",
+              "others": "$t:wb.others",
+              "strength": "$t:wb.strength",
+              "err": "$t:wb.err",
+              "kept": "$t:wb.kept",
+              "of": "$t:wb.of"
+            },
+            "path": "$data:regularisation.ridgePath",
+            "pathT": 0,
+            "hudT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s4.c6",
+          "offset": 3.2,
+          "dur": 5.0,
+          "ease": "inOutSine",
+          "tween": {
+            "pathT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c7",
+          "hold": 1.2,
+          "vars": {
+            "nKept": {
+              "ref": "$data:regularisation.nKept",
+              "format": "int"
+            },
+            "nFeatures": {
+              "ref": "$data:regularisation.nFeatures",
+              "format": "int"
+            },
+            "testErrLasso": {
+              "ref": "$data:regularisation.testErrLasso",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "WeightBars",
+          "slot": "panel",
+          "props": {
+            "nTrue": "$data:regularisation.nTrue",
+            "labels": {
+              "title": "$t:wb.title",
+              "own": "$t:wb.own",
+              "rival": "$t:wb.rival",
+              "wage": "$t:wb.wage",
+              "house": "$t:wb.house",
+              "others": "$t:wb.others",
+              "strength": "$t:wb.strength",
+              "err": "$t:wb.err",
+              "kept": "$t:wb.kept",
+              "of": "$t:wb.of"
+            },
+            "path": "$data:regularisation.lassoPath",
+            "pathT": 0,
+            "hudT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s5.c7",
+          "offset": 3.3,
+          "dur": 6.0,
+          "ease": "inOutSine",
+          "tween": {
+            "pathT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c8"
+        },
+        {
+          "id": "s6.c9",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "StrengthCurve",
+          "slot": "panel",
+          "props": {
+            "path": "$data:regularisation.ridgePath",
+            "reveal": 0,
+            "labels": {
+              "x": "$t:sc.x",
+              "y": "$t:sc.y",
+              "weak": "$t:sc.weak",
+              "weak2": "$t:sc.weak2",
+              "strong": "$t:sc.strong",
+              "strong2": "$t:sc.strong2",
+              "best": "$t:sc.best"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s6.c8",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c8",
+          "offset": 1.6,
+          "dur": 0.6,
+          "tween": {
+            "zonesT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c9",
+          "offset": 1.0,
+          "dur": 0.6,
+          "tween": {
+            "bestT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c10"
+        },
+        {
+          "id": "s7.c11",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "PenaltyScale",
+          "slot": "panel",
+          "props": {
+            "scaling": "$data:regularisation.scaling",
+            "reveal": 0,
+            "labels": {
+              "own": "$t:sv.own",
+              "house": "$t:sv.house",
+              "unitOwn": "$t:sv.unitOwn",
+              "unitHouse": "$t:sv.unitHouse",
+              "weight": "$t:sv.weight",
+              "penalty": "$t:sv.penalty",
+              "raw": "$t:sv.raw",
+              "scaled": "$t:sv.scaled",
+              "tiny": "$t:sv.tiny",
+              "perSd": "$t:sv.perSd"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s7.c10",
+          "offset": 0.5,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s7.c11",
+          "offset": 0.3,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "scaledT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c12",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c12",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

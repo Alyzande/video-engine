@@ -1,0 +1,55 @@
+{
+ "lesson": "ml.supervised.regularisation",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A building society wants to predict how much its savers will deposit next month. It has seventy-two months of history, and forty economic indicators for each one."
+  },
+  {
+   "id": "s2.c2",
+   "text": "Train a straight-line model on the first forty-eight months, using every column. On those months, it's out by just one point one million pounds. On the twenty-four months it hasn't seen, it's out by fourteen point one million: worse than just guessing the average."
+  },
+  {
+   "id": "s2.c3",
+   "text": "With so many columns and so few months, the model can tune its weights to fit the noise. Look at them: huge, and pulling in opposite directions."
+  },
+  {
+   "id": "s3.c4",
+   "text": "Regularisation adds a cost for big weights. The model now has to balance two things: fitting the data, and keeping its weights small. A single setting, the strength, controls how hard that pull is."
+  },
+  {
+   "id": "s4.c6",
+   "text": "Ridge regression penalises the squared weights. Turn up the strength, and every weight shrinks. The swings calm down, and the error on new months falls to three point four million."
+  },
+  {
+   "id": "s5.c7",
+   "text": "Lasso penalises the size of the weights instead. As it gets stronger, many weights hit exactly zero. Here it keeps only nine of the forty columns, including the four that really drive deposits, and the error falls to two point two million."
+  },
+  {
+   "id": "s6.c8",
+   "text": "Too little, and you still overfit. Too much, and the model ignores the data and just predicts the average."
+  },
+  {
+   "id": "s6.c9",
+   "text": "So pick the strength with cross-validation: try a range, and keep the one with the lowest error on held-out data."
+  },
+  {
+   "id": "s7.c10",
+   "text": "Watch out: the penalty treats every weight the same. A savings rate is measured in percent, so it needs a big weight and pays a big penalty. House prices are in pounds, so the weight is tiny, and gets off lightly."
+  },
+  {
+   "id": "s7.c11",
+   "text": "So put your columns on the same scale first."
+  },
+  {
+   "id": "s8.c12",
+   "text": "Recap: regularisation adds a cost for big weights. Ridge shrinks them all, lasso sets many to zero, and cross-validation picks the strength. Scale your data first."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

@@ -10,7 +10,7 @@ New sectors this batch, to keep the range wide: a building society (savings depo
 
 ## 1. Regularisation
 
-**Category:** Training models · **Thumbnail title:** "Too many columns, too few months" · **~300 words**
+**Category:** Supervised learning · **Thumbnail title:** "Too many columns, too few months" · **~300 words**
 
 **Scene 1 · The question**
 

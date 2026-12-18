@@ -1,0 +1,161 @@
+1
+00:00:00,267 --> 00:00:05,500
+A building society wants to predict how
+much its savers will deposit next month.
+
+2
+00:00:05,500 --> 00:00:10,633
+It has 72 months of history, and 40
+economic indicators for each one.
+
+3
+00:00:11,400 --> 00:00:16,567
+Train a straight-line model on the
+first 48 months, using every column.
+
+4
+00:00:16,567 --> 00:00:20,433
+On those months, it's out
+by just 1.1 million pounds.
+
+5
+00:00:20,433 --> 00:00:24,667
+On the 24 months it hasn't
+seen, it's out by 14.1 million:
+
+6
+00:00:24,667 --> 00:00:27,600
+worse than just guessing the average.
+
+7
+00:00:27,600 --> 00:00:30,267
+With so many columns and so few months,
+
+8
+00:00:30,267 --> 00:00:33,567
+the model can tune its
+weights to fit the noise.
+
+9
+00:00:33,567 --> 00:00:37,967
+Look at them: huge, and
+pulling in opposite directions.
+
+10
+00:00:38,933 --> 00:00:41,900
+Regularisation adds a
+cost for big weights.
+
+11
+00:00:41,900 --> 00:00:45,900
+The model now has to balance
+two things: fitting the data,
+
+12
+00:00:45,900 --> 00:00:47,967
+and keeping its weights small.
+
+13
+00:00:47,967 --> 00:00:52,967
+A single setting, the strength,
+controls how hard that pull is.
+
+14
+00:00:54,133 --> 00:00:57,433
+Ridge regression penalises
+the squared weights.
+
+15
+00:00:57,433 --> 00:01:00,733
+Turn up the strength,
+and every weight shrinks.
+
+16
+00:01:00,733 --> 00:01:06,300
+The swings calm down, and the error
+on new months falls to 3.4 million.
+
+17
+00:01:07,467 --> 00:01:10,900
+Lasso penalises the size
+of the weights instead.
+
+18
+00:01:10,900 --> 00:01:14,533
+As it gets stronger, many
+weights hit exactly zero.
+
+19
+00:01:14,533 --> 00:01:17,300
+Here it keeps only 9 of the 40 columns,
+
+20
+00:01:17,300 --> 00:01:23,733
+including the four that really drive
+deposits, and the error falls to 2.2 million.
+
+21
+00:01:24,900 --> 00:01:27,167
+Too little, and you still overfit.
+
+22
+00:01:27,167 --> 00:01:32,100
+Too much, and the model ignores the
+data and just predicts the average.
+
+23
+00:01:32,100 --> 00:01:35,600
+So pick the strength with
+cross-validation: try a range,
+
+24
+00:01:35,600 --> 00:01:39,700
+and keep the one with the
+lowest error on held-out data.
+
+25
+00:01:40,867 --> 00:01:44,267
+Watch out: the penalty
+treats every weight the same.
+
+26
+00:01:44,267 --> 00:01:46,733
+A savings rate is measured in percent,
+
+27
+00:01:46,733 --> 00:01:49,867
+so it needs a big weight
+and pays a big penalty.
+
+28
+00:01:49,867 --> 00:01:54,800
+House prices are in pounds, so the
+weight is tiny, and gets off lightly.
+
+29
+00:01:54,800 --> 00:01:58,367
+So put your columns on
+the same scale first.
+
+30
+00:01:59,533 --> 00:02:03,467
+Recap: regularisation adds
+a cost for big weights.
+
+31
+00:02:03,467 --> 00:02:07,233
+Ridge shrinks them all,
+lasso sets many to zero,
+
+32
+00:02:07,233 --> 00:02:10,367
+and cross-validation picks the strength.
+
+33
+00:02:10,367 --> 00:02:12,600
+Scale your data first.
+
+34
+00:02:12,600 --> 00:02:16,667
+Follow for more machine
+learning, visualised.

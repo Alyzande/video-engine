@@ -35,6 +35,7 @@ import { BellHist, NudgeWalks, SkewHist } from "../components/charts/NormalParts
 import { PairsView, RocPlot, ScoreHist } from "../components/charts/RocParts";
 import { AttnBars, EmbedMap, LinkGrid, MessageCard, QKVTable, TransformerView } from "../components/charts/AttentionParts";
 import { BranchScatter, CausalDiagram, PredictAction, TrialView } from "../components/charts/CausationParts";
+import { DepositChart, PenaltyScale, PenaltyView, StrengthCurve, WeightBars } from "../components/charts/RegularisationParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -95,7 +96,6 @@ export const REGISTRY: Record<string, Renderer> = {
   ScreeChart: (p, c) => <ScreeChart {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LogisticPlot: (p, c) => <LogisticPlot {...(p as any)} width={c.width} height={c.height} lang={c.lang} idPrefix={c.idPrefix} />,
   LogitPanels: (p, c) => <LogitPanels {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
-  ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FlightBoard: (p, c) => <FlightBoard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BootstrapBags: (p, c) => <BootstrapBags {...(p as any)} width={c.width} height={c.height} />,
   FeaturePicks: (p, c) => <FeaturePicks {...(p as any)} width={c.width} height={c.height} />,
@@ -147,6 +147,12 @@ export const REGISTRY: Record<string, Renderer> = {
   CausalDiagram: (p, c) => <CausalDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   PredictAction: (p, c) => <PredictAction {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   TrialView: (p, c) => <TrialView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DepositChart: (p, c) => <DepositChart {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  WeightBars: (p, c) => <WeightBars {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PenaltyView: (p, c) => <PenaltyView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PenaltyScale: (p, c) => <PenaltyScale {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  StrengthCurve: (p, c) => <StrengthCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
