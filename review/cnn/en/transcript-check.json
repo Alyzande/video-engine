@@ -1,0 +1,83 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "An archive is digitising handwritten record cards. Each digit is a small grid of sixty-four pixels. Can a network read them?",
+  "heard": "An archive is digitizing handwritten record cards. Each digit is a small grid of 64 pixels. Can a network read them?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "A plain network flattens the image into one long row of numbers. It loses which pixels are neighbours.",
+  "heard": "A plain network flattens the image into one long row of numbers, it loses which pixels are neighbors,",
+  "issues": [
+   "dropped \"neighbours\"",
+   "added \"neighbors\""
+  ]
+ },
+ {
+  "id": "s2.c3",
+  "script": "And move the digit one pixel to the right, and the network sees a completely different input.",
+  "heard": "And move the digit one pixel to the right, and the network sees a completely different input.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "A convolutional network looks at small patches instead. A filter, a tiny three by three grid of weights, slides across the image.",
+  "heard": "A convolutional network looks at small patches instead. A filter, a tiny three by three grid of weights, slides across the image,",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "At each position, it multiplies and adds. Where the patch matches the filter's pattern, say a vertical edge, the output lights up.",
+  "heard": "At each position it multiplies and adds. Where the patch matches the filter's pattern, say a vertical edge, the output lights up.",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "The network doesn't use hand-made filters. It learns eight of them during training, each picking out a different pattern.",
+  "heard": "The network doesn't use handmade filters. It learned eight of them during training, each picking out a different pattern.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "And the same filter is used everywhere in the image, so a pattern is found wherever it appears.",
+  "heard": "And the same filter is used everywhere in the image, so a pattern is found wherever it appears.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Pooling shrinks each map by keeping the strongest response in each small block. Later layers combine edges into loops, strokes and whole digits.",
+  "heard": "Pooling shrinks each map by keeping the strongest response in each small block. Later layers combine edges into loops, strokes, and whole digits.",
+  "issues": []
+ },
+ {
+  "id": "s6.c9",
+  "script": "On digits it hasn't seen, the convolutional network gets ninety-eight point five percent right, with two thousand six hundred and ninety-eight weights. A plain network with four thousand nine hundred and seventy weights gets the same: ninety-eight point five percent.",
+  "heard": "On digits it hasn't seen, the convolutional network gets 98.5% right with 2,698 weights. A plain network with 4,970 weights gets the same, 98.5%,",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Shift every test digit by one pixel, and the plain network drops to forty-seven percent. The convolutional network drops less, to sixty-six percent.",
+  "heard": "Shift every test digit by one pixel, and the plain network drops to 47%. The convolutional network drops less, to 66%.",
+  "issues": []
+ },
+ {
+  "id": "s7.c11",
+  "script": "Convolutional networks work on images, video frames, audio and other grids. In practice, teams usually start from a network pretrained on millions of images and fine-tune it.",
+  "heard": "Convolutional networks work on images, video frames, audio and other grids. In practice, teams usually start from a network pre-trained on millions of images and fine-tune it.",
+  "issues": []
+ },
+ {
+  "id": "s8.c12",
+  "script": "Recap: filters slide across the image, the same weights find a pattern anywhere, pooling shrinks the maps, and layers build edges into shapes.",
+  "heard": "Recap. Filters slide across the image. The same weights find a pattern anywhere. Pooling shrinks the maps, and layers build edges into shapes.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

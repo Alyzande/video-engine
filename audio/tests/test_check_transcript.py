@@ -12,6 +12,7 @@ from check_transcript import problems  # noqa: E402
 
 def test_clean_clip_passes():
     assert problems("It costs £115 and 85% of them.", "It costs one hundred and fifteen pounds and eighty-five percent of them.") == []
+    assert problems("It loses which pixels are neighbors, in the center.", "It loses which pixels are neighbours, in the centre.") == []
     assert problems("Follow for more machine learning visualized.", "Follow for more machine learning, visualised.") == []
 
 

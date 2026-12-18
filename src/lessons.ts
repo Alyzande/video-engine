@@ -50,6 +50,9 @@ import normalLesson from "../lessons/normal/normal.lesson.json";
 import rocData from "../data/generated/roc.json";
 import rocEn from "../i18n/en/roc.json";
 import rocLesson from "../lessons/roc/roc.lesson.json";
+import cnnData from "../data/generated/cnn.json";
+import cnnEn from "../i18n/en/cnn.json";
+import cnnLesson from "../lessons/cnn/cnn.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -202,6 +205,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: rocLesson,
     data: { roc: rocData },
     strings: { en: rocEn as Strings },
+  },
+  "ml.deep.cnn": {
+    lesson: cnnLesson,
+    data: { cnn: cnnData },
+    strings: { en: cnnEn as Strings },
   },
 };
 

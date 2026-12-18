@@ -1,0 +1,159 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Convolutional networks",
+ "lesson.titleHighlight": "Convolutional",
+ "category": "Deep learning",
+ "thumb.title": "How a network learns to see",
+ "thumb.highlight": "learns to see",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why flattening an image into a plain network loses neighbourhood and position information.",
+ "obj.2": "Describe how a convolutional filter slides over an image, sharing its weights, and how pooling shrinks feature maps.",
+ "obj.3": "Compare a small CNN with a plain network on accuracy, weight count and robustness to a one-pixel shift.",
+ "stage.hook": "The question",
+ "stage.definition": "Why not a plain network?",
+ "stage.principle": "A filter",
+ "stage.mechanism": "Learned filters",
+ "stage.configuration": "Pooling and stacking",
+ "stage.application": "The result",
+ "stage.limitations": "In practice",
+ "stage.summary": "Recap",
+ "hud.scans": "DIGIT SCANS",
+ "cards.grid": "8 × 8 = 64 PIXELS EACH",
+ "flat.inputs": "ONE LONG ROW: 64 INPUTS",
+ "flat.neighbours": "NEIGHBOURS\n↓\nNOW 8 APART",
+ "flat.moved": "MOVED 1 PIXEL →",
+ "flat.changed": "OF 64 INPUTS CHANGE",
+ "slide.image": "IMAGE",
+ "slide.filter": "FILTER",
+ "slide.map": "FEATURE MAP",
+ "slide.sum": "MULTIPLY + ADD =",
+ "bank.filters": "8 LEARNED FILTERS AND WHAT THEY FIND",
+ "bank.same": "ONE FILTER, USED EVERYWHERE",
+ "pool.map": "FEATURE MAP 12 × 12",
+ "pool.pooled": "POOLED 6 × 6",
+ "pool.layer2": "LAYER 2: EDGES COMBINED",
+ "res.cnn": "CONVOLUTIONAL",
+ "res.dense": "PLAIN",
+ "res.weights": "WEIGHTS",
+ "res.unseen": "UNSEEN DIGITS",
+ "res.shifted": "MOVED 1 PIXEL",
+ "res.reads": "READS",
+ "card.uses.title": "Any grid of data",
+ "card.uses.tag": "WHERE",
+ "card.uses.body": "Photos, video frames, audio, sensor grids",
+ "card.pre.title": "Start pretrained",
+ "card.pre.tag": "IN PRACTICE",
+ "card.pre.body": "Fine-tune a network already trained on millions of images",
+ "s1.label": "The question",
+ "s1.title": "Convolutional networks",
+ "s1.highlight": "Convolutional",
+ "s1.c1": {
+  "say": "An archive is digitising handwritten record cards. Each digit is a small grid of {pixels} pixels. Can a network read them?",
+  "emphasis": [
+   "Can a network read them"
+  ]
+ },
+ "s2.label": "Why not a plain network?",
+ "s2.title": "Flattening loses the picture",
+ "s2.highlight": "loses",
+ "s2.c2": {
+  "say": "A plain network flattens the image into one long row of numbers. It loses which pixels are neighbours.",
+  "emphasis": [
+   "neighbours"
+  ]
+ },
+ "s2.c3": {
+  "say": "And move the digit one pixel to the right, and the network sees a completely different input.",
+  "emphasis": [
+   "completely different"
+  ]
+ },
+ "s3.label": "A filter",
+ "s3.title": "Slide a small filter",
+ "s3.highlight": "small filter",
+ "s3.c4": {
+  "say": "A convolutional network looks at small patches instead. A filter, a tiny 3 by 3 grid of weights, slides across the image.",
+  "emphasis": [
+   "small patches"
+  ]
+ },
+ "s3.c5": {
+  "say": "At each position, it multiplies and adds. Where the patch matches the filter's pattern, say a vertical edge, the output lights up.",
+  "emphasis": [
+   "lights up"
+  ]
+ },
+ "s4.label": "Learned filters",
+ "s4.title": "Filters it learns",
+ "s4.highlight": "learns",
+ "s4.c6": {
+  "say": "The network doesn't use hand-made filters. It learns {nFilters} of them during training, each picking out a different pattern.",
+  "emphasis": [
+   "learns"
+  ]
+ },
+ "s4.c7": {
+  "say": "And the same filter is used everywhere in the image, so a pattern is found wherever it appears.",
+  "emphasis": [
+   "wherever it appears"
+  ]
+ },
+ "s5.label": "Pooling and stacking",
+ "s5.title": "Shrink, then combine",
+ "s5.highlight": "combine",
+ "s5.c8": {
+  "say": "Pooling shrinks each map by keeping the strongest response in each small block. Later layers combine edges into loops, strokes and whole digits.",
+  "emphasis": [
+   "strongest response"
+  ]
+ },
+ "s6.label": "The result",
+ "s6.title": "Fewer weights, steadier",
+ "s6.highlight": "steadier",
+ "s6.c9": {
+  "say": "On digits it hasn't seen, the convolutional network gets {accCnn} right, with {paramsCnn} weights. A plain network with {paramsDense} weights gets the same: {accDense}.",
+  "emphasis": [
+   "the same"
+  ]
+ },
+ "s6.c10": {
+  "say": "Shift every test digit by one pixel, and the plain network drops to {accDenseShift}. The convolutional network drops less, to {accCnnShift}.",
+  "emphasis": [
+   "drops less"
+  ]
+ },
+ "s7.label": "In practice",
+ "s7.title": "Beyond digits",
+ "s7.highlight": "Beyond",
+ "s7.c11": {
+  "say": "Convolutional networks work on images, video frames, audio and other grids. In practice, teams usually start from a network pretrained on millions of images and fine-tune it.",
+  "emphasis": [
+   "pretrained"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Filters slide across the image",
+ "s8.i2": "Same weights find a pattern anywhere",
+ "s8.i3": "Pooling shrinks the maps",
+ "s8.i4": "Layers build edges into shapes",
+ "s8.c12": {
+  "say": "Recap: filters slide across the image, the same weights find a pattern anywhere, pooling shrinks the maps, and layers build edges into shapes.",
+  "emphasis": [
+   "edges into shapes"
+  ]
+ },
+ "s8.c13": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "How a network learns to see.\n\nAn archive is digitising handwritten record cards. Each digit is a tiny 8×8 scan: 64 pixels. Can a network read them?\n\n→ A plain network flattens the image into one long row of numbers. Pixels that were neighbours end up far apart, and moving the digit one pixel changes most of the inputs\n→ A convolutional network slides a small filter (a 3×3 grid of weights) across the image. At each position it multiplies and adds; where the patch matches the filter's pattern, such as a vertical edge, the output lights up\n→ The network learns its own filters (8 in the first layer here), and each one is reused across the whole image, so a pattern is found wherever it appears\n→ Pooling keeps the strongest response in each small block; later layers combine edges into strokes, loops and whole digits\n→ Result on 540 digits neither network had seen: the CNN gets 98.5% right with 2,698 weights; a plain network with 4,970 weights also gets 98.5%\n→ Move every test digit one pixel: the plain network falls to 47%, the CNN to 66%. Better, not immune: in practice, teams also train on shifted and cropped copies\n→ In practice, start from a network pretrained on millions of images and fine-tune it\n\nReal data, illustrative setting: scikit-learn's handwritten digits (1,797 scans, 8×8 pixels), each placed on a blank 12×12 card. The CNN (two 3×3 convolution layers with max pooling) was written and trained in NumPy for this video; the plain network is scikit-learn's MLPClassifier.\n\n#DeepLearning #ComputerVision #MachineLearning #Archives #MLEngineering #Apprenticeship"
+}

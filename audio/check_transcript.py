@@ -98,8 +98,14 @@ NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven
 
 
 def _words(s: str) -> list[str]:
-    # -ise and -ize spellings count as the same word.
-    return [re.sub(r"iz(e|ed|es|ing|ation)$", r"is\1", w) for w in re.findall(r"[a-z0-9]+", s.lower())]
+    # British and American spellings count as the same word (-ise/-ize, -our/-or, -tre/-ter).
+    out = []
+    for w in re.findall(r"[a-z0-9]+", s.lower()):
+        w = re.sub(r"iz(e|ed|es|ing|ation)$", r"is\1", w)
+        w = re.sub(r"our(s?)$", r"or\1", w)
+        w = re.sub(r"tre(s?)$", r"ter\1", w)
+        out.append(w)
+    return out
 
 
 def check(lesson: str, lang: str) -> list[dict]:

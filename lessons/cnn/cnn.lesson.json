@@ -1,0 +1,576 @@
+{
+  "id": "ml.deep.cnn",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    140
+  ],
+  "data": {
+    "cnn": "data/generated/cnn.json"
+  },
+  "references": [
+    {
+      "title": "LeCun et al. (1998), Gradient-based learning applied to document recognition, Proc. IEEE 86(11)",
+      "url": "https://doi.org/10.1109/5.726791"
+    },
+    {
+      "title": "scikit-learn: load_digits (UCI Optical Recognition of Handwritten Digits)",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c7",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "pixels": {
+              "ref": "$data:cnn.pixels",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "DigitCards",
+          "slot": "panel",
+          "props": {
+            "gallery": "$data:cnn.gallery",
+            "reveal": 0,
+            "labels": {
+              "grid": "$t:cards.grid"
+            }
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.scans",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:cnn.nImages"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 0.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 1.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 4.0,
+          "dur": 0.8,
+          "tween": {
+            "gridT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2"
+        },
+        {
+          "id": "s2.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FlattenView",
+          "slot": "panel",
+          "props": {
+            "img": "$data:cnn.example.img8",
+            "shifted": "$data:cnn.example.img8Shifted",
+            "changed": "$data:cnn.example.changed",
+            "labels": {
+              "inputs": "$t:flat.inputs",
+              "neighbours": "$t:flat.neighbours",
+              "moved": "$t:flat.moved",
+              "changed": "$t:flat.changed"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 0.5,
+          "tween": {
+            "markT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s2.c2",
+          "offset": 1.0,
+          "dur": 2.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "flatT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s2.c3",
+          "offset": 0.6,
+          "dur": 1.0,
+          "tween": {
+            "shiftT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c4"
+        },
+        {
+          "id": "s3.c5",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "FilterSlide",
+          "slot": "panel",
+          "props": {
+            "img": "$data:cnn.example.img8",
+            "filter": "$data:cnn.edge.filter",
+            "map": "$data:cnn.edge.map",
+            "pos": 0,
+            "filterT": 0,
+            "labels": {
+              "image": "$t:slide.image",
+              "filter": "$t:slide.filter",
+              "map": "$t:slide.map",
+              "sum": "$t:slide.sum"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s3.c4",
+          "offset": 3.2,
+          "dur": 0.5,
+          "tween": {
+            "filterT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s3.c4",
+          "offset": 5.6,
+          "dur": 2.8,
+          "ease": "linear",
+          "tween": {
+            "pos": 10
+          }
+        },
+        {
+          "target": "s",
+          "at": "s3.c5",
+          "offset": 0.0,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "pos": 64
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c6",
+          "vars": {
+            "nFilters": {
+              "ref": "$data:cnn.nFilters",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s4.c7",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "FilterBank",
+          "slot": "panel",
+          "props": {
+            "filters": "$data:cnn.filters",
+            "maps": "$data:cnn.maps1",
+            "reveal": 0,
+            "labels": {
+              "filters": "$t:bank.filters",
+              "same": "$t:bank.same"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s4.c6",
+          "offset": 0.5,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s4.c7",
+          "offset": 0.8,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "shareT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PoolView",
+          "slot": "panel",
+          "props": {
+            "map": "$data:cnn.maps1.0",
+            "pooled": "$data:cnn.pooled1.0",
+            "maps2": [
+              "$data:cnn.maps2.4",
+              "$data:cnn.maps2.3",
+              "$data:cnn.maps2.9",
+              "$data:cnn.maps2.7"
+            ],
+            "labels": {
+              "map": "$t:pool.map",
+              "pooled": "$t:pool.pooled",
+              "layer2": "$t:pool.layer2"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 0.6,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "pos": 36
+          }
+        },
+        {
+          "target": "p",
+          "at": "s5.c8",
+          "offset": 5.0,
+          "dur": 0.8,
+          "tween": {
+            "layer2T": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c9",
+          "vars": {
+            "accCnn": {
+              "ref": "$data:cnn.accCnn",
+              "format": "percent1"
+            },
+            "paramsCnn": {
+              "ref": "$data:cnn.paramsCnn",
+              "format": "int"
+            },
+            "paramsDense": {
+              "ref": "$data:cnn.paramsDense",
+              "format": "int"
+            },
+            "accDense": {
+              "ref": "$data:cnn.accDense",
+              "format": "percent1"
+            }
+          }
+        },
+        {
+          "id": "s6.c10",
+          "hold": 1.2,
+          "vars": {
+            "accDenseShift": {
+              "ref": "$data:cnn.accDenseShift",
+              "format": "percent0"
+            },
+            "accCnnShift": {
+              "ref": "$data:cnn.accCnnShift",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "CnnResults",
+          "slot": "panel",
+          "props": {
+            "accCnn": "$data:cnn.accCnn",
+            "accDense": "$data:cnn.accDense",
+            "accCnnShift": "$data:cnn.accCnnShift",
+            "accDenseShift": "$data:cnn.accDenseShift",
+            "paramsCnn": "$data:cnn.paramsCnn",
+            "paramsDense": "$data:cnn.paramsDense",
+            "example": "$data:cnn.example",
+            "reveal": 0,
+            "labels": {
+              "cnn": "$t:res.cnn",
+              "dense": "$t:res.dense",
+              "weights": "$t:res.weights",
+              "unseen": "$t:res.unseen",
+              "shifted": "$t:res.shifted",
+              "reads": "$t:res.reads"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s6.c9",
+          "offset": 0.5,
+          "dur": 1.5,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s6.c10",
+          "offset": 2.6,
+          "dur": 1.5,
+          "ease": "outCubic",
+          "tween": {
+            "shiftT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s6.c10",
+          "offset": 5.0,
+          "dur": 0.6,
+          "tween": {
+            "exampleT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c11",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.uses.title",
+                "tag": "$t:card.uses.tag",
+                "body": "$t:card.uses.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.pre.title",
+                "tag": "$t:card.pre.tag",
+                "body": "$t:card.pre.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s7.c11",
+          "offset": 0.3,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s7.c11",
+          "offset": 5.0,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c12",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c13",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c12",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

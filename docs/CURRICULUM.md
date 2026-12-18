@@ -16,7 +16,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | 🟡 all three rendered (deliverables 17–19, awaiting review) · [batch-07-draft.md](scripts/batch-07-draft.md) |
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | ✅ all rendered (20–22, awaiting review) · [batch-08-draft.md](scripts/batch-08-draft.md) |
-| 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | ✅ scripts approved · normal distribution (23) and ROC curves (24) rendered, awaiting review · CNNs next · [batch-09-draft.md](scripts/batch-09-draft.md) |
+| 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | ✅ scripts approved · all three rendered (23–25), awaiting review · [batch-09-draft.md](scripts/batch-09-draft.md) |
 | 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ topics approved · scripts next |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -115,7 +115,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 41. The neuron, the perceptron and activation functions 🟡 (batch 6)
 42. Backpropagation 🟡 (batch 7)
 43. Optimisers: SGD, momentum, Adam ★ 🟡 (batch 8)
-44. Convolutional networks (CNNs) 🛠 (batch 9)
+44. Convolutional networks (CNNs) 🟡 (batch 9)
 45. Attention and transformers (with embeddings) ○ (batch 10)
 
 *Language models (4)*

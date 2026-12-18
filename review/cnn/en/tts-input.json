@@ -1,0 +1,59 @@
+{
+ "lesson": "ml.deep.cnn",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "An archive is digitising handwritten record cards. Each digit is a small grid of sixty-four pixels. Can a network read them?"
+  },
+  {
+   "id": "s2.c2",
+   "text": "A plain network flattens the image into one long row of numbers. It loses which pixels are neighbours."
+  },
+  {
+   "id": "s2.c3",
+   "text": "And move the digit one pixel to the right, and the network sees a completely different input."
+  },
+  {
+   "id": "s3.c4",
+   "text": "A convolutional network looks at small patches instead. A filter, a tiny three by three grid of weights, slides across the image."
+  },
+  {
+   "id": "s3.c5",
+   "text": "At each position, it multiplies and adds. Where the patch matches the filter's pattern, say a vertical edge, the output lights up."
+  },
+  {
+   "id": "s4.c6",
+   "text": "The network doesn't use hand-made filters. It learns eight of them during training, each picking out a different pattern."
+  },
+  {
+   "id": "s4.c7",
+   "text": "And the same filter is used everywhere in the image, so a pattern is found wherever it appears."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Pooling shrinks each map by keeping the strongest response in each small block. Later layers combine edges into loops, strokes and whole digits."
+  },
+  {
+   "id": "s6.c9",
+   "text": "On digits it hasn't seen, the convolutional network gets ninety-eight point five percent right, with two thousand six hundred and ninety-eight weights. A plain network with four thousand nine hundred and seventy weights gets the same: ninety-eight point five percent."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Shift every test digit by one pixel, and the plain network drops to forty-seven percent. The convolutional network drops less, to sixty-six percent."
+  },
+  {
+   "id": "s7.c11",
+   "text": "Convolutional networks work on images, video frames, audio and other grids. In practice, teams usually start from a network pretrained on millions of images and fine-tune it."
+  },
+  {
+   "id": "s8.c12",
+   "text": "Recap: filters slide across the image, the same weights find a pattern anywhere, pooling shrinks the maps, and layers build edges into shapes."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

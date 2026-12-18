@@ -26,7 +26,7 @@ MODEL = "gemini-3.8-flash"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 # Posting order (deliverables/<N>) → lesson folder.
 ORDER = ["kmeans", "linreg", "gd", "pr", "dtree", "leak", "pca", "logreg", "scaling", "overfit", "knn", "forest",
-         "cv", "cm", "gb", "neuron", "svm", "missing", "backprop", "nbayes", "encode", "optim", "normal", "roc"]
+         "cv", "cm", "gb", "neuron", "svm", "missing", "backprop", "nbayes", "encode", "optim", "normal", "roc", "cnn"]
 
 PROMPT = """You are checking the narration of an educational video against its script.
 First transcribe the audio word for word. Then compare the transcript with the script below and list
