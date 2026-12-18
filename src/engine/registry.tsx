@@ -37,6 +37,7 @@ import { AttnBars, EmbedMap, LinkGrid, MessageCard, QKVTable, TransformerView } 
 import { BranchScatter, CausalDiagram, PredictAction, TrialView } from "../components/charts/CausationParts";
 import { DepositChart, PenaltyScale, PenaltyView, StrengthCurve, WeightBars } from "../components/charts/RegularisationParts";
 import { CheckoutSplit, PMisreadings, ShuffleHist, TestGrid } from "../components/charts/HypothesisParts";
+import { LetterTrap, MergeSteps, ReviewCard, SubwordView, TokenCost, TokenIds, TwoOptions } from "../components/charts/TokeniseParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -157,6 +158,13 @@ export const REGISTRY: Record<string, Renderer> = {
   ShuffleHist: (p, c) => <ShuffleHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   PMisreadings: (p, c) => <PMisreadings {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   TestGrid: (p, c) => <TestGrid {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ReviewCard: (p, c) => <ReviewCard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TwoOptions: (p, c) => <TwoOptions {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SubwordView: (p, c) => <SubwordView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  MergeSteps: (p, c) => <MergeSteps {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TokenIds: (p, c) => <TokenIds {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TokenCost: (p, c) => <TokenCost {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LetterTrap: (p, c) => <LetterTrap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

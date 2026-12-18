@@ -1,0 +1,139 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Tokenisation",
+ "lesson.titleHighlight": "Tokenisation",
+ "category": "Deep learning",
+ "thumb.title": "How a model splits your words",
+ "thumb.highlight": "splits your words",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why text is split into tokens, and the trade-off between whole words, letters and subwords.",
+ "obj.2": "Describe how byte-pair encoding learns subword tokens by merging frequent pairs.",
+ "obj.3": "Explain why tokens matter in practice: cost and limits, other languages and numbers, letters, and matching tokenisers.",
+ "stage.hook": "The question",
+ "stage.definition": "Two simple options",
+ "stage.principle": "Subwords",
+ "stage.mechanism": "Learning the pieces",
+ "stage.configuration": "Tokens to numbers",
+ "stage.application": "Why it matters",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "rc.from": "GUEST REVIEW",
+ "rc.stars": "★★★★☆",
+ "rc.question": "A model only reads numbers",
+ "to.words": "WHOLE WORDS",
+ "to.letters": "SINGLE LETTERS",
+ "to.unknown": "UNKNOWN",
+ "to.tokens": "TOKENS",
+ "sw.title": "SUBWORD TOKENS",
+ "sw.split": "rare word, split into parts",
+ "sw.newTitle": "A NEW WORD:",
+ "ms.title": "MOST COMMON NEIGHBOURING PAIR, MERGED",
+ "ms.times": "times",
+ "ms.step": "MERGE",
+ "ms.total": "MERGES",
+ "ms.vocab": "TOKENS IN THE VOCABULARY",
+ "ms.cottage": "cottage",
+ "ti.title": "EACH TOKEN HAS AN ID",
+ "ti.reads": "WHAT THE MODEL READS",
+ "tc.en": "THE REVIEW IN ENGLISH",
+ "tc.de": "THE SAME REVIEW IN GERMAN",
+ "tc.price": "A PRICE",
+ "tc.tokens": "TOKENS",
+ "lt.sees": "WHAT THE MODEL SEES",
+ "lt.count": "How many r's?",
+ "lt.answer": "The letters are hidden inside the pieces. Answer:",
+ "lt.ours": "THE REVIEW AS OUR TOKENISER'S IDS",
+ "lt.wrong": "THE SAME IDS, READ WITH ANOTHER TOKENISER",
+ "s1.label": "The question",
+ "s1.title": "Tokenisation",
+ "s1.highlight": "Tokenisation",
+ "s1.c1": {
+  "say": "A holiday cottage company wants a model to read thousands of guest reviews. But a model only works with numbers. So first, the text has to be cut into pieces, called tokens.",
+  "emphasis": [
+   "tokens"
+  ]
+ },
+ "s2.label": "Two simple options",
+ "s2.title": "Words or letters?",
+ "s2.highlight": "Words or letters?",
+ "s2.c2": {
+  "say": "One option is whole words. But any word the model hasn't seen, like \"unbookable\", is unknown. Another is single letters: nothing is unknown, but this review becomes {nChars} tokens long.",
+  "emphasis": [
+   "unknown"
+  ]
+ },
+ "s3.label": "Subwords",
+ "s3.title": "Somewhere in between",
+ "s3.highlight": "in between",
+ "s3.c3": {
+  "say": "Modern models sit in between. Common words stay whole, and rarer words split into familiar parts: \"unreliable\" becomes \"un\" and \"reliable\".",
+  "emphasis": [
+   "familiar parts"
+  ]
+ },
+ "s4.label": "Learning the pieces",
+ "s4.title": "Byte-pair encoding",
+ "s4.highlight": "Byte-pair",
+ "s4.c4": {
+  "say": "The pieces are learned from text. Start with single letters. Find the pair that appears side by side most often, and merge it into a new token. Repeat: here, {nMerges} times, and in large models, tens of thousands. This is byte-pair encoding.",
+  "emphasis": [
+   "merge it into a new token"
+  ]
+ },
+ "s5.label": "Tokens to numbers",
+ "s5.title": "From tokens to numbers",
+ "s5.highlight": "numbers",
+ "s5.c5": {
+  "say": "Each token has a number in the vocabulary. The review becomes a list of {nTokens} numbers, and that's what the model actually reads.",
+  "emphasis": [
+   "what the model actually reads"
+  ]
+ },
+ "s6.label": "Why it matters",
+ "s6.title": "Tokens cost money",
+ "s6.highlight": "cost money",
+ "s6.c6": {
+  "say": "Tokens matter in practice. Models are priced and limited by tokens, not words. And a tokeniser trained mostly on English splits numbers, and other languages, into more pieces: the same review in German takes {nDe} tokens instead of {nEn}.",
+  "emphasis": [
+   "{nDe} tokens instead of {nEn}"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Tokens, not letters",
+ "s7.highlight": "not letters",
+ "s7.c7": {
+  "say": "Watch out: the model sees tokens, not letters. \"Strawberry\" arrives as {nStraw} pieces, so counting its r's is surprisingly hard.",
+  "emphasis": [
+   "surprisingly hard"
+  ]
+ },
+ "s7.c8": {
+  "say": "And always use the tokeniser that came with the model. The same numbers mean something completely different in another vocabulary.",
+  "emphasis": [
+   "the tokeniser that came with the model"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Text is split into tokens, then into numbers",
+ "s8.i2": "Subwords: common words whole, rare words in parts",
+ "s8.i3": "Byte-pair encoding learns the pieces from data",
+ "s8.i4": "Tokens decide cost and limits; match the tokeniser",
+ "s8.c9": {
+  "say": "Recap: text is split into tokens before a model reads it. Subwords balance vocabulary size against length, byte-pair encoding learns them from data, and tokens decide cost and limits.",
+  "emphasis": [
+   "byte-pair encoding"
+  ]
+ },
+ "s8.c10": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "How a model splits your words.\n\nA holiday cottage company wants a model to read thousands of guest reviews. But a model only works with numbers, so first the text is cut into pieces called tokens.\n\n→ Whole words? Any word the model hasn't seen, like \"unbookable\", becomes unknown. Single letters? Nothing is unknown, but one 53-character review becomes 53 tokens\n→ Modern models use subwords: common words stay whole, rare words split into familiar parts. \"unreliable\" → \"un\" + \"reliable\"; \"unbookable\" → \"un\" + \"book\" + \"able\"\n→ Byte-pair encoding learns the pieces: start from single letters, merge the most frequent neighbouring pair into a new token, and repeat. Here, the first merge is t + h → th, and 587 merges give a vocabulary of 646 tokens. Large models use tens of thousands or more\n→ Each token has an ID, so the review becomes a list of 13 numbers. That's what the model reads\n→ Models are priced and limited by tokens, not words. A tokeniser trained mostly on English splits other languages and numbers into more pieces: the same review in German takes 30 tokens instead of 13, and \"£1,249.99\" takes 9\n→ The model sees tokens, not letters: \"strawberry\" arrives as s · tra · w · berry, which is why counting its r's is surprisingly hard\n→ Always use the tokeniser that came with the model: the same IDs mean something else in another vocabulary\n\nIllustrative data, real method: the tokeniser was trained for this video with byte-pair encoding on 4,200 made-up reviews (4,000 English, 200 German). Its splits won't match any commercial model's exactly.\n\n#MachineLearning #NLP #LLM #Tokenisation #MLEngineering #Apprenticeship"
+}

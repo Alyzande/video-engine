@@ -1,0 +1,47 @@
+{
+ "lesson": "ml.deep.tokenise",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A holiday cottage company wants a model to read thousands of guest reviews. But a model only works with numbers. So first, the text has to be cut into pieces, called tokens."
+  },
+  {
+   "id": "s2.c2",
+   "text": "One option is whole words. But any word the model hasn't seen, like \"unbookable\", is unknown. Another is single letters: nothing is unknown, but this review becomes fifty-three tokens long."
+  },
+  {
+   "id": "s3.c3",
+   "text": "Modern models sit in between. Common words stay whole, and rarer words split into familiar parts: \"unreliable\" becomes \"un\" and \"reliable\"."
+  },
+  {
+   "id": "s4.c4",
+   "text": "The pieces are learned from text. Start with single letters. Find the pair that appears side by side most often, and merge it into a new token. Repeat: here, five hundred and eighty-seven times, and in large models, tens of thousands. This is byte-pair encoding."
+  },
+  {
+   "id": "s5.c5",
+   "text": "Each token has a number in the vocabulary. The review becomes a list of thirteen numbers, and that's what the model actually reads."
+  },
+  {
+   "id": "s6.c6",
+   "text": "Tokens matter in practice. Models are priced and limited by tokens, not words. And a tokeniser trained mostly on English splits numbers, and other languages, into more pieces: the same review in German takes thirty tokens instead of thirteen."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out: the model sees tokens, not letters. \"Strawberry\" arrives as four pieces, so counting its r's is surprisingly hard."
+  },
+  {
+   "id": "s7.c8",
+   "text": "And always use the tokeniser that came with the model. The same numbers mean something completely different in another vocabulary."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Recap: text is split into tokens before a model reads it. Subwords balance vocabulary size against length, byte-pair encoding learns them from data, and tokens decide cost and limits."
+  },
+  {
+   "id": "s8.c10",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

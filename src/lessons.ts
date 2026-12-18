@@ -68,6 +68,9 @@ import regularisationLesson from "../lessons/regularisation/regularisation.lesso
 import hypothesisData from "../data/generated/hypothesis.json";
 import hypothesisEn from "../i18n/en/hypothesis.json";
 import hypothesisLesson from "../lessons/hypothesis/hypothesis.lesson.json";
+import tokeniseData from "../data/generated/tokenise.json";
+import tokeniseEn from "../i18n/en/tokenise.json";
+import tokeniseLesson from "../lessons/tokenise/tokenise.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -250,6 +253,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: hypothesisLesson,
     data: { hypothesis: hypothesisData },
     strings: { en: hypothesisEn as Strings },
+  },
+  "ml.deep.tokenise": {
+    lesson: tokeniseLesson,
+    data: { tokenise: tokeniseData },
+    strings: { en: tokeniseEn as Strings },
   },
 };
 

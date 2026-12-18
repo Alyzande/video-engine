@@ -1,0 +1,531 @@
+{
+  "id": "ml.deep.tokenise",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "tokenise": "data/generated/tokenise.json"
+  },
+  "references": [
+    {
+      "title": "Sennrich, Haddow and Birch (2016), Neural machine translation of rare words with subword units, ACL",
+      "url": "https://aclanthology.org/P16-1162/"
+    },
+    {
+      "title": "Petrov et al. (2023), Language model tokenizers introduce unfairness between languages, NeurIPS",
+      "url": "https://arxiv.org/abs/2305.15425"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "ReviewCard",
+          "slot": "panel",
+          "props": {
+            "review": "$data:tokenise.review",
+            "reveal": 0,
+            "labels": {
+              "from": "$t:rc.from",
+              "stars": "$t:rc.stars",
+              "question": "$t:rc.question"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s1.c1",
+          "offset": 0.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s1.c1",
+          "offset": 4.8,
+          "dur": 0.6,
+          "tween": {
+            "questionT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.0,
+          "vars": {
+            "nChars": {
+              "ref": "$data:tokenise.nChars",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "TwoOptions",
+          "slot": "panel",
+          "props": {
+            "words": "$data:tokenise.reviewWords",
+            "known": "$data:tokenise.reviewWordKnown",
+            "newWord": "$data:tokenise.newWord",
+            "chars": "$data:tokenise.chars",
+            "labels": {
+              "words": "$t:to.words",
+              "letters": "$t:to.letters",
+              "unknown": "$t:to.unknown",
+              "tokens": "$t:to.tokens"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s2.c2",
+          "offset": 0.5,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "wordT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s2.c2",
+          "offset": 7.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "charT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SubwordView",
+          "slot": "panel",
+          "props": {
+            "tokens": "$data:tokenise.tokens",
+            "ends": "$data:tokenise.tokenEnd",
+            "newWord": "$data:tokenise.newWord",
+            "newTokens": "$data:tokenise.newTokens",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:sw.title",
+              "split": "$t:sw.split",
+              "newTitle": "$t:sw.newTitle"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s3.c3",
+          "offset": 5.0,
+          "dur": 0.8,
+          "tween": {
+            "newT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "nMerges": {
+              "ref": "$data:tokenise.nMerges",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MergeSteps",
+          "slot": "panel",
+          "props": {
+            "merges": "$data:tokenise.firstMerges",
+            "nMerges": "$data:tokenise.nMerges",
+            "vocabSize": "$data:tokenise.vocabSize",
+            "cottageStep": "$data:tokenise.cottageStep",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:ms.title",
+              "times": "$t:ms.times",
+              "step": "$t:ms.step",
+              "total": "$t:ms.total",
+              "vocab": "$t:ms.vocab",
+              "cottage": "$t:ms.cottage"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 4.0,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 11.0,
+          "dur": 0.6,
+          "tween": {
+            "totalT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.2,
+          "vars": {
+            "nTokens": {
+              "ref": "$data:tokenise.nTokens",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TokenIds",
+          "slot": "panel",
+          "props": {
+            "tokens": "$data:tokenise.tokens",
+            "ends": "$data:tokenise.tokenEnd",
+            "ids": "$data:tokenise.ids",
+            "labels": {
+              "title": "$t:ti.title",
+              "reads": "$t:ti.reads"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "idT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s5.c5",
+          "offset": 3.5,
+          "dur": 0.6,
+          "tween": {
+            "listT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2,
+          "vars": {
+            "nDe": {
+              "ref": "$data:tokenise.nDe",
+              "format": "int"
+            },
+            "nEn": {
+              "ref": "$data:tokenise.nEn",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "TokenCost",
+          "slot": "panel",
+          "props": {
+            "en": "$data:tokenise.tokens",
+            "enEnds": "$data:tokenise.tokenEnd",
+            "de": "$data:tokenise.germanTokens",
+            "deEnds": "$data:tokenise.germanEnd",
+            "price": "$data:tokenise.priceTokens",
+            "labels": {
+              "en": "$t:tc.en",
+              "de": "$t:tc.de",
+              "price": "$t:tc.price",
+              "tokens": "$t:tc.tokens"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 1.2,
+          "ease": "linear",
+          "tween": {
+            "enT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s6.c6",
+          "offset": 9.0,
+          "dur": 1.0,
+          "ease": "linear",
+          "tween": {
+            "priceT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s6.c6",
+          "offset": 11.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "deT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "vars": {
+            "nStraw": {
+              "ref": "$data:tokenise.nStraw",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s7.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "l": {
+          "type": "LetterTrap",
+          "slot": "panel",
+          "props": {
+            "word": "$data:tokenise.letters",
+            "pieces": "$data:tokenise.letterTokens",
+            "nR": "$data:tokenise.nR",
+            "ids": "$data:tokenise.ids",
+            "misread": "$data:tokenise.misread",
+            "reveal": 0,
+            "labels": {
+              "sees": "$t:lt.sees",
+              "count": "$t:lt.count",
+              "answer": "$t:lt.answer",
+              "ours": "$t:lt.ours",
+              "wrong": "$t:lt.wrong"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "l",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.2,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s7.c7",
+          "offset": 5.0,
+          "dur": 0.6,
+          "tween": {
+            "countT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s7.c8",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "wrongT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c9",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c10",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c9",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
