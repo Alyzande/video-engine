@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Attention and transformers",
+ "lesson.titleHighlight": "Attention",
+ "category": "Deep learning",
+ "thumb.title": "How a model knows what 'it' means",
+ "thumb.highlight": "'it' means",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain embeddings as lists of numbers that place similar words close together.",
+ "obj.2": "Describe attention as a weighted blend, with queries, keys and values producing the weights.",
+ "obj.3": "Outline a transformer (stacked attention and small networks, several heads) and its main limits.",
+ "stage.hook": "The question",
+ "stage.definition": "Words as numbers",
+ "stage.principle": "The problem",
+ "stage.mechanism": "Attention",
+ "stage.configuration": "Queries, keys and values",
+ "stage.application": "The transformer",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "msg.from": "REPAIR REQUEST",
+ "msg.question": "WHICH THING IS \"IT\"?",
+ "map.heating": "HEATING",
+ "map.water": "WATER",
+ "map.openings": "OPENINGS",
+ "map.rooms": "ROOMS",
+ "map.vector": "boiler =",
+ "map.after": "● \"it\" after attention: pulled towards \"boiler\"",
+ "map.note": "Real models use hundreds of numbers per word",
+ "bars.title": "WHERE \"IT\" LOOKS",
+ "qkv.query": "QUERY FROM \"it\"",
+ "qkv.key": "KEY",
+ "qkv.score": "SCORE",
+ "qkv.weight": "WEIGHT",
+ "qkv.others": "7 OTHER WORDS",
+ "qkv.blend": "→ BLEND THE VALUES BY THESE WEIGHTS",
+ "qkv.formula": "SCORE = QUERY · KEY ÷ √3, THEN WEIGHTS ADD UP TO 100%",
+ "tf.input": "WORDS → EMBEDDINGS",
+ "tf.attention": "ATTENTION",
+ "tf.network": "NETWORK",
+ "tf.head": "HEAD",
+ "tf.urgent": "URGENT",
+ "tf.refers": "WHAT IT MEANS",
+ "tf.where": "WHERE",
+ "tf.wrong": "WHAT'S WRONG",
+ "tf.heating": "HEATING ENGINEER",
+ "tf.plumber": "PLUMBER",
+ "tf.electrician": "ELECTRICIAN",
+ "tf.carpenter": "CARPENTER",
+ "grid.words": "WORDS",
+ "grid.links": "LINKS",
+ "grid.pre": "In practice: start from a pretrained model,\nthen fine-tune it on your own messages",
+ "s1.label": "The question",
+ "s1.title": "Attention and transformers",
+ "s1.highlight": "Attention",
+ "s1.c1": {
+  "say": "A housing association gets thousands of repair requests a week. A model reads each one and sends it to the right trade. But take this one: what does \"it\" mean?",
+  "emphasis": [
+   "what does \"it\" mean"
+  ]
+ },
+ "s2.label": "Words as numbers",
+ "s2.title": "Embeddings",
+ "s2.highlight": "Embeddings",
+ "s2.c2": {
+  "say": "First, each word becomes a list of numbers, called an embedding. The model learns these so that words used in similar ways end up close together.",
+  "emphasis": [
+   "close together"
+  ]
+ },
+ "s3.label": "The problem",
+ "s3.title": "Context matters",
+ "s3.highlight": "Context",
+ "s3.c3": {
+  "say": "But a word on its own isn't enough. \"It\" could be the boiler, the window or the door. The meaning comes from the rest of the message.",
+  "emphasis": [
+   "the rest of the message"
+  ]
+ },
+ "s4.label": "Attention",
+ "s4.title": "Where each word looks",
+ "s4.highlight": "looks",
+ "s4.c4": {
+  "say": "Attention lets each word look at every other word and decide how much to listen. Here, \"it\" gives {wBoiler} of its attention to \"boiler\".",
+  "emphasis": [
+   "how much to listen"
+  ]
+ },
+ "s4.c5": {
+  "say": "Its new embedding is a blend of the words it attends to, so \"it\" now carries the meaning of \"boiler\".",
+  "emphasis": [
+   "a blend"
+  ]
+ },
+ "s5.label": "Queries, keys and values",
+ "s5.title": "Queries, keys, values",
+ "s5.highlight": "keys",
+ "s5.c6": {
+  "say": "Under the hood, each word asks a question, called a query. Every word shows a key. Where a query matches a key, the score is high, and that word's value is passed on.",
+  "emphasis": [
+   "query matches a key"
+  ]
+ },
+ "s6.label": "The transformer",
+ "s6.title": "Stack it up",
+ "s6.highlight": "Stack",
+ "s6.c7": {
+  "say": "A transformer stacks these attention layers, with small networks in between. Several heads run side by side, each looking for a different kind of link.",
+  "emphasis": [
+   "Several heads"
+  ]
+ },
+ "s6.c8": {
+  "say": "For this message, it picks a heating engineer and marks the job urgent.",
+  "emphasis": [
+   "heating engineer"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Costs and caveats",
+ "s7.highlight": "caveats",
+ "s7.c9": {
+  "say": "Watch out: every word looks at every other word, so the work grows with the square of the length. And attention weights hint at what the model used, but they're not a full explanation.",
+  "emphasis": [
+   "the square of the length"
+  ]
+ },
+ "s7.c10": {
+  "say": "In practice, teams start from a model pretrained on huge amounts of text and fine-tune it on their own messages.",
+  "emphasis": [
+   "pretrained"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Embeddings turn words into numbers",
+ "s8.i2": "Attention: each word borrows meaning from others",
+ "s8.i3": "Queries match keys; values are blended",
+ "s8.i4": "Transformers stack many attention layers",
+ "s8.c11": {
+  "say": "Recap: embeddings turn words into numbers, attention lets each word borrow meaning from the others, and transformers stack many attention layers.",
+  "emphasis": [
+   "borrow meaning"
+  ]
+ },
+ "s8.c12": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "How a model knows what \"it\" means.\n\nA housing association gets thousands of repair requests a week, and a model sends each one to the right trade. Take: \"The boiler in the kitchen is leaking and it keeps banging.\" What does \"it\" mean?\n\n→ Embeddings: each word becomes a list of numbers. The model learns them so that words used in similar ways sit close together (boiler, radiator, heating; leak, drip, damp)\n→ A word on its own isn't enough: \"it\" could be the boiler, the window or the door. The meaning comes from context\n→ Attention: each word looks at every other word and decides how much to listen. Here \"it\" gives 65% of its attention to \"boiler\", and its new embedding is a blend weighted that way\n→ Under the hood: each word sends a query, every word shows a key; query · key gives a score, softmax turns the scores into weights that add up to 1, and the words' values are blended by those weights\n→ A transformer stacks attention layers with small networks in between. Several heads run side by side, each looking for a different kind of link (what \"it\" means, where, what's wrong)\n→ Watch out: every word attends to every other word, so the work grows with the square of the length (1,000 words → 1,000,000 links). Attention weights hint at what the model used, but aren't a full explanation\n→ In practice: start from a model pretrained on huge amounts of text and fine-tune it on your own messages\n\nIllustrative numbers. The word positions, keys and query are set by hand to show the mechanism; the weights are computed from them with the standard formula (softmax of query · key ÷ √d). No model was trained for this video.\n\n#DeepLearning #Transformers #NLP #MachineLearning #Housing #MLEngineering #Apprenticeship"
+}

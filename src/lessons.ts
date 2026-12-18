@@ -56,6 +56,9 @@ import cnnLesson from "../lessons/cnn/cnn.lesson.json";
 import imbalanceData from "../data/generated/imbalance.json";
 import imbalanceEn from "../i18n/en/imbalance.json";
 import imbalanceLesson from "../lessons/imbalance/imbalance.lesson.json";
+import attentionData from "../data/generated/attention.json";
+import attentionEn from "../i18n/en/attention.json";
+import attentionLesson from "../lessons/attention/attention.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -218,6 +221,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: imbalanceLesson,
     data: { imbalance: imbalanceData },
     strings: { en: imbalanceEn as Strings },
+  },
+  "ml.deep.attention": {
+    lesson: attentionLesson,
+    data: { attention: attentionData },
+    strings: { en: attentionEn as Strings },
   },
 };
 

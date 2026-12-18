@@ -1,0 +1,137 @@
+1
+00:00:00,267 --> 00:00:04,600
+A housing association gets
+thousands of repair requests a week.
+
+2
+00:00:04,600 --> 00:00:08,400
+A model reads each one and
+sends it to the right trade.
+
+3
+00:00:08,400 --> 00:00:11,667
+But take this one: what does "it" mean?
+
+4
+00:00:12,433 --> 00:00:16,567
+First, each word becomes a list
+of numbers, called an embedding.
+
+5
+00:00:16,567 --> 00:00:22,333
+The model learns these so that words used
+in similar ways end up close together.
+
+6
+00:00:23,300 --> 00:00:25,433
+But a word on its own isn't enough.
+
+7
+00:00:25,433 --> 00:00:28,400
+"It" could be the boiler,
+the window or the door.
+
+8
+00:00:28,400 --> 00:00:31,867
+The meaning comes from
+the rest of the message.
+
+9
+00:00:32,833 --> 00:00:38,600
+Attention lets each word look at every
+other word and decide how much to listen.
+
+10
+00:00:38,600 --> 00:00:42,433
+Here, "it" gives 65% of
+its attention to "boiler".
+
+11
+00:00:42,433 --> 00:00:45,967
+Its new embedding is a blend
+of the words it attends to,
+
+12
+00:00:45,967 --> 00:00:49,367
+so "it" now carries the
+meaning of "boiler".
+
+13
+00:00:50,533 --> 00:00:54,600
+Under the hood, each word asks
+a question, called a query.
+
+14
+00:00:54,600 --> 00:00:56,200
+Every word shows a key.
+
+15
+00:00:56,200 --> 00:01:02,600
+Where a query matches a key, the score is
+high, and that word's value is passed on.
+
+16
+00:01:03,967 --> 00:01:08,667
+A transformer stacks these attention
+layers, with small networks in between.
+
+17
+00:01:08,667 --> 00:01:13,467
+Several heads run side by side, each
+looking for a different kind of link.
+
+18
+00:01:13,467 --> 00:01:18,367
+For this message, it picks a heating
+engineer and marks the job urgent.
+
+19
+00:01:19,533 --> 00:01:22,500
+Watch out: every word
+looks at every other word,
+
+20
+00:01:22,500 --> 00:01:25,467
+so the work grows with
+the square of the length.
+
+21
+00:01:25,467 --> 00:01:28,567
+And attention weights hint
+at what the model used,
+
+22
+00:01:28,567 --> 00:01:30,933
+but they're not a full explanation.
+
+23
+00:01:30,933 --> 00:01:31,700
+In practice,
+
+24
+00:01:31,700 --> 00:01:36,833
+teams start from a model pretrained on
+huge amounts of text and fine-tune it on
+
+25
+00:01:36,833 --> 00:01:38,700
+their own messages.
+
+26
+00:01:39,867 --> 00:01:42,833
+Recap: embeddings turn words into numbers,
+
+27
+00:01:42,833 --> 00:01:46,767
+attention lets each word
+borrow meaning from the others,
+
+28
+00:01:46,767 --> 00:01:50,467
+and transformers stack
+many attention layers.
+
+29
+00:01:50,467 --> 00:01:53,500
+Follow for more machine
+learning, visualised.

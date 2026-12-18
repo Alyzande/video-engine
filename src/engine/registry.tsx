@@ -33,6 +33,7 @@ import { MessageFeed, SmoothView, WordShares, WordTug } from "../components/char
 import { ValleyView } from "../components/charts/OptimParts";
 import { BellHist, NudgeWalks, SkewHist } from "../components/charts/NormalParts";
 import { PairsView, RocPlot, ScoreHist } from "../components/charts/RocParts";
+import { AttnBars, EmbedMap, LinkGrid, MessageCard, QKVTable, TransformerView } from "../components/charts/AttentionParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -135,6 +136,12 @@ export const REGISTRY: Record<string, Renderer> = {
   SectionGrid: (p, c) => <SectionGrid {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   MetricBars: (p, c) => <MetricBars {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SplitCompare: (p, c) => <SplitCompare {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  MessageCard: (p, c) => <MessageCard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  EmbedMap: (p, c) => <EmbedMap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  AttnBars: (p, c) => <AttnBars {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  QKVTable: (p, c) => <QKVTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TransformerView: (p, c) => <TransformerView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LinkGrid: (p, c) => <LinkGrid {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

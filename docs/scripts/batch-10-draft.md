@@ -183,7 +183,7 @@ New sectors this batch, to keep the range wide: rail maintenance (track faults),
 3. Attention: numbers are illustrative (no model trained); the post says so.
 4. Attention: keep every scene, including queries, keys and values.
 5. Correlation vs causation: the trial is simulated and presented as made-up data.
-6. Batch 11 topics: not yet confirmed.
+6. Batch 11 approved: regularisation, hypothesis tests and p-values, tokenisation.
 
 ## Original questions
 

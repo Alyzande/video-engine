@@ -1,0 +1,575 @@
+{
+  "id": "ml.deep.attention",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "attention": "data/generated/attention.json"
+  },
+  "references": [
+    {
+      "title": "Vaswani et al. (2017), Attention is all you need, NeurIPS",
+      "url": "https://arxiv.org/abs/1706.03762"
+    },
+    {
+      "title": "Mikolov et al. (2013), Efficient estimation of word representations in vector space",
+      "url": "https://arxiv.org/abs/1301.3781"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MessageCard",
+          "slot": "panel",
+          "props": {
+            "words": "$data:attention.message",
+            "it": "$data:attention.it",
+            "reveal": 0,
+            "labels": {
+              "from": "$t:msg.from",
+              "question": "$t:msg.question"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s1.c1",
+          "offset": 1.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s1.c1",
+          "offset": 8.6,
+          "dur": 0.6,
+          "tween": {
+            "qT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "EmbedMap",
+          "slot": "panel",
+          "props": {
+            "map": "$data:attention.map",
+            "clusters": "$data:attention.clusters",
+            "itBefore": "$data:attention.itBefore",
+            "itAfter": "$data:attention.itAfter",
+            "embedBoiler": "$data:attention.embedBoiler",
+            "labels": {
+              "heating": "$t:map.heating",
+              "water": "$t:map.water",
+              "openings": "$t:map.openings",
+              "rooms": "$t:map.rooms",
+              "vector": "$t:map.vector",
+              "after": "$t:map.after",
+              "note": "$t:map.note"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s2.c2",
+          "offset": 1.5,
+          "dur": 0.6,
+          "tween": {
+            "vecT": 1
+          }
+        },
+        {
+          "target": "e",
+          "at": "s2.c2",
+          "offset": 5.0,
+          "dur": 1.5,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "EmbedMap",
+          "slot": "panel",
+          "props": {
+            "map": "$data:attention.map",
+            "clusters": "$data:attention.clusters",
+            "itBefore": "$data:attention.itBefore",
+            "itAfter": "$data:attention.itAfter",
+            "embedBoiler": "$data:attention.embedBoiler",
+            "labels": {
+              "heating": "$t:map.heating",
+              "water": "$t:map.water",
+              "openings": "$t:map.openings",
+              "rooms": "$t:map.rooms",
+              "vector": "$t:map.vector",
+              "after": "$t:map.after",
+              "note": "$t:map.note"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s3.c3",
+          "offset": 2.4,
+          "dur": 0.8,
+          "tween": {
+            "itT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "vars": {
+            "wBoiler": {
+              "ref": "$data:attention.wBoiler",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s4.c5",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "AttnBars",
+          "slot": "panel",
+          "props": {
+            "words": "$data:attention.message",
+            "weights": "$data:attention.weights",
+            "it": "$data:attention.it",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:bars.title"
+            }
+          }
+        },
+        "e": {
+          "type": "EmbedMap",
+          "slot": "panel",
+          "props": {
+            "map": "$data:attention.map",
+            "clusters": "$data:attention.clusters",
+            "itBefore": "$data:attention.itBefore",
+            "itAfter": "$data:attention.itAfter",
+            "embedBoiler": "$data:attention.embedBoiler",
+            "labels": {
+              "heating": "$t:map.heating",
+              "water": "$t:map.water",
+              "openings": "$t:map.openings",
+              "rooms": "$t:map.rooms",
+              "vector": "$t:map.vector",
+              "after": "$t:map.after",
+              "note": "$t:map.note"
+            },
+            "itT": 1,
+            "opacity": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s4.c4",
+          "offset": 1.0,
+          "dur": 2.5,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s4.c5",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "e",
+          "at": "s4.c5",
+          "offset": 0.4,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "e",
+          "at": "s4.c5",
+          "offset": 1.4,
+          "dur": 2.4,
+          "ease": "inOutCubic",
+          "tween": {
+            "moveT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c6",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "q": {
+          "type": "QKVTable",
+          "slot": "panel",
+          "props": {
+            "words": "$data:attention.message",
+            "query": "$data:attention.query",
+            "keys": "$data:attention.keys",
+            "scores": "$data:attention.scores",
+            "weights": "$data:attention.weights",
+            "rows": [
+              1,
+              4,
+              6,
+              3
+            ],
+            "labels": {
+              "query": "$t:qkv.query",
+              "key": "$t:qkv.key",
+              "score": "$t:qkv.score",
+              "weight": "$t:qkv.weight",
+              "others": "$t:qkv.others",
+              "blend": "$t:qkv.blend",
+              "formula": "$t:qkv.formula"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "q",
+          "at": "s5.c6",
+          "offset": 2.6,
+          "dur": 0.5,
+          "tween": {
+            "queryT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s5.c6",
+          "offset": 4.8,
+          "dur": 0.5,
+          "tween": {
+            "keyT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s5.c6",
+          "offset": 7.2,
+          "dur": 0.5,
+          "tween": {
+            "scoreT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s5.c6",
+          "offset": 8.4,
+          "dur": 0.5,
+          "tween": {
+            "weightT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s5.c6",
+          "offset": 10.0,
+          "dur": 0.5,
+          "tween": {
+            "blendT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c7"
+        },
+        {
+          "id": "s6.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TransformerView",
+          "slot": "panel",
+          "props": {
+            "heads": "$data:attention.heads",
+            "trades": "$data:attention.trades",
+            "labels": {
+              "input": "$t:tf.input",
+              "attention": "$t:tf.attention",
+              "network": "$t:tf.network",
+              "head": "$t:tf.head",
+              "urgent": "$t:tf.urgent",
+              "refers": "$t:tf.refers",
+              "where": "$t:tf.where",
+              "wrong": "$t:tf.wrong",
+              "heating": "$t:tf.heating",
+              "plumber": "$t:tf.plumber",
+              "electrician": "$t:tf.electrician",
+              "carpenter": "$t:tf.carpenter"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s6.c7",
+          "offset": 0.4,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "stackT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c7",
+          "offset": 5.2,
+          "dur": 2.4,
+          "ease": "linear",
+          "tween": {
+            "headsT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c8",
+          "offset": 0.6,
+          "dur": 0.8,
+          "tween": {
+            "outT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c9"
+        },
+        {
+          "id": "s7.c10",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "LinkGrid",
+          "slot": "panel",
+          "props": {
+            "lengths": "$data:attention.lengths",
+            "n": 10,
+            "labels": {
+              "words": "$t:grid.words",
+              "links": "$t:grid.links",
+              "pre": "$t:grid.pre"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s7.c9",
+          "offset": 1.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s7.c9",
+          "offset": 2.0,
+          "dur": 3.0,
+          "ease": "inOutCubic",
+          "tween": {
+            "n": 100
+          }
+        },
+        {
+          "target": "g",
+          "at": "s7.c10",
+          "offset": 0.4,
+          "dur": 0.6,
+          "tween": {
+            "preT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c11",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c12",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c11",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
