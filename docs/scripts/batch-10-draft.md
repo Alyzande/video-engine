@@ -176,7 +176,16 @@ New sectors this batch, to keep the range wide: rail maintenance (track faults),
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Sectors approved: rail track maintenance (imbalanced classes), a housing association's repair requests (attention and transformers), council library branches (correlation vs causation).
+2. Imbalanced classes: leave SMOTE out.
+3. Attention: numbers are illustrative (no model trained); the post says so.
+4. Attention: keep every scene, including queries, keys and values.
+5. Correlation vs causation: the trial is simulated and presented as made-up data.
+6. Batch 11 topics: not yet confirmed.
+
+## Original questions
 
 1. **Sectors:** rail track maintenance (imbalanced classes), a housing association's repair requests (attention and transformers) and council library branches (correlation vs causation). Happy with these?
 2. **Imbalanced classes, scene 5:** I name three fixes (class weights, resampling, threshold) but only show the numbers for class weights, to keep it short. Mention SMOTE (making synthetic faults) by name, or leave it out?
