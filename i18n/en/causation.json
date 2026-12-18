@@ -1,0 +1,175 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Correlation vs causation",
+ "lesson.titleHighlight": "causation",
+ "category": "Maths and statistics",
+ "thumb.title": "More staff, more complaints?",
+ "thumb.highlight": "more complaints?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a correlation between two measures does not show that one causes the other.",
+ "obj.2": "Recognise a confounder and compare like with like, or adjust for it in a model.",
+ "obj.3": "Explain why a randomised trial is the strongest test of what a change really does.",
+ "stage.hook": "The question",
+ "stage.definition": "A hidden factor",
+ "stage.principle": "Like with like",
+ "stage.mechanism": "Predicting isn't acting",
+ "stage.configuration": "Other traps",
+ "stage.application": "The fair test",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "sc.x": "STAFF ON DUTY",
+ "sc.y": "COMPLAINTS A MONTH",
+ "sc.yRate": "COMPLAINTS PER 1,000 VISITS",
+ "sc.r": "r",
+ "sc.quiet": "QUIET",
+ "sc.medium": "MEDIUM",
+ "sc.busy": "BUSY",
+ "sc.week": "visits/wk",
+ "dg.visits": "Visitors",
+ "dg.staff": "Staff",
+ "dg.complaints": "Complaints",
+ "dg.together": "MOVE TOGETHER",
+ "dg.effect": "MORE STAFF → FEWER",
+ "dg.hidden": "Building age?",
+ "dg.hiddenNote": "NOT MEASURED",
+ "dg.up": "DRIVES",
+ "pa.explains": "STAFF ALONE EXPLAINS",
+ "pa.cut": "Cut one member of staff",
+ "pa.model": "THE MODEL EXPECTS",
+ "pa.real": "WHAT REALLY HAPPENS",
+ "pa.perMonth": "COMPLAINTS A MONTH",
+ "card.reverse.title": "Reverse cause",
+ "card.reverse.tag": "WHICH WAY?",
+ "card.reverse.body": "Complaints may be why staff were added, not the other way round",
+ "card.chance.title": "Pure chance",
+ "card.chance.tag": "TOO MANY TESTS",
+ "card.chance.body": "Compare hundreds of measures and some will line up by luck",
+ "tr.extra": "EXTRA STAFF",
+ "tr.usual": "USUAL STAFF",
+ "tr.visits": "visits/wk",
+ "tr.change": "CHANGE IN COMPLAINTS A MONTH",
+ "tr.diff": "EFFECT:",
+ "tr.perBranch": "A MONTH",
+ "s1.label": "The question",
+ "s1.title": "Correlation vs causation",
+ "s1.highlight": "causation",
+ "s1.c1": {
+  "say": "A council looks at its {n} library branches. The ones with more staff get more complaints: the correlation is {r}. Should it cut staff?",
+  "emphasis": [
+   "Should it cut staff?"
+  ]
+ },
+ "s2.label": "A hidden factor",
+ "s2.title": "The confounder",
+ "s2.highlight": "confounder",
+ "s2.c2": {
+  "say": "Not so fast. Busy branches have more visitors, so they get more staff. And more visitors means more complaints.",
+  "emphasis": [
+   "more visitors"
+  ]
+ },
+ "s2.c3": {
+  "say": "Visits drive both. That's a confounder: a hidden factor behind both numbers, which makes them move together.",
+  "emphasis": [
+   "confounder"
+  ]
+ },
+ "s3.label": "Like with like",
+ "s3.title": "Compare like with like",
+ "s3.highlight": "like with like",
+ "s3.c4": {
+  "say": "Compare branches with similar visitor numbers, and the picture flips: more staff, fewer complaints.",
+  "emphasis": [
+   "the picture flips"
+  ]
+ },
+ "s3.c5": {
+  "say": "Count complaints per thousand visits, and the trend points down too.",
+  "emphasis": [
+   "per thousand visits"
+  ]
+ },
+ "s3.c6": {
+  "say": "A model that accounts for visits agrees: each extra member of staff means about {effectAdj} fewer complaint a month, not {effectNaive} more.",
+  "emphasis": [
+   "fewer"
+  ]
+ },
+ "s4.label": "Predicting isn't acting",
+ "s4.title": "Prediction isn't action",
+ "s4.highlight": "action",
+ "s4.c7": {
+  "say": "A model trained on staff alone would still predict complaints fairly well. Staff explains {r2} of the differences between branches.",
+  "emphasis": [
+   "fairly well"
+  ]
+ },
+ "s4.c8": {
+  "say": "But predicting isn't the same as knowing what happens when you change something. Cut one member of staff, and that model expects {effectNaive} fewer complaints a month. In fact, there'd be about {effectAdj} more.",
+  "emphasis": [
+   "more"
+  ]
+ },
+ "s5.label": "Other traps",
+ "s5.title": "Two more traps",
+ "s5.highlight": "traps",
+ "s5.c9": {
+  "say": "There are other traps too. The arrow can point the other way: complaints may be why staff were added. And compare enough things, and some will line up by pure chance.",
+  "emphasis": [
+   "pure chance"
+  ]
+ },
+ "s6.label": "The fair test",
+ "s6.title": "Run a trial",
+ "s6.highlight": "trial",
+ "s6.c10": {
+  "say": "The strongest test is a trial. Pick {half} branches at random, and give each one an extra member of staff for three months.",
+  "emphasis": [
+   "at random"
+  ]
+ },
+ "s6.c11": {
+  "say": "Randomising breaks the link with visits: both halves average about {visits} visitors a week. So any difference comes from the staff.",
+  "emphasis": [
+   "breaks the link"
+  ]
+ },
+ "s6.c12": {
+  "say": "Complaints at the branches with extra staff fell by about {trialEffect} a month, while the others stayed level.",
+  "emphasis": [
+   "fell"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "What you didn't measure",
+ "s7.highlight": "didn't measure",
+ "s7.c13": {
+  "say": "Watch out: adjusting only removes the confounders you measured. Something you didn't record, like the age of a building, could still drive both. When a trial isn't possible, say clearly what you couldn't rule out.",
+  "emphasis": [
+   "couldn't rule out"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Correlation shows two things move together",
+ "s8.i2": "A hidden factor can drive both",
+ "s8.i3": "Compare like with like, or adjust for it",
+ "s8.i4": "A fair trial shows what a change really does",
+ "s8.c14": {
+  "say": "Recap: correlation shows things move together. A hidden factor can drive both. Compare like with like. And a fair trial tells you what a change really does.",
+  "emphasis": [
+   "a fair trial"
+  ]
+ },
+ "s8.c15": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "More staff, more complaints?\n\nA council looks at its 90 library branches. The ones with more staff get more complaints: the correlation is 0.69. Should it cut staff?\n\n→ Not so fast. Busy branches have more visitors, so they get more staff, and more visitors means more complaints\n→ Visits drive both. That's a confounder: a hidden factor that makes two numbers move together\n→ Compare branches with similar visitor numbers and the picture flips: more staff, fewer complaints. Complaints per 1,000 visits point down too\n→ A model that accounts for visits agrees: each extra member of staff means about 1 fewer complaint a month, not 2 more\n→ Prediction isn't action. Staff alone explains 47% of the differences in complaints, so it predicts fairly well. But a model trained on it expects cutting a member of staff to remove 2 complaints a month, when it really adds about 1\n→ Two more traps: the cause can run the other way (complaints may be why staff were added), and compare enough measures and some will line up by chance\n→ The strongest test is a randomised trial. 45 branches picked at random got an extra member of staff for three months. Randomising breaks the link with visits (about 3,200 visitors a week in both halves). Complaints fell by about 1 a month at those branches; the others stayed level\n→ Adjusting only removes the confounders you measured. When a trial isn't possible, say clearly what you couldn't rule out\n\nIllustrative data: the branches, complaints and trial are simulated for this video. Each extra member of staff truly removes 1 complaint a month in the simulation, and visitors drive both staffing and complaints.\n\n#Statistics #CausalInference #DataScience #MachineLearning #PublicSector #MLEngineering #Apprenticeship"
+}

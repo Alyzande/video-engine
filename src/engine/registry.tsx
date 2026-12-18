@@ -34,6 +34,7 @@ import { ValleyView } from "../components/charts/OptimParts";
 import { BellHist, NudgeWalks, SkewHist } from "../components/charts/NormalParts";
 import { PairsView, RocPlot, ScoreHist } from "../components/charts/RocParts";
 import { AttnBars, EmbedMap, LinkGrid, MessageCard, QKVTable, TransformerView } from "../components/charts/AttentionParts";
+import { BranchScatter, CausalDiagram, PredictAction, TrialView } from "../components/charts/CausationParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -142,6 +143,10 @@ export const REGISTRY: Record<string, Renderer> = {
   QKVTable: (p, c) => <QKVTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   TransformerView: (p, c) => <TransformerView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LinkGrid: (p, c) => <LinkGrid {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BranchScatter: (p, c) => <BranchScatter {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CausalDiagram: (p, c) => <CausalDiagram {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PredictAction: (p, c) => <PredictAction {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TrialView: (p, c) => <TrialView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FoldsView: (p, c) => <FoldsView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

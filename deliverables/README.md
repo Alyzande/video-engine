@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 27 of 60 made (1–3 posted, 4–27 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 28 of 60 made (1–3 posted, 27 approved, 4–26 and 28 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -40,4 +40,5 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 24 | ROC curves and AUC | 🟡 [24/en](24/en) (awaiting review) | | | |
 | 25 | Convolutional networks (CNNs) | 🟡 [25/en](25/en) (awaiting review) | | | |
 | 26 | Imbalanced classes | 🟡 [26/en](26/en) (awaiting review) | | | |
-| 27 | Attention and transformers | 🟡 [27/en](27/en) (awaiting review) | | | |
+| 27 | Attention and transformers | ✅ [27/en](27/en) (approved) | | | |
+| 28 | Correlation vs causation | 🟡 [28/en](28/en) (awaiting review) | | | |

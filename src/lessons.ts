@@ -59,6 +59,9 @@ import imbalanceLesson from "../lessons/imbalance/imbalance.lesson.json";
 import attentionData from "../data/generated/attention.json";
 import attentionEn from "../i18n/en/attention.json";
 import attentionLesson from "../lessons/attention/attention.lesson.json";
+import causationData from "../data/generated/causation.json";
+import causationEn from "../i18n/en/causation.json";
+import causationLesson from "../lessons/causation/causation.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -226,6 +229,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: attentionLesson,
     data: { attention: attentionData },
     strings: { en: attentionEn as Strings },
+  },
+  "ml.stats.causation": {
+    lesson: causationLesson,
+    data: { causation: causationData },
+    strings: { en: causationEn as Strings },
   },
 };
 

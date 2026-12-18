@@ -1,0 +1,677 @@
+{
+  "id": "ml.stats.causation",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "causation": "data/generated/causation.json"
+  },
+  "references": [
+    {
+      "title": "Hernán and Robins (2020), Causal Inference: What If, Chapman & Hall/CRC",
+      "url": "https://miguelhernan.org/whatifbook"
+    },
+    {
+      "title": "Pearl, Glymour and Jewell (2016), Causal Inference in Statistics: A Primer, Wiley",
+      "url": "http://bayes.cs.ucla.edu/PRIMER/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s1",
+    "cue": "s1.c1",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "n": {
+              "ref": "$data:causation.n",
+              "format": "int"
+            },
+            "r": {
+              "ref": "$data:causation.rNaive",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "BranchScatter",
+          "slot": "panel",
+          "props": {
+            "branches": "$data:causation.branches",
+            "naive": "$data:causation.naive",
+            "groups": "$data:causation.groups",
+            "rate": "$data:causation.rate",
+            "rNaive": "$data:causation.rNaive",
+            "staffMax": "$data:causation.staffMax",
+            "compMax": "$data:causation.compMax",
+            "rateMax": "$data:causation.rateMax",
+            "labels": {
+              "x": "$t:sc.x",
+              "y": "$t:sc.y",
+              "yRate": "$t:sc.yRate",
+              "r": "$t:sc.r",
+              "quiet": "$t:sc.quiet",
+              "medium": "$t:sc.medium",
+              "busy": "$t:sc.busy",
+              "week": "$t:sc.week"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 0.6,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 4.2,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "lineT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c2"
+        },
+        {
+          "id": "s2.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "BranchScatter",
+          "slot": "panel",
+          "props": {
+            "branches": "$data:causation.branches",
+            "naive": "$data:causation.naive",
+            "groups": "$data:causation.groups",
+            "rate": "$data:causation.rate",
+            "rNaive": "$data:causation.rNaive",
+            "staffMax": "$data:causation.staffMax",
+            "compMax": "$data:causation.compMax",
+            "rateMax": "$data:causation.rateMax",
+            "labels": {
+              "x": "$t:sc.x",
+              "y": "$t:sc.y",
+              "yRate": "$t:sc.yRate",
+              "r": "$t:sc.r",
+              "quiet": "$t:sc.quiet",
+              "medium": "$t:sc.medium",
+              "busy": "$t:sc.busy",
+              "week": "$t:sc.week"
+            },
+            "lineT": 1
+          }
+        },
+        "d": {
+          "type": "CausalDiagram",
+          "slot": "panel",
+          "props": {
+            "labels": {
+              "visits": "$t:dg.visits",
+              "staff": "$t:dg.staff",
+              "complaints": "$t:dg.complaints",
+              "together": "$t:dg.together",
+              "effect": "$t:dg.effect",
+              "hidden": "$t:dg.hidden",
+              "hiddenNote": "$t:dg.hiddenNote",
+              "up": "$t:dg.up"
+            },
+            "opacity": 0,
+            "arrowsT": 0,
+            "linkT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 2.2,
+          "dur": 1.0,
+          "tween": {
+            "colourT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c3",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 0.5,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 1.0,
+          "dur": 0.8,
+          "ease": "outCubic",
+          "tween": {
+            "arrowsT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s2.c3",
+          "offset": 4.4,
+          "dur": 0.6,
+          "tween": {
+            "linkT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c4"
+        },
+        {
+          "id": "s3.c5"
+        },
+        {
+          "id": "s3.c6",
+          "hold": 1.2,
+          "vars": {
+            "effectAdj": {
+              "ref": "$data:causation.effectAdj",
+              "format": "int"
+            },
+            "effectNaive": {
+              "ref": "$data:causation.effectNaive",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "BranchScatter",
+          "slot": "panel",
+          "props": {
+            "branches": "$data:causation.branches",
+            "naive": "$data:causation.naive",
+            "groups": "$data:causation.groups",
+            "rate": "$data:causation.rate",
+            "rNaive": "$data:causation.rNaive",
+            "staffMax": "$data:causation.staffMax",
+            "compMax": "$data:causation.compMax",
+            "rateMax": "$data:causation.rateMax",
+            "labels": {
+              "x": "$t:sc.x",
+              "y": "$t:sc.y",
+              "yRate": "$t:sc.yRate",
+              "r": "$t:sc.r",
+              "quiet": "$t:sc.quiet",
+              "medium": "$t:sc.medium",
+              "busy": "$t:sc.busy",
+              "week": "$t:sc.week"
+            },
+            "lineT": 1,
+            "colourT": 1
+          }
+        },
+        "d": {
+          "type": "CausalDiagram",
+          "slot": "panel",
+          "props": {
+            "labels": {
+              "visits": "$t:dg.visits",
+              "staff": "$t:dg.staff",
+              "complaints": "$t:dg.complaints",
+              "together": "$t:dg.together",
+              "effect": "$t:dg.effect",
+              "hidden": "$t:dg.hidden",
+              "hiddenNote": "$t:dg.hiddenNote",
+              "up": "$t:dg.up"
+            },
+            "opacity": 0,
+            "arrowsT": 1,
+            "linkT": 1
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s3.c4",
+          "offset": 3.4,
+          "dur": 1.0,
+          "tween": {
+            "groupT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c5",
+          "offset": 0.3,
+          "dur": 1.6,
+          "ease": "inOutCubic",
+          "tween": {
+            "rateT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c6",
+          "offset": 0.2,
+          "dur": 0.5,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "d",
+          "at": "s3.c6",
+          "offset": 0.5,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "d",
+          "at": "s3.c6",
+          "offset": 3.0,
+          "dur": 0.8,
+          "tween": {
+            "effectT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s4.c7",
+          "vars": {
+            "r2": {
+              "ref": "$data:causation.r2Naive",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s4.c8",
+          "hold": 1.2,
+          "vars": {
+            "effectNaive": {
+              "ref": "$data:causation.effectNaive",
+              "format": "int"
+            },
+            "effectAdj": {
+              "ref": "$data:causation.effectAdj",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "a": {
+          "type": "PredictAction",
+          "slot": "panel",
+          "props": {
+            "r2": "$data:causation.r2Naive",
+            "naive": "$data:causation.effectNaive",
+            "real": "$data:causation.effectAdj",
+            "reveal": 0,
+            "labels": {
+              "explains": "$t:pa.explains",
+              "cut": "$t:pa.cut",
+              "model": "$t:pa.model",
+              "real": "$t:pa.real",
+              "perMonth": "$t:pa.perMonth"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "a",
+          "at": "s4.c7",
+          "offset": 3.8,
+          "dur": 2.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "a",
+          "at": "s4.c8",
+          "offset": 5.2,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "modelT": 1
+          }
+        },
+        {
+          "target": "a",
+          "at": "s4.c8",
+          "offset": 8.9,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "realT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c9",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.reverse.title",
+                "tag": "$t:card.reverse.tag",
+                "body": "$t:card.reverse.body",
+                "colour": "peach"
+              },
+              {
+                "title": "$t:card.chance.title",
+                "tag": "$t:card.chance.tag",
+                "body": "$t:card.chance.body",
+                "colour": "dusk"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s5.c9",
+          "offset": 2.0,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s6.c10",
+          "vars": {
+            "half": {
+              "ref": "$data:causation.trial.nT",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s6.c11",
+          "vars": {
+            "visits": {
+              "ref": "$data:causation.trial.visitsC",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s6.c12",
+          "hold": 1.4,
+          "vars": {
+            "trialEffect": {
+              "ref": "$data:causation.trial.effect",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TrialView",
+          "slot": "panel",
+          "props": {
+            "treated": "$data:causation.trial.treated",
+            "trial": "$data:causation.trial",
+            "reveal": 0,
+            "labels": {
+              "extra": "$t:tr.extra",
+              "usual": "$t:tr.usual",
+              "visits": "$t:tr.visits",
+              "change": "$t:tr.change",
+              "diff": "$t:tr.diff",
+              "perBranch": "$t:tr.perBranch"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s6.c10",
+          "offset": 0.3,
+          "dur": 1.8,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c10",
+          "offset": 3.0,
+          "dur": 1.0,
+          "tween": {
+            "splitT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c12",
+          "offset": 0.3,
+          "dur": 1.2,
+          "ease": "outCubic",
+          "tween": {
+            "changeT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c12",
+          "offset": 3.4,
+          "dur": 0.6,
+          "tween": {
+            "diffT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c13",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "CausalDiagram",
+          "slot": "panel",
+          "props": {
+            "labels": {
+              "visits": "$t:dg.visits",
+              "staff": "$t:dg.staff",
+              "complaints": "$t:dg.complaints",
+              "together": "$t:dg.together",
+              "effect": "$t:dg.effect",
+              "hidden": "$t:dg.hidden",
+              "hiddenNote": "$t:dg.hiddenNote",
+              "up": "$t:dg.up"
+            },
+            "arrowsT": 1,
+            "effectT": 1,
+            "hiddenT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s7.c13",
+          "offset": 4.4,
+          "dur": 0.8,
+          "tween": {
+            "hiddenT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c14",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c15",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c14",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

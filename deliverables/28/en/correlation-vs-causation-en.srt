@@ -1,0 +1,173 @@
+1
+00:00:00,267 --> 00:00:03,600
+A council looks at its
+90 library branches.
+
+2
+00:00:03,600 --> 00:00:09,033
+The ones with more staff get more
+complaints: the correlation is 0.69.
+
+3
+00:00:09,033 --> 00:00:11,167
+Should it cut staff?
+
+4
+00:00:11,933 --> 00:00:12,733
+Not so fast.
+
+5
+00:00:12,733 --> 00:00:16,500
+Busy branches have more
+visitors, so they get more staff.
+
+6
+00:00:16,500 --> 00:00:19,367
+And more visitors means more complaints.
+
+7
+00:00:19,367 --> 00:00:20,533
+Visits drive both.
+
+8
+00:00:20,533 --> 00:00:24,233
+That's a confounder: a hidden
+factor behind both numbers,
+
+9
+00:00:24,233 --> 00:00:26,833
+which makes them move together.
+
+10
+00:00:27,800 --> 00:00:32,833
+Compare branches with similar visitor
+numbers, and the picture flips: more staff,
+
+11
+00:00:32,833 --> 00:00:34,133
+fewer complaints.
+
+12
+00:00:34,133 --> 00:00:38,367
+Count complaints per thousand visits,
+and the trend points down too.
+
+13
+00:00:38,367 --> 00:00:40,867
+A model that accounts for visits agrees:
+
+14
+00:00:40,867 --> 00:00:46,233
+each extra member of staff means about
+1 fewer complaint a month, not 2 more.
+
+15
+00:00:47,400 --> 00:00:52,233
+A model trained on staff alone would
+still predict complaints fairly well.
+
+16
+00:00:52,233 --> 00:00:56,033
+Staff explains 47% of the
+differences between branches.
+
+17
+00:00:56,033 --> 00:01:00,700
+But predicting isn't the same as knowing
+what happens when you change something.
+
+18
+00:01:00,700 --> 00:01:05,067
+Cut one member of staff, and that model
+expects 2 fewer complaints a month.
+
+19
+00:01:05,067 --> 00:01:07,600
+In fact, there'd be about 1 more.
+
+20
+00:01:08,767 --> 00:01:10,300
+There are other traps too.
+
+21
+00:01:10,300 --> 00:01:14,633
+The arrow can point the other way:
+complaints may be why staff were added.
+
+22
+00:01:14,633 --> 00:01:19,000
+And compare enough things, and
+some will line up by pure chance.
+
+23
+00:01:20,367 --> 00:01:22,200
+The strongest test is a trial.
+
+24
+00:01:22,200 --> 00:01:23,867
+Pick 45 branches at random,
+
+25
+00:01:23,867 --> 00:01:27,767
+and give each one an extra
+member of staff for three months.
+
+26
+00:01:27,767 --> 00:01:30,267
+Randomising breaks the link with visits:
+
+27
+00:01:30,267 --> 00:01:33,267
+both halves average about
+3,200 visitors a week.
+
+28
+00:01:33,267 --> 00:01:35,967
+So any difference comes from the staff.
+
+29
+00:01:35,967 --> 00:01:39,567
+Complaints at the branches with
+extra staff fell by about 1 a month,
+
+30
+00:01:39,567 --> 00:01:41,733
+while the others stayed level.
+
+31
+00:01:43,100 --> 00:01:46,867
+Watch out: adjusting only removes
+the confounders you measured.
+
+32
+00:01:46,867 --> 00:01:51,667
+Something you didn't record, like the age
+of a building, could still drive both.
+
+33
+00:01:51,667 --> 00:01:56,367
+When a trial isn't possible, say
+clearly what you couldn't rule out.
+
+34
+00:01:57,533 --> 00:02:00,733
+Recap: correlation shows
+things move together.
+
+35
+00:02:00,733 --> 00:02:02,900
+A hidden factor can drive both.
+
+36
+00:02:02,900 --> 00:02:04,500
+Compare like with like.
+
+37
+00:02:04,500 --> 00:02:08,733
+And a fair trial tells you
+what a change really does.
+
+38
+00:02:08,733 --> 00:02:11,767
+Follow for more machine
+learning, visualised.

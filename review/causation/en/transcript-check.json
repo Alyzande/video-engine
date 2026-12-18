@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A council looks at its ninety library branches. The ones with more staff get more complaints: the correlation is zero point six nine. Should it cut staff?",
+  "heard": "A council looks at its 90 library branches. The ones with more staff get more complaints. The correlation is 0.69. Should it cut staff?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Not so fast. Busy branches have more visitors, so they get more staff. And more visitors means more complaints.",
+  "heard": "Not so fast. Busy branches have more visitors, so they get more staff, and more visitors means more complaints.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Visits drive both. That's a confounder: a hidden factor behind both numbers, which makes them move together.",
+  "heard": "Visits drive both. That's a confounder, a hidden factor behind both numbers, which makes them move together.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "Compare branches with similar visitor numbers, and the picture flips: more staff, fewer complaints.",
+  "heard": "Compare branches with similar visitor numbers, and the picture flips: more staff, fewer complaints,",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Count complaints per thousand visits, and the trend points down too.",
+  "heard": "Count complaints per thousand visits, and the trend points down, too.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "A model that accounts for visits agrees: each extra member of staff means about one fewer complaint a month, not two more.",
+  "heard": "A model that accounts for visits agrees: each extra member of staff means about one fewer complaint a month, not two more.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "A model trained on staff alone would still predict complaints fairly well. Staff explains forty-seven percent of the differences between branches.",
+  "heard": "A model trained on staff alone would still predict complaints fairly well. Staff explains 47% of the differences between branches.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "But predicting isn't the same as knowing what happens when you change something. Cut one member of staff, and that model expects two fewer complaints a month. In fact, there'd be about one more.",
+  "heard": "But predicting isn't the same as knowing what happens when you change something. Cut one member of staff, and that model expects two fewer complaints a month. In fact, there'd be about one more.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "There are other traps too. The arrow can point the other way: complaints may be why staff were added. And compare enough things, and some will line up by pure chance.",
+  "heard": "There are other traps, too. The arrow can point the other way. Complaints may be why staff were added, and compare enough things, and some will line up by pure chance.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "The strongest test is a trial. Pick forty-five branches at random, and give each one an extra member of staff for three months.",
+  "heard": "The strongest test is a trial. Pick 45 branches at random, and give each one an extra member of staff for three months.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Randomising breaks the link with visits: both halves average about three thousand two hundred visitors a week. So any difference comes from the staff.",
+  "heard": "Randomizing breaks the link with visits. Both halves average about 3,200 visitors a week, so any difference comes from the staff.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Complaints at the branches with extra staff fell by about one a month, while the others stayed level.",
+  "heard": "Complaints at the branches with extra staff fell by about one a month, while the others stayed level.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Watch out: adjusting only removes the confounders you measured. Something you didn't record, like the age of a building, could still drive both. When a trial isn't possible, say clearly what you couldn't rule out.",
+  "heard": "Watch out, adjusting only removes the confounders you measured. Something you didn't record, like the age of a building, could still drive both. When a trial isn't possible, say clearly what you couldn't rule out.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Recap: correlation shows things move together. A hidden factor can drive both. Compare like with like. And a fair trial tells you what a change really does.",
+  "heard": "Recap correlation shows things move together. A hidden factor can drive both. Compare like with like. And a fair trial tells you what a change really does.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]
