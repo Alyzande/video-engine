@@ -4,26 +4,26 @@ Three more explainers in English, in the same format as before: about 1½–2 mi
 
 Each script stands alone: no references to other videos in the series.
 
-New sectors this batch, to keep the range wide: a regional theatre (ticket sales), an online plant shop (a checkout test) and holiday cottage reviews (tokenisation).
+New sectors this batch, to keep the range wide: a building society (savings deposits), an online plant shop (a checkout test) and holiday cottage reviews (tokenisation).
 
 ---
 
 ## 1. Regularisation
 
-**Category:** Training models · **Thumbnail title:** "Too many columns, too few rows" · **~300 words**
+**Category:** Training models · **Thumbnail title:** "Too many columns, too few months" · **~300 words**
 
 **Scene 1 · The question**
 
-*A regional theatre's past shows as a table: {nShows} rows, {nFeatures} columns (ticket price, day of week, season, genre, cast size, run length, weather, local events, social media posts…). Target: tickets sold.*
+*A building society's monthly history as a table: {nMonths} rows, {nFeatures} columns (Bank Rate, its own savings rate, rivals' rates, inflation, wage growth, unemployment, house prices, share prices, month of year…). Target: money deposited by savers that month.*
 
-1. A regional theatre wants to predict ticket sales for its next show. It has {nShows} past shows and {nFeatures} things it recorded about each one.
+1. A building society wants to predict how much its savers will deposit next month. It has {nMonths} months of history and {nFeatures} economic indicators for each one.
 
 **Scene 2 · The problem**
 
-*A linear model fitted on all the columns. Training error falls almost to zero; error on shows it hasn't seen is large: {trainErr} vs {testErr} tickets. The weight bars are huge and swing between plus and minus.*
+*A linear model fitted on all the columns. Training error falls almost to zero; error on months it hasn't seen is large: {trainErr} vs {testErr} (£ million). The weight bars are huge and swing between plus and minus.*
 
-2. Fit a straight-line model on every column, and it scores almost perfectly on the past shows. On new shows, it's out by {testErr} tickets.
-3. With so many columns and so few rows, the model can tune its weights to fit the noise. Look at them: huge, and pulling in opposite directions.
+2. Fit a straight-line model on every column, and it scores almost perfectly on the past. On months it hasn't seen, it's out by {testErr} million pounds.
+3. With so many columns and so few months, the model can tune its weights to fit the noise. Look at them: huge, and pulling in opposite directions.
 
 **Scene 3 · The idea**
 
@@ -35,11 +35,11 @@ New sectors this batch, to keep the range wide: a regional theatre (ticket sales
 
 *The strength dial turns up. Every weight bar shrinks smoothly towards zero. Test error falls to {testErrRidge}.*
 
-5. Ridge regression penalises the squared weights. Turn it up and every weight shrinks, the swings calm down, and the error on new shows falls to {testErrRidge}.
+5. Ridge regression penalises the squared weights. Turn it up and every weight shrinks, the swings calm down, and the error on new months falls to {testErrRidge} million.
 
 **Scene 5 · Lasso**
 
-*The same with lasso: weights drop to exactly zero one by one. {nKept} columns remain, mostly price, day of week and season.*
+*The same with lasso: weights drop to exactly zero one by one. {nKept} columns remain, mostly its own savings rate, rivals' rates and wage growth.*
 
 6. Lasso penalises the size of the weights instead. As it gets stronger, weights don't just shrink; many hit exactly zero. Here it keeps only {nKept} of the {nFeatures} columns, so it picks features as well.
 
@@ -51,7 +51,7 @@ New sectors this batch, to keep the range wide: a regional theatre (ticket sales
 
 **Scene 7 · Watch out**
 
-*Two columns on very different scales (price in pounds, posts in thousands) get very different penalties. Then the same after scaling.*
+*Two columns on very different scales (Bank Rate in percent, house prices in pounds) get very different penalties. Then the same after scaling.*
 
 8. Watch out: the penalty treats every weight the same, so put your columns on the same scale first. Otherwise a column measured in big units gets off lightly.
 
@@ -171,9 +171,17 @@ New sectors this batch, to keep the range wide: a regional theatre (ticket sales
 
 ---
 
-## Questions
+## Decisions (review)
 
-1. **Sectors:** a regional theatre (regularisation), an online plant shop (hypothesis tests) and holiday cottage reviews (tokenisation). Happy with these?
+1. Sectors: building society savings deposits (replacing the theatre), online plant shop checkout test, holiday cottage reviews.
+2. Regularisation goes ahead; the old "no dedicated video" note is dropped.
+3. Hypothesis tests: explained by shuffling; z-test or t-test only in the LinkedIn post.
+4. Tokenisation: real byte-pair tokeniser trained here on made-up reviews.
+5. Keep the "strawberry" example.
+
+## Original questions
+
+1. **Sectors:** a building society (regularisation), an online plant shop (hypothesis tests) and holiday cottage reviews (tokenisation). Happy with these?
 2. **Regularisation:** the curriculum notes said "no dedicated video for now; decide from viewer response", but you approved it for this batch. I'll go ahead and drop that note, unless you'd rather swap it for something else.
 3. **Hypothesis tests:** I explain the p-value with shuffling (a permutation test) instead of formulas, because it shows what "chance alone" means. I'd mention the usual z-test or t-test only in the LinkedIn post. OK?
 4. **Tokenisation:** I'd train a small byte-pair tokeniser here on made-up reviews and a matching German set, so the splits and counts are real outputs. They won't match any commercial model's exact tokens. OK, or would you rather keep it illustrative?

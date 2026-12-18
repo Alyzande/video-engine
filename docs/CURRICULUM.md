@@ -18,7 +18,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 🟡 all three rendered (deliverables 20–22, awaiting review) · [batch-08-draft.md](scripts/batch-08-draft.md) |
 | 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 🟡 all three rendered (deliverables 23–25, awaiting review) · [batch-09-draft.md](scripts/batch-09-draft.md) |
 | 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ batch complete · imbalanced classes (26, awaiting review) · attention approved (27) · correlation vs causation rendered (28, awaiting review) · [batch-10-draft.md](scripts/batch-10-draft.md) |
-| 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ topics approved · scripts drafted, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
+| 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ scripts approved · regularisation next · [batch-11-draft.md](scripts/batch-11-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -57,6 +57,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Imbalanced classes | rail track sections: which need an urgent inspection | Rail maintenance |
 | Attention and transformers | repair requests to a housing association: which trade? | Social housing |
 | Correlation vs causation | library branches: staff, visitors and complaints | Public libraries |
+| Regularisation | building society: monthly savings deposits from economic indicators | Building society savings |
+| Hypothesis tests and p-values | online plant shop: old vs new checkout page | Online shopping |
+| Tokenisation | holiday cottage guest reviews (English and German) | Holiday lets |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -71,7 +74,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 3. Probability and Bayes' theorem ○
 4. Correlation vs causation ★ 🟡 (batch 10)
 5. Sampling and the central limit theorem ○
-6. Hypothesis tests and p-values ○
+6. Hypothesis tests and p-values ○ (batch 11)
 7. Confidence intervals ○
 8. Vectors, dot products and distance ★ ○
 9. Matrices as transformations ○
@@ -97,7 +100,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 25. Support vector machines 🟡 (batch 7)
 26. Naive Bayes 🟡 (batch 8)
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
-28. Regularisation ○
+28. Regularisation 🛠 (batch 11)
 29. Loss functions ★ ○
 30. Time series forecasting ★ ○
 
@@ -123,7 +126,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 45. Attention and transformers (with embeddings) ✅ (batch 10)
 
 *Language models (4)*
-46. Tokenisation ○
+46. Tokenisation ○ (batch 11)
 47. How LLMs generate text ○
 48. Retrieval-augmented generation (RAG) ○
 49. Fine-tuning vs prompting ○
@@ -150,4 +153,3 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 - Business value for less technical managers (e.g. "when should my shop start selling winter jumpers?"), each made after its matching explainer.
 - Code-along (type 2) versions of selected topics.
 
-**Regularisation:** no dedicated video for now; decide from viewer response.
