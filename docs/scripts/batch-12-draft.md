@@ -169,7 +169,15 @@ New sectors this batch, to keep the range wide: city bike hire (daily hires), a 
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: time series forecasting, monitoring and data drift, how LLMs generate text.
+2. Sectors approved: city bike hire, a food delivery app, a garden centre's plant-care helpline.
+3. LLM generation: train a tiny next-word model here so the probabilities and samples are real outputs.
+4. Monitoring: name the population stability index (PSI) on screen.
+5. Use the new categories "ML in production" and "Language models".
+
+## Original questions
 
 1. **Topics:** time series forecasting, monitoring and data drift, and how LLMs generate text. They mix classic, production and language-model topics, as in earlier batches. Happy with these, or swap any? Other priority topics still to come: loss functions, regression metrics, outliers, DBSCAN, anomaly detection, vectors and dot products, A/B testing models.
 2. **Sectors:** city bike hire, a food delivery app and a garden centre's plant-care helpline. Happy with these?

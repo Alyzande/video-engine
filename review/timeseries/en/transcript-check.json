@@ -1,0 +1,68 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A city bike hire scheme needs to know how many bikes it will need each day, so it can move bikes and staff to the right places. It has three years of daily hires.",
+  "heard": "A city bike hire scheme needs to know how many bikes it will need each day, so it can move bikes and staff to the right places. It has three years of daily hires,",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Most time series are a few patterns stacked together: a long-term trend, a yearly season, a weekly rhythm, and noise on top.",
+  "heard": "Most time series are a few patterns stacked together: a long-term trend, a yearly season, a weekly rhythm, and noise on top.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Always start with a simple baseline. \"Same as yesterday\" is out by nine hundred and sixty-seven hires a day. \"Same day last week\" does better, at eight hundred and seventeen, because it captures the weekly rhythm.",
+  "heard": "Always start with a simple baseline. Same as yesterday is out by 967 hires a day. Same day last week does better, at 817, because it captures the weekly rhythm.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "A model can do better still. Turn each date into features: the day of the week, the month, bank holidays, the weather forecast, and hires from a week ago.",
+  "heard": "A model can do better still. Turn each date into features. The day of the week, the month, bank holidays, the weather forecast, and hires from a week ago.",
+  "issues": []
+ },
+ {
+  "id": "s4.c5",
+  "script": "Here, the error falls to two hundred and sixty-three hires a day.",
+  "heard": "here the arrow falls to 263 hires a day",
+  "issues": []
+ },
+ {
+  "id": "s5.c6",
+  "script": "Never split a time series at random. If the model trains on Tuesday and Thursday, predicting Wednesday is too easy. Train on the past, and test on the most recent months, the way it will be used.",
+  "heard": "Never split a time series at random. If the model trains on Tuesday and Thursday, predicting Wednesday is too easy. Train on the past and test on the most recent months, the way it will be used.",
+  "issues": []
+ },
+ {
+  "id": "s6.c7",
+  "script": "Better still, walk forward: train up to one date, forecast the next month, then move forward a month and repeat. That shows how the forecast holds up over time.",
+  "heard": "Better still, walk forward, train up to one date, forecast the next month, then move forward a month and repeat. That shows how the forecast holds up over time.",
+  "issues": []
+ },
+ {
+  "id": "s7.c8",
+  "script": "Watch out: forecasts get less certain the further ahead you look, so give a range, not just one number.",
+  "heard": "Watch out, forecasts get less certain the further ahead you look, so give a range, not just one number.",
+  "issues": []
+ },
+ {
+  "id": "s7.c9",
+  "script": "And no model foresees a shock it has never seen, like a week of heavy snow.",
+  "heard": "And no model foresees a shock it has never seen, like a week of heavy snow.",
+  "issues": []
+ },
+ {
+  "id": "s8.c10",
+  "script": "Recap: a time series is trend, seasons and noise. Beat a simple baseline, turn dates into features, split by time, and give a range.",
+  "heard": "Recap. A time series is trend, seasons, and noise. Beat a simple baseline, turn dates into features, split by time, and give a range.",
+  "issues": []
+ },
+ {
+  "id": "s8.c11",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

@@ -71,6 +71,9 @@ import hypothesisLesson from "../lessons/hypothesis/hypothesis.lesson.json";
 import tokeniseData from "../data/generated/tokenise.json";
 import tokeniseEn from "../i18n/en/tokenise.json";
 import tokeniseLesson from "../lessons/tokenise/tokenise.lesson.json";
+import timeseriesData from "../data/generated/timeseries.json";
+import timeseriesEn from "../i18n/en/timeseries.json";
+import timeseriesLesson from "../lessons/timeseries/timeseries.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -258,6 +261,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: tokeniseLesson,
     data: { tokenise: tokeniseData },
     strings: { en: tokeniseEn as Strings },
+  },
+  "ml.supervised.timeseries": {
+    lesson: timeseriesLesson,
+    data: { timeseries: timeseriesData },
+    strings: { en: timeseriesEn as Strings },
   },
 };
 

@@ -1,0 +1,112 @@
+1
+00:00:00,267 --> 00:00:05,000
+A city bike hire scheme needs to know
+how many bikes it will need each day,
+
+2
+00:00:05,000 --> 00:00:08,233
+so it can move bikes and
+staff to the right places.
+
+3
+00:00:08,233 --> 00:00:10,733
+It has 3 years of daily hires.
+
+4
+00:00:11,500 --> 00:00:16,567
+Most time series are a few patterns
+stacked together: a long-term trend,
+
+5
+00:00:16,567 --> 00:00:20,733
+a yearly season, a weekly
+rhythm, and noise on top.
+
+6
+00:00:21,900 --> 00:00:24,600
+Always start with a simple baseline.
+
+7
+00:00:24,600 --> 00:00:28,067
+"Same as yesterday" is
+out by 967 hires a day.
+
+8
+00:00:28,067 --> 00:00:34,700
+"Same day last week" does better, at 817,
+because it captures the weekly rhythm.
+
+9
+00:00:35,667 --> 00:00:37,467
+A model can do better still.
+
+10
+00:00:37,467 --> 00:00:42,367
+Turn each date into features: the day
+of the week, the month, bank holidays,
+
+11
+00:00:42,367 --> 00:00:45,700
+the weather forecast, and
+hires from a week ago.
+
+12
+00:00:45,700 --> 00:00:49,800
+Here, the error falls to 263 hires a day.
+
+13
+00:00:50,967 --> 00:00:53,200
+Never split a time series at random.
+
+14
+00:00:53,200 --> 00:00:58,033
+If the model trains on Tuesday and
+Thursday, predicting Wednesday is too easy.
+
+15
+00:00:58,033 --> 00:01:03,500
+Train on the past, and test on the most
+recent months, the way it will be used.
+
+16
+00:01:04,667 --> 00:01:09,200
+Better still, walk forward: train up
+to one date, forecast the next month,
+
+17
+00:01:09,200 --> 00:01:11,467
+then move forward a month and repeat.
+
+18
+00:01:11,467 --> 00:01:14,967
+That shows how the forecast
+holds up over time.
+
+19
+00:01:16,133 --> 00:01:21,133
+Watch out: forecasts get less certain the
+further ahead you look, so give a range,
+
+20
+00:01:21,133 --> 00:01:22,567
+not just one number.
+
+21
+00:01:22,567 --> 00:01:27,967
+And no model foresees a shock it has
+never seen, like a week of heavy snow.
+
+22
+00:01:29,133 --> 00:01:32,833
+Recap: a time series is
+trend, seasons and noise.
+
+23
+00:01:32,833 --> 00:01:39,567
+Beat a simple baseline, turn dates into
+features, split by time, and give a range.
+
+24
+00:01:39,567 --> 00:01:42,567
+Follow for more machine
+learning, visualised.

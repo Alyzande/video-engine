@@ -19,7 +19,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 🟡 all three rendered (deliverables 23–25, awaiting review) · [batch-09-draft.md](scripts/batch-09-draft.md) |
 | 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ batch complete · imbalanced classes (26, awaiting review) · attention approved (27) · correlation vs causation rendered (28, awaiting review) · [batch-10-draft.md](scripts/batch-10-draft.md) |
 | 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ batch complete · regularisation (29), hypothesis tests (30), tokenisation (31) rendered, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
-| 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 📝 scripts drafted, awaiting review · [batch-12-draft.md](scripts/batch-12-draft.md) |
+| 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | ✅ scripts approved · 🟡 time series rendered (32, awaiting review) · monitoring next · [batch-12-draft.md](scripts/batch-12-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -61,6 +61,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Regularisation | building society: monthly savings deposits from economic indicators | Building society savings |
 | Hypothesis tests and p-values | online plant shop: old vs new checkout page | Online shopping |
 | Tokenisation | holiday cottage guest reviews (English and German) | Holiday lets |
+| Time series forecasting | city bike hire: daily hires | Transport (bike hire) |
+| Monitoring and data drift | food delivery app: delivery-time estimates | Food delivery |
+| How LLMs generate text | garden centre plant-care chatbot | Horticulture |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -103,7 +106,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
 28. Regularisation 🟡 (batch 11)
 29. Loss functions ★ ○
-30. Time series forecasting ★ ○
+30. Time series forecasting ★ 🟡 (batch 12)
 
 *Evaluating models (5)*
 31. Confusion matrix 🟡 (batch 6)
@@ -128,14 +131,14 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Language models (4)*
 46. Tokenisation 🟡 (batch 11)
-47. How LLMs generate text ○
+47. How LLMs generate text ○ (batch 12)
 48. Retrieval-augmented generation (RAG) ○
 49. Fine-tuning vs prompting ○
 
 *ML engineering in production (4; experiment tracking folded into pipelines)*
 50. ML pipelines, reproducibility and experiment tracking ○
 51. Deploying models: batch vs real-time ○
-52. Monitoring and data drift ★ ○
+52. Monitoring and data drift ★ 🛠 (batch 12)
 53. A/B testing models ★ ○
 
 *Responsible AI (3)*
