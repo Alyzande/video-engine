@@ -1,0 +1,68 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A rail operator wants a model to flag sections of track that need an urgent inspection. Out of ten thousand sections, only one hundred and ninety-five have a fault: about two percent.",
+  "heard": "A rail operator wants a model to flag sections of track that need an urgent inspection. Out of 10,000 sections, only 195 have a fault, about 2%.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Here's a model that's ninety-eight percent accurate. It says every section is fine.",
+  "heard": "Here's a model that's 98% accurate. It says every section is fine.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "It never finds a single fault. When one class is rare, accuracy hides the thing you care about.",
+  "heard": "It never finds a single fault. When one class is rare, accuracy hides the thing you care about.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "A model trained the usual way does little better. Faults are so rare that it learns playing safe is almost always right. At the usual cut-off, it finds only thirty-three percent of the faults.",
+  "heard": "A model trained the usual way does little better. Faults are so rare that it learns playing safe is almost always right. At the usual cutoff, it finds only 33% of the faults.",
+  "issues": []
+ },
+ {
+  "id": "s4.c5",
+  "script": "So measure what matters: recall, the share of real faults it finds, and precision, the share of its alarms that are real.",
+  "heard": "So, measure what matters, recall, the share of real faults it finds, and precision, the share of its alarms that are real.",
+  "issues": []
+ },
+ {
+  "id": "s5.c6",
+  "script": "Then fix the training. Give each fault more weight, so missing one costs more. Or rebalance the data, by repeating faults or using fewer of the fine sections.",
+  "heard": "Then fix the training. Give each fault more weight, so missing one costs more, or rebalance the data by repeating faults or using fewer of the fine sections.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "Or keep the model and lower the threshold for raising an alarm.",
+  "heard": "or keep the model, and lower the threshold for raising an alarm,",
+  "issues": []
+ },
+ {
+  "id": "s6.c8",
+  "script": "With class weights, the model now finds ninety-one percent of the faults. Accuracy drops to ninety percent, and more alarms turn out to be false. For a railway, that's a good trade.",
+  "heard": "With class weights, the model now finds 91% of the faults. Accuracy drops to 90%, and more alarms turn out to be false. For a railway, that's a good trade.",
+  "issues": []
+ },
+ {
+  "id": "s7.c9",
+  "script": "Watch out: split your data so every part gets its share of the rare class. And reweighting changes the scores, so don't read them as probabilities without checking.",
+  "heard": "Watch out. Split your data so every part gets its share of the rare class. And reweighting changes the scores, so don't read them as probabilities without checking.",
+  "issues": []
+ },
+ {
+  "id": "s8.c10",
+  "script": "Recap: accuracy can lie when one class is rare. Measure precision and recall, reweight or rebalance the training, and choose the threshold for the cost of a miss.",
+  "heard": "Recap. Accuracy can lie when one class is rare. Measure precision and recall. Reweight or rebalance the training, and choose the threshold for the cost of a miss.",
+  "issues": []
+ },
+ {
+  "id": "s8.c11",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

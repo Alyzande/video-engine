@@ -53,6 +53,9 @@ import rocLesson from "../lessons/roc/roc.lesson.json";
 import cnnData from "../data/generated/cnn.json";
 import cnnEn from "../i18n/en/cnn.json";
 import cnnLesson from "../lessons/cnn/cnn.lesson.json";
+import imbalanceData from "../data/generated/imbalance.json";
+import imbalanceEn from "../i18n/en/imbalance.json";
+import imbalanceLesson from "../lessons/imbalance/imbalance.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -210,6 +213,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: cnnLesson,
     data: { cnn: cnnData },
     strings: { en: cnnEn as Strings },
+  },
+  "ml.evaluation.imbalance": {
+    lesson: imbalanceLesson,
+    data: { imbalance: imbalanceData },
+    strings: { en: imbalanceEn as Strings },
   },
 };
 

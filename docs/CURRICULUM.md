@@ -17,7 +17,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 7 | Support vector machines · Missing data · Backpropagation | 🟡 all three rendered (deliverables 17–19, awaiting review) · [batch-07-draft.md](scripts/batch-07-draft.md) |
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 🟡 all three rendered (deliverables 20–22, awaiting review) · [batch-08-draft.md](scripts/batch-08-draft.md) |
 | 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 🟡 all three rendered (deliverables 23–25, awaiting review) · [batch-09-draft.md](scripts/batch-09-draft.md) |
-| 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ scripts approved · imbalanced classes next · [batch-10-draft.md](scripts/batch-10-draft.md) |
+| 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ scripts approved · imbalanced classes rendered (26, awaiting review) · attention and transformers next · [batch-10-draft.md](scripts/batch-10-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -83,7 +83,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 14. Encoding categories 🟡 (batch 8)
 15. Outliers ★ ○
 16. Feature engineering ○
-17. Imbalanced classes 🛠 (batch 10)
+17. Imbalanced classes 🟡 (batch 10)
 
 *Supervised learning (13)*
 18. Linear regression ★ ✅ (batch 2)
@@ -119,7 +119,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 42. Backpropagation 🟡 (batch 7)
 43. Optimisers: SGD, momentum, Adam ★ 🟡 (batch 8)
 44. Convolutional networks (CNNs) 🟡 (batch 9)
-45. Attention and transformers (with embeddings) ○ (batch 10)
+45. Attention and transformers (with embeddings) 🛠 (batch 10)
 
 *Language models (4)*
 46. Tokenisation ○

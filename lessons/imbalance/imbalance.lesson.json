@@ -1,0 +1,653 @@
+{
+  "id": "ml.evaluation.imbalance",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    70,
+    140
+  ],
+  "data": {
+    "imbalance": "data/generated/imbalance.json"
+  },
+  "references": [
+    {
+      "title": "He and Garcia (2009), Learning from imbalanced data, IEEE TKDE 21(9)",
+      "url": "https://doi.org/10.1109/TKDE.2008.239"
+    },
+    {
+      "title": "scikit-learn: LogisticRegression class_weight and StratifiedKFold",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html#stratification"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "n": {
+              "ref": "$data:imbalance.n",
+              "format": "int"
+            },
+            "nFault": {
+              "ref": "$data:imbalance.nFault",
+              "format": "int"
+            },
+            "rate": {
+              "ref": "$data:imbalance.rate",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "SectionGrid",
+          "slot": "panel",
+          "props": {
+            "stretch": "$data:imbalance.stretch",
+            "cols": 40,
+            "labels": {
+              "caption": "$t:grid.caption",
+              "fault": "$t:grid.fault",
+              "lazy": "$t:grid.lazy"
+            },
+            "reveal": 0
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.sections",
+            "format": "int",
+            "colour": "dusk",
+            "opacity": 0,
+            "value": "$data:imbalance.n"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.faults",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:imbalance.nFault"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 0.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s1.c1",
+          "offset": 6.0,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 8.4,
+          "dur": 0.8,
+          "tween": {
+            "faultT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s1.c1",
+          "offset": 8.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "vars": {
+            "accLazy": {
+              "ref": "$data:imbalance.accLazy",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s2.c3",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "SectionGrid",
+          "slot": "panel",
+          "props": {
+            "stretch": "$data:imbalance.stretch",
+            "cols": 40,
+            "labels": {
+              "caption": "$t:grid.caption",
+              "fault": "$t:grid.fault",
+              "lazy": "$t:grid.lazy"
+            },
+            "faultT": 1
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.accuracy",
+            "format": "percent1",
+            "colour": "aqua",
+            "opacity": 0,
+            "value": "$data:imbalance.accLazy"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.found",
+            "format": "int",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:imbalance.lazy.found"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "hudL",
+          "at": "s2.c2",
+          "offset": 0.8,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "g",
+          "at": "s2.c2",
+          "offset": 2.6,
+          "dur": 0.8,
+          "tween": {
+            "lazyT": 1
+          }
+        },
+        {
+          "target": "hudR",
+          "at": "s2.c3",
+          "offset": 0.3,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c4",
+          "hold": 1.0,
+          "vars": {
+            "recallPlain": {
+              "ref": "$data:imbalance.plain.recall",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ScoreHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:imbalance.hist",
+            "grid": "$data:imbalance.grid",
+            "nPos": "$data:imbalance.nTestFault",
+            "nNeg": "$data:imbalance.nTestFine",
+            "q": 0.0082,
+            "thr": 0.5,
+            "reveal": 0,
+            "cutT": 0,
+            "labels": {
+              "x": "$t:hist.x",
+              "givers": "$t:hist.givers",
+              "nonGivers": "$t:hist.nonGivers",
+              "sent": "$t:hist.sent",
+              "cut": "$t:hist.cut"
+            }
+          }
+        },
+        "hudL": {
+          "type": "Metric",
+          "slot": "panelHeaderLeft",
+          "props": {
+            "label": "$t:hud.foundShare",
+            "format": "percent0",
+            "colour": "coral",
+            "opacity": 0,
+            "value": "$data:imbalance.plain.recall"
+          }
+        },
+        "hudR": {
+          "type": "Metric",
+          "slot": "panelHeaderRight",
+          "props": {
+            "label": "$t:hud.alarms",
+            "format": "int",
+            "colour": "peach",
+            "opacity": 0,
+            "value": "$data:imbalance.plain.alarms"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s3.c4",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s3.c4",
+          "offset": 7.6,
+          "dur": 0.6,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "hudL",
+          "at": "s3.c4",
+          "offset": 9.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "hudR",
+          "at": "s3.c4",
+          "offset": 9.4,
+          "dur": 0.4,
+          "macro": "fadeIn"
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c5",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.recall.title",
+                "tag": "$t:card.recall.tag",
+                "body": "$t:card.recall.body",
+                "colour": "coral"
+              },
+              {
+                "title": "$t:card.precision.title",
+                "tag": "$t:card.precision.tag",
+                "body": "$t:card.precision.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s4.c5",
+          "offset": 2.2,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 0.5
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s4.c5",
+          "offset": 5.0,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c6",
+          "vars": {
+            "weight": {
+              "ref": "$data:imbalance.weight",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s5.c7",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "cards": {
+          "type": "CardPair",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "cards": [
+              {
+                "title": "$t:card.weights.title",
+                "tag": "$t:card.weights.tag",
+                "body": "$t:card.weights.body",
+                "colour": "aqua"
+              },
+              {
+                "title": "$t:card.resample.title",
+                "tag": "$t:card.resample.tag",
+                "body": "$t:card.resample.body",
+                "colour": "dusk"
+              },
+              {
+                "title": "$t:card.threshold.title",
+                "tag": "$t:card.threshold.tag",
+                "body": "$t:card.threshold.body",
+                "colour": "peach"
+              }
+            ]
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "cards",
+          "at": "s5.c6",
+          "offset": 1.2,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 0.34
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s5.c6",
+          "offset": 5.4,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 0.67
+          }
+        },
+        {
+          "target": "cards",
+          "at": "s5.c7",
+          "offset": 0.4,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c8",
+          "hold": 1.2,
+          "vars": {
+            "recallWeighted": {
+              "ref": "$data:imbalance.weighted.recall",
+              "format": "percent0"
+            },
+            "accWeighted": {
+              "ref": "$data:imbalance.weighted.accuracy",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "MetricBars",
+          "slot": "panel",
+          "props": {
+            "before": "$data:imbalance.plain",
+            "after": "$data:imbalance.weighted",
+            "reveal": 0,
+            "labels": {
+              "before": "$t:bars.before",
+              "after": "$t:bars.after",
+              "recall": "$t:bars.recall",
+              "precision": "$t:bars.precision",
+              "accuracy": "$t:bars.accuracy"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s6.c8",
+          "offset": 0.2,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s6.c8",
+          "offset": 1.6,
+          "dur": 1.6,
+          "ease": "outCubic",
+          "tween": {
+            "afterT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s7.c9",
+          "hold": 1.4
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SplitCompare",
+          "slot": "panel",
+          "props": {
+            "plain": "$data:imbalance.split.plain",
+            "stratified": "$data:imbalance.split.stratified",
+            "meanScore": "$data:imbalance.meanScoreWeighted",
+            "rate": "$data:imbalance.testRate",
+            "reveal": 0,
+            "labels": {
+              "plain": "$t:split.plain",
+              "stratified": "$t:split.stratified",
+              "part": "$t:split.part",
+              "none": "$t:split.none",
+              "score": "$t:split.score",
+              "real": "$t:split.real"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s7.c9",
+          "offset": 0.6,
+          "dur": 0.6,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c9",
+          "offset": 3.0,
+          "dur": 0.6,
+          "tween": {
+            "stratT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c9",
+          "offset": 6.0,
+          "dur": 0.6,
+          "tween": {
+            "scoreT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c10",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c11",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c10",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

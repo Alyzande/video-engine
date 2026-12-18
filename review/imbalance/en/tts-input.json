@@ -1,0 +1,51 @@
+{
+ "lesson": "ml.evaluation.imbalance",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A rail operator wants a model to flag sections of track that need an urgent inspection. Out of ten thousand sections, only one hundred and ninety-five have a fault: about two percent."
+  },
+  {
+   "id": "s2.c2",
+   "text": "Here's a model that's ninety-eight percent accurate. It says every section is fine."
+  },
+  {
+   "id": "s2.c3",
+   "text": "It never finds a single fault. When one class is rare, accuracy hides the thing you care about."
+  },
+  {
+   "id": "s3.c4",
+   "text": "A model trained the usual way does little better. Faults are so rare that it learns playing safe is almost always right. At the usual cut-off, it finds only thirty-three percent of the faults."
+  },
+  {
+   "id": "s4.c5",
+   "text": "So measure what matters: recall, the share of real faults it finds, and precision, the share of its alarms that are real."
+  },
+  {
+   "id": "s5.c6",
+   "text": "Then fix the training. Give each fault more weight, so missing one costs more. Or rebalance the data, by repeating faults or using fewer of the fine sections."
+  },
+  {
+   "id": "s5.c7",
+   "text": "Or keep the model and lower the threshold for raising an alarm."
+  },
+  {
+   "id": "s6.c8",
+   "text": "With class weights, the model now finds ninety-one percent of the faults. Accuracy drops to ninety percent, and more alarms turn out to be false. For a railway, that's a good trade."
+  },
+  {
+   "id": "s7.c9",
+   "text": "Watch out: split your data so every part gets its share of the rare class. And reweighting changes the scores, so don't read them as probabilities without checking."
+  },
+  {
+   "id": "s8.c10",
+   "text": "Recap: accuracy can lie when one class is rare. Measure precision and recall, reweight or rebalance the training, and choose the threshold for the cost of a miss."
+  },
+  {
+   "id": "s8.c11",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

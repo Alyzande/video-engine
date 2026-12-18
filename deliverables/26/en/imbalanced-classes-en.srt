@@ -1,0 +1,118 @@
+1
+00:00:00,267 --> 00:00:06,600
+A rail operator wants a model to flag
+sections of track that need an urgent
+
+2
+00:00:06,600 --> 00:00:07,533
+inspection.
+
+3
+00:00:07,533 --> 00:00:12,867
+Out of 10,000 sections, only
+195 have a fault: about 2%.
+
+4
+00:00:13,633 --> 00:00:19,067
+Here's a model that's 98% accurate.
+It says every section is fine.
+
+5
+00:00:19,067 --> 00:00:21,067
+It never finds a single fault.
+
+6
+00:00:21,067 --> 00:00:25,933
+When one class is rare, accuracy
+hides the thing you care about.
+
+7
+00:00:26,900 --> 00:00:30,067
+A model trained the usual
+way does little better.
+
+8
+00:00:30,067 --> 00:00:34,600
+Faults are so rare that it learns
+playing safe is almost always right.
+
+9
+00:00:34,600 --> 00:00:38,700
+At the usual cut-off, it
+finds only 33% of the faults.
+
+10
+00:00:39,667 --> 00:00:45,100
+So measure what matters: recall, the share
+of real faults it finds, and precision,
+
+11
+00:00:45,100 --> 00:00:48,200
+the share of its alarms that are real.
+
+12
+00:00:49,167 --> 00:00:50,667
+Then fix the training.
+
+13
+00:00:50,667 --> 00:00:54,400
+Give each fault more weight,
+so missing one costs more.
+
+14
+00:00:54,400 --> 00:00:59,967
+Or rebalance the data, by repeating faults
+or using fewer of the fine sections.
+
+15
+00:00:59,967 --> 00:01:05,233
+Or keep the model and lower the
+threshold for raising an alarm.
+
+16
+00:01:06,200 --> 00:01:10,300
+With class weights, the model
+now finds 91% of the faults.
+
+17
+00:01:10,300 --> 00:01:14,533
+Accuracy drops to 90%, and more
+alarms turn out to be false.
+
+18
+00:01:14,533 --> 00:01:17,600
+For a railway, that's a good trade.
+
+19
+00:01:18,767 --> 00:01:23,267
+Watch out: split your data so every
+part gets its share of the rare class.
+
+20
+00:01:23,267 --> 00:01:25,400
+And reweighting changes the scores,
+
+21
+00:01:25,400 --> 00:01:29,233
+so don't read them as
+probabilities without checking.
+
+22
+00:01:30,600 --> 00:01:33,800
+Recap: accuracy can lie
+when one class is rare.
+
+23
+00:01:33,800 --> 00:01:38,233
+Measure precision and recall,
+reweight or rebalance the training,
+
+24
+00:01:38,233 --> 00:01:42,033
+and choose the threshold
+for the cost of a miss.
+
+25
+00:01:42,033 --> 00:01:45,033
+Follow for more machine
+learning, visualised.

@@ -1,0 +1,160 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Imbalanced classes",
+ "lesson.titleHighlight": "Imbalanced",
+ "category": "Evaluating models",
+ "thumb.title": "98% accurate, totally useless",
+ "thumb.highlight": "totally useless",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why accuracy is misleading when one class is rare.",
+ "obj.2": "Use precision and recall to judge a model on an imbalanced problem.",
+ "obj.3": "Apply class weights, resampling or a lower threshold, and keep the rare class in every data split.",
+ "stage.hook": "The question",
+ "stage.definition": "The accuracy trap",
+ "stage.principle": "A usual model",
+ "stage.mechanism": "Measure the right thing",
+ "stage.configuration": "Three fixes",
+ "stage.application": "The result",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "hud.sections": "SECTIONS",
+ "hud.faults": "FAULTS",
+ "hud.accuracy": "ACCURACY",
+ "hud.found": "FAULTS FOUND",
+ "hud.foundShare": "FAULTS FOUND",
+ "hud.alarms": "ALARMS",
+ "grid.caption": "1,000 SECTIONS OF TRACK",
+ "grid.fault": "FAULT",
+ "grid.lazy": "MODEL SAYS: ALL FINE",
+ "hist.x": "MODEL SCORE →",
+ "hist.givers": "FAULTS",
+ "hist.nonGivers": "FINE",
+ "hist.sent": "ALARM →",
+ "hist.cut": "CUT-OFF",
+ "card.recall.title": "Recall",
+ "card.recall.tag": "FOUND ÷ ALL FAULTS",
+ "card.recall.body": "How many of the real faults the model finds",
+ "card.precision.title": "Precision",
+ "card.precision.tag": "REAL ÷ ALL ALARMS",
+ "card.precision.body": "How many of its alarms turn out to be real faults",
+ "card.weights.title": "Weight the faults",
+ "card.weights.tag": "WEIGHTS",
+ "card.weights.body": "Missing a fault costs more in training",
+ "card.resample.title": "Rebalance the data",
+ "card.resample.tag": "RESAMPLING",
+ "card.resample.body": "Repeat faults, or use fewer fine sections",
+ "card.threshold.title": "Lower the threshold",
+ "card.threshold.tag": "THRESHOLD",
+ "card.threshold.body": "Raise an alarm at a lower score",
+ "bars.before": "USUAL",
+ "bars.after": "CLASS WEIGHTS",
+ "bars.recall": "RECALL: FAULTS FOUND",
+ "bars.precision": "PRECISION: ALARMS THAT ARE REAL",
+ "bars.accuracy": "ACCURACY",
+ "split.plain": "ORDINARY SPLIT",
+ "split.stratified": "STRATIFIED SPLIT",
+ "split.part": "PART",
+ "split.none": "NONE",
+ "split.score": "AVERAGE SCORE, WEIGHTED MODEL",
+ "split.real": "REAL SHARE OF FAULTS",
+ "s1.label": "The question",
+ "s1.title": "Imbalanced classes",
+ "s1.highlight": "Imbalanced",
+ "s1.c1": {
+  "say": "A rail operator wants a model to flag sections of track that need an urgent inspection. Out of {n} sections, only {nFault} have a fault: about {rate}.",
+  "emphasis": [
+   "only"
+  ]
+ },
+ "s2.label": "The accuracy trap",
+ "s2.title": "Accurate and useless",
+ "s2.highlight": "useless",
+ "s2.c2": {
+  "say": "Here's a model that's {accLazy} accurate. It says every section is fine.",
+  "emphasis": [
+   "every section is fine"
+  ]
+ },
+ "s2.c3": {
+  "say": "It never finds a single fault. When one class is rare, accuracy hides the thing you care about.",
+  "emphasis": [
+   "accuracy hides"
+  ]
+ },
+ "s3.label": "A usual model",
+ "s3.title": "Playing safe",
+ "s3.highlight": "safe",
+ "s3.c4": {
+  "say": "A model trained the usual way does little better. Faults are so rare that it learns playing safe is almost always right. At the usual cut-off, it finds only {recallPlain} of the faults.",
+  "emphasis": [
+   "playing safe"
+  ]
+ },
+ "s4.label": "Measure the right thing",
+ "s4.title": "Precision and recall",
+ "s4.highlight": "recall",
+ "s4.c5": {
+  "say": "So measure what matters: recall, the share of real faults it finds, and precision, the share of its alarms that are real.",
+  "emphasis": [
+   "what matters"
+  ]
+ },
+ "s5.label": "Three fixes",
+ "s5.title": "Make faults count",
+ "s5.highlight": "count",
+ "s5.c6": {
+  "say": "Then fix the training. Give each fault more weight, so missing one costs more. Or rebalance the data, by repeating faults or using fewer of the fine sections.",
+  "emphasis": [
+   "more weight"
+  ]
+ },
+ "s5.c7": {
+  "say": "Or keep the model and lower the threshold for raising an alarm.",
+  "emphasis": [
+   "lower the threshold"
+  ]
+ },
+ "s6.label": "The result",
+ "s6.title": "More faults found",
+ "s6.highlight": "found",
+ "s6.c8": {
+  "say": "With class weights, the model now finds {recallWeighted} of the faults. Accuracy drops to {accWeighted}, and more alarms turn out to be false. For a railway, that's a good trade.",
+  "emphasis": [
+   "good trade"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Split with care",
+ "s7.highlight": "care",
+ "s7.c9": {
+  "say": "Watch out: split your data so every part gets its share of the rare class. And reweighting changes the scores, so don't read them as probabilities without checking.",
+  "emphasis": [
+   "every part"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Accuracy can lie when one class is rare",
+ "s8.i2": "Measure precision and recall",
+ "s8.i3": "Reweight or rebalance the training",
+ "s8.i4": "Set the threshold by the cost of a miss",
+ "s8.c10": {
+  "say": "Recap: accuracy can lie when one class is rare. Measure precision and recall, reweight or rebalance the training, and choose the threshold for the cost of a miss.",
+  "emphasis": [
+   "cost of a miss"
+  ]
+ },
+ "s8.c11": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": [
+   "visualised"
+  ]
+ },
+ "linkedin.post": "98% accurate, totally useless.\n\nA rail operator wants a model to flag sections of track that need an urgent inspection. Out of 10,000 sections, only 195 have a fault: about 2%.\n\n→ A model that says every section is fine is 98.1% accurate, and finds no faults at all. When one class is rare, accuracy hides what you care about\n→ A model trained the usual way learns that playing safe is almost always right. At the default 0.5 cut-off it finds 33% of the faults\n→ Measure what matters: recall (the share of real faults found) and precision (the share of alarms that are real)\n→ Fixes: weight the rare class in training (here each fault counts 50 times as much), rebalance the data, or lower the alarm threshold\n→ With class weights: recall 33% → 91%, precision 78% → 16%, accuracy 98.5% → 90.5%. More false alarms, far fewer missed faults: for a railway, a good trade\n→ Watch out: use stratified splits so every part gets some of the rare class, and remember reweighted scores aren't probabilities (here the average score is 15% when only 1.9% of sections are faulty)\n\nChoose the threshold by the cost of a miss, not by accuracy.\n\nIllustrative data. Track sections and faults are simulated; the models are scikit-learn logistic regressions, with and without class_weight=\"balanced\".\n\n#MachineLearning #DataScience #ModelEvaluation #Rail #MLEngineering #Apprenticeship"
+}

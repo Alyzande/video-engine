@@ -40,16 +40,18 @@ export const ScoreHist: React.FC<{
   nNeg: number;
   labels: { x: string; givers: string; nonGivers: string; sent: string; cut: string };
   q?: number;
+  /** Exact cut-off to draw (overrides the one looked up from `q`). */
+  thr?: number;
   reveal?: number;
   cutT?: number;
   lang?: string;
-}> = ({ width, hist, grid, nPos, nNeg, labels, q = 0, reveal = 1, cutT = 0, lang = "en" }) => {
+}> = ({ width, hist, grid, nPos, nNeg, labels, q = 0, thr: thrFixed, reveal = 1, cutT = 0, lang = "en" }) => {
   const px0 = 76, px1 = width - 56, yA = 370, hUp = 250, hDown = 250;
   const sx = (v: number) => px0 + v * (px1 - px0);
   const maxP = Math.max(...hist.posShare), maxN = Math.max(...hist.negShare);
   const r = clamp01(reveal);
   const ct = clamp01(cutT);
-  const { thr } = at(grid, q);
+  const thr = thrFixed ?? at(grid, q).thr;
   const xc = sx(thr);
   const bw = hist.edges[1] - hist.edges[0];
   const sent = (k: number) => ct > 0 && hist.edges[k] + bw / 2 >= thr;
