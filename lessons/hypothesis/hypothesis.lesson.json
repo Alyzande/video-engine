@@ -1,0 +1,568 @@
+{
+  "id": "ml.stats.hypothesis",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "hypothesis": "data/generated/hypothesis.json"
+  },
+  "references": [
+    {
+      "title": "Wasserstein and Lazar (2016), The ASA statement on p-values: context, process, and purpose, The American Statistician",
+      "url": "https://doi.org/10.1080/00031305.2016.1154108"
+    },
+    {
+      "title": "Good (2005), Permutation, Parametric, and Bootstrap Tests of Hypotheses, Springer",
+      "url": "https://doi.org/10.1007/b138696"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nEach": {
+              "ref": "$data:hypothesis.nEach",
+              "format": "int"
+            },
+            "buyA": {
+              "ref": "$data:hypothesis.buyA",
+              "format": "int"
+            },
+            "buyB": {
+              "ref": "$data:hypothesis.buyB",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "CheckoutSplit",
+          "slot": "panel",
+          "props": {
+            "nEach": "$data:hypothesis.nEach",
+            "buyA": "$data:hypothesis.buyA",
+            "buyB": "$data:hypothesis.buyB",
+            "labels": {
+              "old": "$t:cs.old",
+              "neu": "$t:cs.neu",
+              "visitors": "$t:cs.visitors",
+              "buyers": "$t:cs.buyers",
+              "pool": "$t:cs.pool",
+              "suppose": "$t:cs.suppose"
+            },
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 5.0,
+          "dur": 3.5,
+          "ease": "outCubic",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "CheckoutSplit",
+          "slot": "panel",
+          "props": {
+            "nEach": "$data:hypothesis.nEach",
+            "buyA": "$data:hypothesis.buyA",
+            "buyB": "$data:hypothesis.buyB",
+            "labels": {
+              "old": "$t:cs.old",
+              "neu": "$t:cs.neu",
+              "visitors": "$t:cs.visitors",
+              "buyers": "$t:cs.buyers",
+              "pool": "$t:cs.pool",
+              "suppose": "$t:cs.suppose"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.2,
+          "ease": "inOutCubic",
+          "tween": {
+            "poolT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.0,
+          "vars": {
+            "nShuffles": {
+              "ref": "$data:hypothesis.nShuffles",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ShuffleHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:hypothesis.shuffles",
+            "gap": "$data:hypothesis.gap",
+            "p": "$data:hypothesis.p",
+            "alpha": "$data:hypothesis.alpha",
+            "labels": {
+              "x": "$t:sh.x",
+              "shuffles": "$t:sh.shuffles",
+              "ours": "$t:sh.ours",
+              "tail": "$t:sh.tail",
+              "p": "$t:sh.p",
+              "sig": "$t:sh.sig",
+              "notSig": "$t:sh.notSig"
+            },
+            "grow": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s3.c3",
+          "offset": 6.0,
+          "dur": 3.0,
+          "ease": "inOutSine",
+          "tween": {
+            "grow": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "vars": {
+            "p": {
+              "ref": "$data:hypothesis.p",
+              "format": "percent1"
+            }
+          }
+        },
+        {
+          "id": "s4.c5",
+          "hold": 1.2,
+          "vars": {
+            "alpha": {
+              "ref": "$data:hypothesis.alpha",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ShuffleHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:hypothesis.shuffles",
+            "gap": "$data:hypothesis.gap",
+            "p": "$data:hypothesis.p",
+            "alpha": "$data:hypothesis.alpha",
+            "labels": {
+              "x": "$t:sh.x",
+              "shuffles": "$t:sh.shuffles",
+              "ours": "$t:sh.ours",
+              "tail": "$t:sh.tail",
+              "p": "$t:sh.p",
+              "sig": "$t:sh.sig",
+              "notSig": "$t:sh.notSig"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s4.c4",
+          "offset": 0.5,
+          "dur": 0.6,
+          "tween": {
+            "gapT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s4.c4",
+          "offset": 3.0,
+          "dur": 0.8,
+          "tween": {
+            "tailT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s4.c5",
+          "offset": 5.5,
+          "dur": 0.6,
+          "tween": {
+            "ruleT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c6",
+          "hold": 1.2,
+          "vars": {
+            "lift": {
+              "ref": "$data:hypothesis.lift",
+              "format": "int"
+            },
+            "ciLo": {
+              "ref": "$data:hypothesis.ciLo",
+              "format": "fixed1"
+            },
+            "ciHi": {
+              "ref": "$data:hypothesis.ciHi",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "PMisreadings",
+          "slot": "panel",
+          "props": {
+            "p": "$data:hypothesis.p",
+            "lift": "$data:hypothesis.lift",
+            "ciLo": "$data:hypothesis.ciLo",
+            "ciHi": "$data:hypothesis.ciHi",
+            "reveal": 0,
+            "labels": {
+              "wrong1": "$t:pm.wrong1",
+              "wrong2": "$t:pm.wrong2",
+              "wrong3": "$t:pm.wrong3",
+              "report": "$t:pm.report",
+              "per": "$t:pm.per",
+              "range": "$t:pm.range"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s5.c6",
+          "offset": 0.3,
+          "dur": 1.2,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s5.c6",
+          "offset": 1.4,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "crossT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s5.c6",
+          "offset": 10.5,
+          "dur": 1.0,
+          "ease": "outCubic",
+          "tween": {
+            "effectT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c7",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "TestGrid",
+          "slot": "panel",
+          "props": {
+            "ps": "$data:hypothesis.aa",
+            "alpha": "$data:hypothesis.alpha",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:tg.title",
+              "test": "$t:tg.test",
+              "sig": "$t:tg.sig",
+              "changes": [
+                "$t:tg.ch1",
+                "$t:tg.ch2",
+                "$t:tg.ch3",
+                "$t:tg.ch4",
+                "$t:tg.ch5",
+                "$t:tg.ch6",
+                "$t:tg.ch7",
+                "$t:tg.ch8",
+                "$t:tg.ch9",
+                "$t:tg.ch10"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s6.c7",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s6.c7",
+          "offset": 4.5,
+          "dur": 0.6,
+          "tween": {
+            "flagT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s7.c8",
+          "hold": 1.2,
+          "vars": {
+            "nSmall": {
+              "ref": "$data:hypothesis.nSmall",
+              "format": "int"
+            },
+            "pSmall": {
+              "ref": "$data:hypothesis.pSmall",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "ShuffleHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:hypothesis.shufflesSmall",
+            "gap": "$data:hypothesis.gapSmall",
+            "p": "$data:hypothesis.pSmall",
+            "alpha": "$data:hypothesis.alpha",
+            "labels": {
+              "x": "$t:sh.x",
+              "shuffles": "$t:sh.shuffles",
+              "ours": "$t:sh.ours",
+              "tail": "$t:sh.tail",
+              "p": "$t:sh.p",
+              "sig": "$t:sh.sig",
+              "notSig": "$t:sh.notSig"
+            },
+            "title": "$t:sh.small",
+            "grow": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s7.c8",
+          "offset": 4.3,
+          "dur": 1.5,
+          "ease": "outCubic",
+          "tween": {
+            "grow": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s7.c8",
+          "offset": 5.3,
+          "dur": 0.5,
+          "tween": {
+            "gapT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s7.c8",
+          "offset": 7.3,
+          "dur": 0.6,
+          "tween": {
+            "tailT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s7.c8",
+          "offset": 8.5,
+          "dur": 0.6,
+          "tween": {
+            "ruleT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c9",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c10",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c9",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

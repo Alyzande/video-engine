@@ -18,7 +18,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 🟡 all three rendered (deliverables 20–22, awaiting review) · [batch-08-draft.md](scripts/batch-08-draft.md) |
 | 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 🟡 all three rendered (deliverables 23–25, awaiting review) · [batch-09-draft.md](scripts/batch-09-draft.md) |
 | 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ batch complete · imbalanced classes (26, awaiting review) · attention approved (27) · correlation vs causation rendered (28, awaiting review) · [batch-10-draft.md](scripts/batch-10-draft.md) |
-| 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ scripts approved · regularisation rendered (29, awaiting review) · hypothesis tests next · [batch-11-draft.md](scripts/batch-11-draft.md) |
+| 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ scripts approved · regularisation (29) and hypothesis tests (30) rendered, awaiting review · tokenisation next · [batch-11-draft.md](scripts/batch-11-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -74,7 +74,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 3. Probability and Bayes' theorem ○
 4. Correlation vs causation ★ 🟡 (batch 10)
 5. Sampling and the central limit theorem ○
-6. Hypothesis tests and p-values 🛠 (batch 11)
+6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ○
 8. Vectors, dot products and distance ★ ○
 9. Matrices as transformations ○
@@ -126,7 +126,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 45. Attention and transformers (with embeddings) ✅ (batch 10)
 
 *Language models (4)*
-46. Tokenisation ○ (batch 11)
+46. Tokenisation 🛠 (batch 11)
 47. How LLMs generate text ○
 48. Retrieval-augmented generation (RAG) ○
 49. Fine-tuning vs prompting ○

@@ -1,0 +1,47 @@
+{
+ "lesson": "ml.stats.hypothesis",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "An online plant shop tests a new checkout page on half its visitors. Out of eight thousand visitors each, two hundred and forty buy with the old page, and two hundred and eighty-eight with the new one. Is the new page better, or was that luck?"
+  },
+  {
+   "id": "s2.c2",
+   "text": "Start by assuming the page makes no difference. That's the null hypothesis. Then ask: if that were true, how often would we see a gap this big just by chance?"
+  },
+  {
+   "id": "s3.c3",
+   "text": "We can check by shuffling. Mix all the visitors together, deal them into two random groups, and measure the gap. Do it ten thousand times. This is what chance alone looks like."
+  },
+  {
+   "id": "s4.c4",
+   "text": "Now mark the gap we actually saw. Only three point five percent of the shuffles gave a gap at least as big, in either direction. That's the p-value."
+  },
+  {
+   "id": "s4.c5",
+   "text": "A small p-value means the result would be surprising if the page made no difference. A common rule is to call anything under five percent significant."
+  },
+  {
+   "id": "s5.c6",
+   "text": "A p-value is not the chance that the page makes no difference. And significant doesn't mean big: with enough visitors, a tiny gap can be significant. So report the size of the effect too: here, about six more buyers per thousand visitors, somewhere between zero point five and eleven point five."
+  },
+  {
+   "id": "s6.c7",
+   "text": "Run twenty tests of changes that do nothing, and on average one will pass the five percent bar by luck. Plan your test before you start, and don't keep checking until you see the result you want."
+  },
+  {
+   "id": "s7.c8",
+   "text": "Watch out: a result that isn't significant doesn't prove there's no effect. With only one thousand visitors each, the same gap would give a p-value of fifty-four percent. The test may simply be too small to tell."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Recap: assume no effect, see what chance alone produces, and ask how surprising your result is. Report the size of the effect, plan your tests before you start, and make sure they're big enough."
+  },
+  {
+   "id": "s8.c10",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

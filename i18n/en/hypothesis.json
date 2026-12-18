@@ -1,0 +1,145 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Hypothesis tests and p-values",
+ "lesson.titleHighlight": "p-values",
+ "category": "Maths and statistics",
+ "thumb.title": "Is the new checkout really better?",
+ "thumb.highlight": "really better?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain the null hypothesis and the p-value using a shuffling (permutation) test.",
+ "obj.2": "Avoid common misreadings: a p-value is not the chance the null is true, and significant does not mean big.",
+ "obj.3": "Plan tests in advance, beware of many tests, and know that a small test may be unable to tell.",
+ "stage.hook": "The question",
+ "stage.definition": "The null hypothesis",
+ "stage.principle": "Shuffle and see",
+ "stage.mechanism": "The p-value",
+ "stage.configuration": "What it doesn't mean",
+ "stage.application": "Too many tests",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "cs.old": "OLD CHECKOUT",
+ "cs.neu": "NEW CHECKOUT",
+ "cs.visitors": "visitors",
+ "cs.buyers": "buyers",
+ "cs.pool": "ALL VISITORS TOGETHER",
+ "cs.suppose": "Suppose the page makes no difference",
+ "sh.x": "GAP IN BUYING RATE (PERCENTAGE POINTS)",
+ "sh.shuffles": "SHUFFLES",
+ "sh.ours": "OUR GAP",
+ "sh.tail": "SHUFFLES WITH A GAP AT LEAST THIS BIG",
+ "sh.p": "p =",
+ "sh.sig": "UNDER 5%: SIGNIFICANT",
+ "sh.notSig": "NOT SIGNIFICANT ≠ NO EFFECT",
+ "sh.small": "1,000 VISITORS PER PAGE",
+ "pm.wrong1": "chance the new page is no better",
+ "pm.wrong2": "Significant, so the new page is much better",
+ "pm.wrong3": "Proven: the new page works",
+ "pm.report": "REPORT THE SIZE OF THE EFFECT",
+ "pm.per": "buyers per 1,000 visitors",
+ "pm.range": "95% INTERVAL:",
+ "tg.title": "20 CHANGES THAT DO NOTHING",
+ "tg.test": "TEST",
+ "tg.sig": "SIGNIFICANT!",
+ "tg.ch1": "BUTTON",
+ "tg.ch2": "FONT",
+ "tg.ch3": "COLOUR",
+ "tg.ch4": "WORDING",
+ "tg.ch5": "ICONS",
+ "tg.ch6": "PHOTOS",
+ "tg.ch7": "LAYOUT",
+ "tg.ch8": "BANNER",
+ "tg.ch9": "BADGE",
+ "tg.ch10": "FOOTER",
+ "s1.label": "The question",
+ "s1.title": "Hypothesis tests and p-values",
+ "s1.highlight": "p-values",
+ "s1.c1": {
+  "say": "An online plant shop tests a new checkout page on half its visitors. Out of {nEach} visitors each, {buyA} buy with the old page, and {buyB} with the new one. Is the new page better, or was that luck?",
+  "emphasis": [
+   "or was that luck?"
+  ]
+ },
+ "s2.label": "The null hypothesis",
+ "s2.title": "Assume no difference",
+ "s2.highlight": "no difference",
+ "s2.c2": {
+  "say": "Start by assuming the page makes no difference. That's the null hypothesis. Then ask: if that were true, how often would we see a gap this big just by chance?",
+  "emphasis": [
+   "null hypothesis"
+  ]
+ },
+ "s3.label": "Shuffle and see",
+ "s3.title": "Chance alone",
+ "s3.highlight": "Chance",
+ "s3.c3": {
+  "say": "We can check by shuffling. Mix all the visitors together, deal them into two random groups, and measure the gap. Do it {nShuffles} times. This is what chance alone looks like.",
+  "emphasis": [
+   "chance alone"
+  ]
+ },
+ "s4.label": "The p-value",
+ "s4.title": "The p-value",
+ "s4.highlight": "p-value",
+ "s4.c4": {
+  "say": "Now mark the gap we actually saw. Only {p} of the shuffles gave a gap at least as big, in either direction. That's the p-value.",
+  "emphasis": [
+   "That's the p-value."
+  ]
+ },
+ "s4.c5": {
+  "say": "A small p-value means the result would be surprising if the page made no difference. A common rule is to call anything under {alpha} significant.",
+  "emphasis": [
+   "significant"
+  ]
+ },
+ "s5.label": "What it doesn't mean",
+ "s5.title": "Common misreadings",
+ "s5.highlight": "misreadings",
+ "s5.c6": {
+  "say": "A p-value is not the chance that the page makes no difference. And significant doesn't mean big: with enough visitors, a tiny gap can be significant. So report the size of the effect too: here, about {lift} more buyers per thousand visitors, somewhere between {ciLo} and {ciHi}.",
+  "emphasis": [
+   "the size of the effect"
+  ]
+ },
+ "s6.label": "Too many tests",
+ "s6.title": "False alarms",
+ "s6.highlight": "False alarms",
+ "s6.c7": {
+  "say": "Run twenty tests of changes that do nothing, and on average one will pass the 5% bar by luck. Plan your test before you start, and don't keep checking until you see the result you want.",
+  "emphasis": [
+   "by luck"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Too small to tell",
+ "s7.highlight": "Too small",
+ "s7.c8": {
+  "say": "Watch out: a result that isn't significant doesn't prove there's no effect. With only {nSmall} visitors each, the same gap would give a p-value of {pSmall}. The test may simply be too small to tell.",
+  "emphasis": [
+   "too small to tell"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Assume no effect: the null hypothesis",
+ "s8.i2": "p-value: how often chance alone gives a result this extreme",
+ "s8.i3": "Report the size of the effect, not just the p-value",
+ "s8.i4": "Plan tests in advance and make them big enough",
+ "s8.c9": {
+  "say": "Recap: assume no effect, see what chance alone produces, and ask how surprising your result is. Report the size of the effect, plan your tests before you start, and make sure they're big enough.",
+  "emphasis": [
+   "big enough"
+  ]
+ },
+ "s8.c10": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "Is the new checkout really better?\n\nAn online plant shop tests a new checkout page on half its visitors. Out of 8,000 visitors each, 240 buy with the old page (3.0%) and 288 with the new one (3.6%). Better, or luck?\n\n→ Start by assuming the page makes no difference: the null hypothesis. Then ask how often chance alone would give a gap this big\n→ Shuffle to find out: pool all 16,000 visitors, deal them into two random groups, measure the gap, and repeat 10,000 times. That's what chance alone looks like\n→ Only 3.5% of the shuffles gave a gap at least as big (in either direction). That's the p-value. Under the usual 5% rule, the result is significant\n→ A p-value is not the chance the page makes no difference, and significant doesn't mean big. Report the effect: about 6 more buyers per 1,000 visitors, with a 95% interval of 0.5 to 11.5\n→ Run 20 tests of changes that do nothing and, on average, one passes the 5% bar by luck (here, 1 of 20 did). Plan the test first, and don't keep checking until it comes out the way you want\n→ Not significant doesn't mean no effect: with only 1,000 visitors per page, the same gap gives p = 54%. The test may just be too small\n\nFor the formula-minded: the usual two-proportion z-test gives z = 2.12, p = 3.4%, matching the shuffle test.\n\nIllustrative data: the visitor counts and the 20 \"do-nothing\" tests are made up or simulated for this video.\n\n#Statistics #ABTesting #DataScience #MachineLearning #Ecommerce #MLEngineering #Apprenticeship"
+}

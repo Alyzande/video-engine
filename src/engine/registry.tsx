@@ -36,6 +36,7 @@ import { PairsView, RocPlot, ScoreHist } from "../components/charts/RocParts";
 import { AttnBars, EmbedMap, LinkGrid, MessageCard, QKVTable, TransformerView } from "../components/charts/AttentionParts";
 import { BranchScatter, CausalDiagram, PredictAction, TrialView } from "../components/charts/CausationParts";
 import { DepositChart, PenaltyScale, PenaltyView, StrengthCurve, WeightBars } from "../components/charts/RegularisationParts";
+import { CheckoutSplit, PMisreadings, ShuffleHist, TestGrid } from "../components/charts/HypothesisParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -152,6 +153,10 @@ export const REGISTRY: Record<string, Renderer> = {
   PenaltyView: (p, c) => <PenaltyView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   PenaltyScale: (p, c) => <PenaltyScale {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   StrengthCurve: (p, c) => <StrengthCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CheckoutSplit: (p, c) => <CheckoutSplit {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ShuffleHist: (p, c) => <ShuffleHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PMisreadings: (p, c) => <PMisreadings {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TestGrid: (p, c) => <TestGrid {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
