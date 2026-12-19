@@ -1,0 +1,137 @@
+1
+00:00:00,267 --> 00:00:04,000
+A university adds a chatbot
+to answer students' questions.
+
+2
+00:00:04,000 --> 00:00:09,400
+Ask it how late you can ask to defer an
+exam, and a plain language model will guess.
+
+3
+00:00:09,400 --> 00:00:14,600
+It's never seen this university's
+rules, but it answers fluently anyway.
+
+4
+00:00:15,367 --> 00:00:19,567
+Retrieval-augmented generation, or
+RAG, fixes that. Before answering,
+
+5
+00:00:19,567 --> 00:00:24,700
+the system looks up the relevant passages
+in the university's own handbook and gives
+
+6
+00:00:24,700 --> 00:00:27,867
+them to the model along with the question.
+
+7
+00:00:29,033 --> 00:00:33,000
+First, split the handbook into
+chunks, a paragraph or so each,
+
+8
+00:00:33,000 --> 00:00:36,533
+and turn each chunk into a
+vector, called an embedding,
+
+9
+00:00:36,533 --> 00:00:38,467
+that captures what it's about.
+
+10
+00:00:38,467 --> 00:00:42,067
+Chunks on similar topics
+end up close together.
+
+11
+00:00:43,233 --> 00:00:47,567
+When a question comes in, turn
+it into a vector the same way,
+
+12
+00:00:47,567 --> 00:00:49,967
+and find the chunks closest to it.
+
+13
+00:00:49,967 --> 00:00:56,467
+Here, the best match, with a similarity of
+0.87, is the section on deferring exams.
+
+14
+00:00:57,633 --> 00:01:01,767
+Then the model gets the question,
+the top chunks, and an instruction:
+
+15
+00:01:01,767 --> 00:01:05,600
+answer only from these passages,
+and say which section you used.
+
+16
+00:01:05,600 --> 00:01:11,200
+Now the answer is the university's actual
+rule, with a source the student can check.
+
+17
+00:01:12,367 --> 00:01:17,500
+RAG keeps answers up to date: change the
+handbook, and the next answer changes,
+
+18
+00:01:17,500 --> 00:01:18,733
+with no retraining.
+
+19
+00:01:18,733 --> 00:01:22,767
+It works on private documents
+the model never saw in training.
+
+20
+00:01:22,767 --> 00:01:26,000
+And every answer can point to its source.
+
+21
+00:01:27,167 --> 00:01:32,833
+Watch out: if retrieval brings back the
+wrong passage, the answer will be wrong,
+
+22
+00:01:32,833 --> 00:01:34,233
+just as confidently.
+
+23
+00:01:34,233 --> 00:01:39,367
+Ask what a resit costs, and the
+closest chunk is about library fines.
+
+24
+00:01:39,367 --> 00:01:43,233
+So test retrieval on its own, with
+questions you know the answers to,
+
+25
+00:01:43,233 --> 00:01:48,267
+and let the system say "I couldn't find
+that" when nothing relevant comes back.
+
+26
+00:01:49,433 --> 00:01:53,633
+Recap: RAG looks up relevant
+passages, then answers from them.
+
+27
+00:01:53,633 --> 00:01:58,100
+Embed the documents, find the
+closest chunks, answer with sources,
+
+28
+00:01:58,100 --> 00:02:00,167
+and test the retrieval.
+
+29
+00:02:00,167 --> 00:02:03,100
+Follow for more machine
+learning, visualised.

@@ -1,0 +1,312 @@
+{
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "config": {
+  "scale": 0.25,
+  "threshold": 0.5,
+  "topK": 3
+ },
+ "question": "How many days before an exam can I ask to defer it?",
+ "failQuestion": "How much does it cost to resit an exam?",
+ "noAnswerQuestion": "Where can I park my car on campus?",
+ "nChunks": 20,
+ "topics": {
+  "exams": [
+   0.3,
+   0.66
+  ],
+  "fees": [
+   0.72,
+   0.62
+  ],
+  "library": [
+   0.62,
+   0.26
+  ],
+  "housing": [
+   0.22,
+   0.24
+  ],
+  "wellbeing": [
+   0.46,
+   0.86
+  ],
+  "it": [
+   0.86,
+   0.88
+  ]
+ },
+ "chunks": [
+  {
+   "id": "defer",
+   "section": "4.3",
+   "topic": "exams",
+   "title": "Deferring an exam",
+   "text": "Requests to defer an exam must be made at least 10 working days before the exam, using the deferral form.",
+   "x": 0.24,
+   "y": 0.6
+  },
+  {
+   "id": "timetable",
+   "section": "4.1",
+   "topic": "exams",
+   "title": "Exam timetable",
+   "text": "The exam timetable is published six weeks before the exam period.",
+   "x": 0.33,
+   "y": 0.7
+  },
+  {
+   "id": "ec",
+   "section": "4.4",
+   "topic": "exams",
+   "title": "Extenuating circumstances",
+   "text": "If illness affects an exam, submit an extenuating circumstances claim within 5 working days.",
+   "x": 0.17,
+   "y": 0.68
+  },
+  {
+   "id": "results",
+   "section": "4.6",
+   "topic": "exams",
+   "title": "Results",
+   "text": "Results are released on the student portal after the exam board meets.",
+   "x": 0.3,
+   "y": 0.53
+  },
+  {
+   "id": "resits",
+   "section": "4.5",
+   "topic": "exams",
+   "title": "Resits",
+   "text": "Students who fail a module may resit it once in the August resit period.",
+   "x": 0.38,
+   "y": 0.6
+  },
+  {
+   "id": "tuition",
+   "section": "7.1",
+   "topic": "fees",
+   "title": "Tuition fees",
+   "text": "Tuition fees are payable in three instalments: October, January and April.",
+   "x": 0.72,
+   "y": 0.74
+  },
+  {
+   "id": "resitfee",
+   "section": "7.4",
+   "topic": "fees",
+   "title": "Resit fees",
+   "text": "A fee of £50 applies to each resit exam, payable when you register.",
+   "x": 0.8,
+   "y": 0.57
+  },
+  {
+   "id": "plans",
+   "section": "7.2",
+   "topic": "fees",
+   "title": "Payment plans",
+   "text": "Payment plans can be arranged with the finance office.",
+   "x": 0.83,
+   "y": 0.7
+  },
+  {
+   "id": "refunds",
+   "section": "7.3",
+   "topic": "fees",
+   "title": "Refunds",
+   "text": "If you withdraw, fees are refunded in proportion to the term remaining.",
+   "x": 0.68,
+   "y": 0.64
+  },
+  {
+   "id": "fines",
+   "section": "9.4",
+   "topic": "library",
+   "title": "Library fines",
+   "text": "Overdue loans are charged at 20p a day, up to £5 per item.",
+   "x": 0.64,
+   "y": 0.4
+  },
+  {
+   "id": "loans",
+   "section": "9.2",
+   "topic": "library",
+   "title": "Borrowing",
+   "text": "Undergraduates may borrow up to 15 items at a time.",
+   "x": 0.72,
+   "y": 0.32
+  },
+  {
+   "id": "hours",
+   "section": "9.1",
+   "topic": "library",
+   "title": "Opening hours",
+   "text": "The main library is open 24 hours a day during term.",
+   "x": 0.6,
+   "y": 0.22
+  },
+  {
+   "id": "rooms",
+   "section": "9.3",
+   "topic": "library",
+   "title": "Study rooms",
+   "text": "Group study rooms can be booked for up to three hours.",
+   "x": 0.7,
+   "y": 0.2
+  },
+  {
+   "id": "halls",
+   "section": "11.1",
+   "topic": "housing",
+   "title": "Halls of residence",
+   "text": "First-year students are guaranteed a place in halls if they apply by 30 June.",
+   "x": 0.18,
+   "y": 0.3
+  },
+  {
+   "id": "rent",
+   "section": "11.2",
+   "topic": "housing",
+   "title": "Paying rent",
+   "text": "Hall rent is paid termly by direct debit.",
+   "x": 0.27,
+   "y": 0.2
+  },
+  {
+   "id": "repairs",
+   "section": "11.3",
+   "topic": "housing",
+   "title": "Repairs",
+   "text": "Report repairs in halls through the accommodation portal.",
+   "x": 0.16,
+   "y": 0.18
+  },
+  {
+   "id": "counselling",
+   "section": "12.1",
+   "topic": "wellbeing",
+   "title": "Counselling",
+   "text": "Free, confidential counselling is available to all students.",
+   "x": 0.42,
+   "y": 0.88
+  },
+  {
+   "id": "disability",
+   "section": "12.2",
+   "topic": "wellbeing",
+   "title": "Disability support",
+   "text": "Students with a disability can request reasonable adjustments, including extra exam time.",
+   "x": 0.5,
+   "y": 0.84
+  },
+  {
+   "id": "wifi",
+   "section": "13.1",
+   "topic": "it",
+   "title": "Wi-Fi",
+   "text": "Connect to campus Wi-Fi with your university login.",
+   "x": 0.85,
+   "y": 0.92
+  },
+  {
+   "id": "printing",
+   "section": "13.2",
+   "topic": "it",
+   "title": "Printing",
+   "text": "Each student gets £10 of printing credit a year.",
+   "x": 0.92,
+   "y": 0.86
+  }
+ ],
+ "query": [
+  0.16,
+  0.55
+ ],
+ "failQuery": [
+  0.67,
+  0.5
+ ],
+ "noneQuery": [
+  0.06,
+  0.95
+ ],
+ "top": [
+  {
+   "id": "defer",
+   "s": 0.87
+  },
+  {
+   "id": "ec",
+   "s": 0.76
+  },
+  {
+   "id": "results",
+   "s": 0.73
+  }
+ ],
+ "s1": 0.87,
+ "s2": 0.76,
+ "s3": 0.73,
+ "topSection": "4.3",
+ "deferDays": 10,
+ "fail": [
+  {
+   "id": "fines",
+   "s": 0.84
+  },
+  {
+   "id": "refunds",
+   "s": 0.73
+  },
+  {
+   "id": "resitfee",
+   "s": 0.71
+  }
+ ],
+ "failGot": "Library fines",
+ "tests": [
+  {
+   "q": "When is the exam timetable published?",
+   "want": "timetable",
+   "got": "timetable",
+   "s": 0.98,
+   "ok": true
+  },
+  {
+   "q": "How do I book a group study room?",
+   "want": "rooms",
+   "got": "rooms",
+   "s": 0.98,
+   "ok": true
+  },
+  {
+   "q": "Can I pay my fees in instalments?",
+   "want": "tuition",
+   "got": "tuition",
+   "s": 0.98,
+   "ok": true
+  },
+  {
+   "q": "How much does it cost to resit an exam?",
+   "want": "resitfee",
+   "got": "fines",
+   "s": 0.84,
+   "ok": false
+  },
+  {
+   "q": "Is counselling free?",
+   "want": "counselling",
+   "got": "counselling",
+   "s": 0.98,
+   "ok": true
+  }
+ ],
+ "nTestsOk": 4,
+ "noneBest": {
+  "id": "ec",
+  "s": 0.26
+ }
+}

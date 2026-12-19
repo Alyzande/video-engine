@@ -86,6 +86,9 @@ import regmetricsLesson from "../lessons/regmetrics/regmetrics.lesson.json";
 import dbscanData from "../data/generated/dbscan.json";
 import dbscanEn from "../i18n/en/dbscan.json";
 import dbscanLesson from "../lessons/dbscan/dbscan.lesson.json";
+import ragData from "../data/generated/rag.json";
+import ragEn from "../i18n/en/rag.json";
+import ragLesson from "../lessons/rag/rag.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -298,6 +301,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: dbscanLesson,
     data: { dbscan: dbscanData },
     strings: { en: dbscanEn as Strings },
+  },
+  "ml.lm.rag": {
+    lesson: ragLesson,
+    data: { rag: ragData },
+    strings: { en: ragEn as Strings },
   },
 };
 

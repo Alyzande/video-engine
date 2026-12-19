@@ -43,6 +43,7 @@ import { ConceptView, DistanceHist, ErrorTrend, MonitorBoard, PsiBars, WatchOut 
 import { ChatView, LoopView, NextBars, TempView, TopPView, TrainView, WrongView } from "../components/charts/GenerateParts";
 import { ErrorStrip, JobScatter, MapeView, R2View, ResidualView, Scoreboard, SquareView } from "../components/charts/RegMetricsParts";
 import { CoreZoom, DensityView, GrowMap, KMeansMap, RadiusView, ReportMap } from "../components/charts/DbscanParts";
+import { BenefitCards, ChunkMap, FailView, PromptView, RagChat, RagFlow } from "../components/charts/RagParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -202,6 +203,12 @@ export const REGISTRY: Record<string, Renderer> = {
   GrowMap: (p, c) => <GrowMap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   RadiusView: (p, c) => <RadiusView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   DensityView: (p, c) => <DensityView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  RagChat: (p, c) => <RagChat {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  RagFlow: (p, c) => <RagFlow {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ChunkMap: (p, c) => <ChunkMap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PromptView: (p, c) => <PromptView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BenefitCards: (p, c) => <BenefitCards {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  FailView: (p, c) => <FailView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

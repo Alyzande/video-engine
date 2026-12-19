@@ -1,0 +1,155 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Retrieval-augmented generation (RAG)",
+ "lesson.titleHighlight": "(RAG)",
+ "category": "Language models",
+ "thumb.title": "Look it up, then answer",
+ "thumb.highlight": "then answer",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain how retrieval-augmented generation looks up relevant passages and gives them to a language model with the question.",
+ "obj.2": "Describe chunking, embeddings and similarity search, and how a prompt asks for answers grounded in sources.",
+ "obj.3": "Recognise retrieval failures, test retrieval on known questions, and let the system say it couldn't find an answer.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "Prepare the documents",
+ "stage.mechanism": "Retrieve",
+ "stage.configuration": "Generate",
+ "stage.application": "Why it helps",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "topic.exams": "EXAMS",
+ "topic.fees": "FEES",
+ "topic.library": "LIBRARY",
+ "topic.housing": "HOUSING",
+ "topic.wellbeing": "WELLBEING",
+ "topic.it": "IT",
+ "chat.title": "STUDENT SERVICES CHAT",
+ "chat.you": "STUDENT",
+ "chat.bot": "PLAIN CHATBOT",
+ "chat.plain": "You can defer an exam up to 48 hours before it starts, by emailing your tutor.",
+ "chat.tag": "A FLUENT GUESS: NOT THE UNIVERSITY'S RULE",
+ "rf.s0": "QUESTION",
+ "rf.u0": "from the student",
+ "rf.s1": "SEARCH THE HANDBOOK",
+ "rf.u1": "find the most relevant passages",
+ "rf.s2": "TOP PASSAGES",
+ "rf.u2": "added to the prompt",
+ "rf.s3": "LANGUAGE MODEL",
+ "rf.u3": "answers from those passages",
+ "rf.s4": "ANSWER + SOURCE",
+ "rf.u4": "the student can check it",
+ "cm.handbook": "STUDENT HANDBOOK, CUT INTO CHUNKS",
+ "cm.title": "EACH CHUNK AS AN EMBEDDING (A MAP OF MEANING)",
+ "cm.question": "QUESTION",
+ "cm.best": "BEST MATCH: SECTION {s}",
+ "pv.prompt": "WHAT THE MODEL RECEIVES",
+ "pv.instruction": "Answer only from these passages. Cite the section.",
+ "pv.passages": "PASSAGES",
+ "pv.q": "QUESTION:",
+ "pv.answer": "You need to ask at least 10 working days before the exam, using the deferral form.",
+ "pv.source": "SOURCE: STUDENT HANDBOOK, SECTION 4.3",
+ "bc.t0": "UP TO DATE",
+ "bc.u0": "Change the handbook, and the next answer changes. No retraining.",
+ "bc.t1": "YOUR OWN DOCUMENTS",
+ "bc.u1": "Works on private documents the model never saw in training.",
+ "bc.t2": "CHECKABLE",
+ "bc.u2": "Every answer can point to the section it came from.",
+ "fv.wrong": "WRONG PASSAGE → CONFIDENTLY WRONG",
+ "fv.wrongAnswer": "Resits cost 20p a day, up to £5 per item. (Section 9.4)",
+ "fv.got": "Closest chunk: {t} ({s})",
+ "fv.tests": "TEST RETRIEVAL: KNOWN QUESTIONS",
+ "fv.none": "Best match {s}, below the {t} cut-off",
+ "fv.noneAnswer": "\"I couldn't find that in the handbook.\"",
+ "s1.label": "The question",
+ "s1.title": "Retrieval-augmented generation",
+ "s1.highlight": "generation",
+ "s1.c1": {
+  "say": "A university adds a chatbot to answer students' questions. Ask it how late you can ask to defer an exam, and a plain language model will guess. It's never seen this university's rules, but it answers fluently anyway.",
+  "emphasis": [
+   "it answers fluently anyway"
+  ]
+ },
+ "s2.label": "The idea",
+ "s2.title": "Look it up first",
+ "s2.highlight": "Look it up",
+ "s2.c2": {
+  "say": "Retrieval-augmented generation, or RAG, fixes that. Before answering, the system looks up the relevant passages in the university's own handbook and gives them to the model along with the question.",
+  "emphasis": [
+   "looks up the relevant passages"
+  ]
+ },
+ "s3.label": "Prepare the documents",
+ "s3.title": "Chunks and embeddings",
+ "s3.highlight": "embeddings",
+ "s3.c3": {
+  "say": "First, split the handbook into chunks, a paragraph or so each, and turn each chunk into a vector, called an embedding, that captures what it's about. Chunks on similar topics end up close together.",
+  "emphasis": [
+   "embedding"
+  ]
+ },
+ "s4.label": "Retrieve",
+ "s4.title": "Find the closest chunks",
+ "s4.highlight": "closest",
+ "s4.c4": {
+  "say": "When a question comes in, turn it into a vector the same way, and find the chunks closest to it. Here, the best match, with a similarity of {s1}, is the section on deferring exams.",
+  "emphasis": [
+   "closest"
+  ]
+ },
+ "s5.label": "Generate",
+ "s5.title": "Answer from the sources",
+ "s5.highlight": "sources",
+ "s5.c5": {
+  "say": "Then the model gets the question, the top chunks, and an instruction: answer only from these passages, and say which section you used. Now the answer is the university's actual rule, with a source the student can check.",
+  "emphasis": [
+   "answer only from these passages"
+  ]
+ },
+ "s6.label": "Why it helps",
+ "s6.title": "Current, private, checkable",
+ "s6.highlight": "checkable",
+ "s6.c6": {
+  "say": "RAG keeps answers up to date: change the handbook, and the next answer changes, with no retraining. It works on private documents the model never saw in training. And every answer can point to its source.",
+  "emphasis": [
+   "no retraining"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Test the retrieval",
+ "s7.highlight": "retrieval",
+ "s7.c7": {
+  "say": "Watch out: if retrieval brings back the wrong passage, the answer will be wrong, just as confidently. Ask what a resit costs, and the closest chunk is about library fines.",
+  "emphasis": [
+   "the wrong passage"
+  ]
+ },
+ "s7.c8": {
+  "say": "So test retrieval on its own, with questions you know the answers to, and let the system say \"I couldn't find that\" when nothing relevant comes back.",
+  "emphasis": [
+   "test retrieval on its own"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Look up relevant passages, then answer",
+ "s8.i2": "Chunk and embed the documents",
+ "s8.i3": "Answer only from sources, and cite them",
+ "s8.i4": "Test the retrieval; allow \"I couldn't find that\"",
+ "s8.c9": {
+  "say": "Recap: RAG looks up relevant passages, then answers from them. Embed the documents, find the closest chunks, answer with sources, and test the retrieval.",
+  "emphasis": [
+   "test the retrieval"
+  ]
+ },
+ "s8.c10": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "Look it up, then answer.\n\nA university adds a chatbot for student questions. Ask how late you can ask to defer an exam, and a plain language model guesses: it has never seen this university's rules, but it answers fluently anyway.\n\n→ Retrieval-augmented generation (RAG): before answering, look up the relevant passages in the university's own handbook and give them to the model with the question\n→ Prepare: split the handbook into chunks (a paragraph or so) and turn each into an embedding, a vector that captures what it's about. Similar topics sit close together\n→ Retrieve: embed the question the same way and find the closest chunks. The best match here (similarity 0.87) is the section on deferring exams\n→ Generate: the model gets the question, the top chunks and an instruction: answer only from these passages and cite the section. The answer is now the actual rule, with a source to check\n→ Why it helps: up to date (edit the handbook, no retraining), works on private documents, and every answer can point to its source\n→ Watch out: if retrieval brings back the wrong passage, the answer is wrong just as confidently (a question about resit fees pulls back the library-fines section). Test retrieval on its own with known questions (4 of 5 here), and let the system say \"I couldn't find that\" when nothing scores above a cut-off\n\nIllustrative: the handbook, the map of meaning, the similarity scores and the chatbot's answers are made up for this video.\n\n#MachineLearning #LLM #RAG #GenerativeAI #LanguageModels #MLEngineering #Apprenticeship"
+}

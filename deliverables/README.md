@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 36 of 60 made (1–3 posted, 27 approved, 4–26 and 28–36 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 37 of 60 made (1–3 posted, 27 approved, 4–26 and 28–37 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -50,3 +50,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 34 | How LLMs generate text | 🟡 [34/en](34/en) (awaiting review) | | | |
 | 35 | Regression metrics: MAE, RMSE, R² | 🟡 [35/en](35/en) (awaiting review) | | | |
 | 36 | DBSCAN | 🟡 [36/en](36/en) (awaiting review) | | | |
+| 37 | Retrieval-augmented generation (RAG) | 🟡 [37/en](37/en) (awaiting review) | | | |

@@ -1,0 +1,524 @@
+{
+  "id": "ml.lm.rag",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "rag": "data/generated/rag.json"
+  },
+  "references": [
+    {
+      "title": "Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, NeurIPS",
+      "url": "https://arxiv.org/abs/2005.11401"
+    },
+    {
+      "title": "Karpukhin et al. (2020), Dense Passage Retrieval for Open-Domain Question Answering, EMNLP",
+      "url": "https://arxiv.org/abs/2004.04906"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "RagChat",
+          "slot": "panel",
+          "props": {
+            "question": "$data:rag.question",
+            "answer": "$t:chat.plain",
+            "qT": 0,
+            "answerT": 0,
+            "labels": {
+              "title": "$t:chat.title",
+              "you": "$t:chat.you",
+              "bot": "$t:chat.bot",
+              "tag": "$t:chat.tag"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 0.6,
+          "tween": {
+            "qT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 6.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "answerT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 9.5,
+          "dur": 0.6,
+          "tween": {
+            "tagT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "RagFlow",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "labels": {
+              "steps": [
+                "$t:rf.s0",
+                "$t:rf.s1",
+                "$t:rf.s2",
+                "$t:rf.s3",
+                "$t:rf.s4"
+              ],
+              "subs": [
+                "$t:rf.u0",
+                "$t:rf.u1",
+                "$t:rf.u2",
+                "$t:rf.u3",
+                "$t:rf.u4"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s2.c2",
+          "offset": 2.8,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 5
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "ChunkMap",
+          "slot": "panel",
+          "props": {
+            "chunks": "$data:rag.chunks",
+            "topics": "$data:rag.topics",
+            "query": "$data:rag.query",
+            "top": "$data:rag.top",
+            "labels": {
+              "handbook": "$t:cm.handbook",
+              "title": "$t:cm.title",
+              "question": "$t:cm.question",
+              "best": "$t:cm.best",
+              "names": {
+                "exams": "$t:topic.exams",
+                "fees": "$t:topic.fees",
+                "library": "$t:topic.library",
+                "housing": "$t:topic.housing",
+                "wellbeing": "$t:topic.wellbeing",
+                "it": "$t:topic.it"
+              }
+            },
+            "cutT": 0,
+            "mapT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s3.c3",
+          "offset": 1.3,
+          "dur": 1.5,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s3.c3",
+          "offset": 5.0,
+          "dur": 1.5,
+          "tween": {
+            "mapT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "s1": {
+              "ref": "$data:rag.s1",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "ChunkMap",
+          "slot": "panel",
+          "props": {
+            "chunks": "$data:rag.chunks",
+            "topics": "$data:rag.topics",
+            "query": "$data:rag.query",
+            "top": "$data:rag.top",
+            "labels": {
+              "handbook": "$t:cm.handbook",
+              "title": "$t:cm.title",
+              "question": "$t:cm.question",
+              "best": "$t:cm.best",
+              "names": {
+                "exams": "$t:topic.exams",
+                "fees": "$t:topic.fees",
+                "library": "$t:topic.library",
+                "housing": "$t:topic.housing",
+                "wellbeing": "$t:topic.wellbeing",
+                "it": "$t:topic.it"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 4.0,
+          "dur": 0.6,
+          "tween": {
+            "queryT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 5.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "matchT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 8.5,
+          "dur": 0.8,
+          "tween": {
+            "cardT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PromptView",
+          "slot": "panel",
+          "props": {
+            "chunks": "$data:rag.chunks",
+            "top": "$data:rag.top",
+            "question": "$data:rag.question",
+            "promptT": 0,
+            "labels": {
+              "prompt": "$t:pv.prompt",
+              "instruction": "$t:pv.instruction",
+              "passages": "$t:pv.passages",
+              "q": "$t:pv.q",
+              "answer": "$t:pv.answer",
+              "source": "$t:pv.source"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "promptT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s5.c5",
+          "offset": 8.5,
+          "dur": 0.8,
+          "tween": {
+            "answerT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BenefitCards",
+          "slot": "panel",
+          "props": {
+            "reveal": 0,
+            "labels": {
+              "titles": [
+                "$t:bc.t0",
+                "$t:bc.t1",
+                "$t:bc.t2"
+              ],
+              "subs": [
+                "$t:bc.u0",
+                "$t:bc.u1",
+                "$t:bc.u2"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 10.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 3
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7"
+        },
+        {
+          "id": "s7.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FailView",
+          "slot": "panel",
+          "props": {
+            "chunks": "$data:rag.chunks",
+            "failQuery": "$data:rag.failQuery",
+            "fail": "$data:rag.fail",
+            "failQuestion": "$data:rag.failQuestion",
+            "tests": "$data:rag.tests",
+            "noAnswerQuestion": "$data:rag.noAnswerQuestion",
+            "noneBest": "$data:rag.noneBest",
+            "threshold": "$data:rag.config.threshold",
+            "aT": 0,
+            "labels": {
+              "wrong": "$t:fv.wrong",
+              "wrongAnswer": "$t:fv.wrongAnswer",
+              "got": "$t:fv.got",
+              "tests": "$t:fv.tests",
+              "none": "$t:fv.none",
+              "noneAnswer": "$t:fv.noneAnswer"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c8",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "testT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c8",
+          "offset": 4.5,
+          "dur": 0.8,
+          "tween": {
+            "noneT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c9",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c10",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c9",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
