@@ -169,7 +169,14 @@ New sectors this batch, to keep the range wide: an online second-hand marketplac
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: outliers, confidence intervals, explainability (feature importance).
+2. Sectors approved: second-hand bike marketplace, theatre audience spending, vet practice missed appointments.
+3. Data: simulated, with real calculations.
+4. Explainability: keep local methods general (SHAP not named).
+
+## Original questions
 
 1. **Topics:** outliers, confidence intervals, and explainability (feature importance). Happy with these three, or swap one (for example hierarchical clustering, loss functions or fine-tuning vs prompting)?
 2. **Sectors:** a second-hand bike marketplace, a theatre's audience spending, and a vet practice's missed appointments. OK?

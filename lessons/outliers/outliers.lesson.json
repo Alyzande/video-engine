@@ -1,0 +1,558 @@
+{
+  "id": "ml.data.outliers",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "outliers": "data/generated/outliers.json"
+  },
+  "references": [
+    {
+      "title": "Tukey (1977), Exploratory Data Analysis, Addison-Wesley",
+      "url": "https://openlibrary.org/works/OL3243549W"
+    },
+    {
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods: Detection of Outliers",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h.htm"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "meanBefore": {
+              "ref": "$data:outliers.meanBefore",
+              "format": "int"
+            },
+            "meanAfter": {
+              "ref": "$data:outliers.meanAfter",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "ListingFeed",
+          "slot": "panel",
+          "props": {
+            "points": "$data:outliers.points",
+            "meanBefore": "$data:outliers.meanBefore",
+            "meanAfter": "$data:outliers.meanAfter",
+            "feedT": 0,
+            "labels": {
+              "title": "$t:lf.title",
+              "bike": "$t:lf.bike",
+              "years": "$t:lf.years",
+              "avg": "$t:lf.avg",
+              "typo": "$t:lf.typo"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "feedT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 7.0,
+          "dur": 3.0,
+          "tween": {
+            "typoT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PriceStrip",
+          "slot": "panel",
+          "props": {
+            "points": "$data:outliers.points",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:ps.title",
+              "axis": "$t:ps.axis",
+              "kinds": {
+                "typo": "$t:kind.typo",
+                "pence": "$t:kind.pence",
+                "zero": "$t:kind.zero",
+                "racing": "$t:kind.racing",
+                "cargo": "$t:kind.cargo"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 3.0,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "labelT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "meanShift": {
+              "ref": "$data:outliers.meanShift",
+              "format": "int"
+            },
+            "medianCeil": {
+              "ref": "$data:outliers.medianShiftCeil",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MeanMedian",
+          "slot": "panel",
+          "props": {
+            "points": "$data:outliers.points",
+            "meanBefore": "$data:outliers.meanBefore",
+            "meanAfter": "$data:outliers.meanAfter",
+            "medianBefore": "$data:outliers.medianBefore",
+            "medianAfter": "$data:outliers.medianAfter",
+            "labels": {
+              "title": "$t:mm.title",
+              "mean": "$t:mm.mean",
+              "median": "$t:mm.median",
+              "off": "$t:mm.off"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s3.c3",
+          "offset": 3.0,
+          "dur": 2.5,
+          "tween": {
+            "typoT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "nFlagged": {
+              "ref": "$data:outliers.nFlagged",
+              "format": "int"
+            },
+            "nListings": {
+              "ref": "$data:outliers.nListings",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "OutlierRule",
+          "slot": "panel",
+          "props": {
+            "points": "$data:outliers.points",
+            "rule": "iqr",
+            "q1": "$data:outliers.q1",
+            "q3": "$data:outliers.q3",
+            "fence": "$data:outliers.iqrHi",
+            "count": "$data:outliers.nFlagged",
+            "boxT": 0,
+            "labels": {
+              "title": "$t:or.iqrTitle",
+              "axis": "$t:or.axis",
+              "fence": "$t:or.iqrFence",
+              "box": "$t:or.box",
+              "count": "$t:or.iqrCount"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s4.c4",
+          "offset": 1.3,
+          "dur": 1.0,
+          "tween": {
+            "boxT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s4.c4",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "fenceT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s4.c4",
+          "offset": 10.0,
+          "dur": 0.8,
+          "tween": {
+            "flagT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.2,
+          "vars": {
+            "nZ": {
+              "ref": "$data:outliers.nZ",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "OutlierRule",
+          "slot": "panel",
+          "props": {
+            "points": "$data:outliers.points",
+            "rule": "z",
+            "q1": "$data:outliers.q1",
+            "q3": "$data:outliers.q3",
+            "fence": "$data:outliers.zHi",
+            "count": "$data:outliers.nZ",
+            "sd": "$data:outliers.sd",
+            "sdWithout": "$data:outliers.sdWithout",
+            "labels": {
+              "title": "$t:or.zTitle",
+              "axis": "$t:or.axis",
+              "fence": "$t:or.zFence",
+              "count": "$t:or.zCount",
+              "sd": "$t:or.sd"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 1.8,
+          "dur": 1.0,
+          "tween": {
+            "fenceT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 9.0,
+          "dur": 0.8,
+          "tween": {
+            "flagT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5,
+          "vars": {
+            "fallClean": {
+              "ref": "$data:outliers.fallClean",
+              "format": "int"
+            },
+            "fallRaw": {
+              "ref": "$data:outliers.fallRaw",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DecisionTable",
+          "slot": "panel",
+          "props": {
+            "decisions": "$data:outliers.decisions",
+            "okFlaggedList": "$data:outliers.okFlaggedList",
+            "points": "$data:outliers.points",
+            "slopeRaw": "$data:outliers.slopeRaw",
+            "interceptRaw": "$data:outliers.interceptRaw",
+            "slopeClean": "$data:outliers.slopeClean",
+            "interceptClean": "$data:outliers.interceptClean",
+            "reveal": 0,
+            "labels": {
+              "fix": "$t:dt.fix",
+              "remove": "$t:dt.remove",
+              "keep": "$t:dt.keep",
+              "normal": "$t:dt.normal",
+              "raw": "$t:dt.raw",
+              "clean": "$t:dt.clean",
+              "x": "$t:dt.x",
+              "kinds": {
+                "typo": "$t:kind.typo",
+                "pence": "$t:kind.pence",
+                "zero": "$t:kind.zero",
+                "racing": "$t:kind.racing",
+                "cargo": "$t:kind.cargo"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 5
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c6",
+          "offset": 9.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "fitT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "OutlierWatch",
+          "slot": "panel",
+          "props": {
+            "amounts": [
+              3.4,
+              24.5,
+              41.2,
+              1890.0,
+              8.75
+            ],
+            "labels": {
+              "title": "$t:ow.title",
+              "point": "$t:ow.point",
+              "log": "$t:ow.log",
+              "rows": [
+                "$t:ow.r0",
+                "$t:ow.r1",
+                "$t:ow.r2",
+                "$t:ow.r3",
+                "$t:ow.r4"
+              ],
+              "logRows": [
+                "$t:ow.l0",
+                "$t:ow.l1",
+                "$t:ow.l2"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "fraudT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 9.0,
+          "dur": 0.8,
+          "tween": {
+            "logT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

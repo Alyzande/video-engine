@@ -1,0 +1,2332 @@
+{
+ "nListings": 246,
+ "meanBefore": 361.653061,
+ "meanAfter": 421.158537,
+ "meanShift": 59,
+ "medianBefore": 225.0,
+ "medianAfter": 227.5,
+ "medianShift": 2.5,
+ "medianShiftCeil": 3,
+ "q1": 150.0,
+ "q3": 382.5,
+ "iqrLo": -198.75,
+ "iqrHi": 731.25,
+ "nFlagged": 8,
+ "okFlagged": 2,
+ "okFlaggedList": [
+  {
+   "price": 900.0,
+   "age": 1.0
+  },
+  {
+   "price": 810.0,
+   "age": 0.0
+  }
+ ],
+ "mean": 421.158537,
+ "sd": 1251.530972,
+ "zLo": -3333.43438,
+ "zHi": 4175.751454,
+ "nZ": 2,
+ "sdWithout": 156.979086,
+ "decisions": [
+  {
+   "id": "typo",
+   "kind": "typo",
+   "listed": 15000.0,
+   "age": 11,
+   "decision": "remove",
+   "fixed": null,
+   "iqrFlag": true,
+   "zFlag": true
+  },
+  {
+   "id": "pence",
+   "kind": "pence",
+   "listed": 12000.0,
+   "age": 12,
+   "decision": "fix",
+   "fixed": 120.0,
+   "iqrFlag": true,
+   "zFlag": true
+  },
+  {
+   "id": "zero1",
+   "kind": "zero",
+   "listed": 1900.0,
+   "age": 5,
+   "decision": "fix",
+   "fixed": 190.0,
+   "iqrFlag": true,
+   "zFlag": false
+  },
+  {
+   "id": "zero2",
+   "kind": "zero",
+   "listed": 2600.0,
+   "age": 3,
+   "decision": "fix",
+   "fixed": 260.0,
+   "iqrFlag": true,
+   "zFlag": false
+  },
+  {
+   "id": "racing",
+   "kind": "racing",
+   "listed": 4000.0,
+   "age": 2,
+   "decision": "keep",
+   "fixed": null,
+   "iqrFlag": true,
+   "zFlag": false
+  },
+  {
+   "id": "cargo",
+   "kind": "cargo",
+   "listed": 2900.0,
+   "age": 1,
+   "decision": "keep",
+   "fixed": null,
+   "iqrFlag": true,
+   "zFlag": false
+  }
+ ],
+ "slopeRaw": -19.284586,
+ "interceptRaw": 568.615069,
+ "slopeClean": -35.523026,
+ "fallRaw": 19,
+ "fallClean": 36,
+ "interceptClean": 567.767583,
+ "meanClean": 296.632653,
+ "medianClean": 225.0,
+ "points": [
+  {
+   "price": 210.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 210.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 90.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 90.0,
+   "keep": true
+  },
+  {
+   "price": 240.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 240.0,
+   "keep": true
+  },
+  {
+   "price": 65.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 65.0,
+   "keep": true
+  },
+  {
+   "price": 150.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 150.0,
+   "keep": true
+  },
+  {
+   "price": 95.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 95.0,
+   "keep": true
+  },
+  {
+   "price": 470.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 470.0,
+   "keep": true
+  },
+  {
+   "price": 425.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 425.0,
+   "keep": true
+  },
+  {
+   "price": 330.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 330.0,
+   "keep": true
+  },
+  {
+   "price": 345.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 345.0,
+   "keep": true
+  },
+  {
+   "price": 315.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 315.0,
+   "keep": true
+  },
+  {
+   "price": 225.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 225.0,
+   "keep": true
+  },
+  {
+   "price": 210.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 210.0,
+   "keep": true
+  },
+  {
+   "price": 185.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 185.0,
+   "keep": true
+  },
+  {
+   "price": 430.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 430.0,
+   "keep": true
+  },
+  {
+   "price": 235.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 235.0,
+   "keep": true
+  },
+  {
+   "price": 135.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 135.0,
+   "keep": true
+  },
+  {
+   "price": 450.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 450.0,
+   "keep": true
+  },
+  {
+   "price": 250.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 250.0,
+   "keep": true
+  },
+  {
+   "price": 225.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 225.0,
+   "keep": true
+  },
+  {
+   "price": 90.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 90.0,
+   "keep": true
+  },
+  {
+   "price": 270.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 270.0,
+   "keep": true
+  },
+  {
+   "price": 225.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 225.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 205.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 205.0,
+   "keep": true
+  },
+  {
+   "price": 570.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 570.0,
+   "keep": true
+  },
+  {
+   "price": 180.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 180.0,
+   "keep": true
+  },
+  {
+   "price": 100.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 100.0,
+   "keep": true
+  },
+  {
+   "price": 100.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 100.0,
+   "keep": true
+  },
+  {
+   "price": 115.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 115.0,
+   "keep": true
+  },
+  {
+   "price": 240.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 240.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 100.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 100.0,
+   "keep": true
+  },
+  {
+   "price": 225.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 225.0,
+   "keep": true
+  },
+  {
+   "price": 135.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 135.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 515.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 515.0,
+   "keep": true
+  },
+  {
+   "price": 200.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 200.0,
+   "keep": true
+  },
+  {
+   "price": 185.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 185.0,
+   "keep": true
+  },
+  {
+   "price": 365.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 365.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 260.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 260.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 325.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 325.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 445.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 445.0,
+   "keep": true
+  },
+  {
+   "price": 530.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 530.0,
+   "keep": true
+  },
+  {
+   "price": 210.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 210.0,
+   "keep": true
+  },
+  {
+   "price": 390.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 390.0,
+   "keep": true
+  },
+  {
+   "price": 255.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 255.0,
+   "keep": true
+  },
+  {
+   "price": 115.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 115.0,
+   "keep": true
+  },
+  {
+   "price": 110.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 110.0,
+   "keep": true
+  },
+  {
+   "price": 325.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 325.0,
+   "keep": true
+  },
+  {
+   "price": 300.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 300.0,
+   "keep": true
+  },
+  {
+   "price": 90.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 90.0,
+   "keep": true
+  },
+  {
+   "price": 90.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 90.0,
+   "keep": true
+  },
+  {
+   "price": 420.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 420.0,
+   "keep": true
+  },
+  {
+   "price": 480.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 480.0,
+   "keep": true
+  },
+  {
+   "price": 440.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 440.0,
+   "keep": true
+  },
+  {
+   "price": 465.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 465.0,
+   "keep": true
+  },
+  {
+   "price": 310.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 310.0,
+   "keep": true
+  },
+  {
+   "price": 235.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 235.0,
+   "keep": true
+  },
+  {
+   "price": 125.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 125.0,
+   "keep": true
+  },
+  {
+   "price": 135.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 135.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 210.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 210.0,
+   "keep": true
+  },
+  {
+   "price": 235.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 235.0,
+   "keep": true
+  },
+  {
+   "price": 470.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 470.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 505.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 505.0,
+   "keep": true
+  },
+  {
+   "price": 220.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 220.0,
+   "keep": true
+  },
+  {
+   "price": 255.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 255.0,
+   "keep": true
+  },
+  {
+   "price": 125.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 125.0,
+   "keep": true
+  },
+  {
+   "price": 505.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 505.0,
+   "keep": true
+  },
+  {
+   "price": 225.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 225.0,
+   "keep": true
+  },
+  {
+   "price": 275.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 275.0,
+   "keep": true
+  },
+  {
+   "price": 295.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 295.0,
+   "keep": true
+  },
+  {
+   "price": 115.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 115.0,
+   "keep": true
+  },
+  {
+   "price": 205.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 205.0,
+   "keep": true
+  },
+  {
+   "price": 585.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 585.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 215.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 215.0,
+   "keep": true
+  },
+  {
+   "price": 300.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 300.0,
+   "keep": true
+  },
+  {
+   "price": 205.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 205.0,
+   "keep": true
+  },
+  {
+   "price": 360.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 360.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 400.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 400.0,
+   "keep": true
+  },
+  {
+   "price": 60.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 60.0,
+   "keep": true
+  },
+  {
+   "price": 385.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 385.0,
+   "keep": true
+  },
+  {
+   "price": 110.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 110.0,
+   "keep": true
+  },
+  {
+   "price": 265.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 265.0,
+   "keep": true
+  },
+  {
+   "price": 95.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 95.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 520.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 520.0,
+   "keep": true
+  },
+  {
+   "price": 100.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 100.0,
+   "keep": true
+  },
+  {
+   "price": 730.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 730.0,
+   "keep": true
+  },
+  {
+   "price": 220.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 220.0,
+   "keep": true
+  },
+  {
+   "price": 335.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 335.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 445.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 445.0,
+   "keep": true
+  },
+  {
+   "price": 605.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 605.0,
+   "keep": true
+  },
+  {
+   "price": 365.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 365.0,
+   "keep": true
+  },
+  {
+   "price": 175.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 175.0,
+   "keep": true
+  },
+  {
+   "price": 520.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 520.0,
+   "keep": true
+  },
+  {
+   "price": 245.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 245.0,
+   "keep": true
+  },
+  {
+   "price": 445.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 445.0,
+   "keep": true
+  },
+  {
+   "price": 95.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 95.0,
+   "keep": true
+  },
+  {
+   "price": 85.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 85.0,
+   "keep": true
+  },
+  {
+   "price": 335.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 335.0,
+   "keep": true
+  },
+  {
+   "price": 120.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 120.0,
+   "keep": true
+  },
+  {
+   "price": 265.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 265.0,
+   "keep": true
+  },
+  {
+   "price": 335.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 335.0,
+   "keep": true
+  },
+  {
+   "price": 340.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 340.0,
+   "keep": true
+  },
+  {
+   "price": 300.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 300.0,
+   "keep": true
+  },
+  {
+   "price": 75.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 75.0,
+   "keep": true
+  },
+  {
+   "price": 615.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 615.0,
+   "keep": true
+  },
+  {
+   "price": 330.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 330.0,
+   "keep": true
+  },
+  {
+   "price": 150.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 150.0,
+   "keep": true
+  },
+  {
+   "price": 335.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 335.0,
+   "keep": true
+  },
+  {
+   "price": 395.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 395.0,
+   "keep": true
+  },
+  {
+   "price": 95.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 95.0,
+   "keep": true
+  },
+  {
+   "price": 80.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 80.0,
+   "keep": true
+  },
+  {
+   "price": 140.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 140.0,
+   "keep": true
+  },
+  {
+   "price": 415.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 415.0,
+   "keep": true
+  },
+  {
+   "price": 350.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 350.0,
+   "keep": true
+  },
+  {
+   "price": 320.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 320.0,
+   "keep": true
+  },
+  {
+   "price": 345.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 345.0,
+   "keep": true
+  },
+  {
+   "price": 540.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 540.0,
+   "keep": true
+  },
+  {
+   "price": 190.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 190.0,
+   "keep": true
+  },
+  {
+   "price": 150.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 150.0,
+   "keep": true
+  },
+  {
+   "price": 450.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 450.0,
+   "keep": true
+  },
+  {
+   "price": 425.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 425.0,
+   "keep": true
+  },
+  {
+   "price": 330.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 330.0,
+   "keep": true
+  },
+  {
+   "price": 140.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 140.0,
+   "keep": true
+  },
+  {
+   "price": 180.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 180.0,
+   "keep": true
+  },
+  {
+   "price": 410.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 410.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 285.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 285.0,
+   "keep": true
+  },
+  {
+   "price": 440.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 440.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 725.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 725.0,
+   "keep": true
+  },
+  {
+   "price": 610.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 610.0,
+   "keep": true
+  },
+  {
+   "price": 125.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 125.0,
+   "keep": true
+  },
+  {
+   "price": 435.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 435.0,
+   "keep": true
+  },
+  {
+   "price": 215.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 215.0,
+   "keep": true
+  },
+  {
+   "price": 280.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 280.0,
+   "keep": true
+  },
+  {
+   "price": 350.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 350.0,
+   "keep": true
+  },
+  {
+   "price": 215.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 215.0,
+   "keep": true
+  },
+  {
+   "price": 435.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 435.0,
+   "keep": true
+  },
+  {
+   "price": 435.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 435.0,
+   "keep": true
+  },
+  {
+   "price": 600.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 600.0,
+   "keep": true
+  },
+  {
+   "price": 75.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 75.0,
+   "keep": true
+  },
+  {
+   "price": 120.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 120.0,
+   "keep": true
+  },
+  {
+   "price": 290.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 290.0,
+   "keep": true
+  },
+  {
+   "price": 210.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 210.0,
+   "keep": true
+  },
+  {
+   "price": 125.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 125.0,
+   "keep": true
+  },
+  {
+   "price": 120.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 120.0,
+   "keep": true
+  },
+  {
+   "price": 225.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 225.0,
+   "keep": true
+  },
+  {
+   "price": 690.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 690.0,
+   "keep": true
+  },
+  {
+   "price": 420.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 420.0,
+   "keep": true
+  },
+  {
+   "price": 220.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 220.0,
+   "keep": true
+  },
+  {
+   "price": 140.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 140.0,
+   "keep": true
+  },
+  {
+   "price": 330.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 330.0,
+   "keep": true
+  },
+  {
+   "price": 240.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 240.0,
+   "keep": true
+  },
+  {
+   "price": 375.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 375.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 315.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 315.0,
+   "keep": true
+  },
+  {
+   "price": 285.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 285.0,
+   "keep": true
+  },
+  {
+   "price": 130.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 130.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 165.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 165.0,
+   "keep": true
+  },
+  {
+   "price": 230.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 230.0,
+   "keep": true
+  },
+  {
+   "price": 625.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 625.0,
+   "keep": true
+  },
+  {
+   "price": 900.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": true,
+   "z": false,
+   "clean": 900.0,
+   "keep": true
+  },
+  {
+   "price": 480.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 480.0,
+   "keep": true
+  },
+  {
+   "price": 525.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 525.0,
+   "keep": true
+  },
+  {
+   "price": 95.0,
+   "age": 15.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 95.0,
+   "keep": true
+  },
+  {
+   "price": 440.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 440.0,
+   "keep": true
+  },
+  {
+   "price": 200.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 200.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 190.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 190.0,
+   "keep": true
+  },
+  {
+   "price": 205.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 205.0,
+   "keep": true
+  },
+  {
+   "price": 325.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 325.0,
+   "keep": true
+  },
+  {
+   "price": 420.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 420.0,
+   "keep": true
+  },
+  {
+   "price": 175.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 175.0,
+   "keep": true
+  },
+  {
+   "price": 240.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 240.0,
+   "keep": true
+  },
+  {
+   "price": 130.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 130.0,
+   "keep": true
+  },
+  {
+   "price": 270.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 270.0,
+   "keep": true
+  },
+  {
+   "price": 215.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 215.0,
+   "keep": true
+  },
+  {
+   "price": 170.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 170.0,
+   "keep": true
+  },
+  {
+   "price": 205.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 205.0,
+   "keep": true
+  },
+  {
+   "price": 195.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 195.0,
+   "keep": true
+  },
+  {
+   "price": 355.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 355.0,
+   "keep": true
+  },
+  {
+   "price": 150.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 150.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 205.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 205.0,
+   "keep": true
+  },
+  {
+   "price": 110.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 110.0,
+   "keep": true
+  },
+  {
+   "price": 385.0,
+   "age": 1.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 385.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 500.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 500.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 150.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 150.0,
+   "keep": true
+  },
+  {
+   "price": 555.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 555.0,
+   "keep": true
+  },
+  {
+   "price": 255.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 255.0,
+   "keep": true
+  },
+  {
+   "price": 195.0,
+   "age": 9.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 195.0,
+   "keep": true
+  },
+  {
+   "price": 165.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 165.0,
+   "keep": true
+  },
+  {
+   "price": 450.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 450.0,
+   "keep": true
+  },
+  {
+   "price": 245.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 245.0,
+   "keep": true
+  },
+  {
+   "price": 145.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 145.0,
+   "keep": true
+  },
+  {
+   "price": 320.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 320.0,
+   "keep": true
+  },
+  {
+   "price": 530.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 530.0,
+   "keep": true
+  },
+  {
+   "price": 125.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 125.0,
+   "keep": true
+  },
+  {
+   "price": 200.0,
+   "age": 12.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 200.0,
+   "keep": true
+  },
+  {
+   "price": 410.0,
+   "age": 2.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 410.0,
+   "keep": true
+  },
+  {
+   "price": 115.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 115.0,
+   "keep": true
+  },
+  {
+   "price": 265.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 265.0,
+   "keep": true
+  },
+  {
+   "price": 270.0,
+   "age": 5.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 270.0,
+   "keep": true
+  },
+  {
+   "price": 330.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 330.0,
+   "keep": true
+  },
+  {
+   "price": 390.0,
+   "age": 3.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 390.0,
+   "keep": true
+  },
+  {
+   "price": 355.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 355.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 105.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 105.0,
+   "keep": true
+  },
+  {
+   "price": 325.0,
+   "age": 7.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 325.0,
+   "keep": true
+  },
+  {
+   "price": 130.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 130.0,
+   "keep": true
+  },
+  {
+   "price": 300.0,
+   "age": 6.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 300.0,
+   "keep": true
+  },
+  {
+   "price": 185.0,
+   "age": 13.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 185.0,
+   "keep": true
+  },
+  {
+   "price": 170.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 170.0,
+   "keep": true
+  },
+  {
+   "price": 195.0,
+   "age": 10.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 195.0,
+   "keep": true
+  },
+  {
+   "price": 155.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 155.0,
+   "keep": true
+  },
+  {
+   "price": 810.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": true,
+   "z": false,
+   "clean": 810.0,
+   "keep": true
+  },
+  {
+   "price": 200.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 200.0,
+   "keep": true
+  },
+  {
+   "price": 280.0,
+   "age": 4.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 280.0,
+   "keep": true
+  },
+  {
+   "price": 180.0,
+   "age": 11.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 180.0,
+   "keep": true
+  },
+  {
+   "price": 160.0,
+   "age": 8.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 160.0,
+   "keep": true
+  },
+  {
+   "price": 685.0,
+   "age": 0.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 685.0,
+   "keep": true
+  },
+  {
+   "price": 130.0,
+   "age": 14.0,
+   "kind": "ok",
+   "iqr": false,
+   "z": false,
+   "clean": 130.0,
+   "keep": true
+  },
+  {
+   "price": 15000.0,
+   "age": 11.0,
+   "kind": "typo",
+   "iqr": true,
+   "z": true,
+   "clean": 15000.0,
+   "keep": false
+  },
+  {
+   "price": 12000.0,
+   "age": 12.0,
+   "kind": "pence",
+   "iqr": true,
+   "z": true,
+   "clean": 120.0,
+   "keep": true
+  },
+  {
+   "price": 1900.0,
+   "age": 5.0,
+   "kind": "zero",
+   "iqr": true,
+   "z": false,
+   "clean": 190.0,
+   "keep": true
+  },
+  {
+   "price": 2600.0,
+   "age": 3.0,
+   "kind": "zero",
+   "iqr": true,
+   "z": false,
+   "clean": 260.0,
+   "keep": true
+  },
+  {
+   "price": 4000.0,
+   "age": 2.0,
+   "kind": "racing",
+   "iqr": true,
+   "z": false,
+   "clean": 4000.0,
+   "keep": true
+  },
+  {
+   "price": 2900.0,
+   "age": 1.0,
+   "kind": "cargo",
+   "iqr": true,
+   "z": false,
+   "clean": 2900.0,
+   "keep": true
+  }
+ ],
+ "config": {
+  "seed": 4,
+  "n": 240,
+  "newPrice": 520,
+  "decay": 0.11,
+  "spread": 0.25,
+  "iqrK": 1.5,
+  "zK": 3.0
+ },
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ }
+}

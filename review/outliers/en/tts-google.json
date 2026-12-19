@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-gb-tutor-13",
+ "mode": "block",
+ "style": "[clear, warm, calm teacher]",
+ "warnings": [
+  "s1.c1: transcript still differs from the script (dropped \"for\") \u2014 listen to this line"
+ ],
+ "gainDb": 4.5,
+ "totalSpeechSec": 109.16
+}

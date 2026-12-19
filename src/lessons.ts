@@ -98,6 +98,9 @@ import abtestLesson from "../lessons/abtest/abtest.lesson.json";
 import fairnessData from "../data/generated/fairness.json";
 import fairnessEn from "../i18n/en/fairness.json";
 import fairnessLesson from "../lessons/fairness/fairness.lesson.json";
+import outliersData from "../data/generated/outliers.json";
+import outliersEn from "../i18n/en/outliers.json";
+import outliersLesson from "../lessons/outliers/outliers.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -330,6 +333,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: fairnessLesson,
     data: { fairness: fairnessData },
     strings: { en: fairnessEn as Strings },
+  },
+  "ml.data.outliers": {
+    lesson: outliersLesson,
+    data: { outliers: outliersData },
+    strings: { en: outliersEn as Strings },
   },
 };
 

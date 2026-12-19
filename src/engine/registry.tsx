@@ -47,6 +47,7 @@ import { BenefitCards, ChunkMap, FailView, PromptView, RagChat, RagFlow } from "
 import { AnomalyWatch, AuditGrid, ClaimCloud, ClaimFeed, IsoCuts, OneColumn, ScoreSlider } from "../components/charts/AnomalyParts";
 import { ABResult, AppHome, HistoryView, NoveltyView, PeekChart, PlanCard, SplitView } from "../components/charts/ABParts";
 import { ApplicantForm, FairWatch, FixList, GroupRates, ProxyView, TradeOff, TwoMeasures } from "../components/charts/FairParts";
+import { DecisionTable, ListingFeed, MeanMedian, OutlierRule, OutlierWatch, PriceStrip } from "../components/charts/OutlierParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -233,6 +234,12 @@ export const REGISTRY: Record<string, Renderer> = {
   TradeOff: (p, c) => <TradeOff {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FixList: (p, c) => <FixList {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FairWatch: (p, c) => <FairWatch {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ListingFeed: (p, c) => <ListingFeed {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PriceStrip: (p, c) => <PriceStrip {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  MeanMedian: (p, c) => <MeanMedian {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  OutlierRule: (p, c) => <OutlierRule {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DecisionTable: (p, c) => <DecisionTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  OutlierWatch: (p, c) => <OutlierWatch {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
