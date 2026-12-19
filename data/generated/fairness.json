@@ -1,0 +1,93 @@
+{
+ "acc": 0.748667,
+ "accAfter": 0.738,
+ "nPast": 6000,
+ "nNew": 2000,
+ "shortlist": 600,
+ "olderSharePast": 0.2005,
+ "olderShareNew": 0.4065,
+ "offeredOlderFinishers": 0.347059,
+ "offeredYoungFinishers": 0.836171,
+ "before": {
+  "young": {
+   "n": 1187,
+   "rate": 0.368997,
+   "tpr": 0.624101,
+   "finishRate": 0.468408
+  },
+  "older": {
+   "n": 813,
+   "rate": 0.199262,
+   "tpr": 0.297456,
+   "finishRate": 0.628536
+  }
+ },
+ "after": {
+  "young": {
+   "n": 1187,
+   "rate": 0.278854,
+   "tpr": 0.496403,
+   "finishRate": 0.468408
+  },
+  "older": {
+   "n": 813,
+   "rate": 0.330873,
+   "tpr": 0.479452,
+   "finishRate": 0.628536
+  }
+ },
+ "rateYoung": 0.368997,
+ "rateOlder": 0.199262,
+ "tprYoung": 0.624101,
+ "tprOlder": 0.297456,
+ "gapBefore": 0.326645,
+ "gapAfter": 0.016951,
+ "gapBeforePts": 33,
+ "gapAfterPts": 2,
+ "proxyCorr": {
+  "sinceGcse": 0.86133,
+  "yearsWork": 0.851566
+ },
+ "coef": {
+  "aptitude": 0.999112,
+  "maths": 0.805702,
+  "handsOn": 0.219761,
+  "sinceGcse": -0.202818,
+  "yearsWork": -0.265574
+ },
+ "eqRate": {
+  "rate": {
+   "young": 0.299916,
+   "older": 0.300123
+  },
+  "tpr": {
+   "young": 0.532374,
+   "older": 0.420744
+  }
+ },
+ "eqTpr": {
+  "rate": {
+   "young": 0.265375,
+   "older": 0.350554
+  },
+  "tpr": {
+   "young": 0.483813,
+   "older": 0.491194
+  }
+ },
+ "config": {
+  "seed": 1,
+  "nPast": 6000,
+  "nNew": 2000,
+  "olderSharePast": 0.2,
+  "olderShareNew": 0.4,
+  "offerBias": 2.5,
+  "finishCut": 0.3,
+  "shortlistShare": 0.3
+ },
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ }
+}

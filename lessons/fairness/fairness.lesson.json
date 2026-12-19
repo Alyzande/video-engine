@@ -1,0 +1,604 @@
+{
+  "id": "ml.responsible.fairness",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "fairness": "data/generated/fairness.json"
+  },
+  "references": [
+    {
+      "title": "Equality Act 2010, section 4: The protected characteristics",
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/4"
+    },
+    {
+      "title": "Barocas, Hardt and Narayanan, Fairness and Machine Learning (2023), MIT Press",
+      "url": "https://fairmlbook.org/"
+    },
+    {
+      "title": "Kleinberg, Mullainathan and Raghavan (2017), Inherent Trade-Offs in the Fair Determination of Risk Scores, ITCS",
+      "url": "https://arxiv.org/abs/1609.05807"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "ApplicantForm",
+          "slot": "panel",
+          "props": {
+            "formT": 0,
+            "labels": {
+              "title": "$t:af.title",
+              "model": "$t:af.model",
+              "learned": "$t:af.learned",
+              "shortlist": "$t:af.shortlist",
+              "fields": [
+                {
+                  "k": "$t:af.k0",
+                  "v": "$t:af.v0"
+                },
+                {
+                  "k": "$t:af.k1",
+                  "v": "$t:af.v1"
+                },
+                {
+                  "k": "$t:af.k2",
+                  "v": "$t:af.v2"
+                },
+                {
+                  "k": "$t:af.k3",
+                  "v": "$t:af.v3"
+                },
+                {
+                  "k": "$t:af.k4",
+                  "v": "$t:af.v4"
+                }
+              ],
+              "names": [
+                "$t:af.n0",
+                "$t:af.n1",
+                "$t:af.n2",
+                "$t:af.n3",
+                "$t:af.n4",
+                "$t:af.n5"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "formT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 5.0,
+          "dur": 0.8,
+          "tween": {
+            "modelT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 7.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "listT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "acc": {
+              "ref": "$data:fairness.acc",
+              "format": "percent0"
+            },
+            "rateYoung": {
+              "ref": "$data:fairness.rateYoung",
+              "format": "percent0"
+            },
+            "rateOlder": {
+              "ref": "$data:fairness.rateOlder",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GroupRates",
+          "slot": "panel",
+          "props": {
+            "acc": "$data:fairness.acc",
+            "rateYoung": "$data:fairness.rateYoung",
+            "rateOlder": "$data:fairness.rateOlder",
+            "labels": {
+              "acc": "$t:gr.acc",
+              "split": "$t:gr.split",
+              "young": "$t:grp.young",
+              "older": "$t:grp.older"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "accT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s2.c2",
+          "offset": 4.5,
+          "dur": 1.5,
+          "tween": {
+            "splitT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "ProxyView",
+          "slot": "panel",
+          "props": {
+            "olderSharePast": "$data:fairness.olderSharePast",
+            "offeredYoung": "$data:fairness.offeredYoungFinishers",
+            "offeredOlder": "$data:fairness.offeredOlderFinishers",
+            "proxyCorr": "$data:fairness.proxyCorr",
+            "labels": {
+              "past": "$t:pv.past",
+              "youngShare": "$t:pv.youngShare",
+              "offered": "$t:pv.offered",
+              "features": "$t:pv.features",
+              "age": "$t:pv.age",
+              "removed": "$t:pv.removed",
+              "tracks": "$t:pv.tracks",
+              "young": "$t:grp.young",
+              "older": "$t:grp.older",
+              "proxies": {
+                "sinceGcse": "$t:pv.sinceGcse",
+                "yearsWork": "$t:pv.yearsWork"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "histT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c3",
+          "offset": 3.0,
+          "dur": 1.0,
+          "tween": {
+            "offerT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c3",
+          "offset": 5.5,
+          "dur": 0.6,
+          "tween": {
+            "ageT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s3.c3",
+          "offset": 8.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "proxyT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "tprYoung": {
+              "ref": "$data:fairness.tprYoung",
+              "format": "percent0"
+            },
+            "tprOlder": {
+              "ref": "$data:fairness.tprOlder",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "TwoMeasures",
+          "slot": "panel",
+          "props": {
+            "rateYoung": "$data:fairness.rateYoung",
+            "rateOlder": "$data:fairness.rateOlder",
+            "tprYoung": "$data:fairness.tprYoung",
+            "tprOlder": "$data:fairness.tprOlder",
+            "labels": {
+              "rate": "$t:tm.rate",
+              "tpr": "$t:tm.tpr",
+              "young": "$t:grp.young",
+              "older": "$t:grp.older"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 4.5,
+          "dur": 1.2,
+          "tween": {
+            "rateT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s4.c4",
+          "offset": 8.5,
+          "dur": 1.2,
+          "tween": {
+            "tprT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TradeOff",
+          "slot": "panel",
+          "props": {
+            "eqRate": "$data:fairness.eqRate",
+            "eqTpr": "$data:fairness.eqTpr",
+            "labels": {
+              "title": "$t:to.title",
+              "a": "$t:to.a",
+              "b": "$t:to.b",
+              "rate": "$t:to.rate",
+              "tpr": "$t:to.tpr",
+              "equal": "$t:to.equal",
+              "apart": "$t:to.apart",
+              "young": "$t:grp.young",
+              "older": "$t:grp.older"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s5.c5",
+          "offset": 5.0,
+          "dur": 0.8,
+          "tween": {
+            "bT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2,
+          "vars": {
+            "gapBefore": {
+              "ref": "$data:fairness.gapBeforePts",
+              "format": "int"
+            },
+            "gapAfter": {
+              "ref": "$data:fairness.gapAfterPts",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "x": {
+          "type": "FixList",
+          "slot": "panel",
+          "props": {
+            "before": "$data:fairness.before",
+            "after": "$data:fairness.after",
+            "gapBeforePts": "$data:fairness.gapBeforePts",
+            "gapAfterPts": "$data:fairness.gapAfterPts",
+            "reveal": 0,
+            "labels": {
+              "measure": "$t:fx.measure",
+              "before": "$t:fx.before",
+              "after": "$t:fx.after",
+              "gap": "$t:fx.gap",
+              "items": [
+                "$t:fx.i0",
+                "$t:fx.i1",
+                "$t:fx.i2",
+                "$t:fx.i3",
+                "$t:fx.i4"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "x",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 5
+          }
+        },
+        {
+          "target": "x",
+          "at": "s6.c6",
+          "offset": 11.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "fixT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "FairWatch",
+          "slot": "panel",
+          "props": {
+            "labels": {
+              "law": "$t:fw.law",
+              "card": "$t:fw.card",
+              "dash": "$t:fw.dash",
+              "chars": [
+                "$t:fw.c0",
+                "$t:fw.c1",
+                "$t:fw.c2",
+                "$t:fw.c3",
+                "$t:fw.c4",
+                "$t:fw.c5",
+                "$t:fw.c6",
+                "$t:fw.c7",
+                "$t:fw.c8"
+              ],
+              "cardRows": [
+                "$t:fw.r0",
+                "$t:fw.r1",
+                "$t:fw.r2",
+                "$t:fw.r3",
+                "$t:fw.r4"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 3.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "charsT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 9.5,
+          "dur": 0.8,
+          "tween": {
+            "cardT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 12.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "dashT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 10.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

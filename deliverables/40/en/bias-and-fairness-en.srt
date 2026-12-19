@@ -1,0 +1,150 @@
+1
+00:00:00,267 --> 00:00:04,567
+An apprenticeship training provider uses
+a model to shortlist applicants for an
+
+2
+00:00:04,567 --> 00:00:06,033
+engineering apprenticeship.
+
+3
+00:00:06,033 --> 00:00:11,200
+It learned from past applicants: who was
+offered a place and finished the programme.
+
+4
+00:00:11,967 --> 00:00:15,233
+Overall, the model is 75% accurate.
+
+5
+00:00:15,233 --> 00:00:22,000
+But split the shortlist by age, and
+it picks 37% of applicants under 25,
+
+6
+00:00:22,000 --> 00:00:26,167
+against 20% of those aged 25 and over.
+
+7
+00:00:27,333 --> 00:00:32,367
+The model learned from history, and
+past cohorts were mostly school leavers.
+
+8
+00:00:32,367 --> 00:00:36,000
+Removing the age column
+doesn't fix it: other features,
+
+9
+00:00:36,000 --> 00:00:40,833
+like the year someone took their GCSEs,
+or how many years they've worked,
+
+10
+00:00:40,833 --> 00:00:43,133
+carry much of the same information.
+
+11
+00:00:43,133 --> 00:00:45,067
+They act as proxies.
+
+12
+00:00:46,233 --> 00:00:48,833
+To measure fairness, compare groups.
+
+13
+00:00:48,833 --> 00:00:53,100
+One check is the share of each
+group that gets shortlisted.
+
+14
+00:00:53,100 --> 00:00:58,833
+Another looks only at applicants who'd
+go on to finish the programme, and asks:
+
+15
+00:00:58,833 --> 00:01:01,967
+what share of them did
+the model shortlist?
+
+16
+00:01:01,967 --> 00:01:07,133
+Here, it's 62% of under-25s, and
+30% of those aged 25 and over.
+
+17
+00:01:08,300 --> 00:01:12,967
+These measures can pull against each
+other: when groups differ in the data,
+
+18
+00:01:12,967 --> 00:01:15,900
+you usually can't make
+every one equal at once.
+
+19
+00:01:15,900 --> 00:01:21,600
+So decide which matters most for this
+decision, and involve the people it affects.
+
+20
+00:01:23,067 --> 00:01:27,667
+Then act on it: gather broader
+data, test and drop proxy features,
+
+21
+00:01:27,667 --> 00:01:33,467
+check how the cut-off treats each group,
+and have a person review borderline cases.
+
+22
+00:01:33,467 --> 00:01:36,833
+Here, after removing the
+proxies and retraining,
+
+23
+00:01:36,833 --> 00:01:41,700
+the gap in finishers shortlisted
+narrows from 33 to 2 points.
+
+24
+00:01:42,867 --> 00:01:46,200
+Watch out: fairness isn't
+one number to tick off.
+
+25
+00:01:46,200 --> 00:01:50,767
+In the UK, the Equality Act protects
+characteristics like sex, age,
+
+26
+00:01:50,767 --> 00:01:56,100
+disability and race, so check those
+groups, document what you checked and why,
+
+27
+00:01:56,100 --> 00:01:58,900
+and keep measuring after launch.
+
+28
+00:02:00,067 --> 00:02:04,667
+Recap: a model can be accurate
+overall and still unfair to a group.
+
+29
+00:02:04,667 --> 00:02:07,133
+Bias comes from history and proxies.
+
+30
+00:02:07,133 --> 00:02:12,500
+Measure by group, choose the measure
+that fits the decision, fix what you can,
+
+31
+00:02:12,500 --> 00:02:14,300
+and keep checking.
+
+32
+00:02:14,300 --> 00:02:17,633
+Follow for more machine
+learning, visualised.

@@ -21,7 +21,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ batch complete · regularisation (29), hypothesis tests (30), tokenisation (31) rendered, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
 | 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 all three rendered (deliverables 32–34, awaiting review) · [batch-12-draft.md](scripts/batch-12-draft.md) |
 | 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 all three rendered (deliverables 35–37, awaiting review) · [batch-13-draft.md](scripts/batch-13-draft.md) |
-| 14 | Anomaly detection · A/B testing models · Bias and fairness | 🛠 anomaly detection, A/B testing made · bias and fairness next · [batch-14-draft.md](scripts/batch-14-draft.md) |
+| 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -150,7 +150,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 53. A/B testing models ★ 🟡 (batch 14)
 
 *Responsible AI (3)*
-54. Bias and fairness 🛠 (batch 14)
+54. Bias and fairness 🟡 (batch 14)
 55. Explainability: feature importance ○
 56. UK GDPR and data protection for ML ○
 

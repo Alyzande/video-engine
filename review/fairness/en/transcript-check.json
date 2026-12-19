@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished the programme.",
+  "heard": "An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants who was offered a place and finished the program.",
+  "issues": [
+   "dropped \"programme\"",
+   "added \"program\""
+  ]
+ },
+ {
+  "id": "s2.c2",
+  "script": "Overall, the model is seventy-five percent accurate. But split the shortlist by age, and it picks thirty-seven percent of applicants under twenty-five, against twenty percent of those aged twenty-five and over.",
+  "heard": "Overall the model is 75% accurate. But split the short list by age and it picks 37% of applicants under 25 against 20% of those aged 25 and over.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
+  "heard": "The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it. Other features, like the year someone took their GCSEs or how many years they've worked, carry much of the same information. They act as proxies.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's sixty-two percent of under-twenty-fives, and thirty percent of those aged twenty-five and over.",
+  "heard": "To measure fairness, compare groups. One check is the share of each group that gets short-listed. Another looks only at applicants who go on to finish the program, and asks, what share of them did the model short-list? Here, it's 62% of under-25s and 30% of those aged 25 and over.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "These measures can pull against each other: when groups differ in the data, you usually can't make every one equal at once. So decide which matters most for this decision, and involve the people it affects.",
+  "heard": "These measures can pull against each other. When groups differ in the data, you usually can't make everyone equal at once. So decide which matters most for this decision, and involve the people it affects.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from thirty-three to two points.",
+  "heard": "Then, act on it. Gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from 33 to two points.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: fairness isn't one number to tick off. In the UK, the Equality Act protects characteristics like sex, age, disability and race, so check those groups, document what you checked and why, and keep measuring after launch.",
+  "heard": "Watch out, fairness isn't one number to tick off. In the UK, the Equality Act protects characteristics like sex, age, disability and race. So check those groups, document what you checked and why, and keep measuring after launch.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a model can be accurate overall and still unfair to a group. Bias comes from history and proxies. Measure by group, choose the measure that fits the decision, fix what you can, and keep checking.",
+  "heard": "Recap. A model can be accurate overall, and still unfair to a group. Bias comes from history and proxies. Measure by group, choose the measure that fits the decision, fix what you can, and keep checking.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

@@ -1,0 +1,174 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Bias and fairness",
+ "lesson.titleHighlight": "fairness",
+ "category": "Responsible AI",
+ "thumb.title": "Accurate. But fair?",
+ "thumb.highlight": "But fair?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain how a model can be accurate overall and still treat a group unfairly, and where that bias comes from.",
+ "obj.2": "Measure fairness by group, using shortlist rates and rates among those who would succeed, and recognise that these can't all be equal at once.",
+ "obj.3": "Act on bias: test and drop proxy features, check cut-offs by group, review borderline cases, document and keep measuring.",
+ "stage.hook": "The question",
+ "stage.definition": "Accurate overall",
+ "stage.principle": "Where bias comes from",
+ "stage.mechanism": "Measuring fairness",
+ "stage.configuration": "Can't have every measure",
+ "stage.application": "What to do",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "af.title": "APPLICATION",
+ "af.k0": "Aptitude test",
+ "af.v0": "68 / 100",
+ "af.k1": "Maths GCSE",
+ "af.v1": "Grade 6",
+ "af.k2": "Hands-on experience",
+ "af.v2": "Yes",
+ "af.k3": "Year of GCSEs",
+ "af.v3": "2012",
+ "af.k4": "Years of work",
+ "af.v4": "9",
+ "af.model": "SHORTLISTING MODEL",
+ "af.learned": "learned from past applicants:\noffered a place, and finished",
+ "af.shortlist": "THIS YEAR'S SHORTLIST",
+ "af.n0": "Applicant 1",
+ "af.n1": "Applicant 2",
+ "af.n2": "Applicant 3",
+ "af.n3": "Applicant 4",
+ "af.n4": "Applicant 5",
+ "af.n5": "Applicant 6",
+ "gr.acc": "ACCURACY ON PAST APPLICANTS",
+ "gr.split": "SHARE SHORTLISTED THIS YEAR",
+ "grp.young": "under 25",
+ "grp.older": "25 and over",
+ "pv.past": "PAST APPLICANTS",
+ "pv.youngShare": "{p} UNDER 25",
+ "pv.offered": "Would have finished, and were offered a place:",
+ "pv.features": "MODEL INPUTS",
+ "pv.age": "AGE",
+ "pv.removed": "removed: never used",
+ "pv.sinceGcse": "YEAR OF GCSEs",
+ "pv.yearsWork": "YEARS OF WORK",
+ "pv.tracks": "tracks age: {r}",
+ "tm.rate": "SHARE\nSHORTLISTED",
+ "tm.tpr": "WOULD FINISH:\nSHARE SHORTLISTED",
+ "to.title": "Different cut-offs by group, same size shortlist",
+ "to.a": "MAKE SHORTLIST RATES EQUAL",
+ "to.b": "MAKE RATES AMONG FINISHERS EQUAL",
+ "to.rate": "Shortlisted",
+ "to.tpr": "Finishers shortlisted",
+ "to.equal": "EQUAL",
+ "to.apart": "APART",
+ "fx.i0": "Gather broader data",
+ "fx.i1": "Test and drop proxy features",
+ "fx.i2": "Check the cut-off by group",
+ "fx.i3": "A person reviews borderline cases",
+ "fx.i4": "Measure again",
+ "fx.measure": "Would finish: share shortlisted",
+ "fx.before": "BEFORE",
+ "fx.after": "PROXIES REMOVED",
+ "fx.gap": "GAP: {n} POINTS",
+ "fw.law": "EQUALITY ACT 2010: PROTECTED CHARACTERISTICS",
+ "fw.c0": "Age",
+ "fw.c1": "Disability",
+ "fw.c2": "Gender\nreassignment",
+ "fw.c3": "Marriage and\ncivil partnership",
+ "fw.c4": "Pregnancy and\nmaternity",
+ "fw.c5": "Race",
+ "fw.c6": "Religion\nor belief",
+ "fw.c7": "Sex",
+ "fw.c8": "Sexual\norientation",
+ "fw.card": "MODEL CARD",
+ "fw.r0": "Groups checked and why",
+ "fw.r1": "Measures used",
+ "fw.r2": "Results by group",
+ "fw.r3": "Known limits",
+ "fw.r4": "Borderline reviews",
+ "fw.dash": "AFTER LAUNCH:\ngap tracked every month",
+ "s1.label": "The question",
+ "s1.title": "Bias and fairness",
+ "s1.highlight": "fairness",
+ "s1.c1": {
+  "say": "An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished the programme.",
+  "emphasis": [
+   "learned from past applicants"
+  ]
+ },
+ "s2.label": "Accurate overall",
+ "s2.title": "Accurate overall",
+ "s2.highlight": "overall",
+ "s2.c2": {
+  "say": "Overall, the model is {acc} accurate. But split the shortlist by age, and it picks {rateYoung} of applicants under 25, against {rateOlder} of those aged 25 and over.",
+  "emphasis": [
+   "split the shortlist by age"
+  ]
+ },
+ "s3.label": "Where bias comes from",
+ "s3.title": "History and proxies",
+ "s3.highlight": "proxies",
+ "s3.c3": {
+  "say": "The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
+  "emphasis": [
+   "They act as proxies"
+  ]
+ },
+ "s4.label": "Measuring fairness",
+ "s4.title": "Compare groups",
+ "s4.highlight": "groups",
+ "s4.c4": {
+  "say": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's {tprYoung} of under-25s, and {tprOlder} of those aged 25 and over.",
+  "emphasis": [
+   "compare groups"
+  ]
+ },
+ "s5.label": "Can't have every measure",
+ "s5.title": "Measures pull apart",
+ "s5.highlight": "pull apart",
+ "s5.c5": {
+  "say": "These measures can pull against each other: when groups differ in the data, you usually can't make every one equal at once. So decide which matters most for this decision, and involve the people it affects.",
+  "emphasis": [
+   "decide which matters most"
+  ]
+ },
+ "s6.label": "What to do",
+ "s6.title": "Act on it",
+ "s6.highlight": "Act",
+ "s6.c6": {
+  "say": "Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from {gapBefore} to {gapAfter} points.",
+  "emphasis": [
+   "narrows"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Keep checking",
+ "s7.highlight": "Keep checking",
+ "s7.c7": {
+  "say": "Watch out: fairness isn't one number to tick off. In the UK, the Equality Act protects characteristics like sex, age, disability and race, so check those groups, document what you checked and why, and keep measuring after launch.",
+  "emphasis": [
+   "keep measuring after launch"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Accurate overall can still be unfair",
+ "s8.i2": "Bias comes from history and proxies",
+ "s8.i3": "Measure by group; choose the measure",
+ "s8.i4": "Fix what you can; keep checking",
+ "s8.c8": {
+  "say": "Recap: a model can be accurate overall and still unfair to a group. Bias comes from history and proxies. Measure by group, choose the measure that fits the decision, fix what you can, and keep checking.",
+  "emphasis": [
+   "keep checking"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "Accurate. But fair?\n\nAn apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished.\n\n→ Accurate overall: 75% on past applicants. But split this year's shortlist by age: 37% of under-25s shortlisted, 20% of those aged 25 and over\n→ Where bias comes from: past cohorts were mostly school leavers, and older applicants who would have finished were often not offered a place (35%, against 84% of under-25s). Age was never an input, but the year of someone's GCSEs and their years of work track it closely. They act as proxies\n→ Measure by group: among applicants who would go on to finish, the model shortlisted 62% of under-25s and 30% of over-25s, even though over-25s were more likely to finish\n→ Measures pull apart: with different cut-offs by group, equal shortlist rates (30% / 30%) leave finishers shortlisted at 53% / 42%; equal rates among finishers leave shortlist rates at 27% / 35%. Decide which matters for this decision, and involve the people it affects\n→ Act on it: broader data, test and drop proxies, check cut-offs by group, a person reviews borderline cases. Removing the proxies and retraining narrowed the gap in finishers shortlisted from 33 to 2 points\n→ Watch out: fairness isn't one number to tick off. In the UK, the Equality Act 2010 protects characteristics including age, sex, disability and race. Check those groups, document what you checked and why, and keep measuring after launch\n\nIllustrative data: the applicants, their outcomes and past offers are simulated for this video; the model is real (scikit-learn logistic regression).\n\n#MachineLearning #ResponsibleAI #AIFairness #AIEthics #DataScience #MLEngineering #Apprenticeship"
+}
