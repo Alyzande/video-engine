@@ -20,6 +20,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ batch complete · imbalanced classes (26, awaiting review) · attention approved (27) · correlation vs causation rendered (28, awaiting review) · [batch-10-draft.md](scripts/batch-10-draft.md) |
 | 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ batch complete · regularisation (29), hypothesis tests (30), tokenisation (31) rendered, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
 | 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 all three rendered (deliverables 32–34, awaiting review) · [batch-12-draft.md](scripts/batch-12-draft.md) |
+| 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 📝 scripts with Alyzande for review · [batch-13-draft.md](scripts/batch-13-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
