@@ -1,0 +1,169 @@
+1
+00:00:00,267 --> 00:00:04,600
+A garden centre adds a chatbot
+to answer plant-care questions.
+
+2
+00:00:04,600 --> 00:00:10,067
+Ask it how often to water a cactus, and
+the answer appears one word at a time.
+
+3
+00:00:10,067 --> 00:00:11,967
+That's not a typing effect.
+
+4
+00:00:11,967 --> 00:00:14,333
+It's how the model works.
+
+5
+00:00:15,100 --> 00:00:19,300
+A language model does one
+thing: given the text so far,
+
+6
+00:00:19,300 --> 00:00:23,333
+it gives a probability for
+every possible next token.
+
+7
+00:00:23,333 --> 00:00:27,033
+Here, "every" is the most likely, at 53%.
+
+8
+00:00:28,200 --> 00:00:30,833
+It picks one token, adds it to the text,
+
+9
+00:00:30,833 --> 00:00:34,333
+and feeds everything back
+in to predict the next one.
+
+10
+00:00:34,333 --> 00:00:36,900
+It repeats until it picks a stop token.
+
+11
+00:00:36,900 --> 00:00:40,700
+A whole answer is just
+this loop, run many times.
+
+12
+00:00:41,867 --> 00:00:44,700
+It doesn't have to pick the top token.
+
+13
+00:00:44,700 --> 00:00:47,900
+Temperature controls
+how adventurous it is.
+
+14
+00:00:47,900 --> 00:00:53,267
+At a low temperature, it almost always
+takes the most likely word: safe,
+
+15
+00:00:53,267 --> 00:00:54,367
+and repetitive.
+
+16
+00:00:54,367 --> 00:00:56,967
+25 of 50 answers were identical.
+
+17
+00:00:56,967 --> 00:01:00,500
+Higher temperatures spread
+the chances out: more varied,
+
+18
+00:01:00,500 --> 00:01:03,633
+but more likely to wander into nonsense.
+
+19
+00:01:04,800 --> 00:01:09,400
+Most systems also cut off the
+long tail of unlikely tokens,
+
+20
+00:01:09,400 --> 00:01:14,467
+keeping only the top few that
+cover, say, 90% of the probability.
+
+21
+00:01:14,467 --> 00:01:16,033
+That's called top-p.
+
+22
+00:01:16,033 --> 00:01:18,633
+Here, it keeps 6 of 104 tokens.
+
+23
+00:01:18,633 --> 00:01:25,400
+At a high temperature, 37 of 50 answers
+went off the rails. With top-p, 18.
+
+24
+00:01:26,567 --> 00:01:31,833
+The model learns these probabilities by
+predicting each next word across lots of
+
+25
+00:01:31,833 --> 00:01:32,167
+text.
+
+26
+00:01:32,167 --> 00:01:37,067
+Ours saw four thousand made-up chats;
+real models see trillions of tokens.
+
+27
+00:01:37,067 --> 00:01:42,333
+A second stage of training on example
+conversations teaches it to answer like an
+
+28
+00:01:42,333 --> 00:01:43,600
+assistant.
+
+29
+00:01:44,767 --> 00:01:48,800
+Watch out: the model predicts what
+sounds likely, not what's true.
+
+30
+00:01:48,800 --> 00:01:51,900
+Ask about a lithops, a
+succulent it has never seen,
+
+31
+00:01:51,900 --> 00:01:54,933
+and it confidently says
+to water it every day.
+
+32
+00:01:54,933 --> 00:01:58,667
+For facts that matter, give it
+trusted sources to answer from,
+
+33
+00:01:58,667 --> 00:02:00,667
+and check what it says.
+
+34
+00:02:01,833 --> 00:02:06,800
+Recap: a language model predicts the
+next token, picks one, and repeats.
+
+35
+00:02:06,800 --> 00:02:10,367
+Temperature and top-p control
+how adventurous it is,
+
+36
+00:02:10,367 --> 00:02:13,233
+and fluent isn't the same as true.
+
+37
+00:02:13,233 --> 00:02:16,400
+Follow for more machine
+learning, visualised.

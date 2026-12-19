@@ -1,0 +1,74 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A garden centre adds a chatbot to answer plant-care questions. Ask it how often to water a cactus, and the answer appears one word at a time. That's not a typing effect. It's how the model works.",
+  "heard": "A garden centre adds a chatbot to answer plant care questions. Ask it how often to water a cactus, and the answer appears one word at a time. That's not a typing effect, it's how the model works.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "A language model does one thing: given the text so far, it gives a probability for every possible next token. Here, \"every\" is the most likely, at fifty-three percent.",
+  "heard": "A language model does one thing. Given the text so far, it gives a probability for every possible next token. Here, every is the most likely at 53%.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "It picks one token, adds it to the text, and feeds everything back in to predict the next one. It repeats until it picks a stop token. A whole answer is just this loop, run many times.",
+  "heard": "It picks one token, adds it to the text, and feeds everything back in to predict the next one. It repeats until it picks a stop token. A whole answer is just this loop run many times.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "It doesn't have to pick the top token. Temperature controls how adventurous it is. At a low temperature, it almost always takes the most likely word: safe, and repetitive. twenty-five of fifty answers were identical.",
+  "heard": "It doesn't have to pick the top token. Temperature controls how adventurous it is. At a low temperature, it almost always takes the most likely word. Safe and repetitive. 25 of 50 answers were identical.",
+  "issues": []
+ },
+ {
+  "id": "s4.c5",
+  "script": "Higher temperatures spread the chances out: more varied, but more likely to wander into nonsense.",
+  "heard": "Higher temperatures spread the chances out, more varied, but more likely to wander into nonsense.",
+  "issues": []
+ },
+ {
+  "id": "s5.c6",
+  "script": "Most systems also cut off the long tail of unlikely tokens, keeping only the top few that cover, say, ninety percent of the probability. That's called top-p. Here, it keeps six of one hundred and four tokens.",
+  "heard": "Most systems also cut off the long tail of unlikely tokens, keeping only the top few that cover, say, 90% of the probability. That's called top-p. Here, it keeps six of 104 tokens.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "At a high temperature, thirty-seven of fifty answers went off the rails. With top-p, eighteen.",
+  "heard": "At a high temperature, 37 of 50 answers went off the rails. With top P, 18.",
+  "issues": []
+ },
+ {
+  "id": "s6.c8",
+  "script": "The model learns these probabilities by predicting each next word across lots of text. Ours saw four thousand made-up chats; real models see trillions of tokens. A second stage of training on example conversations teaches it to answer like an assistant.",
+  "heard": "The model learns these probabilities by predicting each next word across lots of text. Ours saw 4,000 made-up chats, real models see trillions of tokens. A second stage of training on example conversations teaches it to answer like an assistant.",
+  "issues": []
+ },
+ {
+  "id": "s7.c9",
+  "script": "Watch out: the model predicts what sounds likely, not what's true. Ask about a lithops, a succulent it has never seen, and it confidently says to water it every day.",
+  "heard": "Watch out, the model predicts what sounds likely, not what's true. Ask about a lithops, a succulent it has never seen, and it confidently says to water it every day.",
+  "issues": []
+ },
+ {
+  "id": "s7.c10",
+  "script": "For facts that matter, give it trusted sources to answer from, and check what it says.",
+  "heard": "For facts that matter, give it trusted sources to answer from, and check what it says.",
+  "issues": []
+ },
+ {
+  "id": "s8.c11",
+  "script": "Recap: a language model predicts the next token, picks one, and repeats. Temperature and top-p control how adventurous it is, and fluent isn't the same as true.",
+  "heard": "Recap: A language model predicts the next token, picks one, and repeats. Temperature and Top-P control how adventurous it is, and fluent isn't the same as true.",
+  "issues": []
+ },
+ {
+  "id": "s8.c12",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

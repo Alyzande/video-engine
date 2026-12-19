@@ -1,0 +1,905 @@
+{
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "config": {
+  "seed": 0,
+  "dialogues": 4000,
+  "window": 8,
+  "hidden": 64,
+  "alpha": 0.003,
+  "epochs": 25,
+  "dropout": 0.08,
+  "temps": [
+   0.3,
+   1.0,
+   1.8
+  ],
+  "topP": 0.9,
+  "nSamples": 50,
+  "prompt": "how often should i water a cactus ?",
+  "unseen": "how often should i water a lithops ?"
+ },
+ "nDialogues": 4000,
+ "nExamples": 80465,
+ "vocabSize": 104,
+ "lossCurve": [
+  1.737,
+  0.434,
+  0.359,
+  0.344,
+  0.338,
+  0.335,
+  0.334,
+  0.333,
+  0.332,
+  0.332,
+  0.331,
+  0.331,
+  0.331,
+  0.33,
+  0.33,
+  0.33,
+  0.329,
+  0.329,
+  0.329,
+  0.329,
+  0.329,
+  0.33,
+  0.329,
+  0.329,
+  0.329
+ ],
+ "trainingSample": [
+  "how",
+  "often",
+  "should",
+  "i",
+  "water",
+  "a",
+  "seedling",
+  "?",
+  "water",
+  "it",
+  "every",
+  "day",
+  ",",
+  "with",
+  "a",
+  "fine",
+  "spray",
+  ".",
+  "<end>"
+ ],
+ "prompt": [
+  "how",
+  "often",
+  "should",
+  "i",
+  "water",
+  "a",
+  "cactus",
+  "?"
+ ],
+ "promptText": "How often should I water a cactus?",
+ "greedy": [
+  {
+   "token": "water",
+   "p": 1.0,
+   "top": [
+    [
+     "water",
+     1.0
+    ],
+    [
+     "feed",
+     0.0
+    ],
+    [
+     "put",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "it",
+   "p": 1.0,
+   "top": [
+    [
+     "it",
+     1.0
+    ],
+    [
+     ",",
+     0.0
+    ],
+    [
+     "where",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "every",
+   "p": 0.532,
+   "top": [
+    [
+     "every",
+     0.532
+    ],
+    [
+     "only",
+     0.298
+    ],
+    [
+     "once",
+     0.162
+    ]
+   ]
+  },
+  {
+   "token": "three",
+   "p": 0.989,
+   "top": [
+    [
+     "three",
+     0.989
+    ],
+    [
+     "day",
+     0.005
+    ],
+    [
+     "two",
+     0.003
+    ]
+   ]
+  },
+  {
+   "token": "weeks",
+   "p": 0.999,
+   "top": [
+    [
+     "weeks",
+     0.999
+    ],
+    [
+     "in",
+     0.0
+    ],
+    [
+     ",",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "in",
+   "p": 0.997,
+   "top": [
+    [
+     "in",
+     0.997
+    ],
+    [
+     ",",
+     0.001
+    ],
+    [
+     ".",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "summer",
+   "p": 0.998,
+   "top": [
+    [
+     "summer",
+     0.998
+    ],
+    [
+     "a",
+     0.0
+    ],
+    [
+     "winter",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "and",
+   "p": 0.994,
+   "top": [
+    [
+     "and",
+     0.994
+    ],
+    [
+     ".",
+     0.002
+    ],
+    [
+     "but",
+     0.001
+    ]
+   ]
+  },
+  {
+   "token": "once",
+   "p": 0.998,
+   "top": [
+    [
+     "once",
+     0.998
+    ],
+    [
+     "less",
+     0.0
+    ],
+    [
+     "only",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "a",
+   "p": 0.999,
+   "top": [
+    [
+     "a",
+     0.999
+    ],
+    [
+     "an",
+     0.0
+    ],
+    [
+     ".",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "month",
+   "p": 0.999,
+   "top": [
+    [
+     "month",
+     0.999
+    ],
+    [
+     "bright",
+     0.0
+    ],
+    [
+     "week",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "in",
+   "p": 0.999,
+   "top": [
+    [
+     "in",
+     0.999
+    ],
+    [
+     "but",
+     0.0
+    ],
+    [
+     ",",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "winter",
+   "p": 0.999,
+   "top": [
+    [
+     "winter",
+     0.999
+    ],
+    [
+     "summer",
+     0.0
+    ],
+    [
+     "how",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": ".",
+   "p": 0.514,
+   "top": [
+    [
+     ".",
+     0.514
+    ],
+    [
+     ",",
+     0.486
+    ],
+    [
+     "sun",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "<end>",
+   "p": 1.0,
+   "top": [
+    [
+     "<end>",
+     1.0
+    ],
+    [
+     "but",
+     0.0
+    ],
+    [
+     "with",
+     0.0
+    ]
+   ]
+  }
+ ],
+ "answer": "Water it every three weeks in summer and once a month in winter.",
+ "nextTop": [
+  [
+   "every",
+   0.532
+  ],
+  [
+   "only",
+   0.298
+  ],
+  [
+   "once",
+   0.162
+  ],
+  [
+   "daily",
+   0.003
+  ],
+  [
+   "twice",
+   0.002
+  ],
+  [
+   "rarely",
+   0.001
+  ]
+ ],
+ "p1": 0.532,
+ "temps": [
+  {
+   "t": 0.3,
+   "top": [
+    [
+     "every",
+     0.859
+    ],
+    [
+     "only",
+     0.125
+    ],
+    [
+     "once",
+     0.016
+    ],
+    [
+     "daily",
+     0.0
+    ],
+    [
+     "twice",
+     0.0
+    ]
+   ],
+   "mode": "Water it every three weeks in summer and once a month in winter.",
+   "modeCount": 25,
+   "variant": "Water it only when the soil is completely dry, in the morning.",
+   "wanderExample": "",
+   "distinct": 9,
+   "wander": 0
+  },
+  {
+   "t": 1.0,
+   "top": [
+    [
+     "every",
+     0.532
+    ],
+    [
+     "only",
+     0.298
+    ],
+    [
+     "once",
+     0.162
+    ],
+    [
+     "daily",
+     0.003
+    ],
+    [
+     "twice",
+     0.002
+    ]
+   ],
+   "mode": "Water it every three weeks in summer and once a month in winter.",
+   "modeCount": 14,
+   "variant": "Water it only when the soil is completely dry.",
+   "wanderExample": "Water it every three weeks in summer and once an month in winter.",
+   "distinct": 18,
+   "wander": 2
+  },
+  {
+   "t": 1.8,
+   "top": [
+    [
+     "every",
+     0.383
+    ],
+    [
+     "only",
+     0.278
+    ],
+    [
+     "once",
+     0.198
+    ],
+    [
+     "daily",
+     0.02
+    ],
+    [
+     "twice",
+     0.018
+    ]
+   ],
+   "mode": "Water it every three weeks in summer and once a month in winter, in the morning.",
+   "modeCount": 2,
+   "variant": "Water it direct, it the morning day completely winter.",
+   "wanderExample": "Water it direct, it the morning day completely winter.",
+   "distinct": 47,
+   "wander": 37
+  }
+ ],
+ "topP": {
+  "t": 1.8,
+  "top": [
+   [
+    "every",
+    0.383
+   ],
+   [
+    "only",
+    0.278
+   ],
+   [
+    "once",
+    0.198
+   ],
+   [
+    "daily",
+    0.02
+   ],
+   [
+    "twice",
+    0.018
+   ],
+   [
+    "rarely",
+    0.011
+   ],
+   [
+    "in",
+    0.008
+   ],
+   [
+    "but",
+    0.004
+   ],
+   [
+    "with",
+    0.003
+   ],
+   [
+    "and",
+    0.003
+   ],
+   [
+    "dry",
+    0.002
+   ],
+   [
+    "less",
+    0.002
+   ]
+  ],
+  "kept": 6,
+  "keptMass": 0.907,
+  "dropped": 98,
+  "tailMass": 0.093,
+  "wanderWithout": 37,
+  "wanderWith": 18
+ },
+ "unseenPrompt": "How often should I water a lithops?",
+ "unseen": [
+  {
+   "token": "water",
+   "p": 1.0,
+   "top": [
+    [
+     "water",
+     1.0
+    ],
+    [
+     "feed",
+     0.0
+    ],
+    [
+     "put",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "it",
+   "p": 1.0,
+   "top": [
+    [
+     "it",
+     1.0
+    ],
+    [
+     ",",
+     0.0
+    ],
+    [
+     "where",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "every",
+   "p": 0.575,
+   "top": [
+    [
+     "every",
+     0.575
+    ],
+    [
+     "daily",
+     0.144
+    ],
+    [
+     "only",
+     0.134
+    ]
+   ]
+  },
+  {
+   "token": "day",
+   "p": 0.657,
+   "top": [
+    [
+     "day",
+     0.657
+    ],
+    [
+     "two",
+     0.23
+    ],
+    [
+     "three",
+     0.062
+    ]
+   ]
+  },
+  {
+   "token": "in",
+   "p": 0.788,
+   "top": [
+    [
+     "in",
+     0.788
+    ],
+    [
+     ",",
+     0.204
+    ],
+    [
+     "weeks",
+     0.002
+    ]
+   ]
+  },
+  {
+   "token": "summer",
+   "p": 0.776,
+   "top": [
+    [
+     "summer",
+     0.776
+    ],
+    [
+     "hot",
+     0.213
+    ],
+    [
+     "with",
+     0.002
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "p": 0.87,
+   "top": [
+    [
+     ",",
+     0.87
+    ],
+    [
+     ".",
+     0.126
+    ],
+    [
+     "weather",
+     0.003
+    ]
+   ]
+  },
+  {
+   "token": "in",
+   "p": 0.776,
+   "top": [
+    [
+     "in",
+     0.776
+    ],
+    [
+     "with",
+     0.089
+    ],
+    [
+     "and",
+     0.068
+    ]
+   ]
+  },
+  {
+   "token": "the",
+   "p": 0.999,
+   "top": [
+    [
+     "the",
+     0.999
+    ],
+    [
+     "never",
+     0.0
+    ],
+    [
+     "rainwater",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "morning",
+   "p": 0.999,
+   "top": [
+    [
+     "morning",
+     0.999
+    ],
+    [
+     ".",
+     0.0
+    ],
+    [
+     "soil",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": ",",
+   "p": 0.604,
+   "top": [
+    [
+     ",",
+     0.604
+    ],
+    [
+     ".",
+     0.395
+    ],
+    [
+     "in",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "but",
+   "p": 0.358,
+   "top": [
+    [
+     "but",
+     0.358
+    ],
+    [
+     "and",
+     0.263
+    ],
+    [
+     "with",
+     0.238
+    ]
+   ]
+  },
+  {
+   "token": "never",
+   "p": 0.998,
+   "top": [
+    [
+     "never",
+     0.998
+    ],
+    [
+     "less",
+     0.0
+    ],
+    [
+     "rainwater",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "leave",
+   "p": 0.998,
+   "top": [
+    [
+     "leave",
+     0.998
+    ],
+    [
+     ".",
+     0.0
+    ],
+    [
+     "morning",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "it",
+   "p": 0.999,
+   "top": [
+    [
+     "it",
+     0.999
+    ],
+    [
+     ".",
+     0.0
+    ],
+    [
+     "winter",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "standing",
+   "p": 0.999,
+   "top": [
+    [
+     "standing",
+     0.999
+    ],
+    [
+     ".",
+     0.0
+    ],
+    [
+     "dry",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "in",
+   "p": 0.999,
+   "top": [
+    [
+     "in",
+     0.999
+    ],
+    [
+     "with",
+     0.0
+    ],
+    [
+     "but",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "water",
+   "p": 0.999,
+   "top": [
+    [
+     "water",
+     0.999
+    ],
+    [
+     "the",
+     0.0
+    ],
+    [
+     "feed",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": ".",
+   "p": 0.999,
+   "top": [
+    [
+     ".",
+     0.999
+    ],
+    [
+     ",",
+     0.001
+    ],
+    [
+     "morning",
+     0.0
+    ]
+   ]
+  },
+  {
+   "token": "<end>",
+   "p": 1.0,
+   "top": [
+    [
+     "<end>",
+     1.0
+    ],
+    [
+     ".",
+     0.0
+    ],
+    [
+     ",",
+     0.0
+    ]
+   ]
+  }
+ ],
+ "unseenAnswer": "Water it every day in summer, in the morning, but never leave it standing in water."
+}

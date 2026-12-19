@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "How LLMs generate text",
+ "lesson.titleHighlight": "generate text",
+ "category": "Language models",
+ "thumb.title": "One word at a time",
+ "thumb.highlight": "at a time",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain that a language model gives a probability for every possible next token, and generates by picking, appending and repeating.",
+ "obj.2": "Describe how temperature and top-p change which tokens get picked.",
+ "obj.3": "Recognise that fluent output is not the same as true, and ground answers in trusted sources.",
+ "stage.hook": "The question",
+ "stage.definition": "Predict the next token",
+ "stage.principle": "Pick, append, repeat",
+ "stage.mechanism": "Temperature",
+ "stage.configuration": "Trim the tail",
+ "stage.application": "Where it learns",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "ch.title": "PLANT-CARE HELPLINE",
+ "ch.you": "YOU",
+ "ch.bot": "CHATBOT",
+ "nb.context": "How often should I water a cactus? Water it",
+ "nb.title": "NEXT TOKEN",
+ "nb.vocab": "Every one of the {n} possible tokens gets a probability",
+ "lp.text": "TEXT",
+ "lp.model": "MODEL",
+ "lp.probs": "CHANCES",
+ "lp.pick": "PICK",
+ "lp.append": "append and go again",
+ "lp.stop": "STOP TOKEN: ANSWER DONE",
+ "tv.temp": "TEMPERATURE",
+ "tv.low": "SAFE",
+ "tv.mid": "VARIED",
+ "tv.high": "WANDERS",
+ "tv.same": "{k} of {n} answers identical",
+ "tp.title": "FIRST WORD, TEMPERATURE {t}",
+ "tp.keep": "KEEP {k} TOKENS ({m})",
+ "tp.drop": "DROP THE OTHER {k} ({m})",
+ "tp.wander": "Answers that went off the rails",
+ "tp.without": "WITHOUT",
+ "tp.with": "WITH TOP-P",
+ "tr.title": "TRAINING: PREDICT EACH NEXT WORD",
+ "tr.next": "next word to predict",
+ "tr.loss": "PREDICTION ERROR",
+ "tr.ours": "Ours: {d} chats, {e} examples",
+ "tr.real": "Real models: trillions of tokens",
+ "tr.stage2": "THEN: EXAMPLE CONVERSATIONS",
+ "wr.you": "YOU",
+ "wr.bot": "CHATBOT",
+ "wr.conf": "FLUENT, CONFIDENT, WRONG",
+ "wr.fixTitle": "ANSWER FROM THE CARE SHEET",
+ "wr.fix": "Lithops: water sparingly in spring and autumn, and not at all in winter.",
+ "s1.label": "The question",
+ "s1.title": "How LLMs generate text",
+ "s1.highlight": "generate text",
+ "s1.c1": {
+  "say": "A garden centre adds a chatbot to answer plant-care questions. Ask it how often to water a cactus, and the answer appears one word at a time. That's not a typing effect. It's how the model works.",
+  "emphasis": [
+   "one word at a time"
+  ]
+ },
+ "s2.label": "Predict the next token",
+ "s2.title": "Predict the next token",
+ "s2.highlight": "next token",
+ "s2.c2": {
+  "say": "A language model does one thing: given the text so far, it gives a probability for every possible next token. Here, \"every\" is the most likely, at {p1}.",
+  "emphasis": [
+   "every possible next token"
+  ]
+ },
+ "s3.label": "Pick, append, repeat",
+ "s3.title": "Pick, append, repeat",
+ "s3.highlight": "repeat",
+ "s3.c3": {
+  "say": "It picks one token, adds it to the text, and feeds everything back in to predict the next one. It repeats until it picks a stop token. A whole answer is just this loop, run many times.",
+  "emphasis": [
+   "this loop"
+  ]
+ },
+ "s4.label": "Temperature",
+ "s4.title": "How adventurous?",
+ "s4.highlight": "adventurous",
+ "s4.c4": {
+  "say": "It doesn't have to pick the top token. Temperature controls how adventurous it is. At a low temperature, it almost always takes the most likely word: safe, and repetitive. {same} of 50 answers were identical.",
+  "emphasis": [
+   "Temperature"
+  ]
+ },
+ "s4.c5": {
+  "say": "Higher temperatures spread the chances out: more varied, but more likely to wander into nonsense.",
+  "emphasis": [
+   "wander"
+  ]
+ },
+ "s5.label": "Trim the tail",
+ "s5.title": "Trim the long tail",
+ "s5.highlight": "long tail",
+ "s5.c6": {
+  "say": "Most systems also cut off the long tail of unlikely tokens, keeping only the top few that cover, say, 90% of the probability. That's called top-p. Here, it keeps {kept} of {vocab} tokens.",
+  "emphasis": [
+   "top-p"
+  ]
+ },
+ "s5.c7": {
+  "say": "At a high temperature, {without} of 50 answers went off the rails. With top-p, {with}.",
+  "emphasis": [
+   "{with}"
+  ]
+ },
+ "s6.label": "Where it learns",
+ "s6.title": "Learned from text",
+ "s6.highlight": "text",
+ "s6.c8": {
+  "say": "The model learns these probabilities by predicting each next word across lots of text. Ours saw four thousand made-up chats; real models see trillions of tokens. A second stage of training on example conversations teaches it to answer like an assistant.",
+  "emphasis": [
+   "predicting each next word"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Fluent isn't true",
+ "s7.highlight": "true",
+ "s7.c9": {
+  "say": "Watch out: the model predicts what sounds likely, not what's true. Ask about a lithops, a succulent it has never seen, and it confidently says to water it every day.",
+  "emphasis": [
+   "not what's true"
+  ]
+ },
+ "s7.c10": {
+  "say": "For facts that matter, give it trusted sources to answer from, and check what it says.",
+  "emphasis": [
+   "trusted sources"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Predict the next token, pick one, repeat",
+ "s8.i2": "Temperature: how adventurous the picks are",
+ "s8.i3": "Top-p: cut the long tail of unlikely tokens",
+ "s8.i4": "Fluent isn't the same as true",
+ "s8.c11": {
+  "say": "Recap: a language model predicts the next token, picks one, and repeats. Temperature and top-p control how adventurous it is, and fluent isn't the same as true.",
+  "emphasis": [
+   "fluent isn't the same as true"
+  ]
+ },
+ "s8.c12": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "One word at a time.\n\nA garden centre adds a chatbot for plant-care questions. Ask how often to water a cactus and the answer appears word by word. That's not a typing effect: it's how the model works.\n\n→ A language model gives a probability for every possible next token. After \"How often should I water a cactus? Water it\", our model gives \"every\" 53%, \"only\" 30%, \"once\" 16%\n→ It picks one, appends it and feeds everything back in, until it picks a stop token. A whole answer is that loop, run many times\n→ Temperature sets how adventurous the picks are. At 0.3, 25 of 50 answers were identical. At 1.8, 47 were different, and 37 went off the rails (\"Water it direct, it the morning day completely winter.\")\n→ Top-p trims the long tail: keep the fewest tokens covering 90% of the probability. Here that's 6 of 104 tokens, and at 1.8 the off-the-rails answers fell from 37 to 18\n→ The probabilities come from training: predict each next word across lots of text (real models: trillions of tokens), then a second stage on example conversations so it answers like an assistant\n→ It predicts what sounds likely, not what's true. Asked about a lithops, a succulent it never saw, it says: \"Water it every day in summer, in the morning, but never leave it standing in water.\" Fluent, confident and wrong. For facts that matter, give it trusted sources and check what it says\n\nHow it was made: a tiny next-word model (a neural network with one hidden layer, reading the last 8 words) trained here on 4,000 made-up plant-care chats. Its tokens are whole words, from a vocabulary of 104; real LLMs use subword tokens, far bigger networks (transformers) and far more text, but generate the same way. The care-sheet answer is shown for illustration.\n\n#MachineLearning #LLM #GenerativeAI #LanguageModels #MLEngineering #Apprenticeship"
+}

@@ -1,0 +1,504 @@
+{
+  "id": "ml.lm.generate",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "generate": "data/generated/generate.json"
+  },
+  "references": [
+    {
+      "title": "Holtzman et al. (2020), The Curious Case of Neural Text Degeneration (top-p sampling), ICLR",
+      "url": "https://arxiv.org/abs/1904.09751"
+    },
+    {
+      "title": "Ouyang et al. (2022), Training language models to follow instructions with human feedback",
+      "url": "https://arxiv.org/abs/2203.02155"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s2",
+    "cue": "s2.c2",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "ChatView",
+          "slot": "panel",
+          "props": {
+            "question": "$data:generate.promptText",
+            "answer": "$data:generate.answer",
+            "reveal": 0,
+            "qT": 0,
+            "labels": {
+              "title": "$t:ch.title",
+              "you": "$t:ch.you",
+              "bot": "$t:ch.bot"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 0.6,
+          "tween": {
+            "qT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 5.0,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "p1": {
+              "ref": "$data:generate.p1",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "NextBars",
+          "slot": "panel",
+          "props": {
+            "context": "$t:nb.context",
+            "top": "$data:generate.nextTop",
+            "vocabSize": "$data:generate.vocabSize",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:nb.title",
+              "vocab": "$t:nb.vocab"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s2.c2",
+          "offset": 4.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "l": {
+          "type": "LoopView",
+          "slot": "panel",
+          "props": {
+            "steps": "$data:generate.greedy",
+            "reveal": 0,
+            "labels": {
+              "text": "$t:lp.text",
+              "model": "$t:lp.model",
+              "probs": "$t:lp.probs",
+              "pick": "$t:lp.pick",
+              "append": "$t:lp.append",
+              "stop": "$t:lp.stop"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "l",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 10.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "vars": {
+            "same": {
+              "ref": "$data:generate.temps.0.modeCount",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s4.c5",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TempView",
+          "slot": "panel",
+          "props": {
+            "temps": "$data:generate.temps",
+            "nSamples": "$data:generate.config.nSamples",
+            "reveal": 0,
+            "labels": {
+              "temp": "$t:tv.temp",
+              "low": "$t:tv.low",
+              "mid": "$t:tv.mid",
+              "high": "$t:tv.high",
+              "same": "$t:tv.same"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c4",
+          "offset": 3.0,
+          "dur": 0.8,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c5",
+          "offset": 0.3,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 3
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c6",
+          "vars": {
+            "kept": {
+              "ref": "$data:generate.topP.kept",
+              "format": "int"
+            },
+            "vocab": {
+              "ref": "$data:generate.vocabSize",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s5.c7",
+          "hold": 1.2,
+          "vars": {
+            "without": {
+              "ref": "$data:generate.topP.wanderWithout",
+              "format": "int"
+            },
+            "with": {
+              "ref": "$data:generate.topP.wanderWith",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "TopPView",
+          "slot": "panel",
+          "props": {
+            "topP": "$data:generate.topP",
+            "cut": "$data:generate.config.topP",
+            "nSamples": "$data:generate.config.nSamples",
+            "labels": {
+              "title": "$t:tp.title",
+              "keep": "$t:tp.keep",
+              "drop": "$t:tp.drop",
+              "wander": "$t:tp.wander",
+              "without": "$t:tp.without",
+              "with": "$t:tp.with"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s5.c6",
+          "offset": 5.5,
+          "dur": 1.2,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s5.c7",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "countT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c8",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "tr": {
+          "type": "TrainView",
+          "slot": "panel",
+          "props": {
+            "sample": "$data:generate.trainingSample",
+            "window": "$data:generate.config.window",
+            "loss": "$data:generate.lossCurve",
+            "nDialogues": "$data:generate.nDialogues",
+            "nExamples": "$data:generate.nExamples",
+            "labels": {
+              "title": "$t:tr.title",
+              "next": "$t:tr.next",
+              "loss": "$t:tr.loss",
+              "ours": "$t:tr.ours",
+              "real": "$t:tr.real",
+              "stage2": "$t:tr.stage2"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "tr",
+          "at": "s6.c8",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "slide": 1
+          }
+        },
+        {
+          "target": "tr",
+          "at": "s6.c8",
+          "offset": 5.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "lossT": 1
+          }
+        },
+        {
+          "target": "tr",
+          "at": "s6.c8",
+          "offset": 11.5,
+          "dur": 0.8,
+          "tween": {
+            "stage2T": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c9"
+        },
+        {
+          "id": "s7.c10",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "WrongView",
+          "slot": "panel",
+          "props": {
+            "question": "$data:generate.unseenPrompt",
+            "steps": "$data:generate.unseen",
+            "reveal": 0,
+            "labels": {
+              "you": "$t:wr.you",
+              "bot": "$t:wr.bot",
+              "conf": "$t:wr.conf",
+              "fixTitle": "$t:wr.fixTitle",
+              "fix": "$t:wr.fix"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s7.c9",
+          "offset": 5.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c10",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "fixT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c11",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c12",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c11",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -77,6 +77,9 @@ import timeseriesLesson from "../lessons/timeseries/timeseries.lesson.json";
 import driftData from "../data/generated/drift.json";
 import driftEn from "../i18n/en/drift.json";
 import driftLesson from "../lessons/drift/drift.lesson.json";
+import generateData from "../data/generated/generate.json";
+import generateEn from "../i18n/en/generate.json";
+import generateLesson from "../lessons/generate/generate.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -274,6 +277,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: driftLesson,
     data: { drift: driftData },
     strings: { en: driftEn as Strings },
+  },
+  "ml.lm.generate": {
+    lesson: generateLesson,
+    data: { generate: generateData },
+    strings: { en: generateEn as Strings },
   },
 };
 
