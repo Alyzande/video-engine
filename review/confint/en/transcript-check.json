@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A theatre asks forty audience members how much they spent on the night, beyond their ticket. The average is four pounds ninety-one pence. But that's forty people out of thousands. How close is it to the true average?",
+  "heard": "A theatre asks forty audience members how much they spent on the night beyond their ticket. The average is four pounds ninety-one pence, but that's forty people out of thousands. How close is it to the true average?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Ask forty different people, and you'd get a different average: five pounds forty-four pence, six pounds forty-five pence, six pounds fifty-four pence. A confidence interval puts a range around your one estimate, to show how much it could move.",
+  "heard": "Ask 40 different people and you'd get a different average. £5.44, £6.45, £6.54. A confidence interval puts a range around your one estimate to show how much it could move",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Start with how spread out the answers are, and divide by the square root of the sample size. That's the standard error. Go about two standard errors either side of the average, and you have a ninety-five percent confidence interval: here, three pounds forty-seven pence to six pounds thirty-five pence.",
+  "heard": "Start with how spread out the answers are, and divide by the square root of the sample size. That's the standard error. Go about two standard errors either side of the average, and you have a 95% confidence interval. Here, 3 pounds 47 pence to 6 pounds 35 pence.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "What does ninety-five percent mean? If you repeated the survey many times, about ninety-five of every hundred intervals would contain the true average. In this simulation, ninety-five of a hundred did. It's about the method, not a ninety-five percent chance for any one interval.",
+  "heard": "What does 95% mean? If you repeated the survey many times about 95 of every 100 intervals would contain the true average. In this simulation, 95 of 100 did. It's about the method, not a 95% chance for any one interval.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "More people means a narrower interval, but slowly: the width shrinks with the square root of the sample size. Four times as many people only halves it. Here, from eight pounds eighty-eight pence wide with ten people, to ninety-six pence with six hundred and forty.",
+  "heard": "More people means a narrower interval, but slowly. The width shrinks with the square root of the sample size. Four times as many people only halves it. Here, from eight pounds eighty-eight pence wide with ten people to ninety-six pence with six hundred and forty.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Don't confuse it with the range of individual spending. The interval is about the average. Individual audience members spent anything from nothing to twenty pounds fifty pence.",
+  "heard": "Don't confuse it with the range of individual spending. The interval is about the average. Individual audience members spent anything from nothing to £20 50p,",
+  "issues": [
+   "added \"50p\""
+  ]
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: an interval only covers random sampling error. If you only asked matinee audiences, the interval could be narrow and still in the wrong place. A bigger biased sample is just more confidently wrong.",
+  "heard": "Watch out. An interval only covers random sampling error. If you only asked matinee audiences, the interval could be narrow and still in the wrong place. A bigger biased sample is just more confidently wrong.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: an estimate from a sample comes with uncertainty. The standard error measures it, and about two either side gives a ninety-five percent interval. Bigger samples narrow it slowly, and no interval fixes a biased sample.",
+  "heard": "Recap: An estimate from a sample comes with uncertainty. The standard error measures it, and about two either side gives a 95% interval. Bigger samples narrow it slowly, and no interval fixes a biased sample.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

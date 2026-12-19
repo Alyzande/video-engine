@@ -48,6 +48,7 @@ import { AnomalyWatch, AuditGrid, ClaimCloud, ClaimFeed, IsoCuts, OneColumn, Sco
 import { ABResult, AppHome, HistoryView, NoveltyView, PeekChart, PlanCard, SplitView } from "../components/charts/ABParts";
 import { ApplicantForm, FairWatch, FixList, GroupRates, ProxyView, TradeOff, TwoMeasures } from "../components/charts/FairParts";
 import { DecisionTable, ListingFeed, MeanMedian, OutlierRule, OutlierWatch, PriceStrip } from "../components/charts/OutlierParts";
+import { BiasedInterval, CoverageStack, SampleMeans, SpreadVsInterval, StandardError, SurveyCard, WidthBySize } from "../components/charts/ConfParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -240,6 +241,13 @@ export const REGISTRY: Record<string, Renderer> = {
   OutlierRule: (p, c) => <OutlierRule {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   DecisionTable: (p, c) => <DecisionTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   OutlierWatch: (p, c) => <OutlierWatch {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SurveyCard: (p, c) => <SurveyCard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SampleMeans: (p, c) => <SampleMeans {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  StandardError: (p, c) => <StandardError {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CoverageStack: (p, c) => <CoverageStack {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  WidthBySize: (p, c) => <WidthBySize {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SpreadVsInterval: (p, c) => <SpreadVsInterval {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BiasedInterval: (p, c) => <BiasedInterval {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

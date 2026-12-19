@@ -22,7 +22,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 all three rendered (deliverables 32–34, awaiting review) · [batch-12-draft.md](scripts/batch-12-draft.md) |
 | 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 all three rendered (deliverables 35–37, awaiting review) · [batch-13-draft.md](scripts/batch-13-draft.md) |
 | 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
-| 15 | Outliers · Confidence intervals · Explainability: feature importance | 🛠 outliers made · confidence intervals next · [batch-15-draft.md](scripts/batch-15-draft.md) |
+| 15 | Outliers · Confidence intervals · Explainability: feature importance | 🛠 outliers, confidence intervals made · explainability next · [batch-15-draft.md](scripts/batch-15-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -91,7 +91,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 4. Correlation vs causation ★ 🟡 (batch 10)
 5. Sampling and the central limit theorem ○
 6. Hypothesis tests and p-values 🟡 (batch 11)
-7. Confidence intervals 🛠 (batch 15)
+7. Confidence intervals 🟡
 8. Vectors, dot products and distance ★ ○
 9. Matrices as transformations ○
 10. Gradients, the intuition ○
@@ -155,7 +155,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Responsible AI (3)*
 54. Bias and fairness 🟡 (batch 14)
-55. Explainability: feature importance ○ (batch 15)
+55. Explainability: feature importance 🛠 (batch 15)
 56. UK GDPR and data protection for ML ○
 
 *Applications in practice (4, sector-specific; "illustrative data" tag where figures could be read as real)*

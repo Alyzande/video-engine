@@ -101,6 +101,9 @@ import fairnessLesson from "../lessons/fairness/fairness.lesson.json";
 import outliersData from "../data/generated/outliers.json";
 import outliersEn from "../i18n/en/outliers.json";
 import outliersLesson from "../lessons/outliers/outliers.lesson.json";
+import confintData from "../data/generated/confint.json";
+import confintEn from "../i18n/en/confint.json";
+import confintLesson from "../lessons/confint/confint.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -338,6 +341,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: outliersLesson,
     data: { outliers: outliersData },
     strings: { en: outliersEn as Strings },
+  },
+  "ml.stats.confint": {
+    lesson: confintLesson,
+    data: { confint: confintData },
+    strings: { en: confintEn as Strings },
   },
 };
 

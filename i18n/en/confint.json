@@ -1,0 +1,134 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Confidence intervals",
+ "lesson.titleHighlight": "Confidence",
+ "category": "Maths and statistics",
+ "thumb.title": "How sure is your average?",
+ "thumb.highlight": "How sure",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why an average from a sample would change with a different sample.",
+ "obj.2": "Build a 95% confidence interval from the standard error, and say correctly what 95% means.",
+ "obj.3": "Explain how sample size affects width, and why no interval fixes a biased sample.",
+ "stage.hook": "The question",
+ "stage.definition": "Another sample",
+ "stage.principle": "Building it",
+ "stage.mechanism": "What 95% means",
+ "stage.configuration": "Sample size",
+ "stage.application": "Average vs individuals",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "sc.title": "SPEND ON THE NIGHT, BEYOND THE TICKET",
+ "sc.avg": "average of 40 answers",
+ "sc.of": "out of {n} audience members this season",
+ "sm.title": "FOUR SURVEYS OF 40 PEOPLE",
+ "sm.survey": "Survey {n}",
+ "sm.axis": "average spend",
+ "sm.ci": "a range around one estimate",
+ "se.title": "THE STANDARD ERROR",
+ "se.spread": "Spread of answers (SD)",
+ "se.root": "÷ square root of {n}",
+ "se.se": "Standard error",
+ "se.two": "≈ 2 SE",
+ "se.ci": "95% INTERVAL",
+ "cs.title": "100 SURVEYS, 100 INTERVALS",
+ "cs.truth": "true average {v}",
+ "cs.count": "{n} OF {total} CONTAIN THE TRUE AVERAGE",
+ "ws.title": "WIDTH OF THE 95% INTERVAL",
+ "ws.people": "{n} people",
+ "ws.wide": "{v} wide",
+ "ws.halve": "4× the people, half the width",
+ "sv.title": "THE AVERAGE VS THE PEOPLE",
+ "sv.ci": "the average",
+ "sv.people": "individuals: from £0 to {max}",
+ "bi.title": "WHO DID YOU ASK?",
+ "bi.truth": "true average {v}",
+ "bi.fair": "{n} people, all shows",
+ "bi.biased": "{n} people, matinees only",
+ "bi.wrong": "NARROWER, AND STILL WRONG",
+ "s1.label": "The question",
+ "s1.title": "Confidence intervals",
+ "s1.highlight": "Confidence",
+ "s1.c1": {
+  "say": "A theatre asks forty audience members how much they spent on the night, beyond their ticket. The average is £{sampleMean}. But that's forty people out of thousands. How close is it to the true average?",
+  "emphasis": [
+   "How close"
+  ]
+ },
+ "s2.label": "Another sample",
+ "s2.title": "Another sample, another answer",
+ "s2.highlight": "another answer",
+ "s2.c2": {
+  "say": "Ask forty different people, and you'd get a different average: £{m2}, £{m3}, £{m4}. A confidence interval puts a range around your one estimate, to show how much it could move.",
+  "emphasis": [
+   "a range around your one estimate"
+  ]
+ },
+ "s3.label": "Building it",
+ "s3.title": "The standard error",
+ "s3.highlight": "standard error",
+ "s3.c3": {
+  "say": "Start with how spread out the answers are, and divide by the square root of the sample size. That's the standard error. Go about two standard errors either side of the average, and you have a 95% confidence interval: here, £{lo} to £{hi}.",
+  "emphasis": [
+   "the standard error"
+  ]
+ },
+ "s4.label": "What 95% means",
+ "s4.title": "95 in every hundred",
+ "s4.highlight": "95",
+ "s4.c4": {
+  "say": "What does 95% mean? If you repeated the survey many times, about 95 of every hundred intervals would contain the true average. In this simulation, {nCover} of a hundred did. It's about the method, not a 95% chance for any one interval.",
+  "emphasis": [
+   "about the method"
+  ]
+ },
+ "s5.label": "Sample size",
+ "s5.title": "Bigger samples, slowly",
+ "s5.highlight": "slowly",
+ "s5.c5": {
+  "say": "More people means a narrower interval, but slowly: the width shrinks with the square root of the sample size. Four times as many people only halves it. Here, from £{wide} wide with ten people, to {narrowPence} pence with six hundred and forty.",
+  "emphasis": [
+   "only halves it"
+  ]
+ },
+ "s6.label": "Average vs individuals",
+ "s6.title": "Not the range of people",
+ "s6.highlight": "people",
+ "s6.c6": {
+  "say": "Don't confuse it with the range of individual spending. The interval is about the average. Individual audience members spent anything from nothing to £{maxSpend}.",
+  "emphasis": [
+   "about the average"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Confidently wrong",
+ "s7.highlight": "wrong",
+ "s7.c7": {
+  "say": "Watch out: an interval only covers random sampling error. If you only asked matinee audiences, the interval could be narrow and still in the wrong place. A bigger biased sample is just more confidently wrong.",
+  "emphasis": [
+   "more confidently wrong"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "A sample estimate comes with uncertainty",
+ "s8.i2": "Standard error: spread ÷ √n",
+ "s8.i3": "About 2 SE either side: a 95% interval",
+ "s8.i4": "Bigger samples narrow it slowly; bias isn't fixed",
+ "s8.c8": {
+  "say": "Recap: an estimate from a sample comes with uncertainty. The standard error measures it, and about two either side gives a 95% interval. Bigger samples narrow it slowly, and no interval fixes a biased sample.",
+  "emphasis": [
+   "no interval fixes a biased sample"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "How sure is your average?\n\nA theatre asks 40 audience members what they spent on the night, beyond their ticket. The average is £4.91. But that's 40 people out of thousands.\n\n→ Another 40 people would give a different average: £5.44, £6.45, £6.54. A confidence interval shows how much your one estimate could move\n→ Standard error = spread of the answers ÷ √(sample size). About two standard errors either side gives a 95% interval: here £3.47 to £6.35\n→ What 95% means: repeat the survey many times and about 95 in every 100 intervals contain the true average. In this simulation, 95 of 100 did. It's a property of the method, not a 95% chance for one interval\n→ Width shrinks with the square root of the sample size: 4× the people only halves it. From £8.88 wide with 10 people to 96p with 640\n→ It's an interval for the average, not for individuals, who spent anything from £0 to £20.50\n→ Watch out: an interval only covers random sampling error. Survey only matinee audiences and you get a narrow interval in the wrong place. A bigger biased sample is just more confidently wrong\n\nIllustrative data: the audience and its spending are simulated for this video, so the true average is known.\n\n#MachineLearning #DataScience #Statistics #ConfidenceIntervals #Uncertainty #MLEngineering #Apprenticeship"
+}
