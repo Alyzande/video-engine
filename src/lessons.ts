@@ -92,6 +92,9 @@ import ragLesson from "../lessons/rag/rag.lesson.json";
 import anomalyData from "../data/generated/anomaly.json";
 import anomalyEn from "../i18n/en/anomaly.json";
 import anomalyLesson from "../lessons/anomaly/anomaly.lesson.json";
+import abtestData from "../data/generated/abtest.json";
+import abtestEn from "../i18n/en/abtest.json";
+import abtestLesson from "../lessons/abtest/abtest.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -314,6 +317,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: anomalyLesson,
     data: { anomaly: anomalyData },
     strings: { en: anomalyEn as Strings },
+  },
+  "ml.production.abtest": {
+    lesson: abtestLesson,
+    data: { abtest: abtestData },
+    strings: { en: abtestEn as Strings },
   },
 };
 

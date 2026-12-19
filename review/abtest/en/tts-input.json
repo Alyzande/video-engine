@@ -1,0 +1,47 @@
+{
+ "lesson": "ml.production.abtest",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A podcast app has a new recommendation model. On last month's data, it scores better than the current one. But will people actually listen more? Offline scores don't settle that."
+  },
+  {
+   "id": "s2.c2",
+   "text": "Past data was shaped by the old model: people could only play what they were shown. The new model recommends shows nobody saw last month, so the history can't tell you whether they'd be played. You have to try it on real listeners."
+  },
+  {
+   "id": "s3.c3",
+   "text": "So run an A/B test. Split listeners at random: half keep the current model, half get the new one, over the same weeks. Randomise by listener, not by visit, so each person has one consistent experience."
+  },
+  {
+   "id": "s4.c4",
+   "text": "Decide before you start what success means: here, minutes listened per listener per week. Add guardrails, numbers that mustn't get worse, like cancellations and load time. And fix how long it runs."
+  },
+  {
+   "id": "s5.c5",
+   "text": "Don't stop the moment the numbers look good. Day to day, the difference wobbles: on day three, the new model looks like a big win; on day six, a loss. Stopping at a lucky moment finds wins that aren't there."
+  },
+  {
+   "id": "s6.c6",
+   "text": "After four weeks, listeners with the new model played three point two more minutes a week, with a ninety-five percent interval from zero point five to five point eight. The guardrails held. So it rolls out gradually, watching the same numbers."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out for novelty: people try new things at first, so early gains can fade. Here, the lift in week one was twice the final figure."
+  },
+  {
+   "id": "s7.c8",
+   "text": "And if you check twenty measures, one will look significant by chance. Pick the main measure in advance."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Recap: offline scores aren't enough. Split users at random, decide the measure and the length first, don't stop early, and roll out gradually."
+  },
+  {
+   "id": "s8.c10",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

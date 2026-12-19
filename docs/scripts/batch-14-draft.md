@@ -177,6 +177,7 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 4. A/B testing: simulate the test (listeners, daily wobble, novelty effect).
 5. Fairness: group by age (under 25 vs 25 and over); script updated. The Equality Act stays named, as drafted (no change requested).
 6. Anomaly detection, as built (to match the real results): the forest flags the top 2% (162 claims, within "a few hundred"); its hits are personal spending, wrong currencies, the inflated hotel bill and the 3 a.m. taxi. Duplicates moved to "watch out": a duplicate looks just like the original, so the forest misses nearly all of them; catch known problems with simple rules.
+7. Fairness: the Equality Act stays named, as drafted (confirmed).
 
 ## Original questions
 

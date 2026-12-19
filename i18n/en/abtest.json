@@ -1,0 +1,183 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "A/B testing models",
+ "lesson.titleHighlight": "A/B testing",
+ "category": "ML in production",
+ "thumb.title": "Better on paper. Better in practice?",
+ "thumb.highlight": "Better in practice?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a better offline score doesn't show that a new model will help real users, and why past data can't settle it.",
+ "obj.2": "Design an A/B test: random split by user, a main measure, guardrails and a fixed length, decided in advance.",
+ "obj.3": "Avoid stopping early, recognise novelty effects and chance results from many measures, and roll out gradually.",
+ "stage.hook": "The question",
+ "stage.definition": "Why offline isn't enough",
+ "stage.principle": "A random split",
+ "stage.mechanism": "Decide the measure first",
+ "stage.configuration": "Don't peek and stop",
+ "stage.application": "The result",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "ah.app": "PODCAST APP · HOME",
+ "ah.rec": "Recommended for you",
+ "ah.s0": "The Long Walk",
+ "ah.s1": "Small Bites",
+ "ah.s2": "Night Signals",
+ "ah.s3": "Field Notes",
+ "ah.old": "CURRENT MODEL",
+ "ah.neu": "NEW MODEL",
+ "ah.score": "offline score on last month's data",
+ "ah.q": "WILL PEOPLE ACTUALLY LISTEN MORE?",
+ "hv.title": "LAST MONTH'S LISTENING",
+ "hv.shown": "Shown by the old model: plays recorded",
+ "hv.never": "Never shown: no plays, no data",
+ "hv.picks": "New model's picks",
+ "hv.note": "HISTORY CAN'T SAY IF THESE WOULD BE PLAYED",
+ "sv.title": "LISTENERS, SPLIT AT RANDOM",
+ "sv.control": "CONTROL",
+ "sv.treat": "TREATMENT",
+ "sv.controlSub": "current model",
+ "sv.treatSub": "new model",
+ "sv.byListener": "BY LISTENER, NOT BY VISIT",
+ "sv.visits": "same model every visit",
+ "pc.title": "THE PLAN",
+ "pc.k0": "MAIN MEASURE",
+ "pc.v0": "Minutes listened per listener\nper week",
+ "pc.k1": "GUARDRAILS",
+ "pc.v1": "Cancellations · crashes\nload time",
+ "pc.k2": "LENGTH",
+ "pc.v2": "{weeks} weeks",
+ "pc.stamp": "WRITTEN BEFORE THE TEST STARTS",
+ "pk.title": "EACH DAY'S DIFFERENCE (NEW − CURRENT)",
+ "pk.x": "day of the test",
+ "pk.y": "minutes per listener per week",
+ "pk.d3": "DAY 3: {v}. STOP?",
+ "pk.d6": "DAY 6: {v}",
+ "pk.end": "PLANNED END",
+ "pk.aa": "Tests with no real difference, checked daily,\nstopped on the first 'significant' day:\n{peek} declared a win ({end} if checked once, at the end)",
+ "ar.title": "AFTER THE FULL TEST",
+ "ar.est": "{lift} MINUTES A WEEK (95%: {lo} TO {hi})",
+ "ar.base": "Current model: {base} minutes per listener per week",
+ "ar.guard": "GUARDRAILS",
+ "ar.cancel": "Cancellations",
+ "ar.crash": "Crashes per 1,000 sessions",
+ "ar.load": "Load time",
+ "ar.held": "HELD",
+ "ar.roll": "ROLL OUT GRADUALLY",
+ "nv.title": "LIFT BY WEEK",
+ "nv.week": "Week {n}",
+ "nv.final": "FULL TEST: {v}",
+ "nv.grid": "20 OTHER MEASURES, NONE REALLY CHANGED",
+ "nv.lit": "ONE LOOKS SIGNIFICANT BY CHANCE (p = {p})",
+ "met.episodes": "Episodes started",
+ "met.follows": "Shows followed",
+ "met.searches": "Searches",
+ "met.skips": "Skips",
+ "met.shares": "Shares",
+ "met.downloads": "Downloads",
+ "met.ratings": "Ratings",
+ "met.sessions": "Sessions",
+ "met.playlists": "Playlists",
+ "met.completion": "Completion",
+ "met.sleepTimer": "Sleep timer",
+ "met.speed": "Playback speed",
+ "met.notifications": "Notifications",
+ "met.reviews": "Reviews",
+ "met.queue": "Queue adds",
+ "met.newShows": "New shows tried",
+ "met.genres": "Genres",
+ "met.comments": "Comments",
+ "met.settings": "Settings",
+ "met.returns": "Days returned",
+ "s1.label": "The question",
+ "s1.title": "A/B testing models",
+ "s1.highlight": "A/B testing",
+ "s1.c1": {
+  "say": "A podcast app has a new recommendation model. On last month's data, it scores better than the current one. But will people actually listen more? Offline scores don't settle that.",
+  "emphasis": [
+   "will people actually listen more?"
+  ]
+ },
+ "s2.label": "Why offline isn't enough",
+ "s2.title": "History was shaped",
+ "s2.highlight": "shaped",
+ "s2.c2": {
+  "say": "Past data was shaped by the old model: people could only play what they were shown. The new model recommends shows nobody saw last month, so the history can't tell you whether they'd be played. You have to try it on real listeners.",
+  "emphasis": [
+   "try it on real listeners"
+  ]
+ },
+ "s3.label": "A random split",
+ "s3.title": "Split at random",
+ "s3.highlight": "random",
+ "s3.c3": {
+  "say": "So run an A/B test. Split listeners at random: half keep the current model, half get the new one, over the same weeks. Randomise by listener, not by visit, so each person has one consistent experience.",
+  "emphasis": [
+   "Randomise by listener"
+  ]
+ },
+ "s4.label": "Decide the measure first",
+ "s4.title": "Write it down first",
+ "s4.highlight": "first",
+ "s4.c4": {
+  "say": "Decide before you start what success means: here, minutes listened per listener per week. Add guardrails, numbers that mustn't get worse, like cancellations and load time. And fix how long it runs.",
+  "emphasis": [
+   "Decide before you start"
+  ]
+ },
+ "s5.label": "Don't peek and stop",
+ "s5.title": "Don't stop early",
+ "s5.highlight": "early",
+ "s5.c5": {
+  "say": "Don't stop the moment the numbers look good. Day to day, the difference wobbles: on day three, the new model looks like a big win; on day six, a loss. Stopping at a lucky moment finds wins that aren't there.",
+  "emphasis": [
+   "wins that aren't there"
+  ]
+ },
+ "s6.label": "The result",
+ "s6.title": "A real, modest lift",
+ "s6.highlight": "modest",
+ "s6.c6": {
+  "say": "After {weeks} weeks, listeners with the new model played {lift} more minutes a week, with a 95% interval from {lo} to {hi}. The guardrails held. So it rolls out gradually, watching the same numbers.",
+  "emphasis": [
+   "rolls out gradually"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Novelty and chance",
+ "s7.highlight": "chance",
+ "s7.c7": {
+  "say": "Watch out for novelty: people try new things at first, so early gains can fade. Here, the lift in week one was twice the final figure.",
+  "emphasis": [
+   "early gains can fade"
+  ]
+ },
+ "s7.c8": {
+  "say": "And if you check twenty measures, one will look significant by chance. Pick the main measure in advance.",
+  "emphasis": [
+   "Pick the main measure in advance"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Offline scores aren't enough",
+ "s8.i2": "Split users at random, by user",
+ "s8.i3": "Fix the measure and length first",
+ "s8.i4": "Don't stop early; roll out gradually",
+ "s8.c9": {
+  "say": "Recap: offline scores aren't enough. Split users at random, decide the measure and the length first, don't stop early, and roll out gradually.",
+  "emphasis": [
+   "don't stop early"
+  ]
+ },
+ "s8.c10": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "Better on paper. Better in practice?\n\nA podcast app has a new recommendation model. On last month's data it scores better than the current one (0.21 → 0.24). But will people actually listen more?\n\n→ Offline isn't enough: past data was shaped by the old model. People could only play what they were shown, so the history can't say whether the new model's picks would be played\n→ Split at random: half the listeners keep the current model, half get the new one, over the same weeks. Randomise by listener, not by visit\n→ Decide first: the main measure (minutes listened per listener per week), guardrails that mustn't get worse (cancellations, crashes, load time), and the length (4 weeks)\n→ Don't peek and stop: each day's difference wobbles (day 3: +10.3 minutes, a big win; day 6: −1.2, a loss). In simulated tests with no real difference, checking daily and stopping at the first 'significant' day declared a win 14% of the time, against 5% when checked once at the end\n→ The result: +3.2 minutes per listener per week (95% interval 0.5 to 5.8), against 85 for the current model. Guardrails held, so roll out gradually: 10%, 50%, 100%\n→ Watch out: novelty (week one's lift, +6.1, was about twice the full-test figure) and many measures (check twenty, and one will look significant by chance). Pick the main measure in advance\n\nIllustrative data: the app, the listeners and the test are simulated for this video.\n\n#MachineLearning #ABTesting #Experimentation #MLOps #RecommenderSystems #MLEngineering #Apprenticeship"
+}

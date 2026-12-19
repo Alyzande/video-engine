@@ -1,0 +1,147 @@
+1
+00:00:00,267 --> 00:00:03,433
+A podcast app has a new
+recommendation model.
+
+2
+00:00:03,433 --> 00:00:07,667
+On last month's data, it scores
+better than the current one.
+
+3
+00:00:07,667 --> 00:00:10,267
+But will people actually listen more?
+
+4
+00:00:10,267 --> 00:00:13,167
+Offline scores don't settle that.
+
+5
+00:00:13,933 --> 00:00:19,033
+Past data was shaped by the old model:
+people could only play what they were shown.
+
+6
+00:00:19,033 --> 00:00:22,300
+The new model recommends
+shows nobody saw last month,
+
+7
+00:00:22,300 --> 00:00:25,667
+so the history can't tell
+you whether they'd be played.
+
+8
+00:00:25,667 --> 00:00:28,533
+You have to try it on real listeners.
+
+9
+00:00:29,700 --> 00:00:31,033
+So run an A/B test.
+
+10
+00:00:31,033 --> 00:00:36,433
+Split listeners at random: half keep
+the current model, half get the new one,
+
+11
+00:00:36,433 --> 00:00:37,833
+over the same weeks.
+
+12
+00:00:37,833 --> 00:00:44,167
+Randomise by listener, not by visit, so
+each person has one consistent experience.
+
+13
+00:00:45,333 --> 00:00:49,000
+Decide before you start
+what success means: here,
+
+14
+00:00:49,000 --> 00:00:51,900
+minutes listened per listener per week.
+
+15
+00:00:51,900 --> 00:00:57,967
+Add guardrails, numbers that mustn't get
+worse, like cancellations and load time.
+
+16
+00:00:57,967 --> 00:01:00,433
+And fix how long it runs.
+
+17
+00:01:01,600 --> 00:01:04,400
+Don't stop the moment
+the numbers look good.
+
+18
+00:01:04,400 --> 00:01:07,533
+Day to day, the difference
+wobbles: on day three,
+
+19
+00:01:07,533 --> 00:01:11,033
+the new model looks like a
+big win; on day six, a loss.
+
+20
+00:01:11,033 --> 00:01:15,200
+Stopping at a lucky moment
+finds wins that aren't there.
+
+21
+00:01:16,667 --> 00:01:22,367
+After 4 weeks, listeners with the new
+model played 3.2 more minutes a week,
+
+22
+00:01:22,367 --> 00:01:25,100
+with a 95% interval from 0.5 to 5.8.
+
+23
+00:01:25,100 --> 00:01:26,633
+The guardrails held.
+
+24
+00:01:26,633 --> 00:01:31,233
+So it rolls out gradually,
+watching the same numbers.
+
+25
+00:01:32,400 --> 00:01:37,733
+Watch out for novelty: people try new
+things at first, so early gains can fade.
+
+26
+00:01:37,733 --> 00:01:41,600
+Here, the lift in week one
+was twice the final figure.
+
+27
+00:01:41,600 --> 00:01:46,167
+And if you check twenty measures,
+one will look significant by chance.
+
+28
+00:01:46,167 --> 00:01:48,900
+Pick the main measure in advance.
+
+29
+00:01:50,067 --> 00:01:52,667
+Recap: offline scores aren't enough.
+
+30
+00:01:52,667 --> 00:01:58,500
+Split users at random, decide the measure
+and the length first, don't stop early,
+
+31
+00:01:58,500 --> 00:02:00,667
+and roll out gradually.
+
+32
+00:02:00,667 --> 00:02:03,900
+Follow for more machine
+learning, visualised.
