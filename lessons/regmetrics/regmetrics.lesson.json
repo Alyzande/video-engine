@@ -1,0 +1,584 @@
+{
+  "id": "ml.eval.regmetrics",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "regmetrics": "data/generated/regmetrics.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn user guide, Regression metrics",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#regression-metrics"
+    },
+    {
+      "title": "Hyndman and Athanasopoulos (2021), Forecasting: Principles and Practice, 3rd edition, section 5.8 Evaluating point forecast accuracy",
+      "url": "https://otexts.com/fpp3/accuracy.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s6",
+    "cue": "s6.c7",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "j": {
+          "type": "JobScatter",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "predA": "$data:regmetrics.predA",
+            "predB": "$data:regmetrics.predB",
+            "example": "$data:regmetrics.example",
+            "cardT": 0,
+            "aT": 0,
+            "bT": 0,
+            "labels": {
+              "card": "$t:js.card",
+              "est": "$t:js.est",
+              "hours": "$t:js.hours",
+              "x": "$t:js.x",
+              "y": "$t:js.y",
+              "a": "$t:js.a",
+              "b": "$t:js.b",
+              "perfect": "$t:js.perfect"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "j",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 0.6,
+          "tween": {
+            "cardT": 1
+          }
+        },
+        {
+          "target": "j",
+          "at": "s1.c1",
+          "offset": 6.5,
+          "dur": 0.8,
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "j",
+          "at": "s1.c1",
+          "offset": 8.0,
+          "dur": 0.8,
+          "tween": {
+            "bT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "meanErr": {
+              "ref": "$data:regmetrics.meanErrMinA",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ErrorStrip",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "pred": "$data:regmetrics.predA",
+            "meanMin": "$data:regmetrics.meanErrMinA",
+            "maeMin": "$data:regmetrics.maeA",
+            "labels": {
+              "title": "$t:es.title",
+              "over": "$t:es.over",
+              "under": "$t:es.under",
+              "mean": "$t:es.mean",
+              "mae": "$t:es.mae",
+              "min": "$t:es.min"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s2.c2",
+          "offset": 9.0,
+          "dur": 0.8,
+          "tween": {
+            "meanT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "maeA": {
+              "ref": "$data:regmetrics.maeA",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ErrorStrip",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "pred": "$data:regmetrics.predA",
+            "meanMin": "$data:regmetrics.meanErrMinA",
+            "maeMin": "$data:regmetrics.maeA",
+            "labels": {
+              "title": "$t:es.title",
+              "over": "$t:es.over",
+              "under": "$t:es.under",
+              "mean": "$t:es.mean",
+              "mae": "$t:es.mae",
+              "min": "$t:es.min"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "absT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "maeB": {
+              "ref": "$data:regmetrics.maeB",
+              "format": "int"
+            },
+            "nMiss": {
+              "ref": "$data:regmetrics.nMissB",
+              "format": "int"
+            },
+            "rmseA": {
+              "ref": "$data:regmetrics.rmseA",
+              "format": "int"
+            },
+            "rmseB": {
+              "ref": "$data:regmetrics.rmseB",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "q": {
+          "type": "SquareView",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "predA": "$data:regmetrics.predA",
+            "predB": "$data:regmetrics.predB",
+            "stats": {
+              "maeA": "$data:regmetrics.maeA",
+              "maeB": "$data:regmetrics.maeB",
+              "rmseA": "$data:regmetrics.rmseA",
+              "rmseB": "$data:regmetrics.rmseB"
+            },
+            "labels": {
+              "a": "$t:sq.a",
+              "b": "$t:sq.b",
+              "mae": "$t:sq.mae",
+              "rmse": "$t:sq.rmse",
+              "min": "$t:sq.min"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "q",
+          "at": "s4.c4",
+          "offset": 2.3,
+          "dur": 1.5,
+          "tween": {
+            "squareT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s4.c4",
+          "offset": 15.5,
+          "dur": 0.8,
+          "tween": {
+            "rmseT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "vars": {
+            "mapeA": {
+              "ref": "$data:regmetrics.mapeA",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s5.c6",
+          "hold": 1.2,
+          "vars": {
+            "r2A": {
+              "ref": "$data:regmetrics.r2A",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MapeView",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "pred": "$data:regmetrics.predA",
+            "smallJob": "$data:regmetrics.smallJob",
+            "mape": "$data:regmetrics.mapeA",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:mp.title",
+              "x": "$t:mp.x",
+              "mape": "$t:mp.mape",
+              "small": "$t:mp.small",
+              "hours": "$t:mp.hours",
+              "min": "$t:mp.min"
+            }
+          }
+        },
+        "r": {
+          "type": "R2View",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "pred": "$data:regmetrics.predA",
+            "r2": "$data:regmetrics.r2A",
+            "opacity": 0,
+            "labels": {
+              "base": "$t:r2.base",
+              "model": "$t:r2.model",
+              "r2": "$t:r2.r2",
+              "zero": "$t:r2.zero",
+              "one": "$t:r2.one"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s5.c6",
+          "offset": 0.0,
+          "dur": 0.4,
+          "macro": "fadeOut"
+        },
+        {
+          "target": "r",
+          "at": "s5.c6",
+          "offset": 0.3,
+          "dur": 0.5,
+          "macro": "fadeIn"
+        },
+        {
+          "target": "r",
+          "at": "s5.c6",
+          "offset": 2.5,
+          "dur": 0.8,
+          "tween": {
+            "modelT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c6",
+          "offset": 10.5,
+          "dur": 1.0,
+          "tween": {
+            "barT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c7",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "Scoreboard",
+          "slot": "panel",
+          "props": {
+            "a": "$data:regmetrics.a",
+            "b": "$data:regmetrics.b",
+            "reveal": 0,
+            "labels": {
+              "measure": "$t:sb.measure",
+              "a": "$t:sb.a",
+              "b": "$t:sb.b",
+              "mae": "$t:sb.mae",
+              "rmse": "$t:sb.rmse",
+              "mape": "$t:sb.mape",
+              "r2": "$t:sb.r2",
+              "min": "$t:sb.min",
+              "pick": "$t:sb.pick"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s6.c7",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c7",
+          "offset": 9.5,
+          "dur": 0.8,
+          "tween": {
+            "pickT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c8",
+          "hold": 1.2,
+          "vars": {
+            "maeBase": {
+              "ref": "$data:regmetrics.maeBase",
+              "format": "int"
+            },
+            "under": {
+              "ref": "$data:regmetrics.bigUnder.under",
+              "format": "int"
+            },
+            "nBig": {
+              "ref": "$data:regmetrics.bigUnder.n",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "ResidualView",
+          "slot": "panel",
+          "props": {
+            "actual": "$data:regmetrics.actual",
+            "pred": "$data:regmetrics.predA",
+            "biasFrom": "$data:regmetrics.config.biasFrom",
+            "bigUnder": "$data:regmetrics.bigUnder",
+            "maeBase": "$data:regmetrics.maeBase",
+            "maeA": "$data:regmetrics.maeA",
+            "labels": {
+              "title": "$t:rv.title",
+              "x": "$t:rv.x",
+              "over": "$t:rv.over",
+              "big": "$t:rv.big",
+              "base": "$t:rv.base",
+              "model": "$t:rv.model",
+              "min": "$t:rv.min"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s7.c8",
+          "offset": 7.0,
+          "dur": 0.8,
+          "tween": {
+            "baseT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s7.c8",
+          "offset": 12.5,
+          "dur": 0.8,
+          "tween": {
+            "bigT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c9",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c10",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c9",
+          "offset": 0.1,
+          "dur": 10.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

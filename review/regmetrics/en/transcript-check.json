@@ -1,0 +1,62 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A removals firm predicts how many hours each house move will take, so it can quote a price and plan its crews. It has two models. Which one is better? You need a single number for how wrong each one is.",
+  "heard": "A removals firm predicts how many hours each house move will take, so it can quote a price and plan its crews. It has two models, which one is better? You need a single number for how wrong each one is.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Start with the errors: actual hours minus predicted, for every job. Some are too high, some too low. Just averaging them is no use: they cancel out. Model A's average error is just two minutes.",
+  "heard": "Start with the errors. Actual hours minus predicted for every job. Some are too high, some too low. Just averaging them is no use, they cancel out. Model A's average error is just 2 minutes,",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "So ignore the sign. The mean absolute error, or MAE, is the average size of the errors. Model A is out by thirty-seven minutes on average. It's in the same units as the thing you're predicting, so it's easy to explain.",
+  "heard": "So, ignore the sign. The mean absolute error, or MAE, is the average size of the errors. Model A is out by 37 minutes on average. It's in the same units as the thing you're predicting, so it's easy to explain.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "The root mean squared error, or RMSE, squares each error before averaging, then takes the square root. Squaring makes big misses count much more. Model B is usually closer, with an MAE of twenty-nine minutes, but seven moves overran by hours, so its RMSE is seventy minutes, against forty-eight for model A.",
+  "heard": "The root mean squared error, or RMSE, squares each error before averaging, then takes the square root. Squaring makes big misses count much more. Model B is usually closer, with an MAE of 29 minutes, but seven moves overran by hours, so its RMSE is 70 minutes, against 48 for Model A.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Managers often want a percentage. The mean absolute percentage error, or MAPE, is the average miss as a share of the actual: model A is out by twelve percent. But small jobs weigh heavily: an hour over on a two-hour job counts as fifty percent.",
+  "heard": "Managers often want a percentage. The mean absolute percentage error, or MAPE, is the average miss as a share of the actual. Model A is out by 12%. But small jobs weigh heavily. An hour over on a two-hour job counts as 50%.",
+  "issues": []
+ },
+ {
+  "id": "s5.c6",
+  "script": "R squared compares the model with always guessing the average. It's the share of the variation the model explains: one is perfect, zero is no better than the average. Model A scores zero point eight eight.",
+  "heard": "R-squared compares the model with always guessing the average. It's the share of the variation the model explains. One is perfect, zero is no better than the average. Model A scores 0.88.",
+  "issues": []
+ },
+ {
+  "id": "s6.c7",
+  "script": "So which model wins? It depends on what a miss costs. Here, overruns mean overtime and late keys, so big misses hurt most. The firm picks model A, the one with the lower RMSE.",
+  "heard": "So, which model wins? It depends on what a miss costs. Here, overruns mean overtime and late keys, so big misses hurt most. The firm picks Model A, the one with the lower RMSE",
+  "issues": []
+ },
+ {
+  "id": "s7.c8",
+  "script": "Watch out: R squared can look impressive just because jobs vary a lot. Report the error in real units, and compare with a simple baseline: always guessing the average is out by one hundred and seven minutes. And plot the errors: model A underestimates eight of the ten biggest moves.",
+  "heard": "Watch out, R-squared can look impressive just because jobs vary a lot. Report the error in real units and compare with a simple baseline. Always guessing the average is out by 107 minutes. And plot the errors. Model A underestimates eight of the 10 biggest moves.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Recap: MAE is the average miss, RMSE punishes big misses, MAPE gives a percentage, and R squared compares with guessing the average. Choose by what a miss costs, and look at the errors.",
+  "heard": "Recap. MAE is the average miss, RMSE punishes big misses, MAPE gives a percentage, and R-squared compares with guessing the average. Choose by what a miss costs, and look at the errors.",
+  "issues": []
+ },
+ {
+  "id": "s8.c10",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

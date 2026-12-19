@@ -41,6 +41,7 @@ import { LetterTrap, MergeSteps, ReviewCard, SubwordView, TokenCost, TokenIds, T
 import { Decompose, FanChart, FeatureTable, ForecastZoom, HireSeries, WalkForward } from "../components/charts/TimeseriesParts";
 import { ConceptView, DistanceHist, ErrorTrend, MonitorBoard, PsiBars, WatchOut } from "../components/charts/DriftParts";
 import { ChatView, LoopView, NextBars, TempView, TopPView, TrainView, WrongView } from "../components/charts/GenerateParts";
+import { ErrorStrip, JobScatter, MapeView, R2View, ResidualView, Scoreboard, SquareView } from "../components/charts/RegMetricsParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -187,6 +188,13 @@ export const REGISTRY: Record<string, Renderer> = {
   TopPView: (p, c) => <TopPView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   TrainView: (p, c) => <TrainView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   WrongView: (p, c) => <WrongView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  JobScatter: (p, c) => <JobScatter {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ErrorStrip: (p, c) => <ErrorStrip {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SquareView: (p, c) => <SquareView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  MapeView: (p, c) => <MapeView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  R2View: (p, c) => <R2View {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  Scoreboard: (p, c) => <Scoreboard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ResidualView: (p, c) => <ResidualView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

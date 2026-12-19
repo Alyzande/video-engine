@@ -20,7 +20,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ batch complete · imbalanced classes (26, awaiting review) · attention approved (27) · correlation vs causation rendered (28, awaiting review) · [batch-10-draft.md](scripts/batch-10-draft.md) |
 | 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ batch complete · regularisation (29), hypothesis tests (30), tokenisation (31) rendered, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
 | 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 all three rendered (deliverables 32–34, awaiting review) · [batch-12-draft.md](scripts/batch-12-draft.md) |
-| 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 📝 scripts with Alyzande for review · [batch-13-draft.md](scripts/batch-13-draft.md) |
+| 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | ✅ scripts approved · 🟡 regression metrics rendered (35, awaiting review) · DBSCAN next · [batch-13-draft.md](scripts/batch-13-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -65,6 +65,9 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Time series forecasting | city bike hire: daily hires | Transport (bike hire) |
 | Monitoring and data drift | food delivery app: delivery-time estimates | Food delivery |
 | How LLMs generate text | garden centre plant-care chatbot | Horticulture |
+| Regression metrics | removals firm: hours a house move takes | Home removals |
+| DBSCAN | pothole reports on a county map | Local council highways |
+| RAG | student handbook chatbot | Higher education |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
@@ -113,13 +116,13 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 31. Confusion matrix 🟡 (batch 6)
 32. Precision, recall and F1 🟡 (batch 2)
 33. ROC curves and AUC ★ 🟡 (batch 9)
-34. Regression metrics: MAE, RMSE, R² ★ ○
+34. Regression metrics: MAE, RMSE, R² ★ 🟡 (batch 13)
 35. Cross-validation and tuning 🟡 (batch 5)
 
 *Unsupervised learning (5)*
 36. K-means ✅
 37. Hierarchical clustering ○
-38. DBSCAN ★ ○
+38. DBSCAN ★ 🛠 (batch 13)
 39. PCA ★ 🟡 (batch 3)
 40. Anomaly detection ★ ○
 
@@ -133,7 +136,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Language models (4)*
 46. Tokenisation 🟡 (batch 11)
 47. How LLMs generate text 🟡 (batch 12)
-48. Retrieval-augmented generation (RAG) ○
+48. Retrieval-augmented generation (RAG) ○ (batch 13)
 49. Fine-tuning vs prompting ○
 
 *ML engineering in production (4; experiment tracking folded into pipelines)*

@@ -80,6 +80,9 @@ import driftLesson from "../lessons/drift/drift.lesson.json";
 import generateData from "../data/generated/generate.json";
 import generateEn from "../i18n/en/generate.json";
 import generateLesson from "../lessons/generate/generate.lesson.json";
+import regmetricsData from "../data/generated/regmetrics.json";
+import regmetricsEn from "../i18n/en/regmetrics.json";
+import regmetricsLesson from "../lessons/regmetrics/regmetrics.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -282,6 +285,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: generateLesson,
     data: { generate: generateData },
     strings: { en: generateEn as Strings },
+  },
+  "ml.eval.regmetrics": {
+    lesson: regmetricsLesson,
+    data: { regmetrics: regmetricsData },
+    strings: { en: regmetricsEn as Strings },
   },
 };
 

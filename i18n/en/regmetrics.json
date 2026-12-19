@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Regression metrics: MAE, RMSE, R²",
+ "lesson.titleHighlight": "MAE, RMSE, R²",
+ "category": "Evaluating models",
+ "thumb.title": "How wrong is wrong?",
+ "thumb.highlight": "wrong?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Compute and explain MAE, RMSE, MAPE and R² for a regression model.",
+ "obj.2": "Explain why RMSE punishes big misses, why MAPE weighs small values heavily, and what R² compares against.",
+ "obj.3": "Choose a metric by what a miss costs, and check errors against a baseline and in a plot.",
+ "stage.hook": "The question",
+ "stage.definition": "Errors",
+ "stage.principle": "MAE",
+ "stage.mechanism": "RMSE",
+ "stage.configuration": "MAPE and R²",
+ "stage.application": "Pick by cost",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "js.card": "3-bed house · 14 miles · piano",
+ "js.est": "Estimate:",
+ "js.hours": "hours",
+ "js.x": "PREDICTED HOURS",
+ "js.y": "ACTUAL HOURS",
+ "js.a": "Model A",
+ "js.b": "Model B",
+ "js.perfect": "perfect estimate",
+ "es.title": "MODEL A: ACTUAL − PREDICTED, PER JOB",
+ "es.over": "ran over",
+ "es.under": "finished early",
+ "es.mean": "AVERAGE ERROR:",
+ "es.mae": "MAE",
+ "es.min": "min",
+ "sq.a": "MODEL A: EACH MISS, SQUARED",
+ "sq.b": "MODEL B: EACH MISS, SQUARED",
+ "sq.mae": "MAE",
+ "sq.rmse": "RMSE",
+ "sq.min": "min",
+ "mp.title": "MODEL A: MISS AS A SHARE OF THE JOB",
+ "mp.x": "ACTUAL HOURS",
+ "mp.mape": "MAPE",
+ "mp.small": "{h}-hour job, {m} min out: {p}",
+ "mp.hours": "hours",
+ "mp.min": "min",
+ "r2.base": "ALWAYS GUESS THE AVERAGE",
+ "r2.model": "MODEL A",
+ "r2.r2": "R²",
+ "r2.zero": "0: no better than the average",
+ "r2.one": "1: perfect",
+ "sb.measure": "MEASURE",
+ "sb.a": "MODEL A",
+ "sb.b": "MODEL B",
+ "sb.mae": "MAE",
+ "sb.rmse": "RMSE",
+ "sb.mape": "MAPE",
+ "sb.r2": "R²",
+ "sb.min": "min",
+ "sb.pick": "BIG MISSES COST MOST → MODEL A",
+ "rv.title": "MODEL A: ERROR (HOURS) BY JOB SIZE",
+ "rv.x": "ACTUAL HOURS",
+ "rv.over": "ran over",
+ "rv.big": "{k} OF {n} BIG MOVES UNDERESTIMATED",
+ "rv.base": "Always guess the average: MAE",
+ "rv.model": "Model A: MAE",
+ "rv.min": "min",
+ "s1.label": "The question",
+ "s1.title": "Regression metrics",
+ "s1.highlight": "metrics",
+ "s1.c1": {
+  "say": "A removals firm predicts how many hours each house move will take, so it can quote a price and plan its crews. It has two models. Which one is better? You need a single number for how wrong each one is.",
+  "emphasis": [
+   "how wrong"
+  ]
+ },
+ "s2.label": "Errors",
+ "s2.title": "Start with the errors",
+ "s2.highlight": "errors",
+ "s2.c2": {
+  "say": "Start with the errors: actual hours minus predicted, for every job. Some are too high, some too low. Just averaging them is no use: they cancel out. Model A's average error is just {meanErr} minutes.",
+  "emphasis": [
+   "they cancel out"
+  ]
+ },
+ "s3.label": "MAE",
+ "s3.title": "Mean absolute error",
+ "s3.highlight": "absolute",
+ "s3.c3": {
+  "say": "So ignore the sign. The mean absolute error, or MAE, is the average size of the errors. Model A is out by {maeA} minutes on average. It's in the same units as the thing you're predicting, so it's easy to explain.",
+  "emphasis": [
+   "{maeA} minutes"
+  ]
+ },
+ "s4.label": "RMSE",
+ "s4.title": "Root mean squared error",
+ "s4.highlight": "squared",
+ "s4.c4": {
+  "say": "The root mean squared error, or RMSE, squares each error before averaging, then takes the square root. Squaring makes big misses count much more. Model B is usually closer, with an MAE of {maeB} minutes, but {nMiss} moves overran by hours, so its RMSE is {rmseB} minutes, against {rmseA} for model A.",
+  "emphasis": [
+   "big misses count much more"
+  ]
+ },
+ "s5.label": "MAPE and R²",
+ "s5.title": "Percentages and R²",
+ "s5.highlight": "R²",
+ "s5.c5": {
+  "say": "Managers often want a percentage. The mean absolute percentage error, or MAPE, is the average miss as a share of the actual: model A is out by {mapeA}. But small jobs weigh heavily: an hour over on a two-hour job counts as fifty percent.",
+  "emphasis": [
+   "small jobs weigh heavily"
+  ]
+ },
+ "s5.c6": {
+  "say": "R squared compares the model with always guessing the average. It's the share of the variation the model explains: one is perfect, zero is no better than the average. Model A scores {r2A}.",
+  "emphasis": [
+   "always guessing the average"
+  ]
+ },
+ "s6.label": "Pick by cost",
+ "s6.title": "Pick by what a miss costs",
+ "s6.highlight": "costs",
+ "s6.c7": {
+  "say": "So which model wins? It depends on what a miss costs. Here, overruns mean overtime and late keys, so big misses hurt most. The firm picks model A, the one with the lower RMSE.",
+  "emphasis": [
+   "what a miss costs"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Look at the errors",
+ "s7.highlight": "errors",
+ "s7.c8": {
+  "say": "Watch out: R squared can look impressive just because jobs vary a lot. Report the error in real units, and compare with a simple baseline: always guessing the average is out by {maeBase} minutes. And plot the errors: model A underestimates {under} of the {nBig} biggest moves.",
+  "emphasis": [
+   "plot the errors"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "MAE: the average miss, in real units",
+ "s8.i2": "RMSE: big misses count more",
+ "s8.i3": "MAPE: a percentage; R²: against the average",
+ "s8.i4": "Choose by what a miss costs; plot the errors",
+ "s8.c9": {
+  "say": "Recap: MAE is the average miss, RMSE punishes big misses, MAPE gives a percentage, and R squared compares with guessing the average. Choose by what a miss costs, and look at the errors.",
+  "emphasis": [
+   "what a miss costs"
+  ]
+ },
+ "s8.c10": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "How wrong is wrong?\n\nA removals firm predicts how many hours each house move will take, to quote prices and plan crews. Two models, 120 past moves. Which is better?\n\n→ Errors are actual minus predicted. Averaging them is useless: they cancel out (model A's average error is 2 minutes)\n→ MAE, the mean absolute error, is the average size of the miss, in real units. Model A: 37 minutes. Model B: 29\n→ RMSE squares each error, averages, then takes the square root, so big misses count more. Model B overran by hours on 7 moves: RMSE 70 minutes, against 48 for model A\n→ MAPE is the average miss as a percentage of the actual: A 12%, B 9%. Small jobs weigh heavily: an hour over on a two-hour job is 50%\n→ R² compares with always guessing the average job length: 1 is perfect, 0 is no better than the average. A 0.88, B 0.76\n→ Pick by what a miss costs. Overruns mean overtime and late keys, so the firm picks model A, with the lower RMSE, though B wins on MAE and MAPE\n→ Watch out: R² can look impressive just because jobs vary a lot. Compare with a baseline (always guessing the average: MAE 107 minutes) and plot the errors: model A underestimates 8 of the 10 biggest moves\n\nIllustrative data: the moves and both models' estimates are simulated for this video.\n\n#MachineLearning #DataScience #ModelEvaluation #Regression #MLEngineering #Apprenticeship"
+}

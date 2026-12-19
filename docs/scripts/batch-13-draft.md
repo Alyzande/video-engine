@@ -12,7 +12,7 @@ New sectors this batch, to keep the range wide: a home removals firm (how long a
 
 ## 1. Regression metrics: MAE, RMSE, R² ★
 
-**Category:** Evaluating models · **Thumbnail title:** "How wrong is wrong?" · **~300 words**
+**Category:** Evaluating models · **Thumbnail title:** "How wrong is wrong?" · **~330 words**
 
 **Scene 1 · The question**
 
@@ -38,28 +38,30 @@ New sectors this batch, to keep the range wide: a home removals firm (how long a
 
 4. The root mean squared error, or RMSE, squares each error before averaging, then takes the square root. Squaring makes big misses count much more. Model B is usually closer, with an MAE of {maeB}, but a few jobs ran hours over, so its RMSE is {rmseB}, against {rmseA} for model A.
 
-**Scene 5 · R²**
+**Scene 5 · Percentages and R²**
 
-*Left: always guessing the average job length, with its spread of errors. Right: the model's errors, much smaller. A bar fills to {r2A}.*
+*Each error as a percentage of the job's length: a 1-hour miss on a 2-hour job is 50%, on a 12-hour job about 8%. Then: always guessing the average job length, with its spread of errors, beside the model's much smaller errors. A bar fills to {r2A}.*
 
-5. R squared compares the model with always guessing the average. It's the share of the variation the model explains. One is perfect, zero is no better than the average, and it can even go negative. Model A scores {r2A}.
+5. Managers often want a percentage. The mean absolute percentage error, or MAPE, is the average miss as a share of the actual: model A is out by {mapeA}. But small jobs weigh heavily: an hour over on a two-hour job counts as fifty percent.
+
+6. R squared compares the model with always guessing the average. It's the share of the variation the model explains: one is perfect, zero is no better than the average. Model A scores {r2A}.
 
 **Scene 6 · Pick by cost**
 
-*A two-column scoreboard: MAE favours B, RMSE favours A. A crew working into overtime, highlighted.*
+*A scoreboard of all four measures for both models: MAE and MAPE favour B, RMSE favours A. A crew working into overtime, highlighted.*
 
-6. So which model wins? It depends on what a miss costs. Here, overruns mean overtime and late keys, so big misses hurt most. The firm picks model A, the one with the lower RMSE.
+7. So which model wins? It depends on what a miss costs. Here, overruns mean overtime and late keys, so big misses hurt most. The firm picks model A, the one with the lower RMSE.
 
 **Scene 7 · Watch out**
 
 *R² high while errors for big houses are all on one side (a residual plot fanning out). Then a baseline line: "always 6 hours".*
 
-7. Watch out: R squared can look impressive just because jobs vary a lot. Always report the error in real units, compare with a simple baseline, and plot the errors, in case the model keeps underestimating the big moves.
+8. Watch out: R squared can look impressive just because jobs vary a lot. Always report the error in real units, compare with a simple baseline, and plot the errors, in case the model keeps underestimating the big moves.
 
 **Scene 8 · Recap**
 
-8. Recap: MAE is the average miss, RMSE punishes big misses, and R squared compares with guessing the average. Choose by what a miss costs, and look at the errors.
-9. Follow for more machine learning, visualised.
+9. Recap: MAE is the average miss, RMSE punishes big misses, MAPE gives a percentage, and R squared compares with guessing the average. Choose by what a miss costs, and look at the errors.
+10. Follow for more machine learning, visualised.
 
 ---
 
@@ -169,7 +171,15 @@ New sectors this batch, to keep the range wide: a home removals firm (how long a
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: regression metrics, DBSCAN, retrieval-augmented generation (RAG).
+2. Sectors approved: a home removals firm, a county council's highways team, a university's student services.
+3. RAG: keep it illustrative (no real retrieval computed).
+4. Regression metrics: include MAPE (added to scene 5).
+5. DBSCAN: show k-means on the same map first (scene 2).
+
+## Original questions
 
 1. **Topics:** regression metrics, DBSCAN and retrieval-augmented generation (RAG). They mix evaluation, unsupervised learning and language models. Happy with these, or swap any? Other topics still to come include loss functions, outliers, anomaly detection, vectors and dot products, A/B testing models, and bias and fairness.
 2. **Sectors:** a home removals firm, a county council's highways team (pothole reports) and a university's student services. Happy with these?
