@@ -1,0 +1,168 @@
+1
+00:00:00,267 --> 00:00:04,433
+A company processes 8,105
+staff expense claims a month.
+
+2
+00:00:04,433 --> 00:00:07,933
+Its auditors have time
+to check a few hundred.
+
+3
+00:00:07,933 --> 00:00:11,333
+Which ones should they look at first?
+
+4
+00:00:12,100 --> 00:00:14,733
+Nobody has labelled the
+claims as right or wrong,
+
+5
+00:00:14,733 --> 00:00:17,100
+so there's nothing to
+train a classifier on.
+
+6
+00:00:17,100 --> 00:00:21,233
+Anomaly detection looks for claims that
+are rare and different from the rest,
+
+7
+00:00:21,233 --> 00:00:23,700
+and puts them in front of a person.
+
+8
+00:00:24,867 --> 00:00:28,067
+The simplest check looks
+at one column at a time:
+
+9
+00:00:28,067 --> 00:00:30,400
+flag any amount far above the usual.
+
+10
+00:00:30,400 --> 00:00:33,633
+That catches a
+nine-hundred-pound hotel night.
+
+11
+00:00:33,633 --> 00:00:35,433
+But it misses odd combinations,
+
+12
+00:00:35,433 --> 00:00:38,933
+like a small taxi claim at three
+in the morning on a Sunday,
+
+13
+00:00:38,933 --> 00:00:41,900
+from someone who never travels for work.
+
+14
+00:00:43,067 --> 00:00:46,667
+An isolation forest looks
+at all the columns together.
+
+15
+00:00:46,667 --> 00:00:49,200
+It makes random cuts through the data.
+
+16
+00:00:49,200 --> 00:00:54,267
+An unusual claim gets cut off on its
+own after just a few cuts: here, 5.
+
+17
+00:00:54,267 --> 00:00:58,133
+A typical claim, deep in the
+crowd, takes many more: 15.
+
+18
+00:00:58,133 --> 00:01:00,767
+Average over hundreds of random trees,
+
+19
+00:01:00,767 --> 00:01:04,733
+and the quickest to isolate
+are the most unusual.
+
+20
+00:01:05,900 --> 00:01:07,867
+Every claim gets a score.
+
+21
+00:01:07,867 --> 00:01:11,400
+You decide how many the
+auditors can look at.
+
+22
+00:01:11,400 --> 00:01:15,467
+Here, the top 2%: that's
+162 claims a month.
+
+23
+00:01:16,633 --> 00:01:22,333
+When the auditors checked them, 49 of the
+162 flagged claims were real problems:
+
+24
+00:01:22,333 --> 00:01:27,667
+personal spending, wrong currencies,
+an inflated hotel bill, and that taxi.
+
+25
+00:01:27,667 --> 00:01:31,567
+A random sample of the
+same size found just 1.
+
+26
+00:01:32,733 --> 00:01:35,500
+Watch out: unusual
+isn't the same as wrong.
+
+27
+00:01:35,500 --> 00:01:38,433
+A real business trip to Tokyo was flagged.
+
+28
+00:01:38,433 --> 00:01:40,300
+And wrong isn't always unusual.
+
+29
+00:01:40,300 --> 00:01:44,000
+Small, regular overclaims on
+mileage look perfectly ordinary,
+
+30
+00:01:44,000 --> 00:01:46,733
+and a duplicate looks
+just like the original.
+
+31
+00:01:46,733 --> 00:01:50,733
+Catch known problems with simple
+rules, keep a person in the loop,
+
+32
+00:01:50,733 --> 00:01:53,300
+and feed their findings back in.
+
+33
+00:01:54,467 --> 00:01:59,900
+Recap: anomaly detection flags what's
+rare and different, with no labels needed.
+
+34
+00:01:59,900 --> 00:02:04,033
+An isolation forest isolates
+odd points in a few random cuts.
+
+35
+00:02:04,033 --> 00:02:07,767
+Choose how many to flag,
+and let people decide.
+
+36
+00:02:07,767 --> 00:02:10,833
+Follow for more machine
+learning, visualised.

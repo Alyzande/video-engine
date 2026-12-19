@@ -1,0 +1,74 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A company processes eight thousand one hundred and five staff expense claims a month. Its auditors have time to check a few hundred. Which ones should they look at first?",
+  "heard": "A company processes 8,105 staff expense claims a month. Its auditors have time to check a few hundred. Which ones should they look at first?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Nobody has labelled the claims as right or wrong, so there's nothing to train a classifier on. Anomaly detection looks for claims that are rare and different from the rest, and puts them in front of a person.",
+  "heard": "Nobody has labeled the claims as right or wrong, so there's nothing to train a classifier on. Anomaly detection looks for claims that are rare and different from the rest and puts them in front of a person",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "The simplest check looks at one column at a time: flag any amount far above the usual. That catches a nine-hundred-pound hotel night.",
+  "heard": "The simplest check looks at one column at a time. Flag any amount far above the usual. That catches a 900-pound hotel night.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "But it misses odd combinations, like a small taxi claim at three in the morning on a Sunday, from someone who never travels for work.",
+  "heard": "But it misses odd combinations, like a small taxi claim at 3:00 in the morning on a Sunday, from someone who never travels for work.",
+  "issues": []
+ },
+ {
+  "id": "s4.c5",
+  "script": "An isolation forest looks at all the columns together. It makes random cuts through the data. An unusual claim gets cut off on its own after just a few cuts: here, five.",
+  "heard": "An isolation forest looks at all the columns together. It makes random cuts through the data. An unusual claim gets cut off on its own after just a few cuts, here, five,",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "A typical claim, deep in the crowd, takes many more: fifteen. Average over hundreds of random trees, and the quickest to isolate are the most unusual.",
+  "heard": "A typical claim deep in the crowd takes many more, 15. Average over hundreds of random trees and the quickest to isolate are the most unusual.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "Every claim gets a score. You decide how many the auditors can look at. Here, the top two percent: that's one hundred and sixty-two claims a month.",
+  "heard": "Every claim gets a score. You decide how many the auditors can look at. Here, the top 2%. That's 162 claims a month.",
+  "issues": []
+ },
+ {
+  "id": "s6.c8",
+  "script": "When the auditors checked them, forty-nine of the one hundred and sixty-two flagged claims were real problems: personal spending, wrong currencies, an inflated hotel bill, and that taxi. A random sample of the same size found just one.",
+  "heard": "When the auditors checked them, 49 of the 162 flagged claims were real problems. Personal spending, wrong currencies, an inflated hotel bill, and that taxi. A random sample of the same size found just one.",
+  "issues": []
+ },
+ {
+  "id": "s7.c9",
+  "script": "Watch out: unusual isn't the same as wrong. A real business trip to Tokyo was flagged.",
+  "heard": "Watch out, unusual isn't the same as wrong. A real business trip to Tokyo was flagged",
+  "issues": []
+ },
+ {
+  "id": "s7.c10",
+  "script": "And wrong isn't always unusual. Small, regular overclaims on mileage look perfectly ordinary, and a duplicate looks just like the original. Catch known problems with simple rules, keep a person in the loop, and feed their findings back in.",
+  "heard": "And wrong isn't always unusual. Small, regular overclaims on mileage look perfectly ordinary, and a duplicate looks just like the original. Catch known problems with simple rules, keep a person in the loop, and feed their findings back in.",
+  "issues": []
+ },
+ {
+  "id": "s8.c11",
+  "script": "Recap: anomaly detection flags what's rare and different, with no labels needed. An isolation forest isolates odd points in a few random cuts. Choose how many to flag, and let people decide.",
+  "heard": "Recap. Anomaly detection flags what's rare and different with no labels needed. An Isolation Forest isolates odd points in a few random cuts. Choose how many to flag and let people decide.",
+  "issues": []
+ },
+ {
+  "id": "s8.c12",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

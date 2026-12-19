@@ -1,0 +1,631 @@
+{
+  "id": "ml.unsupervised.anomaly",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "anomaly": "data/generated/anomaly.json"
+  },
+  "references": [
+    {
+      "title": "Liu, Ting and Zhou (2008), Isolation Forest, IEEE ICDM",
+      "url": "https://doi.org/10.1109/ICDM.2008.17"
+    },
+    {
+      "title": "scikit-learn: IsolationForest",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c6",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nClaims": {
+              "ref": "$data:anomaly.nClaims",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "ClaimFeed",
+          "slot": "panel",
+          "props": {
+            "feed": "$data:anomaly.feed",
+            "nClaims": "$data:anomaly.nClaims",
+            "feedT": 0,
+            "labels": {
+              "title": "$t:cf.title",
+              "claims": "$t:cf.claims",
+              "audit": "$t:cf.audit",
+              "cats": {
+                "taxi": "$t:cat.taxi",
+                "meal": "$t:cat.meal",
+                "hotel": "$t:cat.hotel",
+                "train": "$t:cat.train",
+                "flight": "$t:cat.flight",
+                "mileage": "$t:cat.mileage",
+                "supplies": "$t:cat.supplies"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "feedT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 1.1,
+          "dur": 2.5,
+          "tween": {
+            "countT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s1.c1",
+          "offset": 4.5,
+          "dur": 0.6,
+          "tween": {
+            "auditT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "ClaimCloud",
+          "slot": "panel",
+          "props": {
+            "cloud": "$data:anomaly.cloud",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:cc.title",
+              "x": "$t:cc.x",
+              "y": "$t:cc.y",
+              "odd": "$t:cc.odd"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 3.5,
+          "ease": "linear",
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s2.c2",
+          "offset": 7.0,
+          "dur": 1.0,
+          "tween": {
+            "oddT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3"
+        },
+        {
+          "id": "s3.c4",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "OneColumn",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:anomaly.hotel900.hist",
+            "cut": "$data:anomaly.hotel900.cut",
+            "usual": "$data:anomaly.hotel900.usual",
+            "taxi": "$data:anomaly.taxi3am",
+            "labels": {
+              "rule": "$t:oc.rule",
+              "hotels": "$t:oc.hotels",
+              "caught": "$t:oc.caught",
+              "taxi": "$t:oc.taxi",
+              "missed": "$t:oc.missed",
+              "rows": [
+                "$t:oc.r0",
+                "$t:oc.r1",
+                "$t:oc.r2",
+                "$t:oc.r3"
+              ]
+            },
+            "histT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.2,
+          "tween": {
+            "histT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s3.c3",
+          "offset": 3.5,
+          "dur": 0.8,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s3.c4",
+          "offset": 0.3,
+          "dur": 0.6,
+          "tween": {
+            "taxiT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s3.c4",
+          "offset": 2.0,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s3.c4",
+          "offset": 6.5,
+          "dur": 0.6,
+          "tween": {
+            "missT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c5",
+          "vars": {
+            "pathOdd": {
+              "ref": "$data:anomaly.illus.pathOdd",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s4.c6",
+          "hold": 1.2,
+          "vars": {
+            "pathNormal": {
+              "ref": "$data:anomaly.illus.pathNormal",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "i": {
+          "type": "IsoCuts",
+          "slot": "panel",
+          "props": {
+            "points": "$data:anomaly.illus.points",
+            "odd": "$data:anomaly.illus.odd",
+            "normal": "$data:anomaly.illus.normal",
+            "cutsOdd": "$data:anomaly.illus.cutsOdd",
+            "cutsNormal": "$data:anomaly.illus.cutsNormal",
+            "avgOdd": "$data:anomaly.illus.avgOdd",
+            "avgNormal": "$data:anomaly.illus.avgNormal",
+            "trees": "$data:anomaly.config.illusTrees",
+            "labels": {
+              "title": "$t:ic.title",
+              "x": "$t:ic.x",
+              "y": "$t:ic.y",
+              "odd": "$t:ic.odd",
+              "normal": "$t:ic.normal",
+              "avg": "$t:ic.avg",
+              "note": "$t:ic.note"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "i",
+          "at": "s4.c5",
+          "offset": 5.0,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "oddT": 5
+          }
+        },
+        {
+          "target": "i",
+          "at": "s4.c6",
+          "offset": 0.3,
+          "dur": 4.5,
+          "ease": "linear",
+          "tween": {
+            "normT": 15
+          }
+        },
+        {
+          "target": "i",
+          "at": "s4.c6",
+          "offset": 5.0,
+          "dur": 0.8,
+          "tween": {
+            "avgT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c7",
+          "hold": 1.2,
+          "vars": {
+            "flagPct": {
+              "ref": "$data:anomaly.flagPct",
+              "format": "percent0"
+            },
+            "nFlag": {
+              "ref": "$data:anomaly.nFlag",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ScoreSlider",
+          "slot": "panel",
+          "props": {
+            "curve": "$data:anomaly.curve",
+            "nFlag": "$data:anomaly.nFlag",
+            "nClaims": "$data:anomaly.nClaims",
+            "flagPct": "$data:anomaly.flagPct",
+            "curveT": 0,
+            "labels": {
+              "title": "$t:ss.title",
+              "x": "$t:ss.x",
+              "y": "$t:ss.y",
+              "flag": "$t:ss.flag",
+              "more": "$t:ss.more"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s5.c7",
+          "offset": 0.3,
+          "dur": 2.0,
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s5.c7",
+          "offset": 5.0,
+          "dur": 1.5,
+          "tween": {
+            "flagT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c8",
+          "hold": 1.2,
+          "vars": {
+            "nHits": {
+              "ref": "$data:anomaly.hits",
+              "format": "int"
+            },
+            "nFlag": {
+              "ref": "$data:anomaly.nFlag",
+              "format": "int"
+            },
+            "randomHits": {
+              "ref": "$data:anomaly.randomHits",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "AuditGrid",
+          "slot": "panel",
+          "props": {
+            "nFlag": "$data:anomaly.nFlag",
+            "caught": "$data:anomaly.caught",
+            "randomKinds": "$data:anomaly.randomKinds",
+            "gridT": 0,
+            "labels": {
+              "flagged": "$t:ag.flagged",
+              "random": "$t:ag.random",
+              "found": "$t:ag.found",
+              "kinds": {
+                "personal": "$t:kind.personal",
+                "currency": "$t:kind.currency",
+                "hotel": "$t:kind.hotel",
+                "duplicate": "$t:kind.duplicate",
+                "overclaim": "$t:kind.overclaim"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s6.c8",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "gridT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s6.c8",
+          "offset": 1.8,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "hitT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s6.c8",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "randT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c9"
+        },
+        {
+          "id": "s7.c10",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "AnomalyWatch",
+          "slot": "panel",
+          "props": {
+            "tokyo": "$data:anomaly.tokyo",
+            "overclaim": "$data:anomaly.overclaim",
+            "dup": {
+              "n": "$data:anomaly.total.duplicate",
+              "flagged": "$data:anomaly.caught.duplicate"
+            },
+            "labels": {
+              "fine": "$t:aw.fine",
+              "fineSub": "$t:aw.fineSub",
+              "flag": "$t:aw.flag",
+              "wrong": "$t:aw.wrong",
+              "over": "$t:aw.over",
+              "dup": "$t:aw.dup",
+              "loop": [
+                "$t:aw.l0",
+                "$t:aw.l1",
+                "$t:aw.l2"
+              ],
+              "cats": {
+                "taxi": "$t:cat.taxi",
+                "meal": "$t:cat.meal",
+                "hotel": "$t:cat.hotel",
+                "train": "$t:cat.train",
+                "flight": "$t:cat.flight",
+                "mileage": "$t:cat.mileage",
+                "supplies": "$t:cat.supplies"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s7.c9",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "fineT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c10",
+          "offset": 0.3,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "wrongT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c10",
+          "offset": 9.5,
+          "dur": 0.8,
+          "tween": {
+            "loopT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c11",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c12",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c11",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

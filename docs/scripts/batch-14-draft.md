@@ -128,21 +128,21 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 
 **Scene 2 · Accurate overall**
 
-*Accuracy {acc}. Then the shortlist split by sex: {rateMen} of men shortlisted, {rateWomen} of women.*
+*Accuracy {acc}. Then the shortlist split by age: {rateYoung} of applicants under 25 shortlisted, {rateOlder} of those aged 25 and over.*
 
-2. Overall, the model is {acc} accurate. But split the shortlist by sex, and it picks {rateMen} of men who apply, against {rateWomen} of women.
+2. Overall, the model is {acc} accurate. But split the shortlist by age, and it picks {rateYoung} of applicants under 25, against {rateOlder} of those aged 25 and over.
 
 **Scene 3 · Where bias comes from**
 
-*Past cohorts: mostly men. The sex column removed, but features like "member of a motorsport club" and certain school subjects carry much of the same information.*
+*Past cohorts: mostly school leavers. The age column removed, but features like the year of someone's GCSEs and their years of work history carry much of the same information.*
 
-3. The model learned from history, and past cohorts were mostly men. Removing the sex column doesn't fix it: other features, like hobbies or the subjects someone took at school, carry much of the same information. They act as proxies.
+3. The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.
 
 **Scene 4 · Measuring fairness**
 
 *Two measures side by side, by group: the share shortlisted; and, among applicants who would go on to finish, the share shortlisted.*
 
-4. To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's {tprMen} of men, and {tprWomen} of women.
+4. To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's {tprYoung} of under-25s, and {tprOlder} of those aged 25 and over.
 
 **Scene 5 · You can't have every measure**
 
@@ -169,7 +169,16 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: anomaly detection, A/B testing models, bias and fairness.
+2. Sectors approved: staff expense claims, a podcast app, an apprenticeship training provider.
+3. Anomaly detection: real isolation forest (scikit-learn) on simulated claims with planted problems.
+4. A/B testing: simulate the test (listeners, daily wobble, novelty effect).
+5. Fairness: group by age (under 25 vs 25 and over); script updated. The Equality Act stays named, as drafted (no change requested).
+6. Anomaly detection, as built (to match the real results): the forest flags the top 2% (162 claims, within "a few hundred"); its hits are personal spending, wrong currencies, the inflated hotel bill and the 3 a.m. taxi. Duplicates moved to "watch out": a duplicate looks just like the original, so the forest misses nearly all of them; catch known problems with simple rules.
+
+## Original questions
 
 1. **Topics:** anomaly detection, A/B testing models, and bias and fairness. Happy with these, or swap any? Other topics still to come include loss functions, outliers, vectors and dot products, feature engineering, and explainability.
 2. **Sectors:** a company's staff expense claims, a podcast app, and an apprenticeship training provider. Happy with these? The fairness example is close to home for the audience, which could make it land well, or feel too pointed. I can switch it to another setting (for example, a gym chain's membership discounts) if you prefer.

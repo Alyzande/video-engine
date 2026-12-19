@@ -1,0 +1,176 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Anomaly detection",
+ "lesson.titleHighlight": "Anomaly",
+ "category": "Unsupervised learning",
+ "thumb.title": "Spot the odd one out",
+ "thumb.highlight": "odd one out",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain how anomaly detection finds rare, unusual records without labels, and why people check what it flags.",
+ "obj.2": "Describe how an isolation forest scores records by how few random cuts it takes to isolate them, using all columns together.",
+ "obj.3": "Choose how many records to flag, compare with a random sample, and recognise that unusual isn't the same as wrong.",
+ "stage.hook": "The question",
+ "stage.definition": "No labels",
+ "stage.principle": "One column at a time",
+ "stage.mechanism": "Isolation forest",
+ "stage.configuration": "How many to flag",
+ "stage.application": "The result",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "cat.taxi": "Taxi",
+ "cat.meal": "Meal",
+ "cat.hotel": "Hotel",
+ "cat.train": "Train",
+ "cat.flight": "Flight",
+ "cat.mileage": "Mileage",
+ "cat.supplies": "Office supplies",
+ "cf.title": "STAFF EXPENSE CLAIMS",
+ "cf.claims": "claims this month",
+ "cf.audit": "AUDITORS' TIME: A FEW HUNDRED CHECKS",
+ "cc.title": "EVERY CLAIM THIS MONTH (A SAMPLE)",
+ "cc.x": "time of day",
+ "cc.y": "amount (log scale)",
+ "cc.odd": "A FEW SIT FAR FROM THE CROWD",
+ "oc.rule": "RULE: FLAG AMOUNTS OVER 5× THE USUAL",
+ "oc.hotels": "Hotel nights (usual {usual})",
+ "oc.caught": "OVER {cut}: CAUGHT",
+ "oc.taxi": "TAXI {amount} · 03:00 · SUNDAY · NEVER TRAVELS",
+ "oc.r0": "Amount: less than {cheaper} of taxi fares",
+ "oc.r1": "03:00: {three} other claims this month",
+ "oc.r2": "Weekend: {weekend} other claims",
+ "oc.r3": "Never travels: {non} claims from such staff",
+ "oc.missed": "EACH COLUMN LOOKS NORMAL: MISSED",
+ "ic.title": "ONE RANDOM TREE",
+ "ic.x": "time of day",
+ "ic.y": "claimant's trips a year",
+ "ic.odd": "03:00 TAXI: ISOLATED AFTER {n} CUTS",
+ "ic.normal": "TYPICAL CLAIM: {n} CUTS",
+ "ic.avg": "Average over {trees} random trees: {a} vs {b} cuts",
+ "ic.note": "Shown on 2 of the 5 columns",
+ "ss.title": "EVERY CLAIM'S SCORE, MOST UNUSUAL FIRST",
+ "ss.x": "claims, ranked",
+ "ss.y": "anomaly score",
+ "ss.flag": "TOP {pct}: {n} CLAIMS",
+ "ss.more": "First 1,000 of {total} claims shown",
+ "ag.flagged": "FLAGGED: TOP {n}",
+ "ag.random": "RANDOM {n}",
+ "ag.found": "{n} REAL PROBLEMS",
+ "kind.personal": "Personal spending",
+ "kind.currency": "Wrong currency",
+ "kind.hotel": "Inflated hotel bill",
+ "kind.duplicate": "Duplicate",
+ "kind.overclaim": "Mileage overclaim",
+ "aw.fine": "FLAGGED, BUT FINE",
+ "aw.fineSub": "{k} of {n} flagged: a real conference in Tokyo",
+ "aw.flag": "FLAGGED",
+ "aw.wrong": "WRONG, BUT ORDINARY",
+ "aw.over": "Mileage {pct} too high, every week: {of} of {on} flagged",
+ "aw.dup": "Duplicates: {df} of {dn} flagged. Use a simple rule",
+ "aw.l0": "FLAG",
+ "aw.l1": "PERSON CHECKS",
+ "aw.l2": "FEED BACK",
+ "s1.label": "The question",
+ "s1.title": "Anomaly detection",
+ "s1.highlight": "Anomaly",
+ "s1.c1": {
+  "say": "A company processes {nClaims} staff expense claims a month. Its auditors have time to check a few hundred. Which ones should they look at first?",
+  "emphasis": [
+   "Which ones"
+  ]
+ },
+ "s2.label": "No labels",
+ "s2.title": "Rare and different",
+ "s2.highlight": "Rare",
+ "s2.c2": {
+  "say": "Nobody has labelled the claims as right or wrong, so there's nothing to train a classifier on. Anomaly detection looks for claims that are rare and different from the rest, and puts them in front of a person.",
+  "emphasis": [
+   "rare and different"
+  ]
+ },
+ "s3.label": "One column at a time",
+ "s3.title": "Simple rules",
+ "s3.highlight": "rules",
+ "s3.c3": {
+  "say": "The simplest check looks at one column at a time: flag any amount far above the usual. That catches a nine-hundred-pound hotel night.",
+  "emphasis": [
+   "one column at a time"
+  ]
+ },
+ "s3.c4": {
+  "say": "But it misses odd combinations, like a small taxi claim at three in the morning on a Sunday, from someone who never travels for work.",
+  "emphasis": [
+   "odd combinations"
+  ]
+ },
+ "s4.label": "Isolation forest",
+ "s4.title": "Random cuts",
+ "s4.highlight": "cuts",
+ "s4.c5": {
+  "say": "An isolation forest looks at all the columns together. It makes random cuts through the data. An unusual claim gets cut off on its own after just a few cuts: here, {pathOdd}.",
+  "emphasis": [
+   "random cuts"
+  ]
+ },
+ "s4.c6": {
+  "say": "A typical claim, deep in the crowd, takes many more: {pathNormal}. Average over hundreds of random trees, and the quickest to isolate are the most unusual.",
+  "emphasis": [
+   "the most unusual"
+  ]
+ },
+ "s5.label": "How many to flag",
+ "s5.title": "You set the cut-off",
+ "s5.highlight": "cut-off",
+ "s5.c7": {
+  "say": "Every claim gets a score. You decide how many the auditors can look at. Here, the top {flagPct}: that's {nFlag} claims a month.",
+  "emphasis": [
+   "You decide"
+  ]
+ },
+ "s6.label": "The result",
+ "s6.title": "Better than chance",
+ "s6.highlight": "chance",
+ "s6.c8": {
+  "say": "When the auditors checked them, {nHits} of the {nFlag} flagged claims were real problems: personal spending, wrong currencies, an inflated hotel bill, and that taxi. A random sample of the same size found just {randomHits}.",
+  "emphasis": [
+   "real problems"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Unusual isn't wrong",
+ "s7.highlight": "isn't wrong",
+ "s7.c9": {
+  "say": "Watch out: unusual isn't the same as wrong. A real business trip to Tokyo was flagged.",
+  "emphasis": [
+   "unusual isn't the same as wrong"
+  ]
+ },
+ "s7.c10": {
+  "say": "And wrong isn't always unusual. Small, regular overclaims on mileage look perfectly ordinary, and a duplicate looks just like the original. Catch known problems with simple rules, keep a person in the loop, and feed their findings back in.",
+  "emphasis": [
+   "keep a person in the loop"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "No labels: flag what's rare and different",
+ "s8.i2": "Isolation forest: odd points need few cuts",
+ "s8.i3": "You choose how many to flag",
+ "s8.i4": "Unusual isn't wrong: people decide",
+ "s8.c11": {
+  "say": "Recap: anomaly detection flags what's rare and different, with no labels needed. An isolation forest isolates odd points in a few random cuts. Choose how many to flag, and let people decide.",
+  "emphasis": [
+   "let people decide"
+  ]
+ },
+ "s8.c12": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "Spot the odd one out.\n\nA company processes 8,105 staff expense claims a month. Its auditors have time to check a few hundred. Which ones should they look at first?\n\n→ No labels: nobody has marked claims as right or wrong, so there's nothing to train a classifier on. Anomaly detection looks for claims that are rare and different, and puts them in front of a person\n→ One column at a time: a simple rule (flag amounts over 5× the usual) catches a £900 hotel night, but misses odd combinations, like a £14 taxi at 3 a.m. on a Sunday from someone who never travels. Each value on its own is normal\n→ Isolation forest: random cuts through all the columns together. On one random tree, the 3 a.m. taxi is isolated after 5 cuts; a typical claim takes 15. Averaged over many trees, the quickest to isolate are the most unusual\n→ You set how many to flag: here the top 2%, 162 claims a month\n→ The result: 49 of the 162 flagged claims were real problems (personal spending, wrong currencies, an inflated hotel bill). A random sample of the same size found 1\n→ Watch out: unusual isn't wrong (a real conference trip to Tokyo was flagged), and wrong isn't always unusual: regular mileage overclaims (0 of 40 flagged) and duplicates (1 of 26) look ordinary. Use simple rules for known problems, keep a person in the loop, and feed their findings back\n\nIllustrative data: the claims and the planted problems are simulated for this video; the isolation forest is real (scikit-learn).\n\n#MachineLearning #AnomalyDetection #IsolationForest #UnsupervisedLearning #DataScience #MLEngineering #Apprenticeship"
+}

@@ -1,0 +1,55 @@
+{
+ "lesson": "ml.unsupervised.anomaly",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A company processes eight thousand one hundred and five staff expense claims a month. Its auditors have time to check a few hundred. Which ones should they look at first?"
+  },
+  {
+   "id": "s2.c2",
+   "text": "Nobody has labelled the claims as right or wrong, so there's nothing to train a classifier on. Anomaly detection looks for claims that are rare and different from the rest, and puts them in front of a person."
+  },
+  {
+   "id": "s3.c3",
+   "text": "The simplest check looks at one column at a time: flag any amount far above the usual. That catches a nine-hundred-pound hotel night."
+  },
+  {
+   "id": "s3.c4",
+   "text": "But it misses odd combinations, like a small taxi claim at three in the morning on a Sunday, from someone who never travels for work."
+  },
+  {
+   "id": "s4.c5",
+   "text": "An isolation forest looks at all the columns together. It makes random cuts through the data. An unusual claim gets cut off on its own after just a few cuts: here, five."
+  },
+  {
+   "id": "s4.c6",
+   "text": "A typical claim, deep in the crowd, takes many more: fifteen. Average over hundreds of random trees, and the quickest to isolate are the most unusual."
+  },
+  {
+   "id": "s5.c7",
+   "text": "Every claim gets a score. You decide how many the auditors can look at. Here, the top two percent: that's one hundred and sixty-two claims a month."
+  },
+  {
+   "id": "s6.c8",
+   "text": "When the auditors checked them, forty-nine of the one hundred and sixty-two flagged claims were real problems: personal spending, wrong currencies, an inflated hotel bill, and that taxi. A random sample of the same size found just one."
+  },
+  {
+   "id": "s7.c9",
+   "text": "Watch out: unusual isn't the same as wrong. A real business trip to Tokyo was flagged."
+  },
+  {
+   "id": "s7.c10",
+   "text": "And wrong isn't always unusual. Small, regular overclaims on mileage look perfectly ordinary, and a duplicate looks just like the original. Catch known problems with simple rules, keep a person in the loop, and feed their findings back in."
+  },
+  {
+   "id": "s8.c11",
+   "text": "Recap: anomaly detection flags what's rare and different, with no labels needed. An isolation forest isolates odd points in a few random cuts. Choose how many to flag, and let people decide."
+  },
+  {
+   "id": "s8.c12",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
