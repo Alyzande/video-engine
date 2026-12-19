@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "DBSCAN",
+ "lesson.titleHighlight": "DBSCAN",
+ "category": "Unsupervised learning",
+ "thumb.title": "Find the crowds, ignore the strays",
+ "thumb.highlight": "ignore the strays",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain how DBSCAN finds clusters as crowded regions, using a radius and a minimum number of neighbours.",
+ "obj.2": "Tell core points, edge points and noise apart, and say why DBSCAN can find clusters of any shape.",
+ "obj.3": "Choose the radius with a k-distance plot, and recognise when one radius can't suit data of varying density.",
+ "stage.hook": "The question",
+ "stage.definition": "Why not k-means",
+ "stage.principle": "Density",
+ "stage.mechanism": "Growing clusters",
+ "stage.configuration": "Choosing the settings",
+ "stage.application": "The result",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "rm.title": "{n} POTHOLE REPORTS, ONE SEASON",
+ "km.title": "K-MEANS, {k} CLUSTERS",
+ "km.note": "Every report gets a cluster; blobs cut across roads",
+ "cz.title": "ONE REPORT AND ITS NEIGHBOURS",
+ "cz.radius": "RADIUS",
+ "cz.count": "{n} others inside: at least {k} needed",
+ "cz.core": "CORE POINT: IT'S IN A CROWD",
+ "cz.m": "m",
+ "gm.title": "DBSCAN: CROWDS LINK UP",
+ "gm.noise": "noise: one-off reports",
+ "gm.rank": "FIX FIRST: #1",
+ "rv.small": "RADIUS {e} M",
+ "rv.big": "RADIUS {e} M",
+ "rv.smallNote": "{p} of reports are noise",
+ "rv.bigNote": "{p} merge into one cluster",
+ "rv.kTitle": "DISTANCE TO 5TH NEAREST REPORT (M), SORTED",
+ "rv.kNote": "bend: about {e} m",
+ "rv.m": "m",
+ "dv.a": "RADIUS {e} M",
+ "dv.b": "RADIUS {e} M",
+ "dv.aNote": "town hotspots separate; the quiet lane is all noise",
+ "dv.bNote": "the lane is found; the whole town merges into one",
+ "dv.town": "TOWN",
+ "dv.lane": "QUIET LANE",
+ "dv.m": "m",
+ "s1.label": "The question",
+ "s1.title": "DBSCAN",
+ "s1.highlight": "DBSCAN",
+ "s1.c1": {
+  "say": "A council's highways team gets {nReports} pothole reports a season, pinned on a map. It wants to find the hotspots, so crews can fix whole stretches of road, rather than chase one-off reports.",
+  "emphasis": [
+   "hotspots"
+  ]
+ },
+ "s2.label": "Why not k-means",
+ "s2.title": "Not round blobs",
+ "s2.highlight": "round blobs",
+ "s2.c2": {
+  "say": "K-means isn't a good fit here. You have to choose the number of clusters up front, it puts every report into a cluster, even the lonely ones, and it likes round blobs, while hotspots follow roads.",
+  "emphasis": [
+   "every report"
+  ]
+ },
+ "s3.label": "Density",
+ "s3.title": "Look for crowds",
+ "s3.highlight": "crowds",
+ "s3.c3": {
+  "say": "DBSCAN looks for crowded places instead. It has two settings: a radius, and a minimum number of neighbours. A report with at least {minOthers} others within {eps} metres is a core point: it's in a crowd.",
+  "emphasis": [
+   "core point"
+  ]
+ },
+ "s4.label": "Growing clusters",
+ "s4.title": "Crowds link up",
+ "s4.highlight": "link up",
+ "s4.c4": {
+  "say": "Core points that are close together link up into one cluster, and reports near a core point join it, so clusters can take any shape, like a stretch of road. Reports that are near no crowd are labelled noise.",
+  "emphasis": [
+   "any shape"
+  ]
+ },
+ "s5.label": "Choosing the settings",
+ "s5.title": "Pick the radius",
+ "s5.highlight": "radius",
+ "s5.c5": {
+  "say": "The settings matter. Too small a radius, here {epsSmall} metres, and {smallNoise} of reports are noise. Too big, at two kilometres, and {bigPct} of them merge into one cluster.",
+  "emphasis": [
+   "The settings matter"
+  ]
+ },
+ "s5.c6": {
+  "say": "A k-distance plot, the distance from each report to its fifth nearest neighbour, in order, shows a bend that's a good place to start.",
+  "emphasis": [
+   "a bend"
+  ]
+ },
+ "s6.label": "The result",
+ "s6.title": "Hotspots, ranked",
+ "s6.highlight": "ranked",
+ "s6.c7": {
+  "say": "Here, DBSCAN finds {nClusters} hotspots, and flags {noisePct} of reports as one-offs. The biggest hotspot, {bigSize} reports along one road, goes to the top of the list.",
+  "emphasis": [
+   "{nClusters} hotspots"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "One radius for everything",
+ "s7.highlight": "One radius",
+ "s7.c8": {
+  "say": "Watch out: one radius has to suit the whole map. At {eps} metres, the town's hotspots stay separate, but a quiet lane with {laneN} reports is all noise. At {epsWide}, the lane is found, but the whole town merges into one.",
+  "emphasis": [
+   "the whole map"
+  ]
+ },
+ "s7.c9": {
+  "say": "Variants like HDBSCAN handle varying density. And scale your features, so distance means the same in every direction.",
+  "emphasis": [
+   "HDBSCAN"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Clusters are crowded regions, of any shape",
+ "s8.i2": "Two settings: a radius and a minimum count",
+ "s8.i3": "Strays are labelled noise",
+ "s8.i4": "Pick the radius with care (k-distance plot)",
+ "s8.c10": {
+  "say": "Recap: DBSCAN finds crowded regions of any shape, using a radius and a minimum number of neighbours, and labels the strays as noise. No need to choose the number of clusters, but choose the radius with care.",
+  "emphasis": [
+   "choose the radius with care"
+  ]
+ },
+ "s8.c11": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "Find the crowds, ignore the strays.\n\nA council's highways team gets 556 pothole reports a season, pinned on a map. It wants hotspots, so crews can fix whole stretches of road rather than chase one-off reports.\n\n→ K-means is a poor fit: you choose the number of clusters up front, every report is forced into a cluster, and it makes round blobs, while hotspots follow roads\n→ DBSCAN looks for crowds. Two settings: a radius and a minimum number of neighbours. A report with at least 5 others within 250 metres is a core point\n→ Core points close together link into one cluster, and reports near a core point join it, so clusters take any shape, like a stretch of road. Reports near no crowd are noise\n→ The radius matters: at 50 m, 86% of reports are noise; at 2 km, 59% merge into one cluster. A k-distance plot (distance to the 5th nearest report, sorted) has a bend that's a good starting point\n→ At 250 m: 12 hotspots, 27% of reports flagged as one-offs, and the biggest hotspot is 66 reports along one road\n→ Watch out: one radius has to suit the whole map. At 250 m a quiet lane with 11 reports is all noise; at 600 m the lane is found but the whole town merges into one. HDBSCAN handles varying density. And scale your features so distance means the same in every direction\n\nIllustrative data: the reports and the map are simulated for this video. Clustering uses scikit-learn's DBSCAN and KMeans.\n\n#MachineLearning #Clustering #DBSCAN #DataScience #LocalGovernment #MLEngineering #Apprenticeship"
+}

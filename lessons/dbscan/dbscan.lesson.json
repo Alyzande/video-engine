@@ -1,0 +1,548 @@
+{
+  "id": "ml.unsupervised.dbscan",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "dbscan": "data/generated/dbscan.json"
+  },
+  "references": [
+    {
+      "title": "Ester, Kriegel, Sander and Xu (1996), A density-based algorithm for discovering clusters in large spatial databases with noise, KDD",
+      "url": "https://www.aaai.org/Papers/KDD/1996/KDD96-037.pdf"
+    },
+    {
+      "title": "scikit-learn user guide, DBSCAN",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html#dbscan"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s6",
+    "cue": "s6.c7",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nReports": {
+              "ref": "$data:dbscan.nReports",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "ReportMap",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "nReports": "$data:dbscan.nReports",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:rm.title"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "k": {
+          "type": "KMeansMap",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "kmeans": "$data:dbscan.kmeans",
+            "colourT": 0,
+            "labels": {
+              "title": "$t:km.title",
+              "note": "$t:km.note"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "k",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "colourT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "minOthers": {
+              "ref": "$data:dbscan.config.minOthers",
+              "format": "int"
+            },
+            "eps": {
+              "ref": "$data:dbscan.config.eps",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "z": {
+          "type": "CoreZoom",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "example": "$data:dbscan.example",
+            "eps": "$data:dbscan.config.eps",
+            "minOthers": "$data:dbscan.config.minOthers",
+            "zoomT": 0,
+            "labels": {
+              "title": "$t:cz.title",
+              "radius": "$t:cz.radius",
+              "count": "$t:cz.count",
+              "core": "$t:cz.core",
+              "m": "$t:cz.m"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "z",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "inOutSine",
+          "tween": {
+            "zoomT": 1
+          }
+        },
+        {
+          "target": "z",
+          "at": "s3.c3",
+          "offset": 8.5,
+          "dur": 1.0,
+          "tween": {
+            "circleT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GrowMap",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "clusters": "$data:dbscan.labels",
+            "core": "$data:dbscan.core",
+            "links": "$data:dbscan.links",
+            "labels": {
+              "title": "$t:gm.title",
+              "noise": "$t:gm.noise"
+            },
+            "linkT": 0,
+            "colourT": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "linkT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 10.0,
+          "dur": 1.0,
+          "tween": {
+            "colourT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "vars": {
+            "epsSmall": {
+              "ref": "$data:dbscan.config.epsSmall",
+              "format": "int"
+            },
+            "smallNoise": {
+              "ref": "$data:dbscan.small.noisePct",
+              "format": "percent0"
+            },
+            "bigPct": {
+              "ref": "$data:dbscan.big.largestPct",
+              "format": "percent0"
+            }
+          }
+        },
+        {
+          "id": "s5.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RadiusView",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "small": "$data:dbscan.small",
+            "big": "$data:dbscan.big",
+            "kdist": "$data:dbscan.kdist",
+            "eps": "$data:dbscan.config.eps",
+            "epsSmall": "$data:dbscan.config.epsSmall",
+            "epsBig": "$data:dbscan.config.epsBig",
+            "labels": {
+              "small": "$t:rv.small",
+              "big": "$t:rv.big",
+              "smallNote": "$t:rv.smallNote",
+              "bigNote": "$t:rv.bigNote",
+              "kTitle": "$t:rv.kTitle",
+              "kNote": "$t:rv.kNote",
+              "m": "$t:rv.m"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 1.5,
+          "dur": 0.8,
+          "tween": {
+            "smallT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 7.5,
+          "dur": 0.8,
+          "tween": {
+            "bigT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c6",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "kT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c7",
+          "hold": 1.2,
+          "vars": {
+            "nClusters": {
+              "ref": "$data:dbscan.nClusters",
+              "format": "int"
+            },
+            "noisePct": {
+              "ref": "$data:dbscan.noisePct",
+              "format": "percent0"
+            },
+            "bigSize": {
+              "ref": "$data:dbscan.bigSize",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GrowMap",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "clusters": "$data:dbscan.labels",
+            "core": "$data:dbscan.core",
+            "links": "$data:dbscan.links",
+            "labels": {
+              "title": "$t:gm.title",
+              "noise": "$t:gm.noise"
+            },
+            "rank": 0,
+            "sizes": "$data:dbscan.sizes",
+            "rankLabel": "$t:gm.rank"
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s6.c7",
+          "offset": 6.5,
+          "dur": 0.8,
+          "tween": {
+            "rank": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c8",
+          "vars": {
+            "eps": {
+              "ref": "$data:dbscan.config.eps",
+              "format": "int"
+            },
+            "laneN": {
+              "ref": "$data:dbscan.lane.n",
+              "format": "int"
+            },
+            "epsWide": {
+              "ref": "$data:dbscan.config.epsWide",
+              "format": "int"
+            }
+          }
+        },
+        {
+          "id": "s7.c9",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "DensityView",
+          "slot": "panel",
+          "props": {
+            "x": "$data:dbscan.x",
+            "y": "$data:dbscan.y",
+            "roads": "$data:dbscan.roads",
+            "mapW": "$data:dbscan.width",
+            "mapH": "$data:dbscan.height",
+            "main": "$data:dbscan.labels",
+            "wide": "$data:dbscan.wide",
+            "eps": "$data:dbscan.config.eps",
+            "epsWide": "$data:dbscan.config.epsWide",
+            "aT": 0,
+            "labels": {
+              "a": "$t:dv.a",
+              "b": "$t:dv.b",
+              "aNote": "$t:dv.aNote",
+              "bNote": "$t:dv.bNote",
+              "town": "$t:dv.town",
+              "lane": "$t:dv.lane",
+              "m": "$t:dv.m"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s7.c8",
+          "offset": 0.3,
+          "dur": 0.8,
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s7.c8",
+          "offset": 10.5,
+          "dur": 0.8,
+          "tween": {
+            "bT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c10",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c11",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c10",
+          "offset": 0.1,
+          "dur": 10.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

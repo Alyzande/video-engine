@@ -83,6 +83,9 @@ import generateLesson from "../lessons/generate/generate.lesson.json";
 import regmetricsData from "../data/generated/regmetrics.json";
 import regmetricsEn from "../i18n/en/regmetrics.json";
 import regmetricsLesson from "../lessons/regmetrics/regmetrics.lesson.json";
+import dbscanData from "../data/generated/dbscan.json";
+import dbscanEn from "../i18n/en/dbscan.json";
+import dbscanLesson from "../lessons/dbscan/dbscan.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -290,6 +293,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: regmetricsLesson,
     data: { regmetrics: regmetricsData },
     strings: { en: regmetricsEn as Strings },
+  },
+  "ml.unsupervised.dbscan": {
+    lesson: dbscanLesson,
+    data: { dbscan: dbscanData },
+    strings: { en: dbscanEn as Strings },
   },
 };
 

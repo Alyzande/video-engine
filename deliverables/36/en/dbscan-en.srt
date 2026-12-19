@@ -1,0 +1,148 @@
+1
+00:00:00,267 --> 00:00:06,133
+A council's highways team gets 556
+pothole reports a season, pinned on a map.
+
+2
+00:00:06,133 --> 00:00:11,633
+It wants to find the hotspots, so
+crews can fix whole stretches of road,
+
+3
+00:00:11,633 --> 00:00:14,833
+rather than chase one-off reports.
+
+4
+00:00:15,600 --> 00:00:17,567
+K-means isn't a good fit here.
+
+5
+00:00:17,567 --> 00:00:20,900
+You have to choose the
+number of clusters up front,
+
+6
+00:00:20,900 --> 00:00:26,400
+it puts every report into a cluster, even
+the lonely ones, and it likes round blobs,
+
+7
+00:00:26,400 --> 00:00:28,833
+while hotspots follow roads.
+
+8
+00:00:30,000 --> 00:00:33,067
+DBSCAN looks for crowded places instead.
+
+9
+00:00:33,067 --> 00:00:38,167
+It has two settings: a radius, and
+a minimum number of neighbours.
+
+10
+00:00:38,167 --> 00:00:45,167
+A report with at least 5 others within 250
+metres is a core point: it's in a crowd.
+
+11
+00:00:46,333 --> 00:00:50,400
+Core points that are close
+together link up into one cluster,
+
+12
+00:00:50,400 --> 00:00:55,067
+and reports near a core point join
+it, so clusters can take any shape,
+
+13
+00:00:55,067 --> 00:00:56,600
+like a stretch of road.
+
+14
+00:00:56,600 --> 00:01:00,567
+Reports that are near no
+crowd are labelled noise.
+
+15
+00:01:01,733 --> 00:01:03,433
+The settings matter.
+
+16
+00:01:03,433 --> 00:01:09,000
+Too small a radius, here 50 metres,
+and 87% of reports are noise.
+
+17
+00:01:09,000 --> 00:01:15,000
+Too big, at two kilometres, and
+59% of them merge into one cluster.
+
+18
+00:01:15,000 --> 00:01:20,200
+A k-distance plot, the distance from each
+report to its fifth nearest neighbour,
+
+19
+00:01:20,200 --> 00:01:24,200
+in order, shows a bend
+that's a good place to start.
+
+20
+00:01:25,367 --> 00:01:30,933
+Here, DBSCAN finds 12 hotspots, and
+flags 27% of reports as one-offs.
+
+21
+00:01:30,933 --> 00:01:37,633
+The biggest hotspot, 66 reports along
+one road, goes to the top of the list.
+
+22
+00:01:38,800 --> 00:01:42,567
+Watch out: one radius has
+to suit the whole map.
+
+23
+00:01:42,567 --> 00:01:46,433
+At 250 metres, the town's
+hotspots stay separate,
+
+24
+00:01:46,433 --> 00:01:50,067
+but a quiet lane with
+11 reports is all noise.
+
+25
+00:01:50,067 --> 00:01:55,167
+At 600, the lane is found, but
+the whole town merges into one.
+
+26
+00:01:55,167 --> 00:01:58,633
+Variants like HDBSCAN
+handle varying density.
+
+27
+00:01:58,633 --> 00:02:04,700
+And scale your features, so distance
+means the same in every direction.
+
+28
+00:02:05,867 --> 00:02:09,233
+Recap: DBSCAN finds crowded
+regions of any shape,
+
+29
+00:02:09,233 --> 00:02:14,867
+using a radius and a minimum number of
+neighbours, and labels the strays as noise.
+
+30
+00:02:14,867 --> 00:02:20,500
+No need to choose the number of clusters,
+but choose the radius with care.
+
+31
+00:02:20,500 --> 00:02:23,667
+Follow for more machine
+learning, visualised.
