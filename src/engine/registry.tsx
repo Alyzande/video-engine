@@ -49,6 +49,7 @@ import { ABResult, AppHome, HistoryView, NoveltyView, PeekChart, PlanCard, Split
 import { ApplicantForm, FairWatch, FixList, GroupRates, ProxyView, TradeOff, TwoMeasures } from "../components/charts/FairParts";
 import { DecisionTable, ListingFeed, MeanMedian, OutlierRule, OutlierWatch, PriceStrip } from "../components/charts/OutlierParts";
 import { BiasedInterval, CoverageStack, SampleMeans, SpreadVsInterval, StandardError, SurveyCard, WidthBySize } from "../components/charts/ConfParts";
+import { CauseWatch, ImportanceBars, LocalExplain, NoShowBook, PetIdTrap, SharedCredit, ShuffleDemo } from "../components/charts/ExplainParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -248,6 +249,13 @@ export const REGISTRY: Record<string, Renderer> = {
   WidthBySize: (p, c) => <WidthBySize {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SpreadVsInterval: (p, c) => <SpreadVsInterval {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BiasedInterval: (p, c) => <BiasedInterval {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  NoShowBook: (p, c) => <NoShowBook {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ImportanceBars: (p, c) => <ImportanceBars {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ShuffleDemo: (p, c) => <ShuffleDemo {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PetIdTrap: (p, c) => <PetIdTrap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SharedCredit: (p, c) => <SharedCredit {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LocalExplain: (p, c) => <LocalExplain {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CauseWatch: (p, c) => <CauseWatch {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

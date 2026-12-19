@@ -104,6 +104,9 @@ import outliersLesson from "../lessons/outliers/outliers.lesson.json";
 import confintData from "../data/generated/confint.json";
 import confintEn from "../i18n/en/confint.json";
 import confintLesson from "../lessons/confint/confint.lesson.json";
+import explainData from "../data/generated/explain.json";
+import explainEn from "../i18n/en/explain.json";
+import explainLesson from "../lessons/explain/explain.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -346,6 +349,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: confintLesson,
     data: { confint: confintData },
     strings: { en: confintEn as Strings },
+  },
+  "ml.responsible.explain": {
+    lesson: explainLesson,
+    data: { explain: explainData },
+    strings: { en: explainEn as Strings },
   },
 };
 

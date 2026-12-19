@@ -1,0 +1,171 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Explainability: feature importance",
+ "lesson.titleHighlight": "feature importance",
+ "category": "Responsible AI",
+ "thumb.title": "What is the model looking at?",
+ "thumb.highlight": "looking at",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain what feature importance measures, and compute permutation importance by shuffling a column.",
+ "obj.2": "Recognise two traps: built-in tree importance favouring many-valued columns, and correlated columns sharing credit.",
+ "obj.3": "Distinguish global importance from local explanations of one prediction, and importance from cause.",
+ "stage.hook": "The question",
+ "stage.definition": "Feature importance",
+ "stage.principle": "Shuffle a column",
+ "stage.mechanism": "A trap",
+ "stage.configuration": "Shared credit",
+ "stage.application": "One prediction",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "name.daysAhead": "Days booked ahead",
+ "name.pastMissed": "Past missed visits",
+ "name.reminder": "Reminder sent",
+ "name.apptType": "Appointment type",
+ "name.weekday": "Day of week",
+ "name.distance": "Distance",
+ "name.travelTime": "Travel time",
+ "name.petId": "Pet ID number",
+ "nb.title": "TOMORROW'S APPOINTMENTS",
+ "nb.t0": "09:00",
+ "nb.t1": "09:20",
+ "nb.t2": "09:40",
+ "nb.t3": "10:00",
+ "nb.t4": "10:20",
+ "nb.t5": "10:40",
+ "type.0": "Vaccination",
+ "type.1": "Check-up",
+ "type.2": "Follow-up",
+ "type.3": "Surgery",
+ "day.0": "Monday",
+ "day.1": "Tuesday",
+ "day.2": "Wednesday",
+ "day.3": "Thursday",
+ "day.4": "Friday",
+ "day.5": "Saturday",
+ "nb.days": "{n} days ahead",
+ "nb.risk": "no-show risk",
+ "nb.call": "flagged: call ahead",
+ "nb.ask": "What is it basing that on?",
+ "ib.title": "PERMUTATION IMPORTANCE",
+ "ib.axis": "drop in score (AUC) when the column is shuffled",
+ "sd.title": "SHUFFLE ONE COLUMN",
+ "sd.col": "past missed",
+ "sd.out": "no-show?",
+ "sd.yes": "yes",
+ "sd.no": "no",
+ "sd.score": "score (AUC)",
+ "sd.top": "past missed shuffled (was {a})",
+ "sd.low": "Travel time shuffled",
+ "pt.title": "ADD A MEANINGLESS PET ID",
+ "pt.builtin": "BUILT-IN",
+ "pt.perm": "SHUFFLE",
+ "sc.title": "DISTANCE AND TRAVEL TIME",
+ "sc.x": "distance (km)",
+ "sc.y": "minutes",
+ "sc.r": "r = {r}",
+ "sc.alone1": "Distance alone",
+ "sc.alone2": "Travel time alone",
+ "sc.both": "Both together",
+ "le.title": "ONE BOOKING: WHAT PUSHED IT",
+ "le.avg": "average booking",
+ "le.final": "this booking",
+ "le.r0": "booked {v} days ahead",
+ "le.r1": "{v} missed visits before",
+ "le.r2": "no reminder sent",
+ "le.r3": "{v}",
+ "le.r4": "{v}",
+ "le.r5": "{v} km away",
+ "le.r6": "{v} min travel",
+ "cw.a": "IMPORTANT TO THE MODEL",
+ "cw.b": "CAUSES NO-SHOWS",
+ "cw.note": "Reminders mostly go to clients who rarely miss",
+ "cw.u0": "Check the model makes sense",
+ "cw.u1": "Spot leaks",
+ "cw.u2": "Explain decisions",
+ "s1.label": "The question",
+ "s1.title": "Explainability: feature importance",
+ "s1.highlight": "feature importance",
+ "s1.c1": {
+  "say": "A vet practice uses a model to predict which appointments will be missed, so staff can call ahead. It works well. But the practice manager asks: what is it actually basing that on?",
+  "emphasis": [
+   "what is it actually basing that on?"
+  ]
+ },
+ "s2.label": "Feature importance",
+ "s2.title": "What the model relies on",
+ "s2.highlight": "relies on",
+ "s2.c2": {
+  "say": "Feature importance gives each column a score for how much the model relies on it. Here, the top three are past missed appointments, how far ahead it was booked, and the appointment type.",
+  "emphasis": [
+   "the top three"
+  ]
+ },
+ "s3.label": "Shuffle a column",
+ "s3.title": "Permutation importance",
+ "s3.highlight": "Permutation",
+ "s3.c3": {
+  "say": "One reliable way to measure it: shuffle one column, so it no longer lines up with the outcome, and see how much worse the model gets. Shuffling past missed appointments drops the model's score from {base} to {shuffled}. Shuffling a column it ignores changes almost nothing.",
+  "emphasis": [
+   "shuffle one column"
+  ]
+ },
+ "s4.label": "A trap",
+ "s4.title": "A trap in built-in scores",
+ "s4.highlight": "trap",
+ "s4.c4": {
+  "say": "Many tree models also give a built-in importance score. But it can favour columns with lots of distinct values. Add a meaningless pet ID number, and the built-in score ranks it second of {nFeatures}. Permutation importance gives it almost nothing.",
+  "emphasis": [
+   "ranks it second"
+  ]
+ },
+ "s5.label": "Shared credit",
+ "s5.title": "Shared credit",
+ "s5.highlight": "Shared",
+ "s5.c5": {
+  "say": "When two columns carry the same information, like distance and travel time, they share the credit. Each can look unimportant on its own, even though together they matter.",
+  "emphasis": [
+   "together they matter"
+  ]
+ },
+ "s6.label": "One prediction",
+ "s6.title": "Explaining one prediction",
+ "s6.highlight": "one prediction",
+ "s6.c6": {
+  "say": "Importance describes the whole model. To explain one prediction, local methods show what pushed it up or down. For this booking, the biggest pushes were being booked {days} days ahead, and two missed visits before.",
+  "emphasis": [
+   "what pushed it up or down"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Not cause",
+ "s7.highlight": "cause",
+ "s7.c7": {
+  "say": "Watch out: importance tells you what the model uses, not what causes no-shows. Sending reminders may matter because of who gets them. Use it to check the model makes sense, spot leaks and explain decisions, not as proof of cause.",
+  "emphasis": [
+   "not as proof of cause"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Importance: what the model relies on",
+ "s8.i2": "Measure it by shuffling a column",
+ "s8.i3": "Beware built-in scores and shared credit",
+ "s8.i4": "Explain single predictions locally; not cause",
+ "s8.c8": {
+  "say": "Recap: feature importance shows what a model relies on. Shuffle a column to measure it, beware built-in scores and shared credit, explain single predictions locally, and don't read importance as cause.",
+  "emphasis": [
+   "don't read importance as cause"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "What is the model looking at?\n\nA vet practice predicts which appointments will be missed, so staff can call ahead. It works (AUC 0.74). But the practice manager asks: what is it actually basing that on?\n\n→ Feature importance scores how much the model relies on each column. Here the top three are past missed appointments, how far ahead it was booked, and the appointment type\n→ Permutation importance: shuffle one column so it no longer lines up with the outcome, and measure how much worse the model gets. Shuffling past missed appointments drops the AUC from 0.74 to 0.65; shuffling travel time changes almost nothing\n→ A trap: built-in tree importance favours columns with many distinct values. A meaningless pet ID number ranks second of 8; permutation importance gives it almost nothing\n→ Shared credit: distance and travel time carry the same information (r = 0.98). Shuffled alone, each looks unimportant (0.004 and 0.000); shuffled together, 0.028\n→ Importance describes the whole model. Local methods explain one prediction: for one booking (70% risk against an average of 18%), the biggest pushes were being booked 34 days ahead and two missed visits before\n→ Watch out: importance shows what the model uses, not what causes no-shows. Use it to check the model makes sense, spot leaks and explain decisions, not as proof of cause\n\nIllustrative data: the bookings are simulated for this video.\n\n#MachineLearning #ExplainableAI #ResponsibleAI #FeatureImportance #DataScience #MLEngineering #Apprenticeship"
+}
