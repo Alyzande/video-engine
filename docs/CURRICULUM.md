@@ -21,6 +21,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ batch complete · regularisation (29), hypothesis tests (30), tokenisation (31) rendered, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
 | 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 all three rendered (deliverables 32–34, awaiting review) · [batch-12-draft.md](scripts/batch-12-draft.md) |
 | 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 all three rendered (deliverables 35–37, awaiting review) · [batch-13-draft.md](scripts/batch-13-draft.md) |
+| 14 | Anomaly detection · A/B testing models · Bias and fairness | 📝 scripts with Alyzande for review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
