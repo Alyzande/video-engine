@@ -1,0 +1,167 @@
+1
+00:00:00,267 --> 00:00:04,967
+A food wholesaler supplies 3,000
+cafés, restaurants and shops.
+
+2
+00:00:04,967 --> 00:00:11,333
+They don't sign contracts or cancel; they
+just stop ordering, often to a competitor.
+
+3
+00:00:11,333 --> 00:00:14,733
+The sales team can call
+100 customers a week.
+
+4
+00:00:14,733 --> 00:00:17,433
+Which ones should they call?
+
+5
+00:00:18,200 --> 00:00:20,433
+First, define what "stopped" means.
+
+6
+00:00:20,433 --> 00:00:23,167
+With no cancellation,
+the team sets a rule:
+
+7
+00:00:23,167 --> 00:00:26,667
+a customer is lost if they
+go 8 weeks without ordering.
+
+8
+00:00:26,667 --> 00:00:29,467
+The model predicts,
+from what we know today,
+
+9
+00:00:29,467 --> 00:00:32,967
+who will cross that line
+in the next 8 weeks.
+
+10
+00:00:34,133 --> 00:00:36,433
+The signs are in the order history.
+
+11
+00:00:36,433 --> 00:00:40,933
+Weeks since the last order, compared
+with that customer's usual gap.
+
+12
+00:00:40,933 --> 00:00:43,567
+Order values falling over recent months.
+
+13
+00:00:43,567 --> 00:00:47,733
+A narrower range of products, as
+they buy some lines elsewhere.
+
+14
+00:00:47,733 --> 00:00:49,833
+Late payments help too.
+
+15
+00:00:51,300 --> 00:00:55,300
+A model trained on past customers
+scores everyone each week,
+
+16
+00:00:55,300 --> 00:00:58,100
+and the sales team works down the ranking.
+
+17
+00:00:58,100 --> 00:01:03,167
+In a test on a past week, 24 of the top
+100 stopped ordering within 8 weeks,
+
+18
+00:01:03,167 --> 00:01:06,567
+against about 3 from 100 picked at random.
+
+19
+00:01:08,033 --> 00:01:09,800
+Risk isn't the whole story.
+
+20
+00:01:09,800 --> 00:01:15,333
+A big restaurant at moderate risk may matter
+more than a small account at high risk.
+
+21
+00:01:15,333 --> 00:01:20,400
+Ranking by risk times yearly spend puts
+the calls where they protect the most
+
+22
+00:01:20,400 --> 00:01:24,700
+revenue: 37% of the at-risk
+revenue sits in the top 100.
+
+23
+00:01:26,167 --> 00:01:28,667
+Then check that the calls actually help.
+
+24
+00:01:28,667 --> 00:01:32,133
+Hold back a random part of
+the list and don't call them.
+
+25
+00:01:32,133 --> 00:01:36,967
+Comparing the two groups shows how many
+customers the calls really kept: here,
+
+26
+00:01:36,967 --> 00:01:40,867
+6 fewer stopped ordering
+out of every hundred called.
+
+27
+00:01:42,333 --> 00:01:46,667
+Watch out: by the time someone has
+stopped for weeks, it may be too late,
+
+28
+00:01:46,667 --> 00:01:47,967
+so act on early signs.
+
+29
+00:01:47,967 --> 00:01:51,400
+Seasonal businesses, like a
+café that closes every winter,
+
+30
+00:01:51,400 --> 00:01:53,233
+can look lost when they're not.
+
+31
+00:01:53,233 --> 00:01:55,967
+And some customers will
+leave whatever you do;
+
+32
+00:01:55,967 --> 00:01:59,467
+spend the calls where they
+can make a difference.
+
+33
+00:02:00,933 --> 00:02:03,067
+Recap: define "stopped" clearly,
+
+34
+00:02:03,067 --> 00:02:08,500
+build features from each customer's own
+order rhythm, and rank by risk and value.
+
+35
+00:02:08,500 --> 00:02:13,800
+Test whether the calls help with a
+group you don't call, and act early.
+
+36
+00:02:13,800 --> 00:02:17,300
+Follow for more machine
+learning, visualised.

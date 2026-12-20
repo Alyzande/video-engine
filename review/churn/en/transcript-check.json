@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A food wholesaler supplies three thousand cafés, restaurants and shops. They don't sign contracts or cancel; they just stop ordering, often to a competitor. The sales team can call one hundred customers a week. Which ones should they call?",
+  "heard": "A food wholesaler supplies 3,000 cafes, restaurants, and shops. They don't sign contracts or cancel, they just stop ordering, often to a competitor. The sales team can call 100 customers a week. Which ones should they call?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "First, define what \"stopped\" means. With no cancellation, the team sets a rule: a customer is lost if they go eight weeks without ordering. The model predicts, from what we know today, who will cross that line in the next eight weeks.",
+  "heard": "First, define what stopped means. With no cancellation, the team sets a rule. A customer is lost if they go eight weeks without ordering. The model predicts, from what we know today, who will cross that line in the next eight weeks.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "The signs are in the order history. Weeks since the last order, compared with that customer's usual gap. Order values falling over recent months. A narrower range of products, as they buy some lines elsewhere. Late payments help too.",
+  "heard": "The signs are in the order history, weeks since the last order, compared with that customer's usual gap. Order values falling over recent months, a narrower range of products, as they buy some lines elsewhere, late payments help too.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "A model trained on past customers scores everyone each week, and the sales team works down the ranking. In a test on a past week, twenty-four of the top one hundred stopped ordering within eight weeks, against about three from one hundred picked at random.",
+  "heard": "A model trained on past customers scores everyone each week, and the sales team works down the ranking. In a test on a past week, 24 of the top 100 stopped ordering within 8 weeks, against about three from 100 picked at random.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Risk isn't the whole story. A big restaurant at moderate risk may matter more than a small account at high risk. Ranking by risk times yearly spend puts the calls where they protect the most revenue: thirty-seven percent of the at-risk revenue sits in the top one hundred.",
+  "heard": "Risk isn't the whole story. A big restaurant at moderate risk may matter more than a small account at high risk. Ranking by risk times yearly spend puts the calls where they protect the most revenue. 37% of the at-risk revenue sits in the top 100.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Then check that the calls actually help. Hold back a random part of the list and don't call them. Comparing the two groups shows how many customers the calls really kept: here, six fewer stopped ordering out of every hundred called.",
+  "heard": "Then, check that the calls actually help. Hold back a random part of the list and don't call them. Comparing the two groups shows how many customers the calls really kept. Here, six fewer stopped ordering out of every hundred called.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: by the time someone has stopped for weeks, it may be too late, so act on early signs. Seasonal businesses, like a café that closes every winter, can look lost when they're not. And some customers will leave whatever you do; spend the calls where they can make a difference.",
+  "heard": "Watch out. By the time someone has stopped for weeks, it may be too late. So, act on early signs. Seasonal businesses, like a cafe that closes every winter, can look lost when they're not. And some customers will leave whatever you do. Spend the calls where they can make a difference.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: define \"stopped\" clearly, build features from each customer's own order rhythm, and rank by risk and value. Test whether the calls help with a group you don't call, and act early.",
+  "heard": "Recap: define stopped clearly, build features from each customer's own order rhythm, and rank by risk and value. Test whether the calls help with a group you don't call, and act early.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

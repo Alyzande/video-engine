@@ -1,0 +1,43 @@
+{
+ "lesson": "ml.applications.churn",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A food wholesaler supplies three thousand cafés, restaurants and shops. They don't sign contracts or cancel; they just stop ordering, often to a competitor. The sales team can call one hundred customers a week. Which ones should they call?"
+  },
+  {
+   "id": "s2.c2",
+   "text": "First, define what \"stopped\" means. With no cancellation, the team sets a rule: a customer is lost if they go eight weeks without ordering. The model predicts, from what we know today, who will cross that line in the next eight weeks."
+  },
+  {
+   "id": "s3.c3",
+   "text": "The signs are in the order history. Weeks since the last order, compared with that customer's usual gap. Order values falling over recent months. A narrower range of products, as they buy some lines elsewhere. Late payments help too."
+  },
+  {
+   "id": "s4.c4",
+   "text": "A model trained on past customers scores everyone each week, and the sales team works down the ranking. In a test on a past week, twenty-four of the top one hundred stopped ordering within eight weeks, against about three from one hundred picked at random."
+  },
+  {
+   "id": "s5.c5",
+   "text": "Risk isn't the whole story. A big restaurant at moderate risk may matter more than a small account at high risk. Ranking by risk times yearly spend puts the calls where they protect the most revenue: thirty-seven percent of the at-risk revenue sits in the top one hundred."
+  },
+  {
+   "id": "s6.c6",
+   "text": "Then check that the calls actually help. Hold back a random part of the list and don't call them. Comparing the two groups shows how many customers the calls really kept: here, six fewer stopped ordering out of every hundred called."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out: by the time someone has stopped for weeks, it may be too late, so act on early signs. Seasonal businesses, like a café that closes every winter, can look lost when they're not. And some customers will leave whatever you do; spend the calls where they can make a difference."
+  },
+  {
+   "id": "s8.c8",
+   "text": "Recap: define \"stopped\" clearly, build features from each customer's own order rhythm, and rank by risk and value. Test whether the calls help with a group you don't call, and act early."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

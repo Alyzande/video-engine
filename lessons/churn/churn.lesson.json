@@ -1,0 +1,568 @@
+{
+  "id": "ml.applications.churn",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "churn": "data/generated/churn.json"
+  },
+  "references": [
+    {
+      "title": "Fader & Hardie, Probability Models for Customer-Base Analysis (Journal of Interactive Marketing, 2009)",
+      "url": "https://doi.org/10.1016/j.intmar.2008.11.003"
+    },
+    {
+      "title": "Ascarza, Retention Futility: Targeting High-Risk Customers Might Be Ineffective (Journal of Marketing Research, 2018)",
+      "url": "https://doi.org/10.1509/jmr.16.0163"
+    },
+    {
+      "title": "scikit-learn User Guide: Histogram-based gradient boosting",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html#histogram-based-gradient-boosting"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nCustomers": {
+              "ref": "$data:churn.nCustomers",
+              "format": "int"
+            },
+            "callsPerWeek": {
+              "ref": "$data:churn.callsPerWeek",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "TradeCustomers",
+          "slot": "panel",
+          "props": {
+            "nCustomers": "$data:churn.nCustomers",
+            "callsPerWeek": "$data:churn.callsPerWeek",
+            "rowsT": 0,
+            "labels": {
+              "title": "$t:tc.title",
+              "cafe": "$t:tc.cafe",
+              "restaurant": "$t:tc.restaurant",
+              "shop": "$t:tc.shop",
+              "stopped": "$t:tc.stopped",
+              "customers": "$t:tc.customers",
+              "calls": "$t:tc.calls"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 9.8,
+          "dur": 1.0,
+          "tween": {
+            "numsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "gapWeeks": {
+              "ref": "$data:churn.gapWeeks",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "StopRule",
+          "slot": "panel",
+          "props": {
+            "gapWeeks": "$data:churn.gapWeeks",
+            "ruleT": 0,
+            "labels": {
+              "title": "$t:sr.title",
+              "rule": "$t:sr.rule",
+              "lost": "$t:sr.lost",
+              "today": "$t:sr.today",
+              "predict": "$t:sr.predict"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.0,
+          "ease": "linear",
+          "tween": {
+            "ruleT": 0.5
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 4.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "ruleT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 9.0,
+          "dur": 1.0,
+          "tween": {
+            "predictT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "OrderSigns",
+          "slot": "panel",
+          "props": {
+            "examples": "$data:churn.examples",
+            "rowsT": 0,
+            "labels": {
+              "title": "$t:os.title",
+              "weekly": "$t:os.weekly",
+              "weeklyNote": "$t:os.weeklyNote",
+              "monthly": "$t:os.monthly",
+              "monthlyNote": "$t:os.monthlyNote",
+              "f1": "$t:os.f1",
+              "f2": "$t:os.f2",
+              "f3": "$t:os.f3",
+              "f4": "$t:os.f4"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s3.c3",
+          "offset": 2.8,
+          "dur": 10.5,
+          "ease": "linear",
+          "tween": {
+            "featsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5,
+          "vars": {
+            "expectedLost": {
+              "ref": "$data:churn.expectedLost",
+              "format": "int"
+            },
+            "callsPerWeek": {
+              "ref": "$data:churn.callsPerWeek",
+              "format": "int"
+            },
+            "gapWeeks": {
+              "ref": "$data:churn.gapWeeks",
+              "format": "int"
+            },
+            "randomLost": {
+              "ref": "$data:churn.randomLost",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "CallList",
+          "slot": "panel",
+          "props": {
+            "topRisk": "$data:churn.topRisk",
+            "callsPerWeek": "$data:churn.callsPerWeek",
+            "expectedLost": "$data:churn.expectedLost",
+            "randomLost": "$data:churn.randomLost",
+            "gapWeeks": "$data:churn.gapWeeks",
+            "listT": 0,
+            "labels": {
+              "title": "$t:cl.title",
+              "rank": "$t:cl.rank",
+              "risk": "$t:cl.risk",
+              "more": "$t:cl.more",
+              "test": "$t:cl.test",
+              "model": "$t:cl.model",
+              "random": "$t:cl.random"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "listT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s4.c4",
+          "offset": 6.2,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "testT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "valueShare": {
+              "ref": "$data:churn.valueShare",
+              "format": "percent0"
+            },
+            "callsPerWeek": {
+              "ref": "$data:churn.callsPerWeek",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "RiskValue",
+          "slot": "panel",
+          "props": {
+            "riskValue": "$data:churn.riskValue",
+            "valueShare": "$data:churn.valueShare",
+            "callsPerWeek": "$data:churn.callsPerWeek",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:rv.title",
+              "x": "$t:rv.x",
+              "y": "$t:rv.y",
+              "share": "$t:rv.share"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s5.c5",
+          "offset": 12.5,
+          "dur": 1.0,
+          "tween": {
+            "shareT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5,
+          "vars": {
+            "saved": {
+              "ref": "$data:churn.saved",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "HoldBack",
+          "slot": "panel",
+          "props": {
+            "ratesCalled": "$data:churn.ratesCalled",
+            "ratesHeld": "$data:churn.ratesHeld",
+            "nCalled": "$data:churn.nCalled",
+            "nHeld": "$data:churn.nHeld",
+            "saved": "$data:churn.saved",
+            "splitT": 0,
+            "labels": {
+              "title": "$t:hb.title",
+              "split": "$t:hb.split",
+              "called": "$t:hb.called",
+              "held": "$t:hb.held",
+              "stopped": "$t:hb.stopped",
+              "saved": "$t:hb.saved"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s6.c6",
+          "offset": 2.4,
+          "dur": 1.0,
+          "tween": {
+            "splitT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s6.c6",
+          "offset": 6.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s6.c6",
+          "offset": 10.3,
+          "dur": 1.0,
+          "tween": {
+            "savedT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "ChurnTraps",
+          "slot": "panel",
+          "props": {
+            "seasonalFlagged": "$data:churn.seasonalFlagged",
+            "t1": 0,
+            "labels": {
+              "title": "$t:ct.title",
+              "t1": "$t:ct.t1",
+              "b1": "$t:ct.b1",
+              "t2": "$t:ct.t2",
+              "b2": "$t:ct.b2",
+              "t3": "$t:ct.t3",
+              "b3": "$t:ct.b3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 11.8,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

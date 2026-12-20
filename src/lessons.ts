@@ -137,18 +137,21 @@ import pipelinesData from "../data/generated/pipelines.json";
 import deployingData from "../data/generated/deploying.json";
 import gdprData from "../data/generated/gdpr.json";
 import fraudData from "../data/generated/fraud.json";
+import churnData from "../data/generated/churn.json";
 import hclustEn from "../i18n/en/hclust.json";
 import finetuneEn from "../i18n/en/finetune.json";
 import pipelinesEn from "../i18n/en/pipelines.json";
 import deployingEn from "../i18n/en/deploying.json";
 import gdprEn from "../i18n/en/gdpr.json";
 import fraudEn from "../i18n/en/fraud.json";
+import churnEn from "../i18n/en/churn.json";
 import hclustLesson from "../lessons/hclust/hclust.lesson.json";
 import finetuneLesson from "../lessons/finetune/finetune.lesson.json";
 import pipelinesLesson from "../lessons/pipelines/pipelines.lesson.json";
 import deployingLesson from "../lessons/deploying/deploying.lesson.json";
 import gdprLesson from "../lessons/gdpr/gdpr.lesson.json";
 import fraudLesson from "../lessons/fraud/fraud.lesson.json";
+import churnLesson from "../lessons/churn/churn.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -466,6 +469,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: fraudLesson,
     data: { fraud: fraudData },
     strings: { en: fraudEn as Strings },
+  },
+  "ml.applications.churn": {
+    lesson: churnLesson,
+    data: { churn: churnData },
+    strings: { en: churnEn as Strings },
   },
 };
 

@@ -181,6 +181,7 @@ Sectors, as planned in the curriculum:
 5. GDPR: keep the wording general; don't name the Data (Use and Access) Act 2025.
 6. GDPR (built): the eight chosen fields scored slightly higher than all thirty (0.78 against 0.77), so scene 3 says "predict just as well" rather than "almost as well".
 7. Fraud (built): genuine payments stopped are given per ten thousand (2.4), since per thousand would be a fraction. UK Finance figure used in the post: remote purchase card fraud, £423.5 million in 2025 across 3.2 million cases (Annual Fraud Report 2026).
+8. Churn (built): scene 4 reports a test on a past week (24 of the top 100 stopped ordering within 8 weeks, against about 3 from 100 picked at random) rather than "the model expects". Scene 3 drops "complaints", which aren't in the data. The weekly-versus-monthly comparison moved from scene 2 to scene 3.
 
 ## Original questions
 

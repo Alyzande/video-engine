@@ -1,0 +1,151 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Wholesale: which customers are about to stop ordering",
+ "lesson.titleHighlight": "stop ordering",
+ "category": "Applications",
+ "thumb.title": "Who's about to stop ordering?",
+ "thumb.highlight": "stop ordering",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Define churn with a clear rule when customers never formally cancel.",
+ "obj.2": "Build features from each customer's own ordering rhythm, and rank by risk and value.",
+ "obj.3": "Use a held-back group to measure whether acting on the predictions helps.",
+ "stage.hook": "The question",
+ "stage.definition": "Defining \"stopped\"",
+ "stage.principle": "Features from order history",
+ "stage.mechanism": "The call list",
+ "stage.configuration": "Who's worth a call?",
+ "stage.application": "Does calling help?",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "tc.title": "A FOOD WHOLESALER'S CUSTOMERS",
+ "tc.cafe": "Café: orders weekly",
+ "tc.restaurant": "Restaurant: every two weeks",
+ "tc.shop": "Corner shop: monthly",
+ "tc.stopped": "Quietly stopped",
+ "tc.customers": "{n} customers",
+ "tc.calls": "{n} calls a week",
+ "sr.title": "WHAT COUNTS AS STOPPED?",
+ "sr.rule": "Lost: no order for {g} weeks",
+ "sr.lost": "{g} weeks: lost",
+ "sr.today": "today",
+ "sr.predict": "Predict from today: who will stop in the next {g} weeks?",
+ "os.title": "SILENT FOR 3 WEEKS",
+ "os.weekly": "Orders every week",
+ "os.weeklyNote": "worrying",
+ "os.monthly": "Orders every 4 weeks",
+ "os.monthlyNote": "normal",
+ "os.f1": "Weeks since last order ÷ usual gap",
+ "os.f2": "Order value: recent vs before",
+ "os.f3": "Range of products: shrinking?",
+ "os.f4": "Late payments",
+ "cl.title": "THIS WEEK'S CALL LIST",
+ "cl.rank": "rank",
+ "cl.risk": "risk of stopping",
+ "cl.more": "… down to number {n}",
+ "cl.test": "Past week: stopped within {g} weeks, of {n}",
+ "cl.model": "Top {n}",
+ "cl.random": "Random",
+ "rv.title": "RISK × YEARLY SPEND",
+ "rv.x": "risk of stopping",
+ "rv.y": "yearly spend",
+ "rv.share": "The top {n} by risk × spend hold {v} of the at-risk revenue",
+ "hb.title": "DOES CALLING HELP?",
+ "hb.split": "Call list, split at random",
+ "hb.called": "Called",
+ "hb.held": "Not called",
+ "hb.stopped": "stopped ordering within 8 weeks",
+ "hb.saved": "{v} kept per 100 called",
+ "ct.title": "WATCH OUT",
+ "ct.t1": "Too late",
+ "ct.b1": "Weeks of silence may mean they've already gone: act on early signs.",
+ "ct.t2": "Seasonal businesses",
+ "ct.b2": "A café that shuts every winter looks lost: {n} on this week's list.",
+ "ct.t3": "Some leave anyway",
+ "ct.b3": "Spend calls where they can change the outcome.",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A food wholesaler supplies {nCustomers} cafés, restaurants and shops. They don't sign contracts or cancel; they just stop ordering, often to a competitor. The sales team can call {callsPerWeek} customers a week. Which ones should they call?",
+  "emphasis": [
+   "they just stop ordering"
+  ]
+ },
+ "s2.label": "Defining \"stopped\"",
+ "s2.title": "Defining \"stopped\"",
+ "s2.highlight": "\"stopped\"",
+ "s2.c2": {
+  "say": "First, define what \"stopped\" means. With no cancellation, the team sets a rule: a customer is lost if they go {gapWeeks} weeks without ordering. The model predicts, from what we know today, who will cross that line in the next {gapWeeks} weeks.",
+  "emphasis": [
+   "define what \"stopped\" means"
+  ]
+ },
+ "s3.label": "Features from order history",
+ "s3.title": "Features from order history",
+ "s3.highlight": "order history",
+ "s3.c3": {
+  "say": "The signs are in the order history. Weeks since the last order, compared with that customer's usual gap. Order values falling over recent months. A narrower range of products, as they buy some lines elsewhere. Late payments help too.",
+  "emphasis": [
+   "that customer's usual gap"
+  ]
+ },
+ "s4.label": "The call list",
+ "s4.title": "The call list",
+ "s4.highlight": "call list",
+ "s4.c4": {
+  "say": "A model trained on past customers scores everyone each week, and the sales team works down the ranking. In a test on a past week, {expectedLost} of the top {callsPerWeek} stopped ordering within {gapWeeks} weeks, against about {randomLost} from {callsPerWeek} picked at random.",
+  "emphasis": [
+   "works down the ranking"
+  ]
+ },
+ "s5.label": "Who's worth a call?",
+ "s5.title": "Who's worth a call?",
+ "s5.highlight": "worth a call",
+ "s5.c5": {
+  "say": "Risk isn't the whole story. A big restaurant at moderate risk may matter more than a small account at high risk. Ranking by risk times yearly spend puts the calls where they protect the most revenue: {valueShare} of the at-risk revenue sits in the top {callsPerWeek}.",
+  "emphasis": [
+   "risk times yearly spend"
+  ]
+ },
+ "s6.label": "Does calling help?",
+ "s6.title": "Does calling help?",
+ "s6.highlight": "calling help",
+ "s6.c6": {
+  "say": "Then check that the calls actually help. Hold back a random part of the list and don't call them. Comparing the two groups shows how many customers the calls really kept: here, {saved} fewer stopped ordering out of every hundred called.",
+  "emphasis": [
+   "Hold back a random part"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: by the time someone has stopped for weeks, it may be too late, so act on early signs. Seasonal businesses, like a café that closes every winter, can look lost when they're not. And some customers will leave whatever you do; spend the calls where they can make a difference.",
+  "emphasis": [
+   "act on early signs"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Define \"stopped\" with a clear rule",
+ "s8.i2": "Features from each customer's own rhythm",
+ "s8.i3": "Rank by risk and value",
+ "s8.i4": "Test with a group you don't call",
+ "s8.c8": {
+  "say": "Recap: define \"stopped\" clearly, build features from each customer's own order rhythm, and rank by risk and value. Test whether the calls help with a group you don't call, and act early.",
+  "emphasis": [
+   "act early"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Wholesale: which customers are about to stop ordering",
+ "s1.highlight": "stop ordering",
+ "linkedin.post": "Who's about to stop ordering?\n\nIn this simulated example, a food wholesaler supplies 3,000 cafés, restaurants and shops. Trade customers don't cancel; they just stop ordering. The sales team can call 100 a week. Who should they call?\n\n→ Define \"stopped\" with a rule: no order for 8 weeks. The model predicts who will cross that line in the next 8 weeks\n→ Build features from each customer's own rhythm: three silent weeks is worrying for a weekly café, normal for a monthly shop\n→ In a test on a past week, 24 of the top 100 stopped ordering, against about 3 from 100 picked at random\n→ Rank by risk × yearly spend: the top 100 then hold 37% of the at-risk revenue\n→ Hold back a random group you don't call: 15.1% of them stopped, against 8.9% of those called, so about 6 customers kept per 100 calls\n→ Watch out for seasonal businesses, and act on early signs before it's too late\n\nThe wholesaler, customers and orders are simulated; the model, rankings and rates are real calculations on that data.\n\n#MachineLearning #CustomerChurn #Wholesale #DataScience #MLEngineering #Apprenticeship"
+}

@@ -64,6 +64,7 @@ import { RebuildGap, PipelineSteps, PinFour, RunTable, GateFlow, AuditTrail, Ske
 import { TwoUses, BatchRun, LiveCall, DeployTable, LatencyHist, MixFeatures, FallbackPlan } from "../components/charts/DeployParts";
 import { CouncilData, PurposeCard, MinimiseFields, DpiaChecklist, HumanInLoop, PseudoTable, SpecialCare } from "../components/charts/GdprParts";
 import { PaymentStream, HabitCard, ScoreSplit, CostThreshold, ThreeBands, LateLabels, FraudDrift } from "../components/charts/FraudParts";
+import { TradeCustomers, StopRule, OrderSigns, CallList, RiskValue, HoldBack, ChurnTraps } from "../components/charts/ChurnParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -366,6 +367,13 @@ export const REGISTRY: Record<string, Renderer> = {
   ThreeBands: (p, c) => <ThreeBands {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LateLabels: (p, c) => <LateLabels {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FraudDrift: (p, c) => <FraudDrift {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TradeCustomers: (p, c) => <TradeCustomers {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  StopRule: (p, c) => <StopRule {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  OrderSigns: (p, c) => <OrderSigns {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CallList: (p, c) => <CallList {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  RiskValue: (p, c) => <RiskValue {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  HoldBack: (p, c) => <HoldBack {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ChurnTraps: (p, c) => <ChurnTraps {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BaseRate: (p, c) => <BaseRate {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

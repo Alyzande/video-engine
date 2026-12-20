@@ -3,7 +3,7 @@
 Status: ✅ approved or posted · 🟡 made, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
 ★ = mostly reuses components that already exist.
 
-**Progress (English):** 57 of 60 made · 3 posted · 6 approved · 48 awaiting review · 1 building (58) · 2 not started (59–60). French, German, Russian: after all English videos.
+**Progress (English):** 58 of 60 made · 3 posted · 6 approved · 49 awaiting review · 2 not started (59–60). French, German, Russian: after all English videos.
 
 ## Pipeline
 Batches of three, mixed across areas so LinkedIn followers see variety. While Alyzande reviews the scripts for batch N+1, batch N is built:
@@ -29,7 +29,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🟡 awaiting review (47, 48, 49) · [batch-17-draft.md](scripts/batch-17-draft.md) |
 | 18 | Matrices as transformations · Gradients, the intuition · Hierarchical clustering | 🟡 approved (50) · awaiting review (51, 52) · [batch-18-draft.md](scripts/batch-18-draft.md) |
 | 19 | Fine-tuning vs prompting · ML pipelines, reproducibility and experiment tracking · Deploying models: batch vs real-time | 🟡 awaiting review (53, 54, 55) · [batch-19-draft.md](scripts/batch-19-draft.md) |
-| 20 | UK GDPR and data protection for ML · Banking: card fraud detection · Wholesale: trade customers who stop ordering (churn) | 🛠 approved (56) · awaiting review (57) · building (58) · [batch-20-draft.md](scripts/batch-20-draft.md) |
+| 20 | UK GDPR and data protection for ML · Banking: card fraud detection · Wholesale: trade customers who stop ordering (churn) | 🟡 approved (56) · awaiting review (57, 58) · [batch-20-draft.md](scripts/batch-20-draft.md) |
 | 21 | Fashion retail: store demand forecasting · Lending: credit scoring, accuracy vs fairness | ○ not started (videos 59–60) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
@@ -193,7 +193,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Applications in practice (4, sector-specific; "illustrative data" tag where figures could be read as real)*
 57. Banking: card fraud detection 🟡 (batch 20, video 57, awaiting review)
-58. Wholesale: which trade customers are about to stop ordering (churn) 🛠 (batch 20, video 58, building)
+58. Wholesale: which trade customers are about to stop ordering (churn) 🟡 (batch 20, video 58, awaiting review)
 59. Fashion retail: store demand forecasting ○ (batch 21)
 60. Lending: credit scoring, accuracy vs fairness ○ (batch 21)
 
