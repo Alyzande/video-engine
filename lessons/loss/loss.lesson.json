@@ -1,0 +1,514 @@
+{
+  "id": "ml.learn.loss",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "loss": "data/generated/loss.json"
+  },
+  "references": [
+    {
+      "title": "Hastie, Tibshirani and Friedman (2009), The Elements of Statistical Learning, 2nd ed., Springer (ch. 2 and 10)",
+      "url": "https://hastie.su.domains/ElemStatLearn/"
+    },
+    {
+      "title": "Koenker and Bassett (1978), Regression Quantiles, Econometrica 46(1)",
+      "url": "https://doi.org/10.2307/1913643"
+    },
+    {
+      "title": "scikit-learn user guide: Log loss",
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html#log-loss"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "SalesHistory",
+          "slot": "panel",
+          "props": {
+            "history": "$data:loss.history",
+            "weddingDay": "$data:loss.weddingDay",
+            "barsT": 0,
+            "labels": {
+              "title": "$t:sh.title",
+              "axis": "$t:sh.axis",
+              "wedding": "$t:sh.wedding",
+              "tomorrow": "$t:sh.tomorrow"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s1.c1",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "askT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ErrorPenalty",
+          "slot": "panel",
+          "props": {
+            "history": "$data:loss.history",
+            "forecast": "$data:loss.sqForecast",
+            "labels": {
+              "title": "$t:ep.title",
+              "forecast": "$t:ep.forecast",
+              "sold": "$t:ep.sold",
+              "error": "$t:ep.error",
+              "penalty": "$t:ep.penalty",
+              "avg": "$t:ep.avg"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s2.c2",
+          "offset": 1.5,
+          "dur": 1.5,
+          "tween": {
+            "gapT": 1
+          }
+        },
+        {
+          "target": "e",
+          "at": "s2.c2",
+          "offset": 5.5,
+          "dur": 1.5,
+          "tween": {
+            "manyT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "q": {
+          "type": "SquaredError",
+          "slot": "panel",
+          "props": {
+            "errors": "$data:loss.errors",
+            "squares": "$data:loss.squares",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:se.title",
+              "miss": "$t:se.miss",
+              "squared": "$t:se.squared",
+              "times": "$t:se.times",
+              "mean": "$t:se.mean"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "q",
+          "at": "s3.c3",
+          "offset": 1.5,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "reveal": 3
+          }
+        },
+        {
+          "target": "q",
+          "at": "s3.c3",
+          "offset": 4.0,
+          "dur": 1.5,
+          "tween": {
+            "sqT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "sqForecast": {
+              "ref": "$data:loss.sqForecast",
+              "format": "int"
+            },
+            "absForecast": {
+              "ref": "$data:loss.absForecast",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "CentreStrip",
+          "slot": "panel",
+          "props": {
+            "history": "$data:loss.history",
+            "sq": "$data:loss.sqForecast",
+            "abs": "$data:loss.absForecast",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:cs.title",
+              "axis": "$t:cs.axis",
+              "sq": "$t:cs.sq",
+              "abs": "$t:cs.abs",
+              "wedding": "$t:cs.wedding"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s4.c4",
+          "offset": 8.5,
+          "dur": 1.0,
+          "tween": {
+            "linesT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "wasteCost": {
+              "ref": "$data:loss.wasteCost",
+              "format": "int"
+            },
+            "lostProfit": {
+              "ref": "$data:loss.lostProfit",
+              "format": "int"
+            },
+            "asymForecast": {
+              "ref": "$data:loss.asymForecast",
+              "format": "int"
+            },
+            "savingVsSq": {
+              "ref": "$data:loss.savingVsSq",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "a": {
+          "type": "AsymLoss",
+          "slot": "panel",
+          "props": {
+            "wasteCost": "$data:loss.wasteCost",
+            "lostProfit": "$data:loss.lostProfit",
+            "curveQ": "$data:loss.curveQ",
+            "costCurve": "$data:loss.costCurve",
+            "sq": "$data:loss.sqForecast",
+            "abs": "$data:loss.absForecast",
+            "asym": "$data:loss.asymForecast",
+            "vT": 0,
+            "labels": {
+              "title": "$t:al.title",
+              "short": "$t:al.short",
+              "over": "$t:al.over",
+              "err": "$t:al.err",
+              "curve": "$t:al.curve",
+              "best": "$t:al.best"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "a",
+          "at": "s5.c5",
+          "offset": 2.3,
+          "dur": 1.0,
+          "tween": {
+            "vT": 1
+          }
+        },
+        {
+          "target": "a",
+          "at": "s5.c5",
+          "offset": 9.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "curveT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "l": {
+          "type": "LogLossCurve",
+          "slot": "panel",
+          "props": {
+            "logLoss": "$data:loss.logLoss",
+            "curveT": 0,
+            "labels": {
+              "title": "$t:ll.title",
+              "x": "$t:ll.x",
+              "y": "$t:ll.y",
+              "right": "$t:ll.right",
+              "wrong60": "$t:ll.wrong60",
+              "wrong99": "$t:ll.wrong99"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "l",
+          "at": "s6.c6",
+          "offset": 1.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s6.c6",
+          "offset": 7.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "marksT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "LossVsCost",
+          "slot": "panel",
+          "props": {
+            "score": "$data:loss.score",
+            "reveal": 0,
+            "labels": {
+              "title": "$t:lv.title",
+              "loss": "$t:lv.loss",
+              "forecast": "$t:lv.forecast",
+              "mse": "$t:lv.mse",
+              "cost": "$t:lv.cost",
+              "note": "$t:lv.note",
+              "rows": [
+                "$t:lv.r0",
+                "$t:lv.r1",
+                "$t:lv.r2"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s7.c7",
+          "offset": 0.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 3
+          }
+        },
+        {
+          "target": "v",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "noteT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

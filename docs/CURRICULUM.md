@@ -23,7 +23,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 all three rendered (deliverables 35–37, awaiting review) · [batch-13-draft.md](scripts/batch-13-draft.md) |
 | 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 | 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
-| 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🛠 scripts approved · loss functions next · [batch-16-draft.md](scripts/batch-16-draft.md) |
+| 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🛠 loss functions made (44) · vectors and distance next · [batch-16-draft.md](scripts/batch-16-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -93,7 +93,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 5. Sampling and the central limit theorem ○
 6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ✅
-8. Vectors, dot products and distance ★ 📝 (batch 16)
+8. Vectors, dot products and distance ★ 🛠 (batch 16)
 9. Matrices as transformations ○
 10. Gradients, the intuition ○
 
@@ -118,7 +118,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 26. Naive Bayes 🟡 (batch 8)
 27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
 28. Regularisation 🟡 (batch 11)
-29. Loss functions ★ 🛠 (batch 16)
+29. Loss functions ★ 🟡
 30. Time series forecasting ★ 🟡 (batch 12)
 
 *Evaluating models (5)*

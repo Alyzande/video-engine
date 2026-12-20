@@ -50,6 +50,7 @@ import { ApplicantForm, FairWatch, FixList, GroupRates, ProxyView, TradeOff, Two
 import { DecisionTable, ListingFeed, MeanMedian, OutlierRule, OutlierWatch, PriceStrip } from "../components/charts/OutlierParts";
 import { BiasedInterval, CoverageStack, SampleMeans, SpreadVsInterval, StandardError, SurveyCard, WidthBySize } from "../components/charts/ConfParts";
 import { CauseWatch, ImportanceBars, LocalExplain, NoShowBook, PetIdTrap, SharedCredit, ShuffleDemo } from "../components/charts/ExplainParts";
+import { AsymLoss, CentreStrip, ErrorPenalty, LogLossCurve, LossVsCost, SalesHistory, SquaredError } from "../components/charts/LossParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -256,6 +257,13 @@ export const REGISTRY: Record<string, Renderer> = {
   SharedCredit: (p, c) => <SharedCredit {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LocalExplain: (p, c) => <LocalExplain {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   CauseWatch: (p, c) => <CauseWatch {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SalesHistory: (p, c) => <SalesHistory {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ErrorPenalty: (p, c) => <ErrorPenalty {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SquaredError: (p, c) => <SquaredError {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CentreStrip: (p, c) => <CentreStrip {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  AsymLoss: (p, c) => <AsymLoss {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LogLossCurve: (p, c) => <LogLossCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LossVsCost: (p, c) => <LossVsCost {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

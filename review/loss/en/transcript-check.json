@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A florist uses a model to decide how many bouquets to make each day before Valentine's Day. But what counts as a good forecast? That depends on how you score its mistakes. That score is the loss function.",
+  "heard": "A florist uses a model to decide how many bouquets to make each day before Valentine's Day. But what counts as a good forecast? That depends on how you score its mistakes. That score is the loss function.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "A loss function turns each mistake into a single number, a penalty. Training means adjusting the model to make the average penalty as small as possible. Change the loss, and you change what the model learns.",
+  "heard": "A loss function turns each mistake into a single number, a penalty. Training means adjusting the model to make the average penalty as small as possible. Change the loss, and you change what the model learns.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "The most common choice is squared error. Square each mistake, then average. Big mistakes count far more: missing by twenty costs a hundred times more than missing by two. Minimising it gives you the mean.",
+  "heard": "The most common choice is squared error. Square each mistake, then average. Big mistakes count far more. Missing by 20 costs a hundred times more than missing by two. Minimizing it gives you the mean.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Absolute error just takes the size of each mistake. It's gentler on big misses, so one unusual day, like a huge wedding order, pulls the forecast less: sixty-one bouquets with squared error, fifty-five with absolute error. Minimising it gives you the median.",
+  "heard": "Absolute error just takes the size of each mistake. It's gentler on big misses, so one unusual day, like a huge wedding order, pulls the forecast less. 61 bouquets with squared error, 55 with absolute error. Minimizing it gives you the median.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "But for the florist, mistakes aren't equal. An unsold bouquet wastes eight pounds of flowers; a missed sale loses twenty-four pounds of profit. A loss that charges more for running out pushes the forecast up, to sixty-six bouquets a day, and cuts the cost of mistakes by twelve percent compared with squared error.",
+  "heard": "But for the florist, mistakes aren't equal. An unsold bouquet wastes £8 of flowers. A missed sale loses £24 of profit. A loss that charges more for running out pushes the forecast up to 66 bouquets a day and cuts the cost of mistakes by 12% compared with squared error.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "For yes-or-no predictions, the usual choice is log loss. It rewards confident right answers, and punishes confident wrong ones hard: saying ninety-nine percent sure and being wrong costs far more than saying sixty percent.",
+  "heard": "For yes or no predictions, the usual choice is log loss. It rewards confident right answers and punishes confident wrong ones hard. Saying 99% sure and being wrong costs far more than saying 60%.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: the loss you train on is a choice, not a law. If it doesn't match what mistakes really cost, the model can score well and still make bad decisions. Pick it from the problem, not out of habit.",
+  "heard": "Watch out, the loss you train on is a choice, not a law. If it doesn't match what mistakes really cost, the model can score well and still make bad decisions. Pick it from the problem, not out of habit.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a loss function scores mistakes, and training minimises it. Squared error punishes big misses and aims for the mean; absolute error aims for the median. When mistakes cost different amounts, choose a loss that says so.",
+  "heard": "Recap. A loss function scores mistakes, and training minimizes it. Squared error punishes big misses, and aims for the mean. Absolute error aims for the median. When mistakes cost different amounts, choose a loss that says so.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

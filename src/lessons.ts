@@ -107,6 +107,9 @@ import confintLesson from "../lessons/confint/confint.lesson.json";
 import explainData from "../data/generated/explain.json";
 import explainEn from "../i18n/en/explain.json";
 import explainLesson from "../lessons/explain/explain.lesson.json";
+import lossData from "../data/generated/loss.json";
+import lossEn from "../i18n/en/loss.json";
+import lossLesson from "../lessons/loss/loss.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -354,6 +357,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: explainLesson,
     data: { explain: explainData },
     strings: { en: explainEn as Strings },
+  },
+  "ml.learn.loss": {
+    lesson: lossLesson,
+    data: { loss: lossData },
+    strings: { en: lossEn as Strings },
   },
 };
 

@@ -1,0 +1,159 @@
+1
+00:00:00,267 --> 00:00:05,267
+A florist uses a model to decide how
+many bouquets to make each day before
+
+2
+00:00:05,267 --> 00:00:06,333
+Valentine's Day.
+
+3
+00:00:06,333 --> 00:00:08,700
+But what counts as a good forecast?
+
+4
+00:00:08,700 --> 00:00:11,600
+That depends on how
+you score its mistakes.
+
+5
+00:00:11,600 --> 00:00:14,367
+That score is the loss function.
+
+6
+00:00:15,133 --> 00:00:19,300
+A loss function turns each mistake
+into a single number, a penalty.
+
+7
+00:00:19,300 --> 00:00:24,533
+Training means adjusting the model to make
+the average penalty as small as possible.
+
+8
+00:00:24,533 --> 00:00:28,500
+Change the loss, and you
+change what the model learns.
+
+9
+00:00:29,667 --> 00:00:32,333
+The most common choice is squared error.
+
+10
+00:00:32,333 --> 00:00:34,600
+Square each mistake, then average.
+
+11
+00:00:34,600 --> 00:00:36,467
+Big mistakes count far more:
+
+12
+00:00:36,467 --> 00:00:40,767
+missing by twenty costs a hundred
+times more than missing by two.
+
+13
+00:00:40,767 --> 00:00:43,533
+Minimising it gives you the mean.
+
+14
+00:00:44,700 --> 00:00:48,000
+Absolute error just takes
+the size of each mistake.
+
+15
+00:00:48,000 --> 00:00:52,767
+It's gentler on big misses, so one
+unusual day, like a huge wedding order,
+
+16
+00:00:52,767 --> 00:00:57,933
+pulls the forecast less: 61 bouquets with
+squared error, 55 with absolute error.
+
+17
+00:00:57,933 --> 00:01:00,800
+Minimising it gives you the median.
+
+18
+00:01:01,967 --> 00:01:04,967
+But for the florist,
+mistakes aren't equal.
+
+19
+00:01:04,967 --> 00:01:10,100
+An unsold bouquet wastes £8 of flowers;
+a missed sale loses £24 of profit.
+
+20
+00:01:10,100 --> 00:01:14,533
+A loss that charges more for
+running out pushes the forecast up,
+
+21
+00:01:14,533 --> 00:01:16,000
+to 66 bouquets a day,
+
+22
+00:01:16,000 --> 00:01:21,100
+and cuts the cost of mistakes by
+12% compared with squared error.
+
+23
+00:01:22,567 --> 00:01:26,567
+For yes-or-no predictions,
+the usual choice is log loss.
+
+24
+00:01:26,567 --> 00:01:31,933
+It rewards confident right answers,
+and punishes confident wrong ones hard:
+
+25
+00:01:31,933 --> 00:01:37,033
+saying 99% sure and being wrong
+costs far more than saying 60%.
+
+26
+00:01:38,500 --> 00:01:41,967
+Watch out: the loss you train
+on is a choice, not a law.
+
+27
+00:01:41,967 --> 00:01:44,800
+If it doesn't match what
+mistakes really cost,
+
+28
+00:01:44,800 --> 00:01:48,133
+the model can score well and
+still make bad decisions.
+
+29
+00:01:48,133 --> 00:01:51,400
+Pick it from the problem,
+not out of habit.
+
+30
+00:01:52,867 --> 00:01:57,133
+Recap: a loss function scores
+mistakes, and training minimises it.
+
+31
+00:01:57,133 --> 00:02:00,733
+Squared error punishes big
+misses and aims for the mean;
+
+32
+00:02:00,733 --> 00:02:03,000
+absolute error aims for the median.
+
+33
+00:02:03,000 --> 00:02:07,700
+When mistakes cost different
+amounts, choose a loss that says so.
+
+34
+00:02:07,700 --> 00:02:11,000
+Follow for more machine
+learning, visualised.
