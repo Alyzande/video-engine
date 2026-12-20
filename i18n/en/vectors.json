@@ -1,0 +1,155 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Vectors, dot products and distance",
+ "lesson.titleHighlight": "Vectors",
+ "category": "Maths and statistics",
+ "thumb.title": "How close are two books?",
+ "thumb.highlight": "How close",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Represent an item as a vector, and compute the Euclidean distance between two vectors.",
+ "obj.2": "Compute a dot product, and explain what its sign says about direction.",
+ "obj.3": "Use cosine similarity when only direction matters, and scale features before comparing.",
+ "stage.hook": "The question",
+ "stage.definition": "A book as a vector",
+ "stage.principle": "Distance",
+ "stage.mechanism": "The dot product",
+ "stage.configuration": "Cosine similarity",
+ "stage.application": "Many dimensions",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "title.harbour": "The Quiet Harbour",
+ "title.lantern": "The Lantern Keeper",
+ "title.fastlane": "Fast Lane",
+ "title.teacup": "Tea and Trouble",
+ "title.starlight": "Starlight Road",
+ "title.ironcoast": "Iron Coast",
+ "title.smallhours": "Small Hours",
+ "title.longdark": "Winter of Shadows",
+ "feat.0": "fast-paced chapters",
+ "feat.1": "dark chapters",
+ "feat.2": "funny chapters",
+ "feat.3": "length (chapters)",
+ "bs.title": "AN INDEPENDENT BOOKSHOP",
+ "bs.loved": "loved it",
+ "bs.ask": "What should they read next?",
+ "bv.vector": "a vector: a list of numbers",
+ "bv.x": "fast-paced",
+ "bv.y": "dark",
+ "dv.title": "DISTANCE",
+ "dv.x": "fast-paced chapters",
+ "dv.y": "dark chapters",
+ "dv.list": "distance using all four numbers",
+ "dd.title": "THE DOT PRODUCT",
+ "dd.formula": "multiply matching numbers, then add",
+ "dd.same": "same way",
+ "dd.right": "right angle",
+ "dd.opposite": "opposite",
+ "cv.title": "SAME FEEL, DIFFERENT LENGTH",
+ "cv.x": "dark chapters",
+ "cv.y": "length (chapters)",
+ "cv.dist": "distance {v}",
+ "cv.cos": "cosine similarity {v}",
+ "md.title": "REAL SYSTEMS: HUNDREDS OF NUMBERS",
+ "md.r0": "Book A",
+ "md.r1": "Book B",
+ "md.r2": "Book C",
+ "md.count": "300 numbers per book",
+ "md.u0": "search",
+ "md.u1": "recommendations",
+ "md.u2": "language models",
+ "st.title": "WHICH BOOK IS NEAREST?",
+ "st.chapters": "LENGTH IN CHAPTERS",
+ "st.pages": "LENGTH IN PAGES",
+ "st.f0": "fast",
+ "st.f1": "dark",
+ "st.f2": "funny",
+ "st.f3": "length",
+ "st.nearest": "NEAREST",
+ "st.fix": "Scale the features first: The Lantern Keeper again",
+ "s1.label": "The question",
+ "s1.title": "Vectors, dot products and distance",
+ "s1.highlight": "Vectors",
+ "s1.c1": {
+  "say": "An independent bookshop wants to suggest a next book to a customer who loved a slow, dark mystery. To a computer, \"similar\" has to be a number. That starts with turning each book into a vector.",
+  "emphasis": [
+   "turning each book into a vector"
+  ]
+ },
+ "s2.label": "A book as a vector",
+ "s2.title": "A list of numbers",
+ "s2.highlight": "numbers",
+ "s2.c2": {
+  "say": "A vector is just a list of numbers. Count each book's fast-paced, dark and funny chapters, add its length in chapters, and every book becomes a list of four numbers: a point, or an arrow, in space.",
+  "emphasis": [
+   "a list of numbers"
+  ]
+ },
+ "s3.label": "Distance",
+ "s3.title": "Distance",
+ "s3.highlight": "Distance",
+ "s3.c3": {
+  "say": "One way to measure similarity is distance. Take the difference on each feature, square them, add them up, and take the square root. Small distance means similar books. Here, the closest match is The Lantern Keeper, at a distance of {nearDist}.",
+  "emphasis": [
+   "Small distance means similar books"
+  ]
+ },
+ "s4.label": "The dot product",
+ "s4.title": "The dot product",
+ "s4.highlight": "dot product",
+ "s4.c4": {
+  "say": "The dot product multiplies matching numbers and adds them up. When two vectors point the same way, it's large. When they're at right angles, it's zero. When they point opposite ways, it's negative.",
+  "emphasis": [
+   "multiplies matching numbers"
+  ]
+ },
+ "s5.label": "Cosine similarity",
+ "s5.title": "Cosine similarity",
+ "s5.highlight": "Cosine",
+ "s5.c5": {
+  "say": "Divide the dot product by both lengths, and you get cosine similarity: it only cares about direction. A short novella and a long saga with the same feel are far apart in distance, {farDist}, but their cosine similarity is 0.{cosK}, almost a perfect match.",
+  "emphasis": [
+   "it only cares about direction"
+  ]
+ },
+ "s6.label": "Many dimensions",
+ "s6.title": "Many dimensions",
+ "s6.highlight": "Many",
+ "s6.c6": {
+  "say": "Real systems use hundreds of numbers per item, often learned rather than hand-scored. You can't picture it, but the maths is the same: distances and dot products, just with more terms.",
+  "emphasis": [
+   "the maths is the same"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Scale first",
+ "s7.highlight": "Scale",
+ "s7.c7": {
+  "say": "Watch out: features on bigger scales dominate. If length is in pages and everything else is counted in chapters, distance mostly measures length, and the nearest book becomes a romance of about the same length. Put features on comparable scales first, and choose cosine or distance on purpose.",
+  "emphasis": [
+   "features on bigger scales dominate"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "A vector: a list of numbers",
+ "s8.i2": "Distance: how far apart",
+ "s8.i3": "Dot product and cosine: same direction?",
+ "s8.i4": "Scale your features first",
+ "s8.c8": {
+  "say": "Recap: a vector is a list of numbers describing something. Distance measures how far apart two vectors are; the dot product and cosine similarity measure whether they point the same way. Scale your features first.",
+  "emphasis": [
+   "Scale your features first"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "How close are two books?\n\nAn independent bookshop wants to suggest a next book to a customer who loved a slow, dark mystery. To a computer, \"similar\" has to be a number, and that starts with vectors.\n\n→ A vector is a list of numbers. Count each book's fast-paced, dark and funny chapters, add its length, and every book becomes four numbers: a point, or an arrow, in space\n→ Distance: the square root of the summed squared differences. The closest match here is another slow, dark mystery, at a distance of 3.2\n→ The dot product multiplies matching numbers and adds them up: large when vectors point the same way, zero at right angles, negative when opposite\n→ Cosine similarity divides the dot product by both lengths, so it only cares about direction. A short novella and a long saga with the same feel are 48.3 apart, but their cosine similarity is 0.999\n→ Real systems use hundreds of numbers per item, often learned. Same maths, more terms: it powers search, recommendations and language models\n→ Watch out: bigger scales dominate. Measure length in pages while everything else is in chapters, and the \"nearest\" book becomes a romance of about the same length. Scale features first, and choose cosine or distance on purpose\n\nIllustrative data: the books and their numbers are made up for this video.\n\n#MachineLearning #DataScience #LinearAlgebra #Embeddings #Recommendations #MLEngineering #Apprenticeship"
+}

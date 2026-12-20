@@ -1,0 +1,584 @@
+{
+  "id": "ml.maths.vectors",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "vectors": "data/generated/vectors.json"
+  },
+  "references": [
+    {
+      "title": "Strang (2016), Introduction to Linear Algebra, 5th ed., Wellesley-Cambridge Press (ch. 1)",
+      "url": "https://math.mit.edu/~gs/linearalgebra/"
+    },
+    {
+      "title": "Manning, Raghavan and Schütze (2008), Introduction to Information Retrieval, ch. 6 (cosine similarity)",
+      "url": "https://nlp.stanford.edu/IR-book/html/htmledition/dot-products-1.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BookShelf",
+          "slot": "panel",
+          "props": {
+            "books": "$data:vectors.books",
+            "target": "$data:vectors.target",
+            "shelfT": 0,
+            "labels": {
+              "title": "$t:bs.title",
+              "loved": "$t:bs.loved",
+              "ask": "$t:bs.ask",
+              "titles": {
+                "harbour": "$t:title.harbour",
+                "lantern": "$t:title.lantern",
+                "fastlane": "$t:title.fastlane",
+                "teacup": "$t:title.teacup",
+                "starlight": "$t:title.starlight",
+                "ironcoast": "$t:title.ironcoast",
+                "smallhours": "$t:title.smallhours",
+                "longdark": "$t:title.longdark"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "shelfT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 5.0,
+          "dur": 1.0,
+          "tween": {
+            "askT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "BookVector",
+          "slot": "panel",
+          "props": {
+            "books": "$data:vectors.books",
+            "target": "$data:vectors.target",
+            "rowsT": 0,
+            "labels": {
+              "vector": "$t:bv.vector",
+              "x": "$t:bv.x",
+              "y": "$t:bv.y",
+              "title": "",
+              "feats": [
+                "$t:feat.0",
+                "$t:feat.1",
+                "$t:feat.2",
+                "$t:feat.3"
+              ],
+              "titles": {
+                "harbour": "$t:title.harbour",
+                "lantern": "$t:title.lantern",
+                "fastlane": "$t:title.fastlane",
+                "teacup": "$t:title.teacup",
+                "starlight": "$t:title.starlight",
+                "ironcoast": "$t:title.ironcoast",
+                "smallhours": "$t:title.smallhours",
+                "longdark": "$t:title.longdark"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s2.c2",
+          "offset": 2.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s2.c2",
+          "offset": 9.0,
+          "dur": 1.5,
+          "tween": {
+            "vecT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "nearDist": {
+              "ref": "$data:vectors.nearDist",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "DistanceView",
+          "slot": "panel",
+          "props": {
+            "books": "$data:vectors.books",
+            "target": "$data:vectors.target",
+            "nearest": "$data:vectors.nearest",
+            "distances": "$data:vectors.distances",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:dv.title",
+              "x": "$t:dv.x",
+              "y": "$t:dv.y",
+              "list": "$t:dv.list",
+              "titles": {
+                "harbour": "$t:title.harbour",
+                "lantern": "$t:title.lantern",
+                "fastlane": "$t:title.fastlane",
+                "teacup": "$t:title.teacup",
+                "starlight": "$t:title.starlight",
+                "ironcoast": "$t:title.ironcoast",
+                "smallhours": "$t:title.smallhours",
+                "longdark": "$t:title.longdark"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s3.c3",
+          "offset": 3.0,
+          "dur": 1.5,
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s3.c3",
+          "offset": 9.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "listT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "DotDemo",
+          "slot": "panel",
+          "props": {
+            "dotDemo": "$data:vectors.dotDemo",
+            "formulaT": 0,
+            "labels": {
+              "title": "$t:dd.title",
+              "formula": "$t:dd.formula",
+              "same": "$t:dd.same",
+              "right": "$t:dd.right",
+              "opposite": "$t:dd.opposite"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "formulaT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s4.c4",
+          "offset": 4.0,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "panelsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "farDist": {
+              "ref": "$data:vectors.farDist",
+              "format": "fixed1"
+            },
+            "cosK": {
+              "ref": "$data:vectors.cosK",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "CosineView",
+          "slot": "panel",
+          "props": {
+            "books": "$data:vectors.books",
+            "novella": "$data:vectors.novella",
+            "saga": "$data:vectors.saga",
+            "farDist": "$data:vectors.farDist",
+            "cosK": "$data:vectors.cosK",
+            "arrowsT": 0,
+            "labels": {
+              "title": "$t:cv.title",
+              "x": "$t:cv.x",
+              "y": "$t:cv.y",
+              "dist": "$t:cv.dist",
+              "cos": "$t:cv.cos",
+              "titles": {
+                "harbour": "$t:title.harbour",
+                "lantern": "$t:title.lantern",
+                "fastlane": "$t:title.fastlane",
+                "teacup": "$t:title.teacup",
+                "starlight": "$t:title.starlight",
+                "ironcoast": "$t:title.ironcoast",
+                "smallhours": "$t:title.smallhours",
+                "longdark": "$t:title.longdark"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 2.3,
+          "dur": 1.5,
+          "tween": {
+            "arrowsT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 11.5,
+          "dur": 1.0,
+          "tween": {
+            "distT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 14.5,
+          "dur": 1.0,
+          "tween": {
+            "cosT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "ManyDims",
+          "slot": "panel",
+          "props": {
+            "many": "$data:vectors.many",
+            "stripT": 0,
+            "labels": {
+              "title": "$t:md.title",
+              "count": "$t:md.count",
+              "rows": [
+                "$t:md.r0",
+                "$t:md.r1",
+                "$t:md.r2"
+              ],
+              "uses": [
+                "$t:md.u0",
+                "$t:md.u1",
+                "$t:md.u2"
+              ]
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "stripT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s6.c6",
+          "offset": 7.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "usesT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ScaleTrap",
+          "slot": "panel",
+          "props": {
+            "books": "$data:vectors.books",
+            "nearest": "$data:vectors.nearest",
+            "pagesNearest": "$data:vectors.pagesNearest",
+            "contrib": "$data:vectors.contrib",
+            "contribPages": "$data:vectors.contribPages",
+            "leftT": 0,
+            "labels": {
+              "title": "$t:st.title",
+              "chapters": "$t:st.chapters",
+              "pages": "$t:st.pages",
+              "nearest": "$t:st.nearest",
+              "fix": "$t:st.fix",
+              "feats": [
+                "$t:st.f0",
+                "$t:st.f1",
+                "$t:st.f2",
+                "$t:st.f3"
+              ],
+              "titles": {
+                "harbour": "$t:title.harbour",
+                "lantern": "$t:title.lantern",
+                "fastlane": "$t:title.fastlane",
+                "teacup": "$t:title.teacup",
+                "starlight": "$t:title.starlight",
+                "ironcoast": "$t:title.ironcoast",
+                "smallhours": "$t:title.smallhours",
+                "longdark": "$t:title.longdark"
+              }
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.5,
+          "tween": {
+            "leftT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.5,
+          "tween": {
+            "rightT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 13.5,
+          "dur": 1.0,
+          "tween": {
+            "fixT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

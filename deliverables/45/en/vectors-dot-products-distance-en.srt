@@ -1,0 +1,158 @@
+1
+00:00:00,267 --> 00:00:06,367
+An independent bookshop wants to suggest a
+next book to a customer who loved a slow,
+
+2
+00:00:06,367 --> 00:00:07,300
+dark mystery.
+
+3
+00:00:07,300 --> 00:00:10,500
+To a computer, "similar"
+has to be a number.
+
+4
+00:00:10,500 --> 00:00:14,700
+That starts with turning
+each book into a vector.
+
+5
+00:00:15,467 --> 00:00:17,900
+A vector is just a list of numbers.
+
+6
+00:00:17,900 --> 00:00:23,600
+Count each book's fast-paced, dark and
+funny chapters, add its length in chapters,
+
+7
+00:00:23,600 --> 00:00:29,633
+and every book becomes a list of four
+numbers: a point, or an arrow, in space.
+
+8
+00:00:30,800 --> 00:00:33,767
+One way to measure similarity is distance.
+
+9
+00:00:33,767 --> 00:00:38,133
+Take the difference on each
+feature, square them, add them up,
+
+10
+00:00:38,133 --> 00:00:39,900
+and take the square root.
+
+11
+00:00:39,900 --> 00:00:42,367
+Small distance means similar books.
+
+12
+00:00:42,367 --> 00:00:47,767
+Here, the closest match is The
+Lantern Keeper, at a distance of 3.2.
+
+13
+00:00:48,933 --> 00:00:52,833
+The dot product multiplies
+matching numbers and adds them up.
+
+14
+00:00:52,833 --> 00:00:55,900
+When two vectors point
+the same way, it's large.
+
+15
+00:00:55,900 --> 00:00:58,467
+When they're at right angles, it's zero.
+
+16
+00:00:58,467 --> 00:01:01,967
+When they point opposite
+ways, it's negative.
+
+17
+00:01:03,133 --> 00:01:08,733
+Divide the dot product by both
+lengths, and you get cosine similarity:
+
+18
+00:01:08,733 --> 00:01:11,133
+it only cares about direction.
+
+19
+00:01:11,133 --> 00:01:17,767
+A short novella and a long saga with the
+same feel are far apart in distance, 48.3,
+
+20
+00:01:17,767 --> 00:01:23,200
+but their cosine similarity is
+0.999, almost a perfect match.
+
+21
+00:01:24,667 --> 00:01:27,633
+Real systems use hundreds
+of numbers per item,
+
+22
+00:01:27,633 --> 00:01:30,067
+often learned rather than hand-scored.
+
+23
+00:01:30,067 --> 00:01:34,967
+You can't picture it, but the maths is
+the same: distances and dot products,
+
+24
+00:01:34,967 --> 00:01:36,933
+just with more terms.
+
+25
+00:01:38,400 --> 00:01:41,367
+Watch out: features on
+bigger scales dominate.
+
+26
+00:01:41,367 --> 00:01:45,567
+If length is in pages and everything
+else is counted in chapters,
+
+27
+00:01:45,567 --> 00:01:47,633
+distance mostly measures length,
+
+28
+00:01:47,633 --> 00:01:51,767
+and the nearest book becomes a
+romance of about the same length.
+
+29
+00:01:51,767 --> 00:01:57,667
+Put features on comparable scales first,
+and choose cosine or distance on purpose.
+
+30
+00:01:59,133 --> 00:02:02,767
+Recap: a vector is a list of
+numbers describing something.
+
+31
+00:02:02,767 --> 00:02:05,800
+Distance measures how far
+apart two vectors are;
+
+32
+00:02:05,800 --> 00:02:10,700
+the dot product and cosine similarity
+measure whether they point the same way.
+
+33
+00:02:10,700 --> 00:02:12,867
+Scale your features first.
+
+34
+00:02:12,867 --> 00:02:16,233
+Follow for more machine
+learning, visualised.

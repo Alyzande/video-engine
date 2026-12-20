@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "An independent bookshop wants to suggest a next book to a customer who loved a slow, dark mystery. To a computer, \"similar\" has to be a number. That starts with turning each book into a vector.",
+  "heard": "An independent bookshop wants to suggest a next book to a customer who loved a slow, dark mystery. To a computer, similar has to be a number. That starts with turning each book into a vector.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "A vector is just a list of numbers. Count each book's fast-paced, dark and funny chapters, add its length in chapters, and every book becomes a list of four numbers: a point, or an arrow, in space.",
+  "heard": "A vector is just a list of numbers. Count each book's fast-paced, dark, and funny chapters, add its length in chapters, and every book becomes a list of four numbers: a point or an arrow in space.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "One way to measure similarity is distance. Take the difference on each feature, square them, add them up, and take the square root. Small distance means similar books. Here, the closest match is The Lantern Keeper, at a distance of three point two.",
+  "heard": "One way to measure similarity is distance. Take the difference on each feature, square them, add them up, and take the square root. Small distance means similar books. Here, the closest match is The Lantern Keeper at a distance of 3.2.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "The dot product multiplies matching numbers and adds them up. When two vectors point the same way, it's large. When they're at right angles, it's zero. When they point opposite ways, it's negative.",
+  "heard": "The dot product multiplies matching numbers and adds them up. When two vectors point the same way, it's large. When they're at right angles, it's zero. When they point opposite ways, it's negative.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Divide the dot product by both lengths, and you get cosine similarity: it only cares about direction. A short novella and a long saga with the same feel are far apart in distance, forty-eight point three, but their cosine similarity is zero point nine nine nine, almost a perfect match.",
+  "heard": "Divide the dot product by both lengths and you get cosine similarity. It only cares about direction. A short novella and a long saga with the same feel are far apart in distance, 48.3, but their cosine similarity is 0.999, almost a perfect match.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Real systems use hundreds of numbers per item, often learned rather than hand-scored. You can't picture it, but the maths is the same: distances and dot products, just with more terms.",
+  "heard": "Real systems use hundreds of numbers per item often learned rather than hand scored. You can't picture it, but the maths is the same. Distances and dot products, just with more terms.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: features on bigger scales dominate. If length is in pages and everything else is counted in chapters, distance mostly measures length, and the nearest book becomes a romance of about the same length. Put features on comparable scales first, and choose cosine or distance on purpose.",
+  "heard": "Watch out. Features on bigger scales dominate. If length is in pages and everything else is counted in chapters, distance mostly measures length, and the nearest book becomes a romance of about the same length. Put features on comparable scales first, and choose cosine or distance on purpose.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a vector is a list of numbers describing something. Distance measures how far apart two vectors are; the dot product and cosine similarity measure whether they point the same way. Scale your features first.",
+  "heard": "Recap: a vector is a list of numbers describing something. Distance measures how far apart two vectors are. The dot product and cosine similarity measure whether they point the same way. Scale your features first.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

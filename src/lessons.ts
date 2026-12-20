@@ -110,6 +110,9 @@ import explainLesson from "../lessons/explain/explain.lesson.json";
 import lossData from "../data/generated/loss.json";
 import lossEn from "../i18n/en/loss.json";
 import lossLesson from "../lessons/loss/loss.lesson.json";
+import vectorsData from "../data/generated/vectors.json";
+import vectorsEn from "../i18n/en/vectors.json";
+import vectorsLesson from "../lessons/vectors/vectors.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -362,6 +365,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: lossLesson,
     data: { loss: lossData },
     strings: { en: lossEn as Strings },
+  },
+  "ml.maths.vectors": {
+    lesson: vectorsLesson,
+    data: { vectors: vectorsData },
+    strings: { en: vectorsEn as Strings },
   },
 };
 

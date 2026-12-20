@@ -51,6 +51,7 @@ import { DecisionTable, ListingFeed, MeanMedian, OutlierRule, OutlierWatch, Pric
 import { BiasedInterval, CoverageStack, SampleMeans, SpreadVsInterval, StandardError, SurveyCard, WidthBySize } from "../components/charts/ConfParts";
 import { CauseWatch, ImportanceBars, LocalExplain, NoShowBook, PetIdTrap, SharedCredit, ShuffleDemo } from "../components/charts/ExplainParts";
 import { AsymLoss, CentreStrip, ErrorPenalty, LogLossCurve, LossVsCost, SalesHistory, SquaredError } from "../components/charts/LossParts";
+import { BookShelf, BookVector, CosineView, DistanceView, DotDemo, ManyDims, ScaleTrap } from "../components/charts/VecParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -264,6 +265,13 @@ export const REGISTRY: Record<string, Renderer> = {
   AsymLoss: (p, c) => <AsymLoss {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LogLossCurve: (p, c) => <LogLossCurve {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LossVsCost: (p, c) => <LossVsCost {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BookShelf: (p, c) => <BookShelf {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BookVector: (p, c) => <BookVector {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DistanceView: (p, c) => <DistanceView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DotDemo: (p, c) => <DotDemo {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CosineView: (p, c) => <CosineView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ManyDims: (p, c) => <ManyDims {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ScaleTrap: (p, c) => <ScaleTrap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SkewHist: (p, c) => <SkewHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

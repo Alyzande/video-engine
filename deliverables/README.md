@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 44 of 60 made (1–3 posted, 27 and 42 approved, 4–26, 28–41, 43 and 44 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 45 of 60 made (1–3 posted, 27, 42 and 44 approved, 4–26, 28–41, 43 and 45 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -57,4 +57,5 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 41 | Outliers | 🟡 [41/en](41/en) (awaiting review) | | | |
 | 42 | Confidence intervals | ✅ [42/en](42/en) (approved) | | | |
 | 43 | Explainability: feature importance | 🟡 [43/en](43/en) (awaiting review) | | | |
-| 44 | Loss functions | 🟡 [44/en](44/en) (awaiting review) | | | |
+| 44 | Loss functions | ✅ [44/en](44/en) (approved) | | | |
+| 45 | Vectors, dot products and distance | 🟡 [45/en](45/en) (awaiting review) | | | |
