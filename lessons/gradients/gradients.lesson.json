@@ -1,0 +1,518 @@
+{
+  "id": "ml.maths.gradients",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "gradients": "data/generated/gradients.json"
+  },
+  "references": [
+    {
+      "title": "Deisenroth, Faisal and Ong, Mathematics for Machine Learning (2020), chapter 5: Vector calculus",
+      "url": "https://mml-book.github.io/"
+    },
+    {
+      "title": "Goodfellow, Bengio and Courville, Deep Learning (2016), section 4.3: Gradient-based optimisation",
+      "url": "https://www.deeplearningbook.org/contents/numerical.html"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "ads": {
+              "ref": "$data:gradients.ads",
+              "format": "int"
+            },
+            "promo": {
+              "ref": "$data:gradients.promo",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "TvDials",
+          "slot": "panel",
+          "props": {
+            "ads": "$data:gradients.ads",
+            "promo": "$data:gradients.promo",
+            "revenueNow": "$data:gradients.revenueNow",
+            "dialsT": 0,
+            "labels": {
+              "title": "$t:td.title",
+              "ads": "$t:td.ads",
+              "promo": "$t:td.promo",
+              "revenue": "$t:td.revenue",
+              "minutes": "$t:td.minutes"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 1.5,
+          "tween": {
+            "dialsT": 1
+          }
+        },
+        {
+          "target": "d",
+          "at": "s1.c1",
+          "offset": 9.5,
+          "dur": 1.0,
+          "tween": {
+            "revT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "ContourMap",
+          "slot": "panel",
+          "props": {
+            "contours": "$data:gradients.contours",
+            "adsRange": "$data:gradients.adsRange",
+            "promoRange": "$data:gradients.promoRange",
+            "ads": "$data:gradients.ads",
+            "promo": "$data:gradients.promo",
+            "bestAdsExact": "$data:gradients.bestAdsExact",
+            "bestPromoExact": "$data:gradients.bestPromoExact",
+            "mapT": 0,
+            "labels": {
+              "title": "$t:cm.title",
+              "axisX": "$t:cm.axisX",
+              "axisY": "$t:cm.axisY",
+              "now": "$t:cm.now",
+              "top": "$t:cm.top"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "mapT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s2.c2",
+          "offset": 13.0,
+          "dur": 1.0,
+          "tween": {
+            "topT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "dAds": {
+              "ref": "$data:gradients.dAds",
+              "format": "int"
+            },
+            "dPromo": {
+              "ref": "$data:gradients.dPromo",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "SlopeNudge",
+          "slot": "panel",
+          "props": {
+            "contours": "$data:gradients.contours",
+            "adsRange": "$data:gradients.adsRange",
+            "promoRange": "$data:gradients.promoRange",
+            "ads": "$data:gradients.ads",
+            "promo": "$data:gradients.promo",
+            "dAds": "$data:gradients.dAds",
+            "dPromo": "$data:gradients.dPromo",
+            "labels": {
+              "title": "$t:sn.title",
+              "axisX": "$t:sn.axisX",
+              "axisY": "$t:sn.axisY",
+              "nudgeA": "$t:sn.nudgeA",
+              "nudgeP": "$t:sn.nudgeP"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s3.c3",
+          "offset": 3.5,
+          "dur": 1.0,
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "n",
+          "at": "s3.c3",
+          "offset": 9.0,
+          "dur": 1.0,
+          "tween": {
+            "pT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GradArrow",
+          "slot": "panel",
+          "props": {
+            "contours": "$data:gradients.contours",
+            "adsRange": "$data:gradients.adsRange",
+            "promoRange": "$data:gradients.promoRange",
+            "ads": "$data:gradients.ads",
+            "promo": "$data:gradients.promo",
+            "dAdsExact": "$data:gradients.dAdsExact",
+            "dPromoExact": "$data:gradients.dPromoExact",
+            "labels": {
+              "title": "$t:ga.title",
+              "axisX": "$t:ga.axisX",
+              "axisY": "$t:ga.axisY",
+              "grad": "$t:ga.grad",
+              "right": "$t:ga.right"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 0.5,
+          "dur": 1.5,
+          "tween": {
+            "sumT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "rightT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "bestAds": {
+              "ref": "$data:gradients.bestAds",
+              "format": "int"
+            },
+            "bestPromo": {
+              "ref": "$data:gradients.bestPromo",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "ClimbPath",
+          "slot": "panel",
+          "props": {
+            "contours": "$data:gradients.contours",
+            "adsRange": "$data:gradients.adsRange",
+            "promoRange": "$data:gradients.promoRange",
+            "path": "$data:gradients.path",
+            "bestAds": "$data:gradients.bestAds",
+            "bestPromo": "$data:gradients.bestPromo",
+            "labels": {
+              "title": "$t:cp.title",
+              "axisX": "$t:cp.axisX",
+              "axisY": "$t:cp.axisY",
+              "top": "$t:cp.top"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 0.5,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "climbT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 10.5,
+          "dur": 1.0,
+          "tween": {
+            "topT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ErrorValley",
+          "slot": "panel",
+          "props": {
+            "curveT": 0,
+            "labels": {
+              "title": "$t:ev.title",
+              "error": "$t:ev.error",
+              "weight": "$t:ev.weight",
+              "step": "$t:ev.step"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 1.5,
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "e",
+          "at": "s6.c6",
+          "offset": 7.0,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "ballT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "GradTraps",
+          "slot": "panel",
+          "props": {
+            "contours": "$data:gradients.contours",
+            "adsRange": "$data:gradients.adsRange",
+            "promoRange": "$data:gradients.promoRange",
+            "otherPath": "$data:gradients.otherPath",
+            "ads": "$data:gradients.ads",
+            "promo": "$data:gradients.promo",
+            "angleMap": "$data:gradients.angleMap",
+            "anglePounds": "$data:gradients.anglePounds",
+            "labels": {
+              "title": "$t:gt.title",
+              "axisX": "$t:gt.axisX",
+              "axisY": "$t:gt.axisY",
+              "stuck": "$t:gt.stuck",
+              "tenK": "$t:gt.tenK",
+              "pounds": "$t:gt.pounds"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 3.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "hillT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 9.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "unitsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

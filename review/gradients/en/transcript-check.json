@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A TV channel sets two dials: how many minutes of adverts to show each hour, and how much to spend promoting its new drama. Revenue depends on both. Right now it runs eight minutes and spends thirty K a week. Which way should it turn the dials?",
+  "heard": "A TV channel sets two dials: how many minutes of adverts to show each hour, and how much to spend promoting its new drama. Revenue depends on both. Right now, it runs 8 minutes and spends 30k a week. Which way should it turn the dials?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Think of revenue as a landscape. Each spot on the map is one choice of the two dials, and the height is the revenue it brings in. More adverts earn more per viewer, but too many drive viewers away, so somewhere there's a hilltop.",
+  "heard": "Think of revenue as a landscape. Each spot on the map is one choice of the two dials, and the height is the revenue it brings in. More adverts earn more per viewer, but too many drive viewers away. So somewhere there's a hill top.",
+  "issues": [
+   "dropped \"hilltop\"",
+   "added \"hill top\""
+  ]
+ },
+ {
+  "id": "s3.c3",
+  "script": "Nudge one dial and hold the other still. One more minute of adverts changes revenue by about twenty-five K a week. Another ten thousand pounds of promotion changes it by about twenty-two K. Each of those is a partial derivative: the slope in one direction.",
+  "heard": "Nudge one dial and hold the other still. One more minute of adverts changes revenue by about 25k a week. Another 10,000 pounds of promotion changes it by about 22k. Each of those is a partial derivative, the slope in one direction.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Put the two slopes together and you get the gradient: an arrow pointing in the direction where revenue rises fastest. It always crosses the contour lines at right angles, and the steeper the hill, the longer the arrow.",
+  "heard": "Put the two slopes together, and you get the gradient, an arrow pointing in the direction where revenue rises fastest. It always crosses the contour lines at right angles, and the steeper the hill, the longer the arrow.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Take a small step that way, work out the gradient again, and repeat. The path climbs towards the top, where the ground is flat and the gradient is zero. Here, that's about eleven minutes of adverts and sixty K of promotion.",
+  "heard": "Take a small step that way, work out the gradient again, and repeat. The path climbs towards the top, where the ground is flat and the gradient is zero. Here, that's about 11 minutes of adverts and 60k of promotion.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Training a model is the same idea, turned upside down. The landscape is the model's error, with one dial for every weight, and the model steps against the gradient, downhill, to reduce the error.",
+  "heard": "Training a model is the same idea turned upside down. The landscape is the model's error with one dial for every weight, and the model steps against the gradient, downhill, to reduce the error.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: the gradient only describes the ground right where you stand. It can lead you up a smaller hill and stop there. And it depends on units: measure promotion in pounds instead of tens of thousands, and the arrow points somewhere else.",
+  "heard": "Watch out! The gradient only describes the ground right where you stand. It can lead you up a smaller hill and stop there. And it depends on units. Measure promotion in pounds instead of tens of thousands, and the arrow points somewhere else.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a gradient is the set of slopes in every direction at once. It points the way up, fastest, and its length shows how steep the ground is. It's zero at the top, it only sees nearby, and it depends on your units.",
+  "heard": "Recap, a gradient is the set of slopes in every direction at once. It points the way up fastest and its length shows how steep the ground is. It's zero at the top, it only sees nearby, and it depends on your units.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

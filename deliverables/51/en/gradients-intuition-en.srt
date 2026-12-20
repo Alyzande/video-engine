@@ -1,0 +1,152 @@
+1
+00:00:00,267 --> 00:00:06,000
+A TV channel sets two dials: how many
+minutes of adverts to show each hour,
+
+2
+00:00:06,000 --> 00:00:09,500
+and how much to spend
+promoting its new drama.
+
+3
+00:00:09,500 --> 00:00:11,333
+Revenue depends on both.
+
+4
+00:00:11,333 --> 00:00:15,233
+Right now it runs 8 minutes
+and spends £30K a week.
+
+5
+00:00:15,233 --> 00:00:18,500
+Which way should it turn the dials?
+
+6
+00:00:19,267 --> 00:00:21,467
+Think of revenue as a landscape.
+
+7
+00:00:21,467 --> 00:00:25,067
+Each spot on the map is one
+choice of the two dials,
+
+8
+00:00:25,067 --> 00:00:28,033
+and the height is the
+revenue it brings in.
+
+9
+00:00:28,033 --> 00:00:32,667
+More adverts earn more per viewer,
+but too many drive viewers away,
+
+10
+00:00:32,667 --> 00:00:35,433
+so somewhere there's a hilltop.
+
+11
+00:00:36,600 --> 00:00:39,533
+Nudge one dial and hold the other still.
+
+12
+00:00:39,533 --> 00:00:44,267
+One more minute of adverts changes
+revenue by about £25K a week.
+
+13
+00:00:44,267 --> 00:00:49,133
+Another ten thousand pounds of
+promotion changes it by about £22K.
+
+14
+00:00:49,133 --> 00:00:54,600
+Each of those is a partial derivative:
+the slope in one direction.
+
+15
+00:00:55,767 --> 00:00:58,900
+Put the two slopes together
+and you get the gradient:
+
+16
+00:00:58,900 --> 00:01:02,633
+an arrow pointing in the direction
+where revenue rises fastest.
+
+17
+00:01:02,633 --> 00:01:07,267
+It always crosses the contour lines at
+right angles, and the steeper the hill,
+
+18
+00:01:07,267 --> 00:01:09,100
+the longer the arrow.
+
+19
+00:01:10,567 --> 00:01:15,000
+Take a small step that way, work
+out the gradient again, and repeat.
+
+20
+00:01:15,000 --> 00:01:20,433
+The path climbs towards the top, where the
+ground is flat and the gradient is zero.
+
+21
+00:01:20,433 --> 00:01:25,167
+Here, that's about 11 minutes of
+adverts and £60K of promotion.
+
+22
+00:01:26,633 --> 00:01:30,167
+Training a model is the same
+idea, turned upside down.
+
+23
+00:01:30,167 --> 00:01:34,567
+The landscape is the model's error,
+with one dial for every weight,
+
+24
+00:01:34,567 --> 00:01:39,900
+and the model steps against the
+gradient, downhill, to reduce the error.
+
+25
+00:01:41,067 --> 00:01:45,600
+Watch out: the gradient only describes
+the ground right where you stand.
+
+26
+00:01:45,600 --> 00:01:48,667
+It can lead you up a
+smaller hill and stop there.
+
+27
+00:01:48,667 --> 00:01:53,800
+And it depends on units: measure promotion
+in pounds instead of tens of thousands,
+
+28
+00:01:53,800 --> 00:01:56,667
+and the arrow points somewhere else.
+
+29
+00:01:58,133 --> 00:02:02,633
+Recap: a gradient is the set of
+slopes in every direction at once.
+
+30
+00:02:02,633 --> 00:02:07,800
+It points the way up, fastest, and its
+length shows how steep the ground is.
+
+31
+00:02:07,800 --> 00:02:13,233
+It's zero at the top, it only sees
+nearby, and it depends on your units.
+
+32
+00:02:13,233 --> 00:02:16,533
+Follow for more machine
+learning, visualised.

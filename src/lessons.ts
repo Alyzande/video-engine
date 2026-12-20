@@ -128,6 +128,9 @@ import featuresLesson from "../lessons/features/features.lesson.json";
 import matricesData from "../data/generated/matrices.json";
 import matricesEn from "../i18n/en/matrices.json";
 import matricesLesson from "../lessons/matrices/matrices.lesson.json";
+import gradientsData from "../data/generated/gradients.json";
+import gradientsEn from "../i18n/en/gradients.json";
+import gradientsLesson from "../lessons/gradients/gradients.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -410,6 +413,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: matricesLesson,
     data: { matrices: matricesData },
     strings: { en: matricesEn as Strings },
+  },
+  "ml.maths.gradients": {
+    lesson: gradientsLesson,
+    data: { gradients: gradientsData },
+    strings: { en: gradientsEn as Strings },
   },
 };
 

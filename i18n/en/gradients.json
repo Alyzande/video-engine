@@ -1,0 +1,140 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Gradients, the intuition",
+ "lesson.titleHighlight": "Gradients",
+ "category": "Maths and statistics",
+ "thumb.title": "Which way is uphill?",
+ "thumb.highlight": "uphill",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe a function of two inputs as a landscape with contour lines.",
+ "obj.2": "Explain a partial derivative as the slope in one direction, and the gradient as the direction of fastest rise.",
+ "obj.3": "Recognise the limits of the gradient: it is local, and it depends on the units of each input.",
+ "stage.hook": "The question",
+ "stage.definition": "A landscape",
+ "stage.principle": "One dial at a time",
+ "stage.mechanism": "The gradient",
+ "stage.configuration": "Following it",
+ "stage.application": "Why it matters",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "td.title": "A TV CHANNEL'S TWO DIALS",
+ "td.ads": "advert minutes per hour",
+ "td.promo": "drama promo a week",
+ "td.revenue": "advertising revenue a week",
+ "td.minutes": "{n} min",
+ "cm.title": "REVENUE AS A LANDSCAPE",
+ "cm.now": "now",
+ "cm.top": "hilltop",
+ "cm.axisX": "advert minutes per hour",
+ "cm.axisY": "promo spend a week",
+ "sn.title": "ONE DIAL AT A TIME",
+ "sn.nudgeA": "+1 minute: +£{v}K",
+ "sn.nudgeP": "+£10K promo: +£{v}K",
+ "sn.axisX": "advert minutes per hour",
+ "sn.axisY": "promo spend a week",
+ "ga.title": "THE GRADIENT",
+ "ga.grad": "the gradient",
+ "ga.right": "contour line",
+ "ga.axisX": "advert minutes per hour",
+ "ga.axisY": "promo spend a week",
+ "cp.title": "STEP, RECOMPUTE, REPEAT",
+ "cp.top": "{a} min, £{p}K",
+ "cp.axisX": "advert minutes per hour",
+ "cp.axisY": "promo spend a week",
+ "ev.title": "TRAINING: THE SAME IDEA, DOWNHILL",
+ "ev.error": "the model's error",
+ "ev.weight": "one weight (of many)",
+ "ev.step": "step downhill",
+ "gt.title": "LOCAL, AND UNIT-DEPENDENT",
+ "gt.stuck": "a smaller hill",
+ "gt.tenK": "promo in £10K",
+ "gt.pounds": "promo in £",
+ "gt.axisX": "advert minutes per hour",
+ "gt.axisY": "promo spend a week",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A TV channel sets two dials: how many minutes of adverts to show each hour, and how much to spend promoting its new drama. Revenue depends on both. Right now it runs {ads} minutes and spends £{promo}K a week. Which way should it turn the dials?",
+  "emphasis": [
+   "Which way should it turn the dials?"
+  ]
+ },
+ "s2.label": "A landscape",
+ "s2.title": "A landscape",
+ "s2.highlight": "landscape",
+ "s2.c2": {
+  "say": "Think of revenue as a landscape. Each spot on the map is one choice of the two dials, and the height is the revenue it brings in. More adverts earn more per viewer, but too many drive viewers away, so somewhere there's a hilltop.",
+  "emphasis": [
+   "a landscape"
+  ]
+ },
+ "s3.label": "One dial at a time",
+ "s3.title": "One dial at a time",
+ "s3.highlight": "One dial",
+ "s3.c3": {
+  "say": "Nudge one dial and hold the other still. One more minute of adverts changes revenue by about £{dAds}K a week. Another ten thousand pounds of promotion changes it by about £{dPromo}K. Each of those is a partial derivative: the slope in one direction.",
+  "emphasis": [
+   "partial derivative"
+  ]
+ },
+ "s4.label": "The gradient",
+ "s4.title": "The gradient",
+ "s4.highlight": "gradient",
+ "s4.c4": {
+  "say": "Put the two slopes together and you get the gradient: an arrow pointing in the direction where revenue rises fastest. It always crosses the contour lines at right angles, and the steeper the hill, the longer the arrow.",
+  "emphasis": [
+   "rises fastest"
+  ]
+ },
+ "s5.label": "Following it",
+ "s5.title": "Following it",
+ "s5.highlight": "Following",
+ "s5.c5": {
+  "say": "Take a small step that way, work out the gradient again, and repeat. The path climbs towards the top, where the ground is flat and the gradient is zero. Here, that's about {bestAds} minutes of adverts and £{bestPromo}K of promotion.",
+  "emphasis": [
+   "the gradient is zero"
+  ]
+ },
+ "s6.label": "Why it matters",
+ "s6.title": "Why it matters",
+ "s6.highlight": "matters",
+ "s6.c6": {
+  "say": "Training a model is the same idea, turned upside down. The landscape is the model's error, with one dial for every weight, and the model steps against the gradient, downhill, to reduce the error.",
+  "emphasis": [
+   "against the gradient"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: the gradient only describes the ground right where you stand. It can lead you up a smaller hill and stop there. And it depends on units: measure promotion in pounds instead of tens of thousands, and the arrow points somewhere else.",
+  "emphasis": [
+   "right where you stand"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "The gradient: slopes in every direction",
+ "s8.i2": "It points uphill, fastest",
+ "s8.i3": "Its length shows the steepness",
+ "s8.i4": "Local, and it depends on units",
+ "s8.c8": {
+  "say": "Recap: a gradient is the set of slopes in every direction at once. It points the way up, fastest, and its length shows how steep the ground is. It's zero at the top, it only sees nearby, and it depends on your units.",
+  "emphasis": [
+   "it depends on your units"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Gradients, the intuition",
+ "s1.highlight": "Gradients",
+ "linkedin.post": "Which way is uphill?\n\nA TV channel sets two dials: minutes of adverts per hour, and promo spend for its new drama. Right now it runs 8 minutes and spends £30K a week. Which way should it turn the dials?\n\n→ Think of revenue as a landscape over the two dials, with contour lines like a walking map. Too many adverts drive viewers away, so there's a hilltop\n→ Nudge one dial at a time: one more advert minute adds about £25K a week; another £10K of promotion adds about £22K. Each is a partial derivative, the slope in one direction\n→ Together they make the gradient: an arrow pointing where revenue rises fastest, crossing the contour lines at right angles. Steeper ground, longer arrow\n→ Step, recompute, repeat, and the path reaches the top, where the gradient is zero: about 11 minutes and £60K\n→ Training a model is the same idea upside down: the landscape is the error, there's a dial for every weight, and the model steps downhill\n→ Watch out: the gradient is local (it can stop on a smaller hill), and it depends on units (measure promotion in pounds and the arrow swings round)\n\nIllustrative data: the revenue landscape is made up.\n\n#MachineLearning #DataScience #Calculus #Gradients #Optimisation #MLEngineering #Apprenticeship"
+}
