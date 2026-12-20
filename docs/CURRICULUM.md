@@ -24,6 +24,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 | 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
 | 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
+| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 📝 scripts with Alyzande for review · [batch-17-draft.md](scripts/batch-17-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -81,16 +82,31 @@ Code-along versions (type 2) and the companion application series are scheduled 
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
+**Sectors for the remaining topics (from batch 17):** favour industry: financial services, insurance, asset management and investment, banks, TV and media companies, the civil service, councils, hospitals (operations, not diagnosis) and real estate. Proposed pairing, each confirmed in its batch draft:
+
+| Topic | Proposed sector |
+|---|---|
+| Mean, median and spread | Real estate: house prices in a market town |
+| Sampling and the central limit theorem | Insurance: home insurance claim amounts |
+| Feature engineering | Mortgage lender: which applications complete |
+| Matrices as transformations | Asset management: funds turned into exposures |
+| Gradients, the intuition | TV company: tuning advert minutes and promo spend |
+| Hierarchical clustering | Hospital: grouping outpatient clinics by booking patterns |
+| Fine-tuning vs prompting | Media company: headlines in a house style |
+| ML pipelines, reproducibility and experiment tracking | Insurance: a monthly motor pricing model |
+| Deploying models: batch vs real-time | Investment platform: nightly reviews vs instant warnings |
+| UK GDPR and data protection for ML | Council: a model to target household support |
+
 **Scripts stand alone:** no references to other videos ("coming up in this series", "as we saw in…", "…again"). Viewers usually see a few scattered videos, not the series in order. Name an idea if it helps ("that's overfitting"), but don't point to another video. Applies from batch 6 onwards; finished videos are not redone.
 
 ## Topics
 
 *Maths and statistics foundations (10)*
-1. Mean, median and spread ○
+1. Mean, median and spread 📝 (batch 17)
 2. The normal distribution 🟡 (batch 9)
 3. Probability and Bayes' theorem 🟡
 4. Correlation vs causation ★ 🟡 (batch 10)
-5. Sampling and the central limit theorem ○
+5. Sampling and the central limit theorem 📝 (batch 17)
 6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ✅
 8. Vectors, dot products and distance ★ ✅
@@ -103,7 +119,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 13. Missing data 🟡 (batch 7)
 14. Encoding categories 🟡 (batch 8)
 15. Outliers ★ 🟡 (batch 15)
-16. Feature engineering ○
+16. Feature engineering 📝 (batch 17)
 17. Imbalanced classes 🟡 (batch 10)
 
 *Supervised learning (13)*
