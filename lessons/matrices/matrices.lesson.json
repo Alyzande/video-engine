@@ -1,0 +1,527 @@
+{
+  "id": "ml.maths.matrices",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "matrices": "data/generated/matrices.json"
+  },
+  "references": [
+    {
+      "title": "Strang, Introduction to Linear Algebra, 6th edition (2023), chapters 1–2 and 8",
+      "url": "https://math.mit.edu/~gs/linearalgebra/"
+    },
+    {
+      "title": "Deisenroth, Faisal and Ong, Mathematics for Machine Learning (2020), chapter 2",
+      "url": "https://mml-book.github.io/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "fundA": {
+              "ref": "$data:matrices.fundA",
+              "format": "int"
+            },
+            "fundB": {
+              "ref": "$data:matrices.fundB",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "Holdings",
+          "slot": "panel",
+          "props": {
+            "fundA": "$data:matrices.fundA",
+            "fundB": "$data:matrices.fundB",
+            "cardsT": 0,
+            "labels": {
+              "title": "$t:ho.title",
+              "growth": "$t:ho.growth",
+              "income": "$t:ho.income",
+              "shares": "$t:ho.shares",
+              "bonds": "$t:ho.bonds"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 1.5,
+          "tween": {
+            "cardsT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s1.c1",
+          "offset": 9.0,
+          "dur": 1.0,
+          "tween": {
+            "askT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "growthEq": {
+              "ref": "$data:matrices.growthEq",
+              "format": "percent0"
+            },
+            "growthBd": {
+              "ref": "$data:matrices.growthBd",
+              "format": "percent0"
+            },
+            "incomeEq": {
+              "ref": "$data:matrices.incomeEq",
+              "format": "percent0"
+            },
+            "incomeBd": {
+              "ref": "$data:matrices.incomeBd",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RecipeMatrix",
+          "slot": "panel",
+          "props": {
+            "M": "$data:matrices.M",
+            "barsT": 0,
+            "labels": {
+              "title": "$t:rm.title",
+              "growth": "$t:rm.growth",
+              "income": "$t:rm.income",
+              "shares": "$t:rm.shares",
+              "bonds": "$t:rm.bonds",
+              "matrix": "$t:rm.matrix"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 2.0,
+          "tween": {
+            "barsT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "matT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5,
+          "vars": {
+            "eq": {
+              "ref": "$data:matrices.eq",
+              "format": "int"
+            },
+            "bd": {
+              "ref": "$data:matrices.bd",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "v": {
+          "type": "MatVec",
+          "slot": "panel",
+          "props": {
+            "M": "$data:matrices.M",
+            "fundA": "$data:matrices.fundA",
+            "fundB": "$data:matrices.fundB",
+            "eq": "$data:matrices.eq",
+            "bd": "$data:matrices.bd",
+            "inT": 0,
+            "labels": {
+              "title": "$t:mv.title",
+              "row1": "$t:mv.row1",
+              "row2": "$t:mv.row2",
+              "shares": "$t:mv.shares",
+              "bonds": "$t:mv.bonds"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "v",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "inT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s3.c3",
+          "offset": 3.5,
+          "dur": 1.0,
+          "tween": {
+            "outT": 1
+          }
+        },
+        {
+          "target": "v",
+          "at": "s3.c3",
+          "offset": 8.5,
+          "dur": 1.0,
+          "tween": {
+            "rowT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GridMorph",
+          "slot": "panel",
+          "props": {
+            "M": "$data:matrices.M",
+            "fundA": "$data:matrices.fundA",
+            "fundB": "$data:matrices.fundB",
+            "gridT": 0,
+            "labels": {
+              "title": "$t:gm.title",
+              "e1": "$t:gm.e1",
+              "e2": "$t:gm.e2",
+              "client": "$t:gm.client"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "gridT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 4.0,
+          "dur": 3.0,
+          "tween": {
+            "morphT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "ChainMats",
+          "slot": "panel",
+          "props": {
+            "S": "$data:matrices.S",
+            "M": "$data:matrices.M",
+            "C": "$data:matrices.C",
+            "uk": "$data:matrices.uk",
+            "overseas": "$data:matrices.overseas",
+            "bonds3": "$data:matrices.bonds3",
+            "t1": 0,
+            "labels": {
+              "title": "$t:cm.title",
+              "split": "$t:cm.split",
+              "funds": "$t:cm.funds",
+              "combined": "$t:cm.combined",
+              "uk": "$t:cm.uk",
+              "overseas": "$t:cm.overseas",
+              "bonds": "$t:cm.bonds"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 2.5,
+          "dur": 1.0,
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s5.c5",
+          "offset": 8.5,
+          "dur": 1.5,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MlMatrices",
+          "slot": "panel",
+          "props": {
+            "dataT": 0,
+            "labels": {
+              "title": "$t:ml.title",
+              "data": "$t:ml.data",
+              "rows": "$t:ml.rows",
+              "cols": "$t:ml.cols",
+              "layer": "$t:ml.layer",
+              "weights": "$t:ml.weights"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s6.c6",
+          "offset": 3.2,
+          "dur": 1.0,
+          "tween": {
+            "dataT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s6.c6",
+          "offset": 7.5,
+          "dur": 1.0,
+          "tween": {
+            "layerT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "OrderShape",
+          "slot": "panel",
+          "props": {
+            "squareST": "$data:matrices.squareST",
+            "squareTS": "$data:matrices.squareTS",
+            "orderT": 0,
+            "labels": {
+              "title": "$t:os.title",
+              "st": "$t:os.st",
+              "ts": "$t:os.ts",
+              "shape": "$t:os.shape"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s7.c7",
+          "offset": 2.0,
+          "dur": 1.0,
+          "tween": {
+            "orderT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s7.c7",
+          "offset": 9.3,
+          "dur": 1.0,
+          "tween": {
+            "shapeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

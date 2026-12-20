@@ -125,6 +125,9 @@ import samplingLesson from "../lessons/sampling/sampling.lesson.json";
 import featuresData from "../data/generated/features.json";
 import featuresEn from "../i18n/en/features.json";
 import featuresLesson from "../lessons/features/features.lesson.json";
+import matricesData from "../data/generated/matrices.json";
+import matricesEn from "../i18n/en/matrices.json";
+import matricesLesson from "../lessons/matrices/matrices.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -402,6 +405,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: featuresLesson,
     data: { features: featuresData },
     strings: { en: featuresEn as Strings },
+  },
+  "ml.maths.matrices": {
+    lesson: matricesLesson,
+    data: { matrices: matricesData },
+    strings: { en: matricesEn as Strings },
   },
 };
 

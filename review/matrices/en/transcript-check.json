@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "An asset manager's client holds forty thousand pounds in a growth fund and twenty thousand pounds in an income fund. The risk team doesn't think in funds, though. It wants to know how much of the client's money is really in shares, and how much in bonds.",
+  "heard": "An asset manager's client holds £40,000 in a growth fund and £20,000 in an income fund. The risk team doesn't think in funds, though. It wants to know how much of the client's money is really in shares and how much in bonds,",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Each fund has a recipe. Every pound in the growth fund is eighty percent shares and twenty percent bonds; every pound in the income fund is thirty percent shares and seventy percent bonds. Write those recipes side by side, one column per fund, and you have a matrix.",
+  "heard": "Each fund has a recipe. Every pound in the growth fund is 80% shares and 20% bonds. Every pound in the income fund is 30% shares and 70% bonds. Write those recipes side-by-side, one column per fund, and you have a matrix.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Multiply the matrix by the client's holdings, and out comes a new list: thirty-eight thousand pounds in shares and twenty-two thousand pounds in bonds. Each row of the matrix takes a weighted sum of the inputs. The matrix is a machine that turns one list of numbers into another.",
+  "heard": "Multiply the matrix by the client's holdings, and out comes a new list, 38,000 pounds in shares and 22,000 pounds in bonds. Each row of the matrix takes a weighted sum of the inputs. The matrix is a machine that turns one list of numbers into another.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Picture every possible portfolio as a point on a grid. The matrix moves every point at once: it stretches and tilts the whole grid. Each column tells you where one unit of an input lands. That's why a matrix is called a linear transformation.",
+  "heard": "Picture every possible portfolio as a point on a grid. The matrix moves every point at once. It stretches and tilts the whole grid. Each column tells you where one unit of an input lands. That's why a matrix is called a linear transformation.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Transformations chain together. A second matrix could split shares into UK and overseas. Multiply the two matrices, and you get a single machine that goes straight from funds to UK shares, overseas shares and bonds.",
+  "heard": "Transformations chain together. A second matrix could split shares into UK and overseas. Multiply the two matrices, and you get a single machine that goes straight from funds to UK shares, overseas shares, and bonds.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Matrices are everywhere in machine learning. A dataset is a matrix: one row per example, one column per feature. A layer of a neural network is a matrix of weights, turning one list of numbers into the next.",
+  "heard": "Matrices are everywhere in machine learning. A data set is a matrix: one row per example, one column per feature. A layer of a neural network is a matrix of weights, turning one list of numbers into the next.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: order matters. Stretching then turning isn't the same as turning then stretching, so A times B usually differs from B times A. And the shapes must match: the matrix needs one column for every number you feed in.",
+  "heard": "Watch out, order matters. Stretching then turning isn't the same as turning then stretching, so a times b usually differs from b times a. And the shapes must match. The matrix needs one column for every number you feed in",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a matrix is a table of recipes. Multiplying it by a vector takes weighted sums, turning one list of numbers into another. Its columns show where each input lands, matrices chain by multiplying, and order matters.",
+  "heard": "Recap. A matrix is a table of recipes. Multiplying it by a vector takes weighted sums, turning one list of numbers into another. Its columns show where each input lands. Matrices chain by multiplying, and order matters.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

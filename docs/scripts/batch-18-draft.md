@@ -169,7 +169,15 @@ Sectors follow the preference for industry: asset management (client money turne
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: matrices as transformations; gradients, the intuition; hierarchical clustering.
+2. Sectors approved: asset management, a TV company, hospital operations.
+3. Data: simulated, with real calculations.
+4. Gradients: words only on screen (no ∂ or ∇ notation).
+5. Hierarchical clustering: linkage described in plain words only (no method names).
+
+## Original questions
 
 1. **Topics:** matrices as transformations; gradients, the intuition; hierarchical clustering. OK, or swap one?
 2. **Sectors:** asset management (funds turned into shares and bonds), a TV company (advert minutes and promo spend), hospital operations (grouping outpatient clinics by booking patterns). OK?

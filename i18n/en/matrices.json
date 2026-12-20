@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Matrices as transformations",
+ "lesson.titleHighlight": "Matrices",
+ "category": "Maths and statistics",
+ "thumb.title": "A matrix is a machine",
+ "thumb.highlight": "machine",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Read a matrix as a set of columns, each showing where one input lands.",
+ "obj.2": "Multiply a matrix by a vector as a set of weighted sums.",
+ "obj.3": "Chain transformations by multiplying matrices, and explain why order and shape matter.",
+ "stage.hook": "The question",
+ "stage.definition": "The matrix",
+ "stage.principle": "Matrix times vector",
+ "stage.mechanism": "A transformation",
+ "stage.configuration": "Chaining",
+ "stage.application": "Where you'll see it",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "ho.title": "A CLIENT'S PORTFOLIO",
+ "ho.growth": "growth fund",
+ "ho.income": "income fund",
+ "ho.shares": "in shares",
+ "ho.bonds": "in bonds",
+ "rm.title": "EACH FUND'S RECIPE",
+ "rm.growth": "growth",
+ "rm.income": "income",
+ "rm.shares": "shares",
+ "rm.bonds": "bonds",
+ "rm.matrix": "side by side: a matrix",
+ "mv.title": "MATRIX × HOLDINGS",
+ "mv.row1": "each row: a weighted sum",
+ "mv.row2": "the second row gives the bonds",
+ "mv.shares": "shares",
+ "mv.bonds": "bonds",
+ "gm.title": "EVERY PORTFOLIO MOVES AT ONCE",
+ "gm.e1": "£1 of growth",
+ "gm.e2": "£1 of income",
+ "gm.client": "the client",
+ "cm.title": "CHAINING TWO MACHINES",
+ "cm.split": "split shares",
+ "cm.funds": "funds",
+ "cm.combined": "one machine",
+ "cm.uk": "UK shares",
+ "cm.overseas": "overseas shares",
+ "cm.bonds": "bonds",
+ "ml.title": "MATRICES IN MACHINE LEARNING",
+ "ml.data": "a dataset",
+ "ml.rows": "rows: examples",
+ "ml.cols": "columns: features",
+ "ml.layer": "a network layer",
+ "ml.weights": "each line: one weight",
+ "os.title": "ORDER AND SHAPE",
+ "os.st": "stretch, then turn",
+ "os.ts": "turn, then stretch",
+ "os.shape": "3 columns,|2 numbers in",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "An asset manager's client holds £{fundA} in a growth fund and £{fundB} in an income fund. The risk team doesn't think in funds, though. It wants to know how much of the client's money is really in shares, and how much in bonds.",
+  "emphasis": [
+   "really in shares"
+  ]
+ },
+ "s2.label": "The matrix",
+ "s2.title": "The matrix",
+ "s2.highlight": "matrix",
+ "s2.c2": {
+  "say": "Each fund has a recipe. Every pound in the growth fund is {growthEq} shares and {growthBd} bonds; every pound in the income fund is {incomeEq} shares and {incomeBd} bonds. Write those recipes side by side, one column per fund, and you have a matrix.",
+  "emphasis": [
+   "you have a matrix"
+  ]
+ },
+ "s3.label": "Matrix times vector",
+ "s3.title": "Matrix times vector",
+ "s3.highlight": "times",
+ "s3.c3": {
+  "say": "Multiply the matrix by the client's holdings, and out comes a new list: £{eq} in shares and £{bd} in bonds. Each row of the matrix takes a weighted sum of the inputs. The matrix is a machine that turns one list of numbers into another.",
+  "emphasis": [
+   "a machine"
+  ]
+ },
+ "s4.label": "A transformation",
+ "s4.title": "A transformation of space",
+ "s4.highlight": "transformation",
+ "s4.c4": {
+  "say": "Picture every possible portfolio as a point on a grid. The matrix moves every point at once: it stretches and tilts the whole grid. Each column tells you where one unit of an input lands. That's why a matrix is called a linear transformation.",
+  "emphasis": [
+   "linear transformation"
+  ]
+ },
+ "s5.label": "Chaining",
+ "s5.title": "Chaining",
+ "s5.highlight": "Chaining",
+ "s5.c5": {
+  "say": "Transformations chain together. A second matrix could split shares into UK and overseas. Multiply the two matrices, and you get a single machine that goes straight from funds to UK shares, overseas shares and bonds.",
+  "emphasis": [
+   "a single machine"
+  ]
+ },
+ "s6.label": "Where you'll see it",
+ "s6.title": "Where you'll see it",
+ "s6.highlight": "see it",
+ "s6.c6": {
+  "say": "Matrices are everywhere in machine learning. A dataset is a matrix: one row per example, one column per feature. A layer of a neural network is a matrix of weights, turning one list of numbers into the next.",
+  "emphasis": [
+   "everywhere"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: order matters. Stretching then turning isn't the same as turning then stretching, so A times B usually differs from B times A. And the shapes must match: the matrix needs one column for every number you feed in.",
+  "emphasis": [
+   "order matters"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "A matrix is a table of recipes",
+ "s8.i2": "Matrix × vector: weighted sums",
+ "s8.i3": "Columns show where each input lands",
+ "s8.i4": "Chain by multiplying; order matters",
+ "s8.c8": {
+  "say": "Recap: a matrix is a table of recipes. Multiplying it by a vector takes weighted sums, turning one list of numbers into another. Its columns show where each input lands, matrices chain by multiplying, and order matters.",
+  "emphasis": [
+   "order matters"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Matrices as transformations",
+ "s1.highlight": "Matrices",
+ "linkedin.post": "A matrix is a machine\n\nAn asset manager's client holds £40,000 in a growth fund and £20,000 in an income fund. The risk team wants to know how much is really in shares, and how much in bonds.\n\n→ Each fund has a recipe: growth is 80% shares and 20% bonds, income is 30% shares and 70% bonds. Side by side, one column per fund, that's a matrix\n→ Matrix × holdings = £38,000 in shares and £22,000 in bonds. Each row takes a weighted sum of the inputs\n→ Geometrically, a matrix moves every point of a grid at once: it stretches and tilts space. Each column shows where one unit of an input lands. That's a linear transformation\n→ Matrices chain: multiply a \"split shares into UK and overseas\" matrix by the fund matrix, and one machine goes straight from funds to UK shares (£15,200), overseas shares (£22,800) and bonds\n→ In machine learning, a dataset is a matrix (rows are examples, columns are features) and a neural network layer is a matrix of weights\n→ Watch out: order matters (A × B usually differs from B × A), and shapes must match: one column for every number you feed in\n\nIllustrative data: the client and fund mixes are made up.\n\n#MachineLearning #DataScience #LinearAlgebra #Matrices #AssetManagement #MLEngineering #Apprenticeship"
+}
