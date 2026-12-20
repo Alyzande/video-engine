@@ -1,0 +1,169 @@
+1
+00:00:00,267 --> 00:00:05,467
+An investment platform has a model that
+spots customers taking on more risk than
+
+2
+00:00:05,467 --> 00:00:06,167
+suits them.
+
+3
+00:00:06,167 --> 00:00:10,200
+It wants to use it twice: to
+review every portfolio overnight,
+
+4
+00:00:10,200 --> 00:00:14,833
+and to warn a customer the moment
+they're about to place a risky trade.
+
+5
+00:00:14,833 --> 00:00:18,633
+Same model, two very
+different ways to deploy it.
+
+6
+00:00:19,400 --> 00:00:23,500
+Batch deployment scores everyone
+on a schedule. Each night,
+
+7
+00:00:23,500 --> 00:00:28,933
+the platform runs the model over all
+420,000 customers in about 17 minutes and
+
+8
+00:00:28,933 --> 00:00:30,267
+stores the results.
+
+9
+00:00:30,267 --> 00:00:33,600
+In the morning, the team
+works through the list.
+
+10
+00:00:33,600 --> 00:00:36,767
+It's simple, cheap and easy to check.
+
+11
+00:00:37,933 --> 00:00:41,300
+Real-time deployment
+scores one case on request.
+
+12
+00:00:41,300 --> 00:00:46,567
+When a customer taps "buy", the app
+asks the model and waits for an answer.
+
+13
+00:00:46,567 --> 00:00:50,900
+It has to come back fast: the
+budget here is 200 milliseconds,
+
+14
+00:00:50,900 --> 00:00:53,667
+so the customer barely notices.
+
+15
+00:00:55,133 --> 00:00:58,433
+Batch results are only as
+fresh as last night's run,
+
+16
+00:00:58,433 --> 00:01:02,233
+but the system is simple and a
+failed run can just be rerun.
+
+17
+00:01:02,233 --> 00:01:06,800
+Real-time is always up to date, but
+the service must be running all day,
+
+18
+00:01:06,800 --> 00:01:10,967
+answer quickly every time,
+and have a plan when it can't.
+
+19
+00:01:12,433 --> 00:01:16,300
+For real-time, look at the
+slow requests, not the average.
+
+20
+00:01:16,300 --> 00:01:21,167
+Here, ninety-five in every hundred
+answers arrive within 61 milliseconds,
+
+21
+00:01:21,167 --> 00:01:22,300
+under the budget.
+
+22
+00:01:22,300 --> 00:01:28,133
+The features matter too: anything the
+model needs must be available instantly.
+
+23
+00:01:29,600 --> 00:01:31,167
+Many systems mix the two.
+
+24
+00:01:31,167 --> 00:01:35,267
+Slow-to-build features, like a
+customer's year of trading history,
+
+25
+00:01:35,267 --> 00:01:36,700
+are computed overnight.
+
+26
+00:01:36,700 --> 00:01:40,200
+The live request adds only
+what's new, the trade itself,
+
+27
+00:01:40,200 --> 00:01:43,467
+so the answer is both
+quick and up to date.
+
+28
+00:01:44,933 --> 00:01:48,367
+Watch out: plan for the
+moments the model can't answer,
+
+29
+00:01:48,367 --> 00:01:50,633
+with a simple fallback rule instead.
+
+30
+00:01:50,633 --> 00:01:53,200
+Version every model so you can roll back.
+
+31
+00:01:53,200 --> 00:01:58,733
+And compute features the same way in the
+overnight run and in the live service.
+
+32
+00:02:00,200 --> 00:02:05,633
+Recap: batch scores everyone on a
+schedule: simple, cheap, a little stale.
+
+33
+00:02:05,633 --> 00:02:10,467
+Real-time scores each case on
+request: fresh, but fast, always on,
+
+34
+00:02:10,467 --> 00:02:11,800
+and harder to run.
+
+35
+00:02:11,800 --> 00:02:17,367
+Watch the slow tail, have a fallback,
+and mix the two where it helps.
+
+36
+00:02:17,367 --> 00:02:20,667
+Follow for more machine
+learning, visualised.

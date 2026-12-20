@@ -1,0 +1,564 @@
+{
+  "id": "ml.production.deploying",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "deploying": "data/generated/deploying.json"
+  },
+  "references": [
+    {
+      "title": "Huyen, Designing Machine Learning Systems (O'Reilly, 2022), chapter 7: Model deployment and prediction service",
+      "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/"
+    },
+    {
+      "title": "Google Cloud: MLOps, continuous delivery and automation pipelines in machine learning",
+      "url": "https://cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning"
+    },
+    {
+      "title": "FastAPI documentation",
+      "url": "https://fastapi.tiangolo.com/"
+    },
+    {
+      "title": "Dean and Barroso, The Tail at Scale (Communications of the ACM, 2013)",
+      "url": "https://research.google/pubs/the-tail-at-scale/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "u": {
+          "type": "TwoUses",
+          "slot": "panel",
+          "props": {
+            "nCustomers": "$data:deploying.nCustomers",
+            "modelT": 0,
+            "labels": {
+              "title": "$t:tu.title",
+              "model": "$t:tu.model",
+              "night": "$t:tu.night",
+              "nightBody": "$t:tu.nightBody",
+              "now": "$t:tu.now",
+              "nowBody": "$t:tu.nowBody"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "u",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "modelT": 1
+          }
+        },
+        {
+          "target": "u",
+          "at": "s1.c1",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "nightT": 1
+          }
+        },
+        {
+          "target": "u",
+          "at": "s1.c1",
+          "offset": 13.5,
+          "dur": 1.0,
+          "tween": {
+            "nowT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "nCustomers": {
+              "ref": "$data:deploying.nCustomers",
+              "format": "int"
+            },
+            "batchMins": {
+              "ref": "$data:deploying.batchMins",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BatchRun",
+          "slot": "panel",
+          "props": {
+            "nCustomers": "$data:deploying.nCustomers",
+            "nChunks": "$data:deploying.nChunks",
+            "chunkCum": "$data:deploying.chunkCum",
+            "nFlagged": "$data:deploying.nFlagged",
+            "topRisk": "$data:deploying.topRisk",
+            "labels": {
+              "title": "$t:br.title",
+              "start": "$t:br.start",
+              "progress": "$t:br.progress",
+              "list": "$t:br.list",
+              "rank": "$t:br.rank",
+              "score": "$t:br.score"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s2.c2",
+          "offset": 3.5,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "runT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s2.c2",
+          "offset": 11.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "listT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5,
+          "vars": {
+            "budget": {
+              "ref": "$data:deploying.budget",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "LiveCall",
+          "slot": "panel",
+          "props": {
+            "parts": "$data:deploying.parts",
+            "budget": "$data:deploying.budget",
+            "flowT": 0,
+            "labels": {
+              "title": "$t:lc.title",
+              "app": "$t:lc.app",
+              "tap": "$t:lc.tap",
+              "service": "$t:lc.service",
+              "store": "$t:lc.store",
+              "network": "$t:lc.network",
+              "lookup": "$t:lc.lookup",
+              "model": "$t:lc.model",
+              "warning": "$t:lc.warning",
+              "budget": "$t:lc.budget",
+              "total": "$t:lc.total"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s3.c3",
+          "offset": 3.5,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "flowT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s3.c3",
+          "offset": 10.5,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "barT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "DeployTable",
+          "slot": "panel",
+          "props": {
+            "rowsT": 0,
+            "labels": {
+              "title": "$t:dt.title",
+              "batch": "$t:dt.batch",
+              "live": "$t:dt.live",
+              "r1": "$t:dt.r1",
+              "r1b": "$t:dt.r1b",
+              "r1l": "$t:dt.r1l",
+              "r2": "$t:dt.r2",
+              "r2b": "$t:dt.r2b",
+              "r2l": "$t:dt.r2l",
+              "r3": "$t:dt.r3",
+              "r3b": "$t:dt.r3b",
+              "r3l": "$t:dt.r3l",
+              "r4": "$t:dt.r4",
+              "r4b": "$t:dt.r4b",
+              "r4l": "$t:dt.r4l",
+              "r5": "$t:dt.r5",
+              "r5b": "$t:dt.r5b",
+              "r5l": "$t:dt.r5l"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 14.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "p95": {
+              "ref": "$data:deploying.p95",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "LatencyHist",
+          "slot": "panel",
+          "props": {
+            "hist": "$data:deploying.hist",
+            "lat": "$data:deploying.lat",
+            "budget": "$data:deploying.budget",
+            "binMs": "$data:deploying.config.binMs",
+            "nRequests": "$data:deploying.config.nRequests",
+            "histT": 0,
+            "labels": {
+              "title": "$t:lh.title",
+              "axis": "$t:lh.axis",
+              "mean": "$t:lh.mean",
+              "p95": "$t:lh.p95",
+              "budget": "$t:lh.budget",
+              "over": "$t:lh.over"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "histT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 3.5,
+          "dur": 1.0,
+          "tween": {
+            "meanT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "p95T": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 9.5,
+          "dur": 1.0,
+          "tween": {
+            "overT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MixFeatures",
+          "slot": "panel",
+          "props": {
+            "lat": "$data:deploying.lat",
+            "heavy": "$data:deploying.heavy",
+            "budget": "$data:deploying.budget",
+            "flowT": 0,
+            "labels": {
+              "title": "$t:mf.title",
+              "night": "$t:mf.night",
+              "nightBody": "$t:mf.nightBody",
+              "store": "$t:mf.store",
+              "live": "$t:mf.live",
+              "liveBody": "$t:mf.liveBody",
+              "p95": "$t:mf.p95",
+              "liveHeavy": "$t:mf.liveHeavy",
+              "mixed": "$t:mf.mixed",
+              "over": "$t:mf.over"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s6.c6",
+          "offset": 2.0,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "flowT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s6.c6",
+          "offset": 9.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FallbackPlan",
+          "slot": "panel",
+          "props": {
+            "lat": "$data:deploying.lat",
+            "budget": "$data:deploying.budget",
+            "t1": 0,
+            "labels": {
+              "title": "$t:fp.title",
+              "fallback": "$t:fp.fallback",
+              "fallbackBody": "$t:fp.fallbackBody",
+              "versions": "$t:fp.versions",
+              "v1": "$t:fp.v1",
+              "v2": "$t:fp.v2",
+              "back": "$t:fp.back",
+              "same": "$t:fp.same",
+              "sameBody": "$t:fp.sameBody"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c7",
+          "offset": 9.0,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

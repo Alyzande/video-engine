@@ -134,12 +134,15 @@ import gradientsLesson from "../lessons/gradients/gradients.lesson.json";
 import hclustData from "../data/generated/hclust.json";
 import finetuneData from "../data/generated/finetune.json";
 import pipelinesData from "../data/generated/pipelines.json";
+import deployingData from "../data/generated/deploying.json";
 import hclustEn from "../i18n/en/hclust.json";
 import finetuneEn from "../i18n/en/finetune.json";
 import pipelinesEn from "../i18n/en/pipelines.json";
+import deployingEn from "../i18n/en/deploying.json";
 import hclustLesson from "../lessons/hclust/hclust.lesson.json";
 import finetuneLesson from "../lessons/finetune/finetune.lesson.json";
 import pipelinesLesson from "../lessons/pipelines/pipelines.lesson.json";
+import deployingLesson from "../lessons/deploying/deploying.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -442,6 +445,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: pipelinesLesson,
     data: { pipelines: pipelinesData },
     strings: { en: pipelinesEn as Strings },
+  },
+  "ml.production.deploying": {
+    lesson: deployingLesson,
+    data: { deploying: deployingData },
+    strings: { en: deployingEn as Strings },
   },
 };
 

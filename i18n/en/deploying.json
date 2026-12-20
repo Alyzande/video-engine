@@ -1,0 +1,172 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Deploying models: batch vs real-time",
+ "lesson.titleHighlight": "batch vs real-time",
+ "category": "ML in production",
+ "thumb.title": "Tonight, or right now?",
+ "thumb.highlight": "right now",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe batch deployment: scoring everyone on a schedule and storing the results.",
+ "obj.2": "Describe real-time deployment: a model service answering each request within a time budget.",
+ "obj.3": "Weigh the trade-offs, read tail latency, and plan fallbacks, versions and shared feature code.",
+ "stage.hook": "The question",
+ "stage.definition": "Batch",
+ "stage.principle": "Real-time",
+ "stage.mechanism": "The trade-offs",
+ "stage.configuration": "Latency",
+ "stage.application": "Mixing both",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "tu.title": "AN INVESTMENT PLATFORM",
+ "tu.model": "RISK MODEL",
+ "tu.night": "Every night",
+ "tu.nightBody": "review all {n} portfolios",
+ "tu.now": "Right now",
+ "tu.nowBody": "warn before a risky trade",
+ "br.title": "BATCH: EVERYONE, OVERNIGHT",
+ "br.start": "{n} customers · scheduled by Airflow",
+ "br.progress": "{d} scored · {m} min",
+ "br.list": "Morning list: {f} flagged",
+ "br.rank": "highest risk first",
+ "br.score": "risk score",
+ "lc.title": "REAL-TIME: ONE REQUEST",
+ "lc.app": "App",
+ "lc.service": "FastAPI service",
+ "lc.store": "Feature store",
+ "lc.tap": "tap \"buy\"",
+ "lc.network": "network",
+ "lc.lookup": "features",
+ "lc.model": "model",
+ "lc.warning": "warning",
+ "lc.budget": "time budget: {b} ms",
+ "lc.total": "typical: {t} ms",
+ "dt.title": "THE TRADE-OFFS",
+ "dt.batch": "Batch",
+ "dt.live": "Real-time",
+ "dt.r1": "Freshness",
+ "dt.r1b": "last night",
+ "dt.r1l": "up to the second",
+ "dt.r2": "Speed needed",
+ "dt.r2b": "minutes",
+ "dt.r2l": "milliseconds",
+ "dt.r3": "Running",
+ "dt.r3b": "once a night",
+ "dt.r3l": "all day",
+ "dt.r4": "Complexity",
+ "dt.r4b": "simple",
+ "dt.r4l": "harder",
+ "dt.r5": "If it fails",
+ "dt.r5b": "run it again",
+ "dt.r5l": "needs a plan",
+ "lh.title": "20,000 LIVE REQUESTS",
+ "lh.axis": "response time (ms)",
+ "lh.mean": "average: {v} ms",
+ "lh.p95": "95 in 100: {v} ms",
+ "lh.budget": "budget: {v} ms",
+ "lh.over": "{n} of {t} over budget",
+ "mf.title": "MIX THE TWO",
+ "mf.night": "Overnight",
+ "mf.nightBody": "a year of trading history, summarised",
+ "mf.live": "Live",
+ "mf.liveBody": "just the trade itself",
+ "mf.store": "feature store",
+ "mf.p95": "95 in 100 answers within…",
+ "mf.liveHeavy": "history computed on every request",
+ "mf.mixed": "history from last night",
+ "mf.over": "{v} over budget",
+ "fp.title": "PLAN FOR FAILURE",
+ "fp.fallback": "No answer in {b} ms?",
+ "fp.fallbackBody": "Show a standard warning by rule instead. Here, {v} of requests.",
+ "fp.versions": "Version every model (MLflow registry)",
+ "fp.v1": "v7",
+ "fp.v2": "v8",
+ "fp.back": "roll back",
+ "fp.same": "One feature code",
+ "fp.sameBody": "The same feature code in the overnight run and in the live service.",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "An investment platform has a model that spots customers taking on more risk than suits them. It wants to use it twice: to review every portfolio overnight, and to warn a customer the moment they're about to place a risky trade. Same model, two very different ways to deploy it.",
+  "emphasis": [
+   "two very different ways"
+  ]
+ },
+ "s2.label": "Batch",
+ "s2.title": "Batch",
+ "s2.highlight": "Batch",
+ "s2.c2": {
+  "say": "Batch deployment scores everyone on a schedule. Each night, the platform runs the model over all {nCustomers} customers in about {batchMins} minutes and stores the results. In the morning, the team works through the list. It's simple, cheap and easy to check.",
+  "emphasis": [
+   "scores everyone on a schedule"
+  ]
+ },
+ "s3.label": "Real-time",
+ "s3.title": "Real-time",
+ "s3.highlight": "Real-time",
+ "s3.c3": {
+  "say": "Real-time deployment scores one case on request. When a customer taps \"buy\", the app asks the model and waits for an answer. It has to come back fast: the budget here is {budget} milliseconds, so the customer barely notices.",
+  "emphasis": [
+   "scores one case on request"
+  ]
+ },
+ "s4.label": "The trade-offs",
+ "s4.title": "The trade-offs",
+ "s4.highlight": "trade-offs",
+ "s4.c4": {
+  "say": "Batch results are only as fresh as last night's run, but the system is simple and a failed run can just be rerun. Real-time is always up to date, but the service must be running all day, answer quickly every time, and have a plan when it can't.",
+  "emphasis": [
+   "have a plan when it can't"
+  ]
+ },
+ "s5.label": "Latency",
+ "s5.title": "Latency",
+ "s5.highlight": "Latency",
+ "s5.c5": {
+  "say": "For real-time, look at the slow requests, not the average. Here, ninety-five in every hundred answers arrive within {p95} milliseconds, under the budget. The features matter too: anything the model needs must be available instantly.",
+  "emphasis": [
+   "the slow requests"
+  ]
+ },
+ "s6.label": "Mixing both",
+ "s6.title": "Mixing both",
+ "s6.highlight": "Mixing",
+ "s6.c6": {
+  "say": "Many systems mix the two. Slow-to-build features, like a customer's year of trading history, are computed overnight. The live request adds only what's new, the trade itself, so the answer is both quick and up to date.",
+  "emphasis": [
+   "both quick and up to date"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: plan for the moments the model can't answer, with a simple fallback rule instead. Version every model so you can roll back. And compute features the same way in the overnight run and in the live service.",
+  "emphasis": [
+   "a simple fallback rule"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Batch: everyone, on a schedule",
+ "s8.i2": "Real-time: each case, on request",
+ "s8.i3": "Watch the slow tail; have a fallback",
+ "s8.i4": "Mix the two where it helps",
+ "s8.c8": {
+  "say": "Recap: batch scores everyone on a schedule: simple, cheap, a little stale. Real-time scores each case on request: fresh, but fast, always on, and harder to run. Watch the slow tail, have a fallback, and mix the two where it helps.",
+  "emphasis": [
+   "Watch the slow tail"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Deploying models: batch vs real-time",
+ "s1.highlight": "batch vs real-time",
+ "linkedin.post": "Tonight, or right now?\n\nAn investment platform has a model that spots customers taking on more risk than suits them. It wants to use it twice: to review every portfolio overnight, and to warn a customer the moment they're about to place a risky trade.\n\n→ Batch: score everyone on a schedule. Here, 420,000 customers in about 17 minutes each night, with a list ready for the morning. Simple, cheap, easy to check, a little stale\n→ Real-time: a model service (for example, built with FastAPI) scores each trade on request, within a 200 ms budget. Fresh, but it must run all day and answer fast every time\n→ Look at the slow tail, not the average: the average answer takes 42 ms, and 95 in 100 arrive within 61 ms\n→ Mix the two: compute heavy features, like a year of trading history, overnight. Computed on every request instead, 95 in 100 answers take up to 310 ms and 39% miss the budget\n→ Watch out: have a fallback rule for when the model can't answer in time (0.2% of requests here), version every model so you can roll back, and use the same feature code overnight and live\n\nIllustrative data: the run times, risk scores and response times are simulated; the percentiles are calculated from them.\n\n#MachineLearning #MLOps #ModelDeployment #FinancialServices #Investing #MLEngineering #Apprenticeship"
+}

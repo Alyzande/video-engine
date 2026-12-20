@@ -1,0 +1,43 @@
+{
+ "lesson": "ml.production.deploying",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "An investment platform has a model that spots customers taking on more risk than suits them. It wants to use it twice: to review every portfolio overnight, and to warn a customer the moment they're about to place a risky trade. Same model, two very different ways to deploy it."
+  },
+  {
+   "id": "s2.c2",
+   "text": "Batch deployment scores everyone on a schedule. Each night, the platform runs the model over all four hundred and twenty thousand customers in about seventeen minutes and stores the results. In the morning, the team works through the list. It's simple, cheap and easy to check."
+  },
+  {
+   "id": "s3.c3",
+   "text": "Real-time deployment scores one case on request. When a customer taps \"buy\", the app asks the model and waits for an answer. It has to come back fast: the budget here is two hundred milliseconds, so the customer barely notices."
+  },
+  {
+   "id": "s4.c4",
+   "text": "Batch results are only as fresh as last night's run, but the system is simple and a failed run can just be rerun. Real-time is always up to date, but the service must be running all day, answer quickly every time, and have a plan when it can't."
+  },
+  {
+   "id": "s5.c5",
+   "text": "For real-time, look at the slow requests, not the average. Here, ninety-five in every hundred answers arrive within sixty-one milliseconds, under the budget. The features matter too: anything the model needs must be available instantly."
+  },
+  {
+   "id": "s6.c6",
+   "text": "Many systems mix the two. Slow-to-build features, like a customer's year of trading history, are computed overnight. The live request adds only what's new, the trade itself, so the answer is both quick and up to date."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out: plan for the moments the model can't answer, with a simple fallback rule instead. Version every model so you can roll back. And compute features the same way in the overnight run and in the live service."
+  },
+  {
+   "id": "s8.c8",
+   "text": "Recap: batch scores everyone on a schedule: simple, cheap, a little stale. Real-time scores each case on request: fresh, but fast, always on, and harder to run. Watch the slow tail, have a fallback, and mix the two where it helps."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
