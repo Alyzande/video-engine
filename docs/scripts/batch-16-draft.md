@@ -169,7 +169,15 @@ New sectors this batch, to keep the range wide: a florist (Valentine's Day bouqu
 
 ---
 
-## Questions for review
+## Decisions (review)
+
+1. Topics approved: loss functions, vectors and distance, probability and Bayes' theorem.
+2. Sectors approved: florist (Valentine's Day bouquets), independent bookshop (recommendations), chocolate maker (quality camera).
+3. Data: simulated, with real calculations.
+4. Loss functions: keep the log-loss scene.
+5. Bayes: show the written formula in scene 5.
+
+## Original questions
 
 1. **Topics:** loss functions, vectors and distance, and Bayes' theorem. Happy with these three, or swap one (for example hierarchical clustering, feature engineering or fine-tuning vs prompting)?
 2. **Sectors:** a florist (Valentine's Day bouquets), an independent bookshop (recommendations), and a chocolate maker (a quality camera). OK?
