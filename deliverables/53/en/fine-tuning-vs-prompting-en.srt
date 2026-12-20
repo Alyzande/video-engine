@@ -1,0 +1,163 @@
+1
+00:00:00,267 --> 00:00:05,633
+A media company wants a language model
+to suggest headlines in its house style:
+
+2
+00:00:05,633 --> 00:00:08,500
+short, active, no puns on serious stories.
+
+3
+00:00:08,500 --> 00:00:14,067
+Out of the box, the model's headlines are
+accurate but don't sound like the paper.
+
+4
+00:00:14,067 --> 00:00:18,633
+Should the team tell the model
+what it wants, or teach it?
+
+5
+00:00:19,400 --> 00:00:20,867
+Prompting means telling.
+
+6
+00:00:20,867 --> 00:00:25,433
+You put instructions in the request
+itself: the style rules, the audience,
+
+7
+00:00:25,433 --> 00:00:26,100
+the length.
+
+8
+00:00:26,100 --> 00:00:28,567
+The model's weights don't change at all.
+
+9
+00:00:28,567 --> 00:00:32,400
+It's quick to try, and you
+can change it in minutes.
+
+10
+00:00:33,567 --> 00:00:36,100
+Showing works better than describing.
+
+11
+00:00:36,100 --> 00:00:40,267
+Add a handful of the paper's
+best past headlines as examples,
+
+12
+00:00:40,267 --> 00:00:42,667
+and the model picks up the pattern.
+
+13
+00:00:42,667 --> 00:00:48,567
+Editors accept 61% of these suggestions,
+against 38% with instructions alone.
+
+14
+00:00:50,033 --> 00:00:51,900
+Fine-tuning means teaching.
+
+15
+00:00:51,900 --> 00:00:56,167
+You train the model further on
+thousands of your own examples,
+
+16
+00:00:56,167 --> 00:00:58,567
+an article and the headline it got.
+
+17
+00:00:58,567 --> 00:01:04,067
+Its weights change, so the house style
+is built in, and the prompt can be short.
+
+18
+00:01:04,067 --> 00:01:06,400
+Here, editors accept 78%.
+
+19
+00:01:07,867 --> 00:01:09,133
+Each has a cost.
+
+20
+00:01:09,133 --> 00:01:13,433
+Prompting needs no training
+data and changes instantly,
+
+21
+00:01:13,433 --> 00:01:16,867
+but long prompts cost
+more on every request.
+
+22
+00:01:16,867 --> 00:01:21,967
+Fine-tuning needs thousands of
+clean examples and a training run,
+
+23
+00:01:21,967 --> 00:01:26,000
+and every style change
+means training again.
+
+24
+00:01:27,467 --> 00:01:30,767
+Start with prompting and
+examples; often that's enough.
+
+25
+00:01:30,767 --> 00:01:34,933
+Fine-tune when you need a consistent
+style or format, at high volume,
+
+26
+00:01:34,933 --> 00:01:36,867
+and prompts can't get you there.
+
+27
+00:01:36,867 --> 00:01:39,767
+And if the model needs
+facts, like today's news,
+
+28
+00:01:39,767 --> 00:01:43,233
+look them up and put them
+in the prompt instead.
+
+29
+00:01:44,400 --> 00:01:48,833
+Watch out: fine-tuning teaches style
+and habits, not reliable facts.
+
+30
+00:01:48,833 --> 00:01:53,900
+It copies whatever is in the examples,
+mistakes included, so clean them first.
+
+31
+00:01:53,900 --> 00:01:59,467
+And whichever you choose, keep humans
+checking before anything is published.
+
+32
+00:02:00,933 --> 00:02:06,267
+Recap: prompting tells the model what
+you want, and changes nothing inside it.
+
+33
+00:02:06,267 --> 00:02:10,833
+Fine-tuning teaches it from your
+examples, and changes its weights.
+
+34
+00:02:10,833 --> 00:02:16,833
+Try prompts and examples first, fine-tune
+for style at scale, and look facts up.
+
+35
+00:02:16,833 --> 00:02:19,800
+Follow for more machine
+learning, visualised.

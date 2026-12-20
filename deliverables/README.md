@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 52 of 60 made (1–3 posted, 27, 42, 44, 45 and 50 approved, 4–26, 28–41, 43, 46–49, 51 and 52 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 53 of 60 made (1–3 posted, 27, 42, 44, 45 and 50 approved, 4–26, 28–41, 43, 46–49, 51–53 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -66,3 +66,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 50 | Matrices as transformations | ✅ [50/en](50/en) (approved) | | | |
 | 51 | Gradients, the intuition | 🟡 [51/en](51/en) (awaiting review) | | | |
 | 52 | Hierarchical clustering | 🟡 [52/en](52/en) (awaiting review) | | | |
+| 53 | Fine-tuning vs prompting | 🟡 [53/en](53/en) (awaiting review) | | | |

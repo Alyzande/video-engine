@@ -59,6 +59,7 @@ import { LeakTrap, MortTable, OtherMoves, QuietGap, RatioCards, RawToNew, ScoreL
 import { ChainMats, GridMorph, Holdings, MatVec, MlMatrices, OrderShape, RecipeMatrix } from "../components/charts/MatParts";
 import { ClimbPath, ContourMap, ErrorValley, GradArrow, GradTraps, SlopeNudge, TvDials } from "../components/charts/GradParts";
 import { ClinicCards, ClinicMerges, ClinicTree, FamilyProfiles, LinkageTrees, ScaleFirst } from "../components/charts/HclustParts";
+import { StyleGap, PromptCard, FewShotCard, FineTuneFlow, TradeTable, WhichPath, BadExamples } from "../components/charts/TuneParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -326,6 +327,13 @@ export const REGISTRY: Record<string, Renderer> = {
   FamilyProfiles: (p, c) => <FamilyProfiles {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   LinkageTrees: (p, c) => <LinkageTrees {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleFirst: (p, c) => <ScaleFirst {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  StyleGap: (p, c) => <StyleGap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PromptCard: (p, c) => <PromptCard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  FewShotCard: (p, c) => <FewShotCard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  FineTuneFlow: (p, c) => <FineTuneFlow {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TradeTable: (p, c) => <TradeTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  WhichPath: (p, c) => <WhichPath {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BadExamples: (p, c) => <BadExamples {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BaseRate: (p, c) => <BaseRate {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

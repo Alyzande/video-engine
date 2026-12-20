@@ -132,8 +132,11 @@ import gradientsData from "../data/generated/gradients.json";
 import gradientsEn from "../i18n/en/gradients.json";
 import gradientsLesson from "../lessons/gradients/gradients.lesson.json";
 import hclustData from "../data/generated/hclust.json";
+import finetuneData from "../data/generated/finetune.json";
 import hclustEn from "../i18n/en/hclust.json";
+import finetuneEn from "../i18n/en/finetune.json";
 import hclustLesson from "../lessons/hclust/hclust.lesson.json";
+import finetuneLesson from "../lessons/finetune/finetune.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -426,6 +429,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: hclustLesson,
     data: { hclust: hclustData },
     strings: { en: hclustEn as Strings },
+  },
+  "ml.llm.finetune": {
+    lesson: finetuneLesson,
+    data: { finetune: finetuneData },
+    strings: { en: finetuneEn as Strings },
   },
 };
 

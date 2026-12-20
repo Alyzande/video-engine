@@ -172,7 +172,15 @@ Sectors follow the preference for industry:
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: fine-tuning vs prompting; ML pipelines, reproducibility and experiment tracking; deploying models, batch vs real-time.
+2. Sectors approved: a media company, an insurer, an investment platform.
+3. Data: simulated, with real calculations where there's something to calculate.
+4. Fine-tuning: keep the editor acceptance rates as illustrative figures, labelled as illustrative in the post.
+5. Tools named on screen: MLflow (experiment tracking and model registry), DVC (data versions), Git (code), Docker (environment), Airflow (scheduling), FastAPI (a model web service).
+
+## Original questions
 
 1. **Topics:** fine-tuning vs prompting; ML pipelines, reproducibility and experiment tracking; deploying models, batch vs real-time. OK, or swap one?
 2. **Sectors:** a media company (headlines in its house style), an insurer (monthly motor pricing), an investment platform (nightly reviews and instant trade warnings). OK?

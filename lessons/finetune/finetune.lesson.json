@@ -1,0 +1,579 @@
+{
+  "id": "ml.llm.finetune",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "finetune": "data/generated/finetune.json"
+  },
+  "references": [
+    {
+      "title": "Brown et al., Language Models are Few-Shot Learners (2020)",
+      "url": "https://arxiv.org/abs/2005.14165"
+    },
+    {
+      "title": "Hugging Face LLM Course: Fine-tuning a pretrained model",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/1"
+    },
+    {
+      "title": "Lewis et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)",
+      "url": "https://arxiv.org/abs/2005.11401"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "StyleGap",
+          "slot": "panel",
+          "props": {
+            "guideT": 0,
+            "draftsT": 0,
+            "labels": {
+              "title": "$t:sg.title",
+              "guide": "$t:sg.guide",
+              "r1": "$t:sg.r1",
+              "r2": "$t:sg.r2",
+              "r3": "$t:sg.r3",
+              "drafts": "$t:sg.drafts",
+              "h1": "$t:sg.h1",
+              "h2": "$t:sg.h2",
+              "h3": "$t:sg.h3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 3.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "guideT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 9.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "draftsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PromptCard",
+          "slot": "panel",
+          "props": {
+            "promptT": 0,
+            "labels": {
+              "title": "$t:pc.title",
+              "prompt": "$t:pc.prompt",
+              "i1": "$t:pc.i1",
+              "i2": "$t:pc.i2",
+              "i3": "$t:pc.i3",
+              "article": "$t:pc.article",
+              "out": "$t:pc.out",
+              "headline": "$t:pc.headline",
+              "weights": "$t:pc.weights"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "promptT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "outT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5,
+          "vars": {
+            "acceptFew": {
+              "ref": "$data:finetune.acceptFew",
+              "format": "percent0"
+            },
+            "acceptZero": {
+              "ref": "$data:finetune.acceptZero",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FewShotCard",
+          "slot": "panel",
+          "props": {
+            "acceptZero": "$data:finetune.acceptZero",
+            "acceptFew": "$data:finetune.acceptFew",
+            "exT": 0,
+            "labels": {
+              "title": "$t:fs.title",
+              "examples": "$t:fs.examples",
+              "e1": "$t:fs.e1",
+              "e2": "$t:fs.e2",
+              "e3": "$t:fs.e3",
+              "e4": "$t:fs.e4",
+              "e5": "$t:fs.e5",
+              "out": "$t:fs.out",
+              "headline": "$t:fs.headline",
+              "accepted": "$t:fs.accepted",
+              "zero": "$t:fs.zero",
+              "few": "$t:fs.few"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s3.c3",
+          "offset": 1.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "exT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s3.c3",
+          "offset": 7.5,
+          "dur": 1.0,
+          "tween": {
+            "outT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s3.c3",
+          "offset": 9.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5,
+          "vars": {
+            "acceptFine": {
+              "ref": "$data:finetune.acceptFine",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FineTuneFlow",
+          "slot": "panel",
+          "props": {
+            "acceptZero": "$data:finetune.acceptZero",
+            "acceptFew": "$data:finetune.acceptFew",
+            "acceptFine": "$data:finetune.acceptFine",
+            "nExamplesFine": "$data:finetune.nExamplesFine",
+            "pairsT": 0,
+            "labels": {
+              "title": "$t:ft.title",
+              "pairs": "$t:ft.pairs",
+              "article": "$t:ft.article",
+              "headline": "$t:ft.headline",
+              "weights": "$t:ft.weights",
+              "prompt": "$t:ft.prompt",
+              "accepted": "$t:ft.accepted",
+              "zero": "$t:ft.zero",
+              "few": "$t:ft.few",
+              "fine": "$t:ft.fine"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s4.c4",
+          "offset": 2.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "pairsT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s4.c4",
+          "offset": 8.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "weightsT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s4.c4",
+          "offset": 11.5,
+          "dur": 1.0,
+          "tween": {
+            "promptT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s4.c4",
+          "offset": 13.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TradeTable",
+          "slot": "panel",
+          "props": {
+            "tokensFew": "$data:finetune.tokensFew",
+            "tokensFine": "$data:finetune.tokensFine",
+            "monthTokensFew": "$data:finetune.monthTokensFew",
+            "monthTokensFine": "$data:finetune.monthTokensFine",
+            "headlinesPerMonth": "$data:finetune.headlinesPerMonth",
+            "rowsT": 0,
+            "labels": {
+              "title": "$t:tt.title",
+              "prompting": "$t:tt.prompting",
+              "finetuning": "$t:tt.finetuning",
+              "data": "$t:tt.data",
+              "dataP": "$t:tt.dataP",
+              "dataF": "$t:tt.dataF",
+              "setup": "$t:tt.setup",
+              "setupP": "$t:tt.setupP",
+              "setupF": "$t:tt.setupF",
+              "tokens": "$t:tt.tokens",
+              "month": "$t:tt.month",
+              "millions": "$t:tt.millions",
+              "change": "$t:tt.change",
+              "changeP": "$t:tt.changeP",
+              "changeF": "$t:tt.changeF"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 15.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "WhichPath",
+          "slot": "panel",
+          "props": {
+            "t1": 0,
+            "labels": {
+              "title": "$t:wp.title",
+              "step1": "$t:wp.step1",
+              "step1b": "$t:wp.step1b",
+              "enough": "$t:wp.enough",
+              "step2": "$t:wp.step2",
+              "step2b": "$t:wp.step2b",
+              "facts": "$t:wp.facts",
+              "factsb": "$t:wp.factsb"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s6.c6",
+          "offset": 3.5,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s6.c6",
+          "offset": 9.8,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BadExamples",
+          "slot": "panel",
+          "props": {
+            "listT": 0,
+            "labels": {
+              "title": "$t:be.title",
+              "data": "$t:be.data",
+              "g1": "$t:be.g1",
+              "g2": "$t:be.g2",
+              "b1": "$t:be.b1",
+              "b1why": "$t:be.b1why",
+              "g3": "$t:be.g3",
+              "b2": "$t:be.b2",
+              "b2why": "$t:be.b2why",
+              "model": "$t:be.model",
+              "copy": "$t:be.copy",
+              "copywhy": "$t:be.copywhy",
+              "check": "$t:be.check"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 2.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "listT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "flagT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 7.5,
+          "dur": 1.0,
+          "tween": {
+            "outT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 10.5,
+          "dur": 1.0,
+          "tween": {
+            "checkT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

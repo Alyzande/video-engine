@@ -1,0 +1,31 @@
+{
+ "config": {
+  "acceptZero": 0.38,
+  "acceptFew": 0.61,
+  "acceptFine": 0.78,
+  "tokensZero": 350,
+  "tokensFew": 1150,
+  "tokensFine": 200,
+  "headlinesPerMonth": 60000,
+  "nExamplesPrompt": 5,
+  "nExamplesFine": 4000
+ },
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "illustrative": true,
+ "acceptZero": 0.38,
+ "acceptFew": 0.61,
+ "acceptFine": 0.78,
+ "tokensZero": 350,
+ "tokensFew": 1150,
+ "tokensFine": 200,
+ "headlinesPerMonth": 60000,
+ "monthTokensZero": 21000000,
+ "monthTokensFew": 69000000,
+ "monthTokensFine": 12000000,
+ "nExamplesPrompt": 5,
+ "nExamplesFine": 4000
+}

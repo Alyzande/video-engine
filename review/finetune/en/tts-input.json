@@ -1,0 +1,43 @@
+{
+ "lesson": "ml.llm.finetune",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A media company wants a language model to suggest headlines in its house style: short, active, no puns on serious stories. Out of the box, the model's headlines are accurate but don't sound like the paper. Should the team tell the model what it wants, or teach it?"
+  },
+  {
+   "id": "s2.c2",
+   "text": "Prompting means telling. You put instructions in the request itself: the style rules, the audience, the length. The model's weights don't change at all. It's quick to try, and you can change it in minutes."
+  },
+  {
+   "id": "s3.c3",
+   "text": "Showing works better than describing. Add a handful of the paper's best past headlines as examples, and the model picks up the pattern. Editors accept sixty-one percent of these suggestions, against thirty-eight percent with instructions alone."
+  },
+  {
+   "id": "s4.c4",
+   "text": "Fine-tuning means teaching. You train the model further on thousands of your own examples, an article and the headline it got. Its weights change, so the house style is built in, and the prompt can be short. Here, editors accept seventy-eight percent."
+  },
+  {
+   "id": "s5.c5",
+   "text": "Each has a cost. Prompting needs no training data and changes instantly, but long prompts cost more on every request. Fine-tuning needs thousands of clean examples and a training run, and every style change means training again."
+  },
+  {
+   "id": "s6.c6",
+   "text": "Start with prompting and examples; often that's enough. Fine-tune when you need a consistent style or format, at high volume, and prompts can't get you there. And if the model needs facts, like today's news, look them up and put them in the prompt instead."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out: fine-tuning teaches style and habits, not reliable facts. It copies whatever is in the examples, mistakes included, so clean them first. And whichever you choose, keep humans checking before anything is published."
+  },
+  {
+   "id": "s8.c8",
+   "text": "Recap: prompting tells the model what you want, and changes nothing inside it. Fine-tuning teaches it from your examples, and changes its weights. Try prompts and examples first, fine-tune for style at scale, and look facts up."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}
