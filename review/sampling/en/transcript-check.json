@@ -1,0 +1,58 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A government department wants to publish how long licence applications take to process. It handled twenty-four thousand last year, but checking each case file properly takes time. Could a sample tell it enough?",
+  "heard": "A government department wants to publish how long licence applications take to process. It handled 24,000 last year, but checking each case file properly takes time. Could a sample tell it enough?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "A sample is a smaller set drawn from the whole population. If it's drawn at random, every case has the same chance of being picked, so the sample's average is a fair estimate of the true one: here, seven point three days against a true eight point two.",
+  "heard": "A sample is a smaller set drawn from the whole population. If it's drawn at random, every case has the same chance of being picked, so the sample's average is a fair estimate of the true one: here, 7.3 days against a true 8.2.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Take another random sample of fifty, and you get a slightly different average. Repeat that a thousand times and plot all the averages. Something surprising happens.",
+  "heard": "Take another random sample of 50 and you get a slightly different average. Repeat that a thousand times and plot all the averages, something surprising happens.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "The processing times themselves are lopsided: most quick, a few very slow. But the averages of samples form a bell-shaped, normal curve, centred on the true average. That's the central limit theorem: averages of enough independent values are close to normally distributed, whatever the original shape.",
+  "heard": "The processing times themselves are lopsided, most quick, a few very slow, but the averages of samples form a bell-shaped normal curve, centered on the true average. That's the central limit theorem, averages of enough independent values are close to normally distributed, whatever the original shape",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Bigger samples give narrower curves. The spread of the averages, the standard error, shrinks with the square root of the sample size. Samples of two hundred give averages within about one point two days of the truth, ninety-five times in a hundred.",
+  "heard": "Bigger samples give narrower curves, the spread of the averages, the standard error, shrinks with the square root of the sample size. Samples of 200 give averages within about 1.2 days of the truth, 95 times in 100.",
+  "issues": [
+   "dropped \"a\""
+  ]
+ },
+ {
+  "id": "s6.c6",
+  "script": "This is why so much of statistics works. Confidence intervals, significance tests and A/B tests all rely on averages being roughly normal, even when the data isn't.",
+  "heard": "This is why so much of statistics works. Confidence intervals, significance tests, and A slash B tests, all rely on averages being roughly normal, even when the data isn't.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: the theorem needs independent values and large enough samples. An outage delays hundreds of cases together, and very heavy tails, like rare cases that take a year, need much bigger samples before the averages settle.",
+  "heard": "Watch out. The theorem needs independent values and large enough samples. An outage delays hundreds of cases together, and very heavy tails, like rare cases that take a year, need much bigger samples before the averages settle.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a random sample gives a fair estimate. Averages of many samples form a normal curve, whatever the data's shape, and bigger samples make it narrower. Check that values are independent, and beware heavy tails.",
+  "heard": "Recap. A random sample gives a fair estimate. Averages of many samples form a normal curve, whatever the data's shape, and bigger samples make it narrower. Check that values are independent, and beware heavy tails.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

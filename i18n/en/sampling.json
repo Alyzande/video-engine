@@ -1,0 +1,138 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Sampling and the central limit theorem",
+ "lesson.titleHighlight": "central limit theorem",
+ "category": "Maths and statistics",
+ "thumb.title": "Why averages behave",
+ "thumb.highlight": "behave",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain why a random sample gives a fair estimate of a population average.",
+ "obj.2": "State the central limit theorem and recognise the bell-shaped distribution of sample averages.",
+ "obj.3": "Describe how the standard error shrinks with sample size, and when the theorem needs care.",
+ "stage.hook": "The question",
+ "stage.definition": "Sampling",
+ "stage.principle": "Many samples",
+ "stage.mechanism": "The theorem",
+ "stage.configuration": "Sample size",
+ "stage.application": "Why it matters",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "cl.title": "LICENCE APPLICATIONS, LAST YEAR",
+ "cl.axis": "days to process",
+ "cl.tail": "40+ days, up to a year",
+ "cl.count": "{n} cases",
+ "ds.title": "A RANDOM SAMPLE OF CASE FILES",
+ "ds.pile": "every case: the population",
+ "ds.sample": "{n} picked at random",
+ "ds.sampleAvg": "sample {v}",
+ "ds.trueAvg": "true {v}",
+ "ms.title": "AVERAGES OF SAMPLES OF 50",
+ "ms.axis": "average days to process",
+ "ms.count": "{n} samples",
+ "sb.title": "LOPSIDED DATA, BELL-SHAPED AVERAGES",
+ "sb.data": "the cases",
+ "sb.means": "averages of 50",
+ "sb.curve": "normal curve",
+ "sc.title": "BIGGER SAMPLES, NARROWER CURVES",
+ "sc.n10": "samples of 10",
+ "sc.n50": "samples of 50",
+ "sc.n200": "samples of 200",
+ "sc.within": "±{v} days",
+ "sc.axis": "average days to process",
+ "bu.title": "WHAT THE BELL CURVE BUYS YOU",
+ "bu.ci": "confidence interval",
+ "bu.test": "significance tests, A/B tests",
+ "bu.tail": "surprising if it lands out here",
+ "tt.title": "WHEN AVERAGES MISBEHAVE",
+ "tt.outage": "AN OUTAGE",
+ "tt.outageNote": "one day: hundreds of cases delayed together",
+ "tt.ten": "A SAMPLE OF TEN (DAYS)",
+ "tt.avg": "average {v} days",
+ "tt.truth": "true average {v} days",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A government department wants to publish how long licence applications take to process. It handled {nCases} last year, but checking each case file properly takes time. Could a sample tell it enough?",
+  "emphasis": [
+   "Could a sample tell it enough?"
+  ]
+ },
+ "s2.label": "Sampling",
+ "s2.title": "Sampling",
+ "s2.highlight": "Sampling",
+ "s2.c2": {
+  "say": "A sample is a smaller set drawn from the whole population. If it's drawn at random, every case has the same chance of being picked, so the sample's average is a fair estimate of the true one: here, {sampleMean} days against a true {trueMean}.",
+  "emphasis": [
+   "at random"
+  ]
+ },
+ "s3.label": "Many samples",
+ "s3.title": "Many samples",
+ "s3.highlight": "Many",
+ "s3.c3": {
+  "say": "Take another random sample of fifty, and you get a slightly different average. Repeat that a thousand times and plot all the averages. Something surprising happens.",
+  "emphasis": [
+   "Something surprising happens."
+  ]
+ },
+ "s4.label": "The theorem",
+ "s4.title": "The central limit theorem",
+ "s4.highlight": "central limit theorem",
+ "s4.c4": {
+  "say": "The processing times themselves are lopsided: most quick, a few very slow. But the averages of samples form a bell-shaped, normal curve, centred on the true average. That's the central limit theorem: averages of enough independent values are close to normally distributed, whatever the original shape.",
+  "emphasis": [
+   "whatever the original shape"
+  ]
+ },
+ "s5.label": "Sample size",
+ "s5.title": "Sample size",
+ "s5.highlight": "size",
+ "s5.c5": {
+  "say": "Bigger samples give narrower curves. The spread of the averages, the standard error, shrinks with the square root of the sample size. Samples of two hundred give averages within about {within200} days of the truth, ninety-five times in a hundred.",
+  "emphasis": [
+   "the standard error"
+  ]
+ },
+ "s6.label": "Why it matters",
+ "s6.title": "Why it matters",
+ "s6.highlight": "matters",
+ "s6.c6": {
+  "say": "This is why so much of statistics works. Confidence intervals, significance tests and A/B tests all rely on averages being roughly normal, even when the data isn't.",
+  "emphasis": [
+   "even when the data isn't"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: the theorem needs independent values and large enough samples. An outage delays hundreds of cases together, and very heavy tails, like rare cases that take a year, need much bigger samples before the averages settle.",
+  "emphasis": [
+   "independent values"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "A random sample gives a fair estimate",
+ "s8.i2": "Sample averages form a normal curve",
+ "s8.i3": "Bigger samples, narrower curve",
+ "s8.i4": "Check independence; beware heavy tails",
+ "s8.c8": {
+  "say": "Recap: a random sample gives a fair estimate. Averages of many samples form a normal curve, whatever the data's shape, and bigger samples make it narrower. Check that values are independent, and beware heavy tails.",
+  "emphasis": [
+   "beware heavy tails"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Sampling and the central limit theorem",
+ "s1.highlight": "central limit theorem",
+ "linkedin.post": "Why averages behave\n\nA government department handled 24,000 licence applications last year and wants to publish how long they take to process. Checking every case file properly takes time. Could a sample tell it enough?\n\n→ A random sample gives every case the same chance of being picked, so its average is a fair estimate: 7.3 days from 50 cases, against a true 8.2\n→ Draw a thousand samples of 50 and plot their averages: the processing times are lopsided, but the averages form a bell-shaped, normal curve centred on the truth. That's the central limit theorem\n→ The standard error shrinks with the square root of the sample size. Samples of 200 land within about 1.2 days of the truth, 95 times in 100\n→ Confidence intervals, significance tests and A/B tests all lean on averages being roughly normal, even when the data isn't\n→ Watch out: the theorem needs independent values (an outage delays hundreds of cases together) and large enough samples (one year-long case can swamp a sample of ten)\n\nIllustrative data: the licence applications are simulated.\n\n#MachineLearning #DataScience #Statistics #CentralLimitTheorem #Sampling #MLEngineering #Apprenticeship"
+}

@@ -119,6 +119,9 @@ import bayesLesson from "../lessons/bayes/bayes.lesson.json";
 import meanmedianData from "../data/generated/meanmedian.json";
 import meanmedianEn from "../i18n/en/meanmedian.json";
 import meanmedianLesson from "../lessons/meanmedian/meanmedian.lesson.json";
+import samplingData from "../data/generated/sampling.json";
+import samplingEn from "../i18n/en/sampling.json";
+import samplingLesson from "../lessons/sampling/sampling.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -386,6 +389,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: meanmedianLesson,
     data: { meanmedian: meanmedianData },
     strings: { en: meanmedianEn as Strings },
+  },
+  "ml.stats.sampling": {
+    lesson: samplingLesson,
+    data: { sampling: samplingData },
+    strings: { en: samplingEn as Strings },
   },
 };
 

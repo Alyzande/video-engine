@@ -24,7 +24,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 | 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
 | 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
-| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🛠 mean, median and spread made (awaiting review) · sampling next · [batch-17-draft.md](scripts/batch-17-draft.md) |
+| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🛠 mean, median and spread and sampling made (awaiting review) · feature engineering next · [batch-17-draft.md](scripts/batch-17-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -114,7 +114,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 2. The normal distribution 🟡 (batch 9)
 3. Probability and Bayes' theorem 🟡
 4. Correlation vs causation ★ 🟡 (batch 10)
-5. Sampling and the central limit theorem 🛠 (batch 17)
+5. Sampling and the central limit theorem 🟡 (batch 17)
 6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ✅
 8. Vectors, dot products and distance ★ ✅
@@ -127,7 +127,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 13. Missing data 🟡 (batch 7)
 14. Encoding categories 🟡 (batch 8)
 15. Outliers ★ 🟡 (batch 15)
-16. Feature engineering 📝 (batch 17)
+16. Feature engineering 🛠 (batch 17)
 17. Imbalanced classes 🟡 (batch 10)
 
 *Supervised learning (13)*

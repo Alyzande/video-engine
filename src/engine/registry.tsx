@@ -54,6 +54,7 @@ import { AsymLoss, CentreStrip, ErrorPenalty, LogLossCurve, LossVsCost, SalesHis
 import { BookShelf, BookVector, CosineView, DistanceView, DotDemo, ManyDims, ScaleTrap } from "../components/charts/VecParts";
 import { BaseRate, BayesFormula, CountGrid, LineCamera, ProbShare, TwoQuestions, UpdateAgain } from "../components/charts/BayesParts";
 import { BalancePoint, MedianLine, RangeIqr, RealFigures, SdView, SoldBoard, TwoTowns } from "../components/charts/MeanParts";
+import { BellUses, CaseLoad, DrawSample, ManySamples, SizeCurves, SkewToBell, TailTrap } from "../components/charts/SampParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -287,6 +288,13 @@ export const REGISTRY: Record<string, Renderer> = {
   RangeIqr: (p, c) => <RangeIqr {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   SdView: (p, c) => <SdView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   RealFigures: (p, c) => <RealFigures {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CaseLoad: (p, c) => <CaseLoad {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DrawSample: (p, c) => <DrawSample {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ManySamples: (p, c) => <ManySamples {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SkewToBell: (p, c) => <SkewToBell {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SizeCurves: (p, c) => <SizeCurves {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  BellUses: (p, c) => <BellUses {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  TailTrap: (p, c) => <TailTrap {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BaseRate: (p, c) => <BaseRate {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

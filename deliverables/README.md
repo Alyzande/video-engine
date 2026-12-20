@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 47 of 60 made (1–3 posted, 27, 42, 44 and 45 approved, 4–26, 28–41, 43, 46 and 47 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 48 of 60 made (1–3 posted, 27, 42, 44 and 45 approved, 4–26, 28–41, 43 and 46–48 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -61,3 +61,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 45 | Vectors, dot products and distance | ✅ [45/en](45/en) (approved) | | | |
 | 46 | Probability and Bayes' theorem | 🟡 [46/en](46/en) (awaiting review) | | | |
 | 47 | Mean, median and spread | 🟡 [47/en](47/en) (awaiting review) | | | |
+| 48 | Sampling and the central limit theorem | 🟡 [48/en](48/en) (awaiting review) | | | |

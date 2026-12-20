@@ -1,0 +1,160 @@
+1
+00:00:00,267 --> 00:00:05,667
+A government department wants to publish
+how long licence applications take to
+
+2
+00:00:05,667 --> 00:00:06,233
+process.
+
+3
+00:00:06,233 --> 00:00:11,567
+It handled 24,000 last year, but checking
+each case file properly takes time.
+
+4
+00:00:11,567 --> 00:00:14,233
+Could a sample tell it enough?
+
+5
+00:00:15,000 --> 00:00:19,033
+A sample is a smaller set drawn
+from the whole population.
+
+6
+00:00:19,033 --> 00:00:24,033
+If it's drawn at random, every case
+has the same chance of being picked,
+
+7
+00:00:24,033 --> 00:00:28,533
+so the sample's average is a fair
+estimate of the true one: here,
+
+8
+00:00:28,533 --> 00:00:31,067
+7.3 days against a true 8.2.
+
+9
+00:00:32,233 --> 00:00:37,067
+Take another random sample of fifty, and
+you get a slightly different average.
+
+10
+00:00:37,067 --> 00:00:40,467
+Repeat that a thousand times
+and plot all the averages.
+
+11
+00:00:40,467 --> 00:00:42,867
+Something surprising happens.
+
+12
+00:00:44,333 --> 00:00:49,367
+The processing times themselves are
+lopsided: most quick, a few very slow.
+
+13
+00:00:49,367 --> 00:00:53,533
+But the averages of samples form
+a bell-shaped, normal curve,
+
+14
+00:00:53,533 --> 00:00:55,433
+centred on the true average.
+
+15
+00:00:55,433 --> 00:00:57,667
+That's the central limit theorem:
+
+16
+00:00:57,667 --> 00:01:02,567
+averages of enough independent values
+are close to normally distributed,
+
+17
+00:01:02,567 --> 00:01:05,100
+whatever the original shape.
+
+18
+00:01:06,267 --> 00:01:08,633
+Bigger samples give narrower curves.
+
+19
+00:01:08,633 --> 00:01:11,700
+The spread of the averages,
+the standard error,
+
+20
+00:01:11,700 --> 00:01:14,833
+shrinks with the square
+root of the sample size.
+
+21
+00:01:14,833 --> 00:01:19,567
+Samples of two hundred give averages
+within about 1.2 days of the truth,
+
+22
+00:01:19,567 --> 00:01:22,200
+ninety-five times in a hundred.
+
+23
+00:01:23,367 --> 00:01:26,233
+This is why so much of statistics works.
+
+24
+00:01:26,233 --> 00:01:27,733
+Confidence intervals,
+
+25
+00:01:27,733 --> 00:01:33,100
+significance tests and A/B tests all
+rely on averages being roughly normal,
+
+26
+00:01:33,100 --> 00:01:35,500
+even when the data isn't.
+
+27
+00:01:36,667 --> 00:01:41,333
+Watch out: the theorem needs independent
+values and large enough samples.
+
+28
+00:01:41,333 --> 00:01:45,567
+An outage delays hundreds of cases
+together, and very heavy tails,
+
+29
+00:01:45,567 --> 00:01:47,667
+like rare cases that take a year,
+
+30
+00:01:47,667 --> 00:01:51,633
+need much bigger samples
+before the averages settle.
+
+31
+00:01:53,100 --> 00:01:56,200
+Recap: a random sample
+gives a fair estimate.
+
+32
+00:01:56,200 --> 00:02:01,167
+Averages of many samples form a normal
+curve, whatever the data's shape,
+
+33
+00:02:01,167 --> 00:02:03,633
+and bigger samples make it narrower.
+
+34
+00:02:03,633 --> 00:02:08,167
+Check that values are independent,
+and beware heavy tails.
+
+35
+00:02:08,167 --> 00:02:11,433
+Follow for more machine
+learning, visualised.
