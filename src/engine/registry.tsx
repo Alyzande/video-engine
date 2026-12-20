@@ -62,6 +62,7 @@ import { ClinicCards, ClinicMerges, ClinicTree, FamilyProfiles, LinkageTrees, Sc
 import { StyleGap, PromptCard, FewShotCard, FineTuneFlow, TradeTable, WhichPath, BadExamples } from "../components/charts/TuneParts";
 import { RebuildGap, PipelineSteps, PinFour, RunTable, GateFlow, AuditTrail, SkewWatch } from "../components/charts/PipeParts";
 import { TwoUses, BatchRun, LiveCall, DeployTable, LatencyHist, MixFeatures, FallbackPlan } from "../components/charts/DeployParts";
+import { CouncilData, PurposeCard, MinimiseFields, DpiaChecklist, HumanInLoop, PseudoTable, SpecialCare } from "../components/charts/GdprParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -350,6 +351,13 @@ export const REGISTRY: Record<string, Renderer> = {
   LatencyHist: (p, c) => <LatencyHist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   MixFeatures: (p, c) => <MixFeatures {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FallbackPlan: (p, c) => <FallbackPlan {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  CouncilData: (p, c) => <CouncilData {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PurposeCard: (p, c) => <PurposeCard {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  MinimiseFields: (p, c) => <MinimiseFields {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  DpiaChecklist: (p, c) => <DpiaChecklist {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  HumanInLoop: (p, c) => <HumanInLoop {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  PseudoTable: (p, c) => <PseudoTable {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  SpecialCare: (p, c) => <SpecialCare {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BaseRate: (p, c) => <BaseRate {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

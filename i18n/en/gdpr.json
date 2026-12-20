@@ -1,0 +1,158 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "UK GDPR and data protection for ML",
+ "lesson.titleHighlight": "data protection",
+ "category": "Responsible AI",
+ "thumb.title": "Should you use that data?",
+ "thumb.highlight": "that data",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain lawful basis and purpose limitation for a machine learning project.",
+ "obj.2": "Apply data minimisation, and know when a Data Protection Impact Assessment is needed.",
+ "obj.3": "Describe transparency, human involvement in significant decisions, security and special category data.",
+ "stage.hook": "The question",
+ "stage.definition": "Lawful basis and purpose",
+ "stage.principle": "Use only what you need",
+ "stage.mechanism": "Assess the risk first",
+ "stage.configuration": "Tell people; keep a human involved",
+ "stage.application": "Look after the data",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "cd.title": "A COUNCIL'S DATA",
+ "cd.d1": "Council tax accounts",
+ "cd.d2": "Benefits records",
+ "cd.d3": "Housing",
+ "cd.d4": "Contact history",
+ "cd.model": "MODEL",
+ "cd.out": "households to offer help early",
+ "cd.law": "Personal data: protected by the UK GDPR and the Data Protection Act",
+ "pc.title": "LAWFUL BASIS AND PURPOSE",
+ "pc.purpose": "Purpose",
+ "pc.purposeVal": "Offer early help with council tax",
+ "pc.basis": "Lawful basis",
+ "pc.basisVal": "Public task",
+ "pc.not": "Not quietly reused for…",
+ "pc.n1": "Promoting leisure memberships",
+ "pc.n2": "Choosing who to chase for debts",
+ "pc.n3": "Sharing with a marketing firm",
+ "mf.title": "USE ONLY WHAT YOU NEED",
+ "mf.all": "all {n} fields",
+ "mf.min": "{n} chosen fields",
+ "mf.score": "Score on new households (ROC AUC)",
+ "dp.title": "DATA PROTECTION IMPACT ASSESSMENT",
+ "dp.when": "before the work starts",
+ "dp.i1": "What data is used, and why",
+ "dp.i2": "Who could be harmed, and how",
+ "dp.i3": "How those risks are reduced",
+ "dp.i4": "Advice from the data protection officer",
+ "hl.title": "TELL PEOPLE; KEEP A HUMAN INVOLVED",
+ "hl.notice": "PRIVACY NOTICE",
+ "hl.noticeBody": "We use your council tax and benefits records to spot households who may need help early, so we can offer support.",
+ "hl.model": "Model suggests",
+ "hl.list": "A short list",
+ "hl.officer": "Officer decides",
+ "hl.offer": "Help offered",
+ "hl.rights": "People can ask questions, or object",
+ "pt.title": "LOOK AFTER THE DATA",
+ "pt.name": "name",
+ "pt.code": "code",
+ "pt.n1": "J. Smith",
+ "pt.n2": "A. Khan",
+ "pt.n3": "M. Jones",
+ "pt.n4": "R. Taylor",
+ "pt.access": "Only the project team has access; the data is kept secure",
+ "pt.delete": "Deleted when it's no longer needed",
+ "sc.title": "WATCH OUT",
+ "sc.f1": "Health or disability",
+ "sc.f2": "Ethnicity",
+ "sc.f3": "Postcode",
+ "sc.f4": "Missed payments",
+ "sc.special": "extra protection",
+ "sc.proxy": "can stand in for it",
+ "sc.check": "General guidance, not legal advice: check with your DPO and the ICO's guidance",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A council wants a model that spots households likely to fall behind on council tax, so it can offer help before debts build up. It holds plenty of data. But in the UK, personal data is protected by law: the UK GDPR and the Data Protection Act. So before building anything, the team asks: should we use this data, and how?",
+  "emphasis": [
+   "should we use this data"
+  ]
+ },
+ "s2.label": "Lawful basis and purpose",
+ "s2.title": "Lawful basis and purpose",
+ "s2.highlight": "purpose",
+ "s2.c2": {
+  "say": "First, a lawful basis and a clear purpose. Here, the council is carrying out a public task. The data can be used for that purpose, offering support, and not quietly reused for something unrelated later.",
+  "emphasis": [
+   "a clear purpose"
+  ]
+ },
+ "s3.label": "Use only what you need",
+ "s3.title": "Use only what you need",
+ "s3.highlight": "only what you need",
+ "s3.c3": {
+  "say": "Next, data minimisation: use only what you need. Starting with {nAll} fields, the team finds that {nMin} well-chosen ones predict just as well: a score of {aucMin}, against {aucAll} with everything. Fewer fields means less to protect and less to go wrong.",
+  "emphasis": [
+   "use only what you need"
+  ]
+ },
+ "s4.label": "Assess the risk first",
+ "s4.title": "Assess the risk first",
+ "s4.highlight": "risk",
+ "s4.c4": {
+  "say": "Because the model affects people in a vulnerable position, the council carries out a Data Protection Impact Assessment before it starts. It sets out what data is used and why, what could harm people, and how those risks are reduced.",
+  "emphasis": [
+   "before it starts"
+  ]
+ },
+ "s5.label": "Tell people; keep a human involved",
+ "s5.title": "Tell people; keep a human involved",
+ "s5.highlight": "human",
+ "s5.c5": {
+  "say": "People must be told how their data is used, in plain language. And when decisions have a significant effect on someone, the law limits decisions made by a machine alone. Here, the model only suggests; a support officer decides what to offer, and people can ask questions or object.",
+  "emphasis": [
+   "the model only suggests"
+  ]
+ },
+ "s6.label": "Look after the data",
+ "s6.title": "Look after the data",
+ "s6.highlight": "Look after",
+ "s6.c6": {
+  "say": "Then look after the data. Replace names with codes when training, so the modellers don't see who's who. Limit who can access it, keep it secure, and delete it when it's no longer needed.",
+  "emphasis": [
+   "Replace names with codes"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: some data, like health or ethnicity, needs extra protection and an extra legal condition to use it. Other fields, like postcode, can stand in for it without anyone noticing. And this is general guidance, not legal advice: check with your data protection officer and the ICO's guidance.",
+  "emphasis": [
+   "extra protection"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "A lawful basis and a clear purpose",
+ "s8.i2": "Use only the data you need",
+ "s8.i3": "Assess the risks first; tell people",
+ "s8.i4": "Keep a human involved; look after the data",
+ "s8.c8": {
+  "say": "Recap: have a lawful basis and a clear purpose. Use only the data you need. Assess the risks first, tell people, keep a human involved in significant decisions, and look after the data from start to finish.",
+  "emphasis": [
+   "Use only the data you need"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "UK GDPR and data protection for ML",
+ "s1.highlight": "data protection",
+ "linkedin.post": "Should you use that data?\n\nA council wants a model that spots households likely to fall behind on council tax, so it can offer help before debts build up. It holds plenty of data, but personal data is protected by the UK GDPR and the Data Protection Act.\n\n→ Have a lawful basis and a clear purpose. Here: a public task, offering early support. Don't quietly reuse the data for something unrelated\n→ Use only what you need. In this example, 8 well-chosen fields scored 0.78 (ROC AUC) against 0.77 for all 30. Fewer fields, less to protect\n→ Assess the risks first with a Data Protection Impact Assessment, especially when vulnerable people are affected\n→ Tell people how their data is used, in plain language. For decisions with a significant effect, keep a human involved: here the model suggests and a support officer decides\n→ Look after the data: codes instead of names for training, limited access, secure storage, deletion when it's no longer needed\n→ Watch out for special category data like health or ethnicity, and for fields like postcode that can stand in for it\n\nGeneral guidance, not legal advice: check with your data protection officer and the ICO's guidance.\n\nIllustrative data: the households and fields are simulated; the model scores are real calculations on that data.\n\n#MachineLearning #DataProtection #UKGDPR #ResponsibleAI #PublicSector #MLEngineering #Apprenticeship"
+}

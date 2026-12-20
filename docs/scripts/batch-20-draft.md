@@ -172,7 +172,16 @@ Sectors, as planned in the curriculum:
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics approved: UK GDPR and data protection for ML; card fraud detection; wholesale churn.
+2. Sectors approved: a council, a bank, a food wholesaler.
+3. Data: simulated, with real calculations.
+4. Fraud: put UK Finance's headline yearly card fraud losses in the LinkedIn post, credited.
+5. GDPR: keep the wording general; don't name the Data (Use and Access) Act 2025.
+6. GDPR (built): the eight chosen fields scored slightly higher than all thirty (0.78 against 0.77), so scene 3 says "predict just as well" rather than "almost as well".
+
+## Original questions
 
 1. **Topics:** UK GDPR and data protection; card fraud detection; wholesale churn, as planned in the curriculum. OK, or swap one?
 2. **Sectors:** a council (offering help with council tax), a bank (card fraud), a food wholesaler (trade customers). OK?

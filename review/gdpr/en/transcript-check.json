@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A council wants a model that spots households likely to fall behind on council tax, so it can offer help before debts build up. It holds plenty of data. But in the UK, personal data is protected by law: the UK GDPR and the Data Protection Act. So before building anything, the team asks: should we use this data, and how?",
+  "heard": "A council wants a model that spots households likely to fall behind on council tax, so it can offer help before debts build up. It holds plenty of data. But in the UK, personal data is protected by law, the UK GDPR and the Data Protection Act. So, before building anything, the team asks, should we use this data, and how?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "First, a lawful basis and a clear purpose. Here, the council is carrying out a public task. The data can be used for that purpose, offering support, and not quietly reused for something unrelated later.",
+  "heard": "First, a lawful basis and a clear purpose. Here, the council is carrying out a public task. The data can be used for that purpose, offering support, and not quietly reused for something unrelated later.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Next, data minimisation: use only what you need. Starting with thirty fields, the team finds that eight well-chosen ones predict just as well: a score of zero point seven eight, against zero point seven seven with everything. Fewer fields means less to protect and less to go wrong.",
+  "heard": "Next, data minimization: use only what you need. Starting with 30 fields, the team finds that eight well-chosen ones predict just as well: a score of 0.78 against 0.77 with everything. Fewer fields means less to protect and less to go wrong.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Because the model affects people in a vulnerable position, the council carries out a Data Protection Impact Assessment before it starts. It sets out what data is used and why, what could harm people, and how those risks are reduced.",
+  "heard": "Because the model affects people in a vulnerable position, the council carries out a data protection impact assessment before it starts. It sets out what data is used and why, what could harm people, and how those risks are reduced.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "People must be told how their data is used, in plain language. And when decisions have a significant effect on someone, the law limits decisions made by a machine alone. Here, the model only suggests; a support officer decides what to offer, and people can ask questions or object.",
+  "heard": "People must be told how their data is used, in plain language, and when decisions have a significant effect on someone, the law limits decisions made by a machine alone. Here, the model only suggests. A support officer decides what to offer, and people can ask questions or object.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Then look after the data. Replace names with codes when training, so the modellers don't see who's who. Limit who can access it, keep it secure, and delete it when it's no longer needed.",
+  "heard": "Then look after the data. Replace names with codes when training so the modellers don't see who's who. Limit who can access it, keep it secure, and delete it when it's no longer needed.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: some data, like health or ethnicity, needs extra protection and an extra legal condition to use it. Other fields, like postcode, can stand in for it without anyone noticing. And this is general guidance, not legal advice: check with your data protection officer and the ICO's guidance.",
+  "heard": "Watch out, some data, like health or ethnicity, needs extra protection, and an extra legal condition to use it. Other fields, like postcode, can stand in for it without anyone noticing. And this is general guidance, not legal advice. Check with your data protection officer and the ICO's guidance.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: have a lawful basis and a clear purpose. Use only the data you need. Assess the risks first, tell people, keep a human involved in significant decisions, and look after the data from start to finish.",
+  "heard": "Recap: Have a lawful basis and a clear purpose, use only the data you need, assess the risks first, tell people, keep a human involved in significant decisions, and look after the data from start to finish.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualised.",
+  "issues": []
+ }
+]

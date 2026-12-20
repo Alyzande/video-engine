@@ -1,0 +1,175 @@
+1
+00:00:00,267 --> 00:00:06,367
+A council wants a model that spots households
+likely to fall behind on council tax,
+
+2
+00:00:06,367 --> 00:00:09,533
+so it can offer help
+before debts build up.
+
+3
+00:00:09,533 --> 00:00:11,300
+It holds plenty of data.
+
+4
+00:00:11,300 --> 00:00:14,900
+But in the UK, personal
+data is protected by law:
+
+5
+00:00:14,900 --> 00:00:17,833
+the UK GDPR and the Data Protection Act.
+
+6
+00:00:17,833 --> 00:00:24,100
+So before building anything, the team
+asks: should we use this data, and how?
+
+7
+00:00:24,867 --> 00:00:27,800
+First, a lawful basis and a clear purpose.
+
+8
+00:00:27,800 --> 00:00:31,133
+Here, the council is
+carrying out a public task.
+
+9
+00:00:31,133 --> 00:00:35,033
+The data can be used for that
+purpose, offering support,
+
+10
+00:00:35,033 --> 00:00:39,300
+and not quietly reused for
+something unrelated later.
+
+11
+00:00:40,467 --> 00:00:44,500
+Next, data minimisation:
+use only what you need.
+
+12
+00:00:44,500 --> 00:00:46,500
+Starting with 30 fields,
+
+13
+00:00:46,500 --> 00:00:52,933
+the team finds that 8 well-chosen ones
+predict just as well: a score of 0.78,
+
+14
+00:00:52,933 --> 00:00:55,367
+against 0.77 with everything.
+
+15
+00:00:55,367 --> 00:01:00,667
+Fewer fields means less to
+protect and less to go wrong.
+
+16
+00:01:02,133 --> 00:01:05,600
+Because the model affects
+people in a vulnerable position,
+
+17
+00:01:05,600 --> 00:01:10,233
+the council carries out a Data Protection
+Impact Assessment before it starts.
+
+18
+00:01:10,233 --> 00:01:13,967
+It sets out what data is used
+and why, what could harm people,
+
+19
+00:01:13,967 --> 00:01:16,467
+and how those risks are reduced.
+
+20
+00:01:17,933 --> 00:01:22,033
+People must be told how their
+data is used, in plain language.
+
+21
+00:01:22,033 --> 00:01:25,733
+And when decisions have a
+significant effect on someone,
+
+22
+00:01:25,733 --> 00:01:28,967
+the law limits decisions
+made by a machine alone.
+
+23
+00:01:28,967 --> 00:01:33,633
+Here, the model only suggests; a
+support officer decides what to offer,
+
+24
+00:01:33,633 --> 00:01:36,800
+and people can ask questions or object.
+
+25
+00:01:38,267 --> 00:01:39,867
+Then look after the data.
+
+26
+00:01:39,867 --> 00:01:44,833
+Replace names with codes when training,
+so the modellers don't see who's who.
+
+27
+00:01:44,833 --> 00:01:50,700
+Limit who can access it, keep it secure,
+and delete it when it's no longer needed.
+
+28
+00:01:51,867 --> 00:01:55,167
+Watch out: some data,
+like health or ethnicity,
+
+29
+00:01:55,167 --> 00:01:59,533
+needs extra protection and an
+extra legal condition to use it.
+
+30
+00:01:59,533 --> 00:02:04,667
+Other fields, like postcode, can stand
+in for it without anyone noticing.
+
+31
+00:02:04,667 --> 00:02:07,967
+And this is general
+guidance, not legal advice:
+
+32
+00:02:07,967 --> 00:02:12,967
+check with your data protection
+officer and the ICO's guidance.
+
+33
+00:02:14,433 --> 00:02:18,100
+Recap: have a lawful
+basis and a clear purpose.
+
+34
+00:02:18,100 --> 00:02:20,200
+Use only the data you need.
+
+35
+00:02:20,200 --> 00:02:26,767
+Assess the risks first, tell people, keep
+a human involved in significant decisions,
+
+36
+00:02:26,767 --> 00:02:30,800
+and look after the data
+from start to finish.
+
+37
+00:02:30,800 --> 00:02:33,900
+Follow for more machine
+learning, visualised.

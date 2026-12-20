@@ -1,0 +1,530 @@
+{
+  "id": "ml.responsible.gdpr",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "gdpr": "data/generated/gdpr.json"
+  },
+  "references": [
+    {
+      "title": "ICO: Guide to the UK GDPR (UK General Data Protection Regulation)",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/"
+    },
+    {
+      "title": "ICO: Guidance on AI and data protection",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/guidance-on-ai-and-data-protection/"
+    },
+    {
+      "title": "ICO: Data protection impact assessments",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/"
+    },
+    {
+      "title": "Data Protection Act 2018 (legislation.gov.uk)",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "CouncilData",
+          "slot": "panel",
+          "props": {
+            "dataT": 0,
+            "labels": {
+              "title": "$t:cd.title",
+              "d1": "$t:cd.d1",
+              "d2": "$t:cd.d2",
+              "d3": "$t:cd.d3",
+              "d4": "$t:cd.d4",
+              "model": "$t:cd.model",
+              "out": "$t:cd.out",
+              "law": "$t:cd.law"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "dataT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 3.0,
+          "dur": 1.0,
+          "tween": {
+            "modelT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 12.5,
+          "dur": 1.0,
+          "tween": {
+            "lawT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PurposeCard",
+          "slot": "panel",
+          "props": {
+            "cardT": 0,
+            "labels": {
+              "title": "$t:pc.title",
+              "purpose": "$t:pc.purpose",
+              "purposeVal": "$t:pc.purposeVal",
+              "basis": "$t:pc.basis",
+              "basisVal": "$t:pc.basisVal",
+              "not": "$t:pc.not",
+              "n1": "$t:pc.n1",
+              "n2": "$t:pc.n2",
+              "n3": "$t:pc.n3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "cardT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 9.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "notT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5,
+          "vars": {
+            "nAll": {
+              "ref": "$data:gdpr.nAll",
+              "format": "int"
+            },
+            "nMin": {
+              "ref": "$data:gdpr.nMin",
+              "format": "int"
+            },
+            "aucAll": {
+              "ref": "$data:gdpr.aucAll",
+              "format": "fixed2"
+            },
+            "aucMin": {
+              "ref": "$data:gdpr.aucMin",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "MinimiseFields",
+          "slot": "panel",
+          "props": {
+            "fields": "$data:gdpr.fields",
+            "minimal": "$data:gdpr.minimal",
+            "aucAll": "$data:gdpr.aucAll",
+            "aucMin": "$data:gdpr.aucMin",
+            "labels": {
+              "title": "$t:mf.title",
+              "all": "$t:mf.all",
+              "min": "$t:mf.min",
+              "score": "$t:mf.score"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s3.c3",
+          "offset": 6.5,
+          "dur": 2.0,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s3.c3",
+          "offset": 11.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "d": {
+          "type": "DpiaChecklist",
+          "slot": "panel",
+          "props": {
+            "t": 0,
+            "labels": {
+              "title": "$t:dp.title",
+              "i1": "$t:dp.i1",
+              "i2": "$t:dp.i2",
+              "i3": "$t:dp.i3",
+              "i4": "$t:dp.i4",
+              "when": "$t:dp.when"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "d",
+          "at": "s4.c4",
+          "offset": 4.0,
+          "dur": 8.0,
+          "ease": "linear",
+          "tween": {
+            "t": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "HumanInLoop",
+          "slot": "panel",
+          "props": {
+            "noticeT": 0,
+            "labels": {
+              "title": "$t:hl.title",
+              "notice": "$t:hl.notice",
+              "noticeBody": "$t:hl.noticeBody",
+              "model": "$t:hl.model",
+              "list": "$t:hl.list",
+              "officer": "$t:hl.officer",
+              "offer": "$t:hl.offer",
+              "rights": "$t:hl.rights"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "noticeT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 12.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "flowT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s5.c5",
+          "offset": 16.0,
+          "dur": 1.0,
+          "tween": {
+            "rightsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "PseudoTable",
+          "slot": "panel",
+          "props": {
+            "labels": {
+              "title": "$t:pt.title",
+              "name": "$t:pt.name",
+              "code": "$t:pt.code",
+              "n1": "$t:pt.n1",
+              "n2": "$t:pt.n2",
+              "n3": "$t:pt.n3",
+              "n4": "$t:pt.n4",
+              "access": "$t:pt.access",
+              "delete": "$t:pt.delete"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s6.c6",
+          "offset": 1.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "codeT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c6",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "accessT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s6.c6",
+          "offset": 9.0,
+          "dur": 1.0,
+          "tween": {
+            "deleteT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SpecialCare",
+          "slot": "panel",
+          "props": {
+            "fieldsT": 0,
+            "labels": {
+              "title": "$t:sc.title",
+              "f1": "$t:sc.f1",
+              "f2": "$t:sc.f2",
+              "f3": "$t:sc.f3",
+              "f4": "$t:sc.f4",
+              "special": "$t:sc.special",
+              "proxy": "$t:sc.proxy",
+              "check": "$t:sc.check"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "fieldsT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 8.5,
+          "dur": 1.0,
+          "tween": {
+            "proxyT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 13.5,
+          "dur": 1.0,
+          "tween": {
+            "checkT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

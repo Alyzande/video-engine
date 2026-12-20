@@ -1,0 +1,59 @@
+{
+ "config": {
+  "seed": 3,
+  "nTrain": 12000,
+  "nTest": 8000
+ },
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "fields": [
+  "Missed payments",
+  "Reminders sent",
+  "Direct Debit",
+  "Council Tax Support",
+  "Universal Credit",
+  "Household change",
+  "Months at address",
+  "Council tax band",
+  "Household size",
+  "Tenure",
+  "Single person discount",
+  "Age of oldest resident",
+  "Parking permit",
+  "Garden waste",
+  "Library card",
+  "Electoral roll",
+  "Contact centre calls",
+  "Online account",
+  "Housing repairs",
+  "Bin collection day",
+  "Ward",
+  "Pets registered",
+  "Blue Badge",
+  "Children in school",
+  "Leisure membership",
+  "Email on file",
+  "Paperless billing",
+  "Postcode",
+  "Disability",
+  "Ethnicity"
+ ],
+ "minimal": [
+  "Missed payments",
+  "Reminders sent",
+  "Direct Debit",
+  "Council Tax Support",
+  "Universal Credit",
+  "Household change",
+  "Months at address",
+  "Council tax band"
+ ],
+ "nAll": 30,
+ "nMin": 8,
+ "aucAll": 0.77255,
+ "aucMin": 0.77636,
+ "behindRate": 0.075625
+}

@@ -27,7 +27,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🟡 all three made, awaiting review (47–49) · [batch-17-draft.md](scripts/batch-17-draft.md) |
 | 18 | Matrices as transformations · Gradients, the intuition · Hierarchical clustering | 🟡 matrices approved (50) · gradients (51), hierarchical clustering (52) awaiting review · [batch-18-draft.md](scripts/batch-18-draft.md) |
 | 19 | Fine-tuning vs prompting · ML pipelines, reproducibility and experiment tracking · Deploying models: batch vs real-time | 🟡 fine-tuning (53), pipelines (54), deployment (55) awaiting review · [batch-19-draft.md](scripts/batch-19-draft.md) |
-| 20 | UK GDPR and data protection for ML · Banking: card fraud detection · Wholesale: trade customers who stop ordering (churn) | 📝 drafts for review · [batch-20-draft.md](scripts/batch-20-draft.md) |
+| 20 | UK GDPR and data protection for ML · Banking: card fraud detection · Wholesale: trade customers who stop ordering (churn) | 🛠 GDPR made (56, awaiting review) · fraud next · [batch-20-draft.md](scripts/batch-20-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -186,10 +186,10 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Responsible AI (3)*
 54. Bias and fairness 🟡 (batch 14)
 55. Explainability: feature importance 🟡
-56. UK GDPR and data protection for ML 📝 (batch 20)
+56. UK GDPR and data protection for ML 🟡 (batch 20)
 
 *Applications in practice (4, sector-specific; "illustrative data" tag where figures could be read as real)*
-57. Banking: card fraud detection 📝 (batch 20)
+57. Banking: card fraud detection 🛠 (batch 20)
 58. Wholesale: which trade customers are about to stop ordering (churn) 📝 (batch 20)
 59. Fashion retail: store demand forecasting ○
 60. Lending: credit scoring, accuracy vs fairness ○

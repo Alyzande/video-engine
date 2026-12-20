@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 55 of 60 made (1–3 posted, 27, 42, 44, 45 and 50 approved, 4–26, 28–41, 43, 46–49, 51–55 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 56 of 60 made (1–3 posted, 27, 42, 44, 45 and 50 approved, 4–26, 28–41, 43, 46–49, 51–56 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -69,3 +69,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 53 | Fine-tuning vs prompting | 🟡 [53/en](53/en) (awaiting review) | | | |
 | 54 | ML pipelines and experiment tracking | 🟡 [54/en](54/en) (awaiting review) | | | |
 | 55 | Deploying models: batch vs real-time | 🟡 [55/en](55/en) (awaiting review) | | | |
+| 56 | UK GDPR and data protection for ML | 🟡 [56/en](56/en) (awaiting review) | | | |
