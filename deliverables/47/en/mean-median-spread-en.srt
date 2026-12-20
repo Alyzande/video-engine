@@ -1,0 +1,155 @@
+1
+00:00:00,267 --> 00:00:06,500
+An estate agent wants to tell buyers what
+a typical house costs in a market town.
+
+2
+00:00:06,500 --> 00:00:08,500
+Last year, 180 homes sold.
+
+3
+00:00:08,500 --> 00:00:12,500
+Add them up and divide, and
+the average is £289,000.
+
+4
+00:00:12,500 --> 00:00:16,833
+But most buyers never saw
+a house at that price.
+
+5
+00:00:17,600 --> 00:00:21,700
+That average is the mean: the
+total divided by the count.
+
+6
+00:00:21,700 --> 00:00:24,233
+It's the balance point of the data.
+
+7
+00:00:24,233 --> 00:00:26,967
+A few very expensive sales pull it up,
+
+8
+00:00:26,967 --> 00:00:31,033
+like the country house
+that sold for £2,350,000.
+
+9
+00:00:32,200 --> 00:00:37,433
+The median is the middle value when
+you line the prices up in order.
+
+10
+00:00:37,433 --> 00:00:40,833
+Half the homes sold for
+less, half for more.
+
+11
+00:00:40,833 --> 00:00:44,833
+Here it's £249,000, which
+is £40,000 below the mean.
+
+12
+00:00:44,833 --> 00:00:51,233
+For skewed data like house prices, it's
+usually the better "typical" value.
+
+13
+00:00:52,400 --> 00:00:54,833
+A typical value isn't the whole story.
+
+14
+00:00:54,833 --> 00:00:58,767
+Two towns can have the same
+median and very different markets.
+
+15
+00:00:58,767 --> 00:01:02,800
+Spread tells you how far
+prices stray from the middle.
+
+16
+00:01:03,967 --> 00:01:11,300
+The simplest measure is the range:
+dearest minus cheapest, here £2,218,000.
+
+17
+00:01:11,300 --> 00:01:14,033
+But one sale can stretch it.
+
+18
+00:01:14,033 --> 00:01:19,900
+The interquartile range covers
+the middle half of the sales:
+
+19
+00:01:19,900 --> 00:01:22,433
+from £196,000 to £314,000.
+
+20
+00:01:22,433 --> 00:01:25,367
+It ignores the extremes.
+
+21
+00:01:26,533 --> 00:01:31,500
+The standard deviation measures
+the typical distance from the mean.
+
+22
+00:01:31,500 --> 00:01:37,233
+Square each distance, average them, and
+take the square root: here, £202,000.
+
+23
+00:01:37,233 --> 00:01:43,033
+It uses every sale, so, like the
+mean, it's sensitive to the extremes.
+
+24
+00:01:44,200 --> 00:01:48,467
+Watch out: always ask which
+average you're looking at.
+
+25
+00:01:48,467 --> 00:01:53,767
+Across England and Wales in 2025,
+the mean sale price was £373,000,
+
+26
+00:01:53,767 --> 00:01:55,967
+but the median was £300,000:
+
+27
+00:01:55,967 --> 00:02:00,567
+about two homes in three sold
+for less than the "average".
+
+28
+00:02:00,567 --> 00:02:07,033
+Report a typical value and a spread
+together, and say which ones you used.
+
+29
+00:02:08,500 --> 00:02:12,867
+Recap: the mean is the balance
+point, and extremes pull it.
+
+30
+00:02:12,867 --> 00:02:16,433
+The median is the middle
+value, and it's robust.
+
+31
+00:02:16,433 --> 00:02:21,333
+Range, interquartile range and
+standard deviation describe spread.
+
+32
+00:02:21,333 --> 00:02:24,367
+Report both a centre and a spread.
+
+33
+00:02:24,367 --> 00:02:27,567
+Follow for more machine
+learning, visualised.

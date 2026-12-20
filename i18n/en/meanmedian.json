@@ -1,0 +1,135 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Mean, median and spread",
+ "lesson.titleHighlight": "median",
+ "category": "Maths and statistics",
+ "thumb.title": "What's a typical house price?",
+ "thumb.highlight": "typical",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Compute the mean and the median, and explain why extremes pull the mean but not the median.",
+ "obj.2": "Describe spread with the range, the interquartile range and the standard deviation.",
+ "obj.3": "Report a centre and a spread together, and say which measures were used.",
+ "stage.hook": "The question",
+ "stage.definition": "The mean",
+ "stage.principle": "The median",
+ "stage.mechanism": "Spread",
+ "stage.configuration": "Range and IQR",
+ "stage.application": "Standard deviation",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "sb.title": "SOLD LAST YEAR, A MARKET TOWN",
+ "sb.sold": "SOLD",
+ "sb.sales": "{n} sales, added up and divided",
+ "sb.avg": "the average",
+ "bp.title": "EVERY SALE",
+ "bp.mean": "mean {v}",
+ "bp.pull": "a few big sales pull it up",
+ "ml.title": "IN ORDER, CHEAPEST TO DEAREST",
+ "ml.median": "median {v}",
+ "ml.mean": "mean {v}",
+ "ml.half1": "half sold for less",
+ "ml.half2": "half sold for more",
+ "ml.axis": "each bar: one sale",
+ "tt.title": "SAME MEDIAN, DIFFERENT MARKETS",
+ "tt.a": "This town",
+ "tt.b": "Another town",
+ "tt.median": "same median",
+ "ri.title": "RANGE AND INTERQUARTILE RANGE",
+ "ri.range": "range {v}",
+ "ri.iqr": "middle half: {a} to {b}",
+ "sd.title": "STANDARD DEVIATION",
+ "sd.sd": "1 SD either side: {v}",
+ "sd.mean": "mean",
+ "rf.title": "ENGLAND AND WALES, 2025: REAL FIGURES",
+ "rf.mean": "MEAN",
+ "rf.median": "MEDIAN",
+ "rf.below": "{p} of homes sold for less than the mean",
+ "rf.source": "HM Land Registry Price Paid Data, {n} sales",
+ "rf.licence": "© Crown copyright · Open Government Licence v3.0",
+ "s1.label": "The question",
+ "s1.title": "Mean, median and spread",
+ "s1.highlight": "median",
+ "s1.c1": {
+  "say": "An estate agent wants to tell buyers what a typical house costs in a market town. Last year, {nSales} homes sold. Add them up and divide, and the average is £{mean}. But most buyers never saw a house at that price.",
+  "emphasis": [
+   "most buyers never saw a house at that price"
+  ]
+ },
+ "s2.label": "The mean",
+ "s2.title": "The mean",
+ "s2.highlight": "mean",
+ "s2.c2": {
+  "say": "That average is the mean: the total divided by the count. It's the balance point of the data. A few very expensive sales pull it up, like the country house that sold for £{bigSale}.",
+  "emphasis": [
+   "the balance point"
+  ]
+ },
+ "s3.label": "The median",
+ "s3.title": "The median",
+ "s3.highlight": "median",
+ "s3.c3": {
+  "say": "The median is the middle value when you line the prices up in order. Half the homes sold for less, half for more. Here it's £{median}, which is £{gap} below the mean. For skewed data like house prices, it's usually the better \"typical\" value.",
+  "emphasis": [
+   "the middle value"
+  ]
+ },
+ "s4.label": "Spread",
+ "s4.title": "Spread",
+ "s4.highlight": "Spread",
+ "s4.c4": {
+  "say": "A typical value isn't the whole story. Two towns can have the same median and very different markets. Spread tells you how far prices stray from the middle.",
+  "emphasis": [
+   "Spread"
+  ]
+ },
+ "s5.label": "Range and IQR",
+ "s5.title": "Range and interquartile range",
+ "s5.highlight": "interquartile",
+ "s5.c5": {
+  "say": "The simplest measure is the range: dearest minus cheapest, here £{range}. But one sale can stretch it. The interquartile range covers the middle half of the sales: from £{q1} to £{q3}. It ignores the extremes.",
+  "emphasis": [
+   "the middle half"
+  ]
+ },
+ "s6.label": "Standard deviation",
+ "s6.title": "Standard deviation",
+ "s6.highlight": "Standard deviation",
+ "s6.c6": {
+  "say": "The standard deviation measures the typical distance from the mean. Square each distance, average them, and take the square root: here, £{sd}. It uses every sale, so, like the mean, it's sensitive to the extremes.",
+  "emphasis": [
+   "sensitive to the extremes"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Which average?",
+ "s7.highlight": "Which",
+ "s7.c7": {
+  "say": "Watch out: always ask which average you're looking at. Across England and Wales in 2025, the mean sale price was £{realMean}, but the median was £{realMedian}: about two homes in three sold for less than the \"average\". Report a typical value and a spread together, and say which ones you used.",
+  "emphasis": [
+   "which average"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Mean: the balance point, pulled by extremes",
+ "s8.i2": "Median: the middle value, robust",
+ "s8.i3": "Spread: range, IQR, standard deviation",
+ "s8.i4": "Report a centre and a spread",
+ "s8.c8": {
+  "say": "Recap: the mean is the balance point, and extremes pull it. The median is the middle value, and it's robust. Range, interquartile range and standard deviation describe spread. Report both a centre and a spread.",
+  "emphasis": [
+   "Report both a centre and a spread"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "What's a typical house price?\n\nAn estate agent in a market town adds up last year's 180 sales and divides: the average is £289,000. But most buyers never saw a house at that price.\n\n→ The mean is the balance point of the data, and a few big sales pull it up (one country house sold for £2,350,000)\n→ The median is the middle value: half sold for less, half for more. Here £249,000, £40,000 below the mean. For skewed data like prices, it's usually the better \"typical\" value\n→ Two towns can share a median and have very different markets: spread matters\n→ Range: dearest minus cheapest (£2,218,000), easily stretched by one sale. Interquartile range: the middle half, here £196,000 to £314,000\n→ Standard deviation: the typical distance from the mean (£202,000). It uses every sale, so it's sensitive to extremes\n→ Real figures: across England and Wales in 2025, the mean sale price was £373,000 but the median was £300,000. About two homes in three (65%) sold for less than the \"average\". Always ask which average you're looking at\n\nIllustrative data: the market town is simulated. The England and Wales figures are real: my calculation from HM Land Registry Price Paid Data for 2025 (831,521 standard residential sales). Contains HM Land Registry data © Crown copyright and database right 2026, licensed under the Open Government Licence v3.0.\n\n#MachineLearning #DataScience #Statistics #HousePrices #DataLiteracy #MLEngineering #Apprenticeship"
+}

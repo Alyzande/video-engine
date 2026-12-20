@@ -1,0 +1,43 @@
+{
+ "lesson": "ml.stats.meanmedian",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "An estate agent wants to tell buyers what a typical house costs in a market town. Last year, one hundred and eighty homes sold. Add them up and divide, and the average is two hundred and eighty-nine thousand pounds. But most buyers never saw a house at that price."
+  },
+  {
+   "id": "s2.c2",
+   "text": "That average is the mean: the total divided by the count. It's the balance point of the data. A few very expensive sales pull it up, like the country house that sold for two million three hundred and fifty thousand pounds."
+  },
+  {
+   "id": "s3.c3",
+   "text": "The median is the middle value when you line the prices up in order. Half the homes sold for less, half for more. Here it's two hundred and forty-nine thousand pounds, which is forty thousand pounds below the mean. For skewed data like house prices, it's usually the better \"typical\" value."
+  },
+  {
+   "id": "s4.c4",
+   "text": "A typical value isn't the whole story. Two towns can have the same median and very different markets. Spread tells you how far prices stray from the middle."
+  },
+  {
+   "id": "s5.c5",
+   "text": "The simplest measure is the range: dearest minus cheapest, here two million two hundred and eighteen thousand pounds. But one sale can stretch it. The interquartile range covers the middle half of the sales: from one hundred and ninety-six thousand pounds to three hundred and fourteen thousand pounds. It ignores the extremes."
+  },
+  {
+   "id": "s6.c6",
+   "text": "The standard deviation measures the typical distance from the mean. Square each distance, average them, and take the square root: here, two hundred and two thousand pounds. It uses every sale, so, like the mean, it's sensitive to the extremes."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out: always ask which average you're looking at. Across England and Wales in two thousand and twenty-five, the mean sale price was three hundred and seventy-three thousand pounds, but the median was three hundred thousand pounds: about two homes in three sold for less than the \"average\". Report a typical value and a spread together, and say which ones you used."
+  },
+  {
+   "id": "s8.c8",
+   "text": "Recap: the mean is the balance point, and extremes pull it. The median is the middle value, and it's robust. Range, interquartile range and standard deviation describe spread. Report both a centre and a spread."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

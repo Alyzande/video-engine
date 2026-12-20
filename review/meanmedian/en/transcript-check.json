@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "An estate agent wants to tell buyers what a typical house costs in a market town. Last year, one hundred and eighty homes sold. Add them up and divide, and the average is two hundred and eighty-nine thousand pounds. But most buyers never saw a house at that price.",
+  "heard": "An estate agent wants to tell buyers what a typical house costs in a market town. Last year, 180 homes sold. Add them up and divide, and the average is £289,000, but most buyers never saw a house at that price.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "That average is the mean: the total divided by the count. It's the balance point of the data. A few very expensive sales pull it up, like the country house that sold for two million three hundred and fifty thousand pounds.",
+  "heard": "That average is the mean, the total divided by the count. It's the balance point of the data. A few very expensive sales pull it up, like the country house that sold for £2,350,000.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "The median is the middle value when you line the prices up in order. Half the homes sold for less, half for more. Here it's two hundred and forty-nine thousand pounds, which is forty thousand pounds below the mean. For skewed data like house prices, it's usually the better \"typical\" value.",
+  "heard": "The median is the middle value when you line the prices up in order. Half the home sold for less, half for more. Here, it's £249,000, which is £40,000 below the mean. For skewed data like house prices, it's usually the better typical value",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "A typical value isn't the whole story. Two towns can have the same median and very different markets. Spread tells you how far prices stray from the middle.",
+  "heard": "A typical value isn't the whole story. Two towns can have the same median and very different markets. Spread tells you how far prices stray from the middle.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "The simplest measure is the range: dearest minus cheapest, here two million two hundred and eighteen thousand pounds. But one sale can stretch it. The interquartile range covers the middle half of the sales: from one hundred and ninety-six thousand pounds to three hundred and fourteen thousand pounds. It ignores the extremes.",
+  "heard": "The simplest measure is the range, dearest minus cheapest, here, 2,218,000 pounds, but one sale can stretch it. The interquartile range covers the middle half of the sales, from 196,000 pounds to 314,000 pounds. It ignores the extremes.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "The standard deviation measures the typical distance from the mean. Square each distance, average them, and take the square root: here, two hundred and two thousand pounds. It uses every sale, so, like the mean, it's sensitive to the extremes.",
+  "heard": "The standard deviation measures the typical distance from the mean. Square each distance, average them, and take the square root. Here, 202,000 pounds. It uses every sale, so, like the mean, it's sensitive to the extremes.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: always ask which average you're looking at. Across England and Wales in two thousand and twenty-five, the mean sale price was three hundred and seventy-three thousand pounds, but the median was three hundred thousand pounds: about two homes in three sold for less than the \"average\". Report a typical value and a spread together, and say which ones you used.",
+  "heard": "Watch out. Always ask which average you're looking at. Across England and Wales in 2025, the mean sale price was £373,000, but the median was £300,000. About two homes in three sold for less than the average. Report a typical value and a spread together, and say which ones you used.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: the mean is the balance point, and extremes pull it. The median is the middle value, and it's robust. Range, interquartile range and standard deviation describe spread. Report both a centre and a spread.",
+  "heard": "Recap. The mean is the balance point and extremes pull it. The median is the middle value and it's robust. Range, interquartile range, and standard deviation describe spread. Report both a center and a spread.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

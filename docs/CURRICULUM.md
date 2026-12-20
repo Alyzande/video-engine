@@ -24,7 +24,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 | 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
 | 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
-| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 📝 scripts with Alyzande for review · [batch-17-draft.md](scripts/batch-17-draft.md) |
+| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🛠 mean, median and spread made (awaiting review) · sampling next · [batch-17-draft.md](scripts/batch-17-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -78,16 +78,24 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | Outliers | second-hand bike listings | Online marketplace |
 | Confidence intervals | audience spending on the night | Theatre |
 | Explainability | missed appointments | Vet practice |
+| Loss functions | Valentine's Day bouquets | Florist |
+| Vectors and distance | book recommendations | Independent bookshop |
+| Bayes' theorem | a quality camera on the line | Chocolate maker |
+| Mean, median and spread | house prices in a market town (+ real Land Registry figures) | Real estate |
+| Sampling and the CLT | licence application processing times | Civil service |
+| Feature engineering | which mortgage applications complete | Mortgage lender |
 | Applications (main 60) | card fraud; wholesale churn; fashion demand; credit scoring | Banking; wholesale; retail; lending |
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
+
+**Real figures:** where a script uses real figures, take them from official statistics (ONS, HM Land Registry and similar) or BBC News reports, and credit the source in the LinkedIn post.
 
 **Sectors for the remaining topics (from batch 17):** favour industry: financial services, insurance, asset management and investment, banks, TV and media companies, the civil service, councils, hospitals (operations, not diagnosis) and real estate. Proposed pairing, each confirmed in its batch draft:
 
 | Topic | Proposed sector |
 |---|---|
 | Mean, median and spread | Real estate: house prices in a market town |
-| Sampling and the central limit theorem | Insurance: home insurance claim amounts |
+| Sampling and the central limit theorem | Civil service: how long licence applications take to process |
 | Feature engineering | Mortgage lender: which applications complete |
 | Matrices as transformations | Asset management: funds turned into exposures |
 | Gradients, the intuition | TV company: tuning advert minutes and promo spend |
@@ -102,11 +110,11 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 ## Topics
 
 *Maths and statistics foundations (10)*
-1. Mean, median and spread 📝 (batch 17)
+1. Mean, median and spread 🟡 (batch 17)
 2. The normal distribution 🟡 (batch 9)
 3. Probability and Bayes' theorem 🟡
 4. Correlation vs causation ★ 🟡 (batch 10)
-5. Sampling and the central limit theorem 📝 (batch 17)
+5. Sampling and the central limit theorem 🛠 (batch 17)
 6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ✅
 8. Vectors, dot products and distance ★ ✅

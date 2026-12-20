@@ -6,7 +6,7 @@ Each script stands alone: no references to other videos in the series.
 
 This batch covers two statistics foundations and one data-preparation topic. None of the three has been started yet.
 
-Sectors follow the new preference for industry: real estate (house prices in a market town), insurance (home insurance claims), and a mortgage lender (which applications complete).
+Sectors follow the new preference for industry: real estate (house prices in a market town), the civil service (how long applications take to process), and a mortgage lender (which applications complete).
 
 ---
 
@@ -52,9 +52,9 @@ Sectors follow the new preference for industry: real estate (house prices in a m
 
 **Scene 7 · Watch out**
 
-*A headline "Average house price up {meanRise}%" next to the median, up {medianRise}%: two country houses sold this year.*
+*Real figures: every home sold in England and Wales in 2025 (HM Land Registry): mean £373,000, median £300,000.*
 
-7. Watch out: always ask which average you're looking at. This year the mean rose {meanRise}%, but only because two country houses sold. The median rose {medianRise}%. Report a typical value and a spread together, and say which ones you used.
+7. Watch out: always ask which average you're looking at. Across England and Wales in 2025, the mean sale price was £373,000, but the median was £300,000: about two homes in three sold for less than the "average". Report a typical value and a spread together, and say which ones you used.
 
 **Scene 8 · Recap**
 
@@ -69,33 +69,33 @@ Sectors follow the new preference for industry: real estate (house prices in a m
 
 **Scene 1 · The question**
 
-*An insurer's home claims: thousands of them, mostly small, a few very large. A histogram with a long right tail.*
+*A government department's licence applications: thousands of them, most processed in a few days, a few taking months. A histogram with a long right tail.*
 
-1. A home insurer wants to know the average claim this year, to set aside the right money. It has {nClaims} claims, but checking each one properly takes time. Could a sample tell it enough?
+1. A government department wants to publish how long licence applications take to process. It handled {nCases} last year, but checking each case file properly takes time. Could a sample tell it enough?
 
 **Scene 2 · Sampling**
 
-*A random handful of claims drawn from the pile; their average next to the true average.*
+*A random handful of case files drawn from the pile; their average next to the true average.*
 
-2. A sample is a smaller set drawn from the whole population. If it's drawn at random, every claim has the same chance of being picked, so the sample's average is a fair estimate of the true one: here, £{sampleMean} against a true £{trueMean}.
+2. A sample is a smaller set drawn from the whole population. If it's drawn at random, every case has the same chance of being picked, so the sample's average is a fair estimate of the true one: here, {sampleMean} days against a true {trueMean}.
 
 **Scene 3 · Many samples**
 
-*Draw 50 claims, average them; repeat a thousand times. The averages pile up into a histogram.*
+*Draw 50 cases, average them; repeat a thousand times. The averages pile up into a histogram.*
 
 3. Take another random sample of fifty, and you get a slightly different average. Repeat that a thousand times and plot all the averages. Something surprising happens.
 
 **Scene 4 · The central limit theorem**
 
-*The skewed claims histogram beside the histogram of sample averages: a symmetric bell curve.*
+*The skewed processing-times histogram beside the histogram of sample averages: a symmetric bell curve.*
 
-4. The claims themselves are lopsided: most small, a few huge. But the averages of samples form a bell-shaped, normal curve, centred on the true average. That's the central limit theorem: averages of enough independent values are close to normally distributed, whatever the original shape.
+4. The processing times themselves are lopsided: most quick, a few very slow. But the averages of samples form a bell-shaped, normal curve, centred on the true average. That's the central limit theorem: averages of enough independent values are close to normally distributed, whatever the original shape.
 
 **Scene 5 · Sample size**
 
-*Bell curves for samples of 10, 50 and 200 claims: taller and narrower as samples grow.*
+*Bell curves for samples of 10, 50 and 200 cases: taller and narrower as samples grow.*
 
-5. Bigger samples give narrower curves. The spread of the averages, the standard error, shrinks with the square root of the sample size. Samples of two hundred give averages within about £{within200} of the truth, ninety-five times in a hundred.
+5. Bigger samples give narrower curves. The spread of the averages, the standard error, shrinks with the square root of the sample size. Samples of two hundred give averages within about {within200} days of the truth, ninety-five times in a hundred.
 
 **Scene 6 · Why it matters**
 
@@ -105,9 +105,9 @@ Sectors follow the new preference for industry: real estate (house prices in a m
 
 **Scene 7 · Watch out**
 
-*A storm: hundreds of claims arriving on the same night. Samples of ten with one flood claim.*
+*A system outage: hundreds of cases delayed on the same day. Samples of ten with one case that took a year.*
 
-7. Watch out: the theorem needs independent values and large enough samples. A storm makes hundreds of claims arrive together, and very heavy tails, like rare flood claims, need much bigger samples before the averages settle.
+7. Watch out: the theorem needs independent values and large enough samples. An outage delays hundreds of cases together, and very heavy tails, like rare cases that take a year, need much bigger samples before the averages settle.
 
 **Scene 8 · Recap**
 
@@ -169,7 +169,15 @@ Sectors follow the new preference for industry: real estate (house prices in a m
 
 ---
 
-## Questions for review
+## Decisions (review)
+
+1. Topics approved: mean, median and spread; sampling and the central limit theorem; feature engineering.
+2. Sectors: real estate and mortgage lender approved. Sampling moved from insurance to the civil service (licence application processing times) for variety.
+3. Data: simulated, with real calculations.
+4. Mean, median and spread: scene 7 uses real figures instead of a made-up headline: HM Land Registry Price Paid Data for England and Wales, 2025 (standard residential sales): mean £373,075, median £299,999 (consistent with the ONS's reported £300,000 median for England). Contains HM Land Registry data © Crown copyright and database right; Open Government Licence v3.0.
+5. Feature engineering: say "the model's score", not "AUC".
+
+## Original questions
 
 1. **Topics:** mean, median and spread; sampling and the central limit theorem; feature engineering. OK, or swap one?
 2. **Sectors:** real estate (house prices in a market town), insurance (home claims), mortgage lender (which applications complete). OK?

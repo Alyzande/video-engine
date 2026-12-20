@@ -10,9 +10,11 @@ function under1000(n: number): string {
 export function numberWordsEnGB(s: string): string {
   const [i, d] = s.replace(/,/g, "").split(".");
   let n = parseInt(i, 10);
-  let words = "";
-  if (n >= 1000) { words = under1000(Math.floor(n / 1000)) + " thousand"; n %= 1000; if (n) words += (n < 100 ? " and " : " ") + under1000(n); }
-  else words = under1000(n);
+  const parts: string[] = [];
+  if (n >= 1e6) { parts.push(under1000(Math.floor(n / 1e6)) + " million"); n %= 1e6; }
+  if (n >= 1000) { parts.push(under1000(Math.floor(n / 1000)) + " thousand"); n %= 1000; }
+  if (n || !parts.length) parts.push((parts.length && n < 100 ? "and " : "") + under1000(n));
+  let words = parts.join(" ");
   if (d) words += " point " + d.split("").map((c) => ONES[+c]).join(" ");
   return words;
 }

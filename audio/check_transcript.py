@@ -94,7 +94,7 @@ UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s"}
 
 NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
                    "sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred "
-                   "thousand point".split())
+                   "thousand million point".split())
 
 
 def _words(s: str) -> list[str]:

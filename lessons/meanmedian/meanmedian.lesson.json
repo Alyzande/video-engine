@@ -1,0 +1,534 @@
+{
+  "id": "ml.stats.meanmedian",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "meanmedian": "data/generated/meanmedian.json"
+  },
+  "references": [
+    {
+      "title": "HM Land Registry, Price Paid Data (Open Government Licence v3.0)",
+      "url": "https://www.gov.uk/government/statistical-data-sets/price-paid-data-downloads"
+    },
+    {
+      "title": "ONS, Housing affordability in England and Wales: 2025",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/bulletins/housingaffordabilityinenglandandwales/2025"
+    },
+    {
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods: Measures of Location and Scale",
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35.htm"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nSales": {
+              "ref": "$data:meanmedian.nSales",
+              "format": "int"
+            },
+            "mean": {
+              "ref": "$data:meanmedian.mean",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "SoldBoard",
+          "slot": "panel",
+          "props": {
+            "prices": "$data:meanmedian.prices",
+            "nSales": "$data:meanmedian.nSales",
+            "mean": "$data:meanmedian.mean",
+            "cardsT": 0,
+            "labels": {
+              "title": "$t:sb.title",
+              "sold": "$t:sb.sold",
+              "avg": "$t:sb.avg",
+              "sales": "$t:sb.sales"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "cardsT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 9.5,
+          "dur": 1.0,
+          "tween": {
+            "avgT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "bigSale": {
+              "ref": "$data:meanmedian.bigSale",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "BalancePoint",
+          "slot": "panel",
+          "props": {
+            "prices": "$data:meanmedian.prices",
+            "stats": "$data:meanmedian.stats",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:bp.title",
+              "mean": "$t:bp.mean",
+              "pull": "$t:bp.pull"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s2.c2",
+          "offset": 4.5,
+          "dur": 1.5,
+          "tween": {
+            "meanT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "median": {
+              "ref": "$data:meanmedian.median",
+              "format": "int"
+            },
+            "gap": {
+              "ref": "$data:meanmedian.gap",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "l": {
+          "type": "MedianLine",
+          "slot": "panel",
+          "props": {
+            "prices": "$data:meanmedian.prices",
+            "stats": "$data:meanmedian.stats",
+            "barsT": 0,
+            "labels": {
+              "title": "$t:ml.title",
+              "median": "$t:ml.median",
+              "mean": "$t:ml.mean",
+              "half1": "$t:ml.half1",
+              "half2": "$t:ml.half2",
+              "axis": "$t:ml.axis"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "l",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s3.c3",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "medT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s3.c3",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "meanT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "TwoTowns",
+          "slot": "panel",
+          "props": {
+            "prices": "$data:meanmedian.prices",
+            "tight": "$data:meanmedian.tight",
+            "stats": "$data:meanmedian.stats",
+            "aT": 0,
+            "labels": {
+              "title": "$t:tt.title",
+              "a": "$t:tt.a",
+              "b": "$t:tt.b",
+              "median": "$t:tt.median"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "aT": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s4.c4",
+          "offset": 5.0,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "bT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.2,
+          "vars": {
+            "range": {
+              "ref": "$data:meanmedian.range",
+              "format": "int"
+            },
+            "q1": {
+              "ref": "$data:meanmedian.q1",
+              "format": "int"
+            },
+            "q3": {
+              "ref": "$data:meanmedian.q3",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RangeIqr",
+          "slot": "panel",
+          "props": {
+            "prices": "$data:meanmedian.prices",
+            "stats": "$data:meanmedian.stats",
+            "labels": {
+              "title": "$t:ri.title",
+              "range": "$t:ri.range",
+              "iqr": "$t:ri.iqr"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 3.5,
+          "dur": 1.0,
+          "tween": {
+            "rangeT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "iqrT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2,
+          "vars": {
+            "sd": {
+              "ref": "$data:meanmedian.sd",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SdView",
+          "slot": "panel",
+          "props": {
+            "prices": "$data:meanmedian.prices",
+            "stats": "$data:meanmedian.stats",
+            "labels": {
+              "title": "$t:sd.title",
+              "sd": "$t:sd.sd",
+              "mean": "$t:sd.mean"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s6.c6",
+          "offset": 1.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "linesT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s6.c6",
+          "offset": 8.5,
+          "dur": 1.0,
+          "tween": {
+            "bandT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5,
+          "vars": {
+            "realMean": {
+              "ref": "$data:meanmedian.realMean",
+              "format": "int"
+            },
+            "realMedian": {
+              "ref": "$data:meanmedian.realMedian",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "RealFigures",
+          "slot": "panel",
+          "props": {
+            "realMean": "$data:meanmedian.realMean",
+            "realMedian": "$data:meanmedian.realMedian",
+            "real": "$data:meanmedian.real",
+            "numsT": 0,
+            "labels": {
+              "title": "$t:rf.title",
+              "mean": "$t:rf.mean",
+              "median": "$t:rf.median",
+              "below": "$t:rf.below",
+              "source": "$t:rf.source",
+              "licence": "$t:rf.licence"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "numsT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s7.c7",
+          "offset": 13.0,
+          "dur": 1.5,
+          "tween": {
+            "barT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
