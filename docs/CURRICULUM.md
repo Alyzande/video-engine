@@ -1,33 +1,36 @@
 # Curriculum: 60 explainer videos (English first)
 
-Status: ✅ made · 🟡 rendered, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
+Status: ✅ approved or posted · 🟡 made, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
 ★ = mostly reuses components that already exist.
+
+**Progress (English):** 57 of 60 made · 3 posted · 6 approved · 48 awaiting review · 1 building (58) · 2 not started (59–60). French, German, Russian: after all English videos.
 
 ## Pipeline
 Batches of three, mixed across areas so LinkedIn followers see variety. While Alyzande reviews the scripts for batch N+1, batch N is built:
 
 | Batch | Videos | Status |
 |---|---|---|
-| 1 | K-means | ✅ |
-| 2 | Linear regression · Gradient descent · Precision and recall | ✅ linear regression and gradient descent approved and posted (2–3) · 🟡 precision and recall awaiting review (4) |
-| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 all three rendered (deliverables, awaiting review) |
-| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 all three rendered (deliverables, awaiting review) · scripts: [batch-04-draft.md](scripts/batch-04-draft.md) |
-| 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 all three rendered (deliverables 11–13, awaiting review) · [batch-05-draft.md](scripts/batch-05-draft.md) |
-| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 all three rendered (deliverables 14–16, awaiting review) · [batch-06-draft.md](scripts/batch-06-draft.md) |
-| 7 | Support vector machines · Missing data · Backpropagation | 🟡 all three rendered (deliverables 17–19, awaiting review) · [batch-07-draft.md](scripts/batch-07-draft.md) |
-| 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 🟡 all three rendered (deliverables 20–22, awaiting review) · [batch-08-draft.md](scripts/batch-08-draft.md) |
-| 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 🟡 all three rendered (deliverables 23–25, awaiting review) · [batch-09-draft.md](scripts/batch-09-draft.md) |
-| 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | ✅ batch complete · imbalanced classes (26, awaiting review) · attention approved (27) · correlation vs causation rendered (28, awaiting review) · [batch-10-draft.md](scripts/batch-10-draft.md) |
-| 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | ✅ batch complete · regularisation (29), hypothesis tests (30), tokenisation (31) rendered, awaiting review · [batch-11-draft.md](scripts/batch-11-draft.md) |
-| 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 all three rendered (deliverables 32–34, awaiting review) · [batch-12-draft.md](scripts/batch-12-draft.md) |
-| 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 all three rendered (deliverables 35–37, awaiting review) · [batch-13-draft.md](scripts/batch-13-draft.md) |
-| 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
-| 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
-| 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
-| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🟡 all three made, awaiting review (47–49) · [batch-17-draft.md](scripts/batch-17-draft.md) |
-| 18 | Matrices as transformations · Gradients, the intuition · Hierarchical clustering | 🟡 matrices approved (50) · gradients (51), hierarchical clustering (52) awaiting review · [batch-18-draft.md](scripts/batch-18-draft.md) |
-| 19 | Fine-tuning vs prompting · ML pipelines, reproducibility and experiment tracking · Deploying models: batch vs real-time | 🟡 fine-tuning (53), pipelines (54), deployment (55) awaiting review · [batch-19-draft.md](scripts/batch-19-draft.md) |
-| 20 | UK GDPR and data protection for ML · Banking: card fraud detection · Wholesale: trade customers who stop ordering (churn) | 🛠 GDPR approved (56) · fraud made (57, awaiting review) · churn next · [batch-20-draft.md](scripts/batch-20-draft.md) |
+| 1 | K-means | ✅ posted (1) |
+| 2 | Linear regression · Gradient descent · Precision and recall | 🟡 posted (2, 3) · awaiting review (4) · [batch-02-draft.md](scripts/batch-02-draft.md) |
+| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 awaiting review (5, 6, 7) · [batch-03-draft.md](scripts/batch-03-draft.md) |
+| 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 awaiting review (8, 9, 10) · [batch-04-draft.md](scripts/batch-04-draft.md) |
+| 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 awaiting review (11, 12, 13) · [batch-05-draft.md](scripts/batch-05-draft.md) |
+| 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 awaiting review (14, 15, 16) · [batch-06-draft.md](scripts/batch-06-draft.md) |
+| 7 | Support vector machines · Missing data · Backpropagation | 🟡 awaiting review (17, 18, 19) · [batch-07-draft.md](scripts/batch-07-draft.md) |
+| 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 🟡 awaiting review (20, 21, 22) · [batch-08-draft.md](scripts/batch-08-draft.md) |
+| 9 | The normal distribution · ROC curves and AUC · Convolutional networks (CNNs) | 🟡 awaiting review (23, 24, 25) · [batch-09-draft.md](scripts/batch-09-draft.md) |
+| 10 | Imbalanced classes · Attention and transformers (with embeddings) · Correlation vs causation | 🟡 approved (27) · awaiting review (26, 28) · [batch-10-draft.md](scripts/batch-10-draft.md) |
+| 11 | Regularisation · Hypothesis tests and p-values · Tokenisation | 🟡 awaiting review (29, 30, 31) · [batch-11-draft.md](scripts/batch-11-draft.md) |
+| 12 | Time series forecasting · Monitoring and data drift · How LLMs generate text | 🟡 awaiting review (32, 33, 34) · [batch-12-draft.md](scripts/batch-12-draft.md) |
+| 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 awaiting review (35, 36, 37) · [batch-13-draft.md](scripts/batch-13-draft.md) |
+| 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 awaiting review (38, 39, 40) · [batch-14-draft.md](scripts/batch-14-draft.md) |
+| 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 approved (42) · awaiting review (41, 43) · [batch-15-draft.md](scripts/batch-15-draft.md) |
+| 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 approved (44, 45) · awaiting review (46) · [batch-16-draft.md](scripts/batch-16-draft.md) |
+| 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🟡 awaiting review (47, 48, 49) · [batch-17-draft.md](scripts/batch-17-draft.md) |
+| 18 | Matrices as transformations · Gradients, the intuition · Hierarchical clustering | 🟡 approved (50) · awaiting review (51, 52) · [batch-18-draft.md](scripts/batch-18-draft.md) |
+| 19 | Fine-tuning vs prompting · ML pipelines, reproducibility and experiment tracking · Deploying models: batch vs real-time | 🟡 awaiting review (53, 54, 55) · [batch-19-draft.md](scripts/batch-19-draft.md) |
+| 20 | UK GDPR and data protection for ML · Banking: card fraud detection · Wholesale: trade customers who stop ordering (churn) | 🛠 approved (56) · awaiting review (57) · building (58) · [batch-20-draft.md](scripts/batch-20-draft.md) |
+| 21 | Fashion retail: store demand forecasting · Lending: credit scoring, accuracy vs fairness | ○ not started (videos 59–60) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -115,84 +118,84 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 ## Topics
 
 *Maths and statistics foundations (10)*
-1. Mean, median and spread 🟡 (batch 17)
-2. The normal distribution 🟡 (batch 9)
-3. Probability and Bayes' theorem 🟡
-4. Correlation vs causation ★ 🟡 (batch 10)
-5. Sampling and the central limit theorem 🟡 (batch 17)
-6. Hypothesis tests and p-values 🟡 (batch 11)
-7. Confidence intervals ✅
-8. Vectors, dot products and distance ★ ✅
-9. Matrices as transformations ✅ (batch 18)
-10. Gradients, the intuition 🟡 (batch 18)
+1. Mean, median and spread 🟡 (batch 17, video 47, awaiting review)
+2. The normal distribution 🟡 (batch 9, video 23, awaiting review)
+3. Probability and Bayes' theorem 🟡 (batch 16, video 46, awaiting review)
+4. Correlation vs causation ★ 🟡 (batch 10, video 28, awaiting review)
+5. Sampling and the central limit theorem 🟡 (batch 17, video 48, awaiting review)
+6. Hypothesis tests and p-values 🟡 (batch 11, video 30, awaiting review)
+7. Confidence intervals ✅ (batch 15, video 42, approved)
+8. Vectors, dot products and distance ★ ✅ (batch 16, video 45, approved)
+9. Matrices as transformations ✅ (batch 18, video 50, approved)
+10. Gradients, the intuition 🟡 (batch 18, video 51, awaiting review)
 
 *Preparing data (7)*
-11. Train/test splits and data leakage 🟡 (batch 3)
-12. Feature scaling ★ 🟡 (batch 4)
-13. Missing data 🟡 (batch 7)
-14. Encoding categories 🟡 (batch 8)
-15. Outliers ★ 🟡 (batch 15)
-16. Feature engineering 🟡 (batch 17)
-17. Imbalanced classes 🟡 (batch 10)
+11. Train/test splits and data leakage 🟡 (batch 3, video 6, awaiting review)
+12. Feature scaling ★ 🟡 (batch 4, video 9, awaiting review)
+13. Missing data 🟡 (batch 7, video 18, awaiting review)
+14. Encoding categories 🟡 (batch 8, video 21, awaiting review)
+15. Outliers ★ 🟡 (batch 15, video 41, awaiting review)
+16. Feature engineering 🟡 (batch 17, video 49, awaiting review)
+17. Imbalanced classes 🟡 (batch 10, video 26, awaiting review)
 
 *Supervised learning (13)*
-18. Linear regression ★ ✅ (batch 2)
-19. Gradient descent ★ ✅ (batch 2)
-20. Logistic regression 🟡 (batch 4)
-21. k-nearest neighbours ★ 🟡 (batch 5)
-22. Decision trees 🟡 (batch 3)
-23. Random forests 🟡 (batch 5)
-24. Gradient boosting 🟡 (batch 6)
-25. Support vector machines 🟡 (batch 7)
-26. Naive Bayes 🟡 (batch 8)
-27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4)
-28. Regularisation 🟡 (batch 11)
-29. Loss functions ★ ✅
-30. Time series forecasting ★ 🟡 (batch 12)
+18. Linear regression ★ ✅ (batch 2, video 2, posted)
+19. Gradient descent ★ ✅ (batch 2, video 3, posted)
+20. Logistic regression 🟡 (batch 4, video 8, awaiting review)
+21. k-nearest neighbours ★ 🟡 (batch 5, video 11, awaiting review)
+22. Decision trees 🟡 (batch 3, video 5, awaiting review)
+23. Random forests 🟡 (batch 5, video 12, awaiting review)
+24. Gradient boosting 🟡 (batch 6, video 15, awaiting review)
+25. Support vector machines 🟡 (batch 7, video 17, awaiting review)
+26. Naive Bayes 🟡 (batch 8, video 20, awaiting review)
+27. Overfitting and the bias–variance trade-off ★ 🟡 (batch 4, video 10, awaiting review)
+28. Regularisation 🟡 (batch 11, video 29, awaiting review)
+29. Loss functions ★ ✅ (batch 16, video 44, approved)
+30. Time series forecasting ★ 🟡 (batch 12, video 32, awaiting review)
 
 *Evaluating models (5)*
-31. Confusion matrix 🟡 (batch 6)
-32. Precision, recall and F1 🟡 (batch 2)
-33. ROC curves and AUC ★ 🟡 (batch 9)
-34. Regression metrics: MAE, RMSE, R² ★ 🟡 (batch 13)
-35. Cross-validation and tuning 🟡 (batch 5)
+31. Confusion matrix 🟡 (batch 6, video 14, awaiting review)
+32. Precision, recall and F1 🟡 (batch 2, video 4, awaiting review)
+33. ROC curves and AUC ★ 🟡 (batch 9, video 24, awaiting review)
+34. Regression metrics: MAE, RMSE, R² ★ 🟡 (batch 13, video 35, awaiting review)
+35. Cross-validation and tuning 🟡 (batch 5, video 13, awaiting review)
 
 *Unsupervised learning (5)*
-36. K-means ✅
-37. Hierarchical clustering 🟡 (batch 18)
-38. DBSCAN ★ 🟡 (batch 13)
-39. PCA ★ 🟡 (batch 3)
-40. Anomaly detection ★ 🟡 (batch 14)
+36. K-means ✅ (batch 1, video 1, posted)
+37. Hierarchical clustering 🟡 (batch 18, video 52, awaiting review)
+38. DBSCAN ★ 🟡 (batch 13, video 36, awaiting review)
+39. PCA ★ 🟡 (batch 3, video 7, awaiting review)
+40. Anomaly detection ★ 🟡 (batch 14, video 38, awaiting review)
 
 *Deep learning (5, reduced from 8)*: five topics confirmed
-41. The neuron, the perceptron and activation functions 🟡 (batch 6)
-42. Backpropagation 🟡 (batch 7)
-43. Optimisers: SGD, momentum, Adam ★ 🟡 (batch 8)
-44. Convolutional networks (CNNs) 🟡 (batch 9)
-45. Attention and transformers (with embeddings) ✅ (batch 10)
+41. The neuron, the perceptron and activation functions 🟡 (batch 6, video 16, awaiting review)
+42. Backpropagation 🟡 (batch 7, video 19, awaiting review)
+43. Optimisers: SGD, momentum, Adam ★ 🟡 (batch 8, video 22, awaiting review)
+44. Convolutional networks (CNNs) 🟡 (batch 9, video 25, awaiting review)
+45. Attention and transformers (with embeddings) ✅ (batch 10, video 27, approved)
 
 *Language models (4)*
-46. Tokenisation 🟡 (batch 11)
-47. How LLMs generate text 🟡 (batch 12)
-48. Retrieval-augmented generation (RAG) 🟡 (batch 13)
-49. Fine-tuning vs prompting 🟡 (batch 19)
+46. Tokenisation 🟡 (batch 11, video 31, awaiting review)
+47. How LLMs generate text 🟡 (batch 12, video 34, awaiting review)
+48. Retrieval-augmented generation (RAG) 🟡 (batch 13, video 37, awaiting review)
+49. Fine-tuning vs prompting 🟡 (batch 19, video 53, awaiting review)
 
 *ML engineering in production (4; experiment tracking folded into pipelines)*
-50. ML pipelines, reproducibility and experiment tracking 🟡 (batch 19)
-51. Deploying models: batch vs real-time 🟡 (batch 19)
-52. Monitoring and data drift ★ 🟡 (batch 12)
-53. A/B testing models ★ 🟡 (batch 14)
+50. ML pipelines, reproducibility and experiment tracking 🟡 (batch 19, video 54, awaiting review)
+51. Deploying models: batch vs real-time 🟡 (batch 19, video 55, awaiting review)
+52. Monitoring and data drift ★ 🟡 (batch 12, video 33, awaiting review)
+53. A/B testing models ★ 🟡 (batch 14, video 39, awaiting review)
 
 *Responsible AI (3)*
-54. Bias and fairness 🟡 (batch 14)
-55. Explainability: feature importance 🟡
-56. UK GDPR and data protection for ML ✅ (batch 20)
+54. Bias and fairness 🟡 (batch 14, video 40, awaiting review)
+55. Explainability: feature importance 🟡 (batch 15, video 43, awaiting review)
+56. UK GDPR and data protection for ML ✅ (batch 20, video 56, approved)
 
 *Applications in practice (4, sector-specific; "illustrative data" tag where figures could be read as real)*
-57. Banking: card fraud detection 🟡 (batch 20)
-58. Wholesale: which trade customers are about to stop ordering (churn) 🛠 (batch 20)
-59. Fashion retail: store demand forecasting ○
-60. Lending: credit scoring, accuracy vs fairness ○
+57. Banking: card fraud detection 🟡 (batch 20, video 57, awaiting review)
+58. Wholesale: which trade customers are about to stop ordering (churn) 🛠 (batch 20, video 58, building)
+59. Fashion retail: store demand forecasting ○ (batch 21)
+60. Lending: credit scoring, accuracy vs fairness ○ (batch 21)
 
 ## Companion series (outside the 60)
 - Applications: manufacturing predictive maintenance; insurance claims email triage; NHS scan screening support; online grocery recommendations.
