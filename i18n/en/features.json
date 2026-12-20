@@ -1,0 +1,161 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Feature engineering",
+ "lesson.titleHighlight": "Feature",
+ "category": "Preparing data",
+ "thumb.title": "Better columns, better model",
+ "thumb.highlight": "Better columns",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Explain what feature engineering is and why domain knowledge matters.",
+ "obj.2": "Build ratio, time-since-event, count and grouped-category features from raw columns.",
+ "obj.3": "Recognise leakage: features built from information that only exists after the outcome.",
+ "stage.hook": "The question",
+ "stage.definition": "What it is",
+ "stage.principle": "Ratios",
+ "stage.mechanism": "Dates and time",
+ "stage.configuration": "The payoff",
+ "stage.application": "Other moves",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "mt.title": "MORTGAGE APPLICATIONS: RAW COLUMNS",
+ "mt.applied": "applied",
+ "mt.last": "last contact",
+ "mt.price": "price",
+ "mt.loan": "loan",
+ "mt.income": "income",
+ "mt.score": "the model's score",
+ "rn.title": "BUILDING NEW COLUMNS",
+ "rn.raw": "raw columns",
+ "rn.eng": "engineered",
+ "rn.r1": "application date",
+ "rn.r2": "last contact date",
+ "rn.r3": "property price",
+ "rn.r4": "loan amount",
+ "rn.r5": "income",
+ "rn.e1": "loan-to-value",
+ "rn.e2": "loan-to-income",
+ "rn.e3": "days quiet",
+ "rn.e4": "application age",
+ "rc.title": "SAME LOAN, DIFFERENT HOUSES",
+ "rc.loan": "loan {v}",
+ "rc.house": "house {v}",
+ "rc.ltv": "loan-to-value",
+ "rc.rates": "share that complete",
+ "rc.high": "over 85% LTV",
+ "rc.low": "85% LTV or less",
+ "qg.title": "FROM DATES TO DAYS QUIET",
+ "qg.applied": "applied",
+ "qg.last": "last contact",
+ "qg.today": "today",
+ "qg.quiet": "{n} days quiet",
+ "qg.weekday": "{d}",
+ "qg.rates": "share that complete",
+ "qg.active": "contact within 14 days",
+ "qg.quietRate": "quiet over 14 days",
+ "sl.title": "SAME MODEL, SAME DATA",
+ "sl.raw": "raw columns",
+ "sl.eng": "+ engineered",
+ "sl.axis": "the model's score",
+ "sl.note": "the columns got cleverer, not the model",
+ "om.title": "OTHER COMMON MOVES",
+ "om.group": "group rare categories",
+ "om.other": "small brokers",
+ "om.count": "count things",
+ "om.countV": "documents outstanding: 3",
+ "om.flag": "turn text into flags",
+ "om.flagV": "new-build property: yes",
+ "lt.title": "LEAKAGE",
+ "lt.column": "completion fee paid",
+ "lt.score": "the model's score",
+ "lt.apply": "apply",
+ "lt.predict": "predict",
+ "lt.complete": "complete",
+ "lt.fee": "fee paid",
+ "lt.leak": "only exists after the outcome",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A mortgage lender wants to predict which applications will complete, so its team can help the ones at risk. It has the raw columns: dates, the property price, the loan, the applicant's income. A model trained on them scores {aucRaw}. Can better columns do better?",
+  "emphasis": [
+   "Can better columns do better?"
+  ]
+ },
+ "s2.label": "What it is",
+ "s2.title": "What feature engineering is",
+ "s2.highlight": "feature engineering",
+ "s2.c2": {
+  "say": "Feature engineering means building new columns from the ones you have, so the pattern is easier for the model to find. It uses what you know about the problem, not just the data.",
+  "emphasis": [
+   "what you know about the problem"
+  ]
+ },
+ "s3.label": "Ratios",
+ "s3.title": "Ratios",
+ "s3.highlight": "Ratios",
+ "s3.c3": {
+  "say": "Lenders think in ratios. A loan of £200,000 means something very different on a house worth £210,000 than on one worth £500,000. Loan-to-value and loan-to-income capture that in one number each.",
+  "emphasis": [
+   "Lenders think in ratios."
+  ]
+ },
+ "s4.label": "Dates and time",
+ "s4.title": "Dates and time",
+ "s4.highlight": "time",
+ "s4.c4": {
+  "say": "Raw dates mean little to a model. \"Days since we last heard from the applicant\" means a lot: applications that go quiet are the ones that stall. Dates can also become the day of the week or the month.",
+  "emphasis": [
+   "applications that go quiet"
+  ]
+ },
+ "s5.label": "The payoff",
+ "s5.title": "The payoff",
+ "s5.highlight": "payoff",
+ "s5.c5": {
+  "say": "With the same model and the same data, adding these features lifts the score from {aucRaw} to {aucEng}. The model didn't get cleverer; the columns did.",
+  "emphasis": [
+   "the columns did"
+  ]
+ },
+ "s6.label": "Other moves",
+ "s6.title": "Categories and counts",
+ "s6.highlight": "counts",
+ "s6.c6": {
+  "say": "Other common moves: group rare categories together, count things, like documents still outstanding, and turn text or addresses into useful flags. Each one should have a reason you can explain.",
+  "emphasis": [
+   "a reason you can explain"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: never build features from information you wouldn't have at prediction time. A column like \"completion fee paid\" looks brilliant but only exists after the outcome. That's leakage. And build every feature the same way in training and in use.",
+  "emphasis": [
+   "That's leakage."
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Build better columns from the ones you have",
+ "s8.i2": "Ratios, time since events, counts, groups",
+ "s8.i3": "Use what you know about the problem",
+ "s8.i4": "Never use information from the future",
+ "s8.c8": {
+  "say": "Recap: feature engineering builds better columns from the ones you have. Ratios, time since events, counts and grouped categories often beat raw values. Use what you know about the problem, and never use information from the future.",
+  "emphasis": [
+   "never use information from the future"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Feature engineering",
+ "s1.highlight": "Feature",
+ "linkedin.post": "Better columns, better model\n\nA mortgage lender wants to predict which applications will complete, so its team can help the ones at risk. Trained on the raw columns (dates, property price, loan, income), its model scores 0.78.\n\n→ Feature engineering builds new columns from the ones you have, using what you know about the problem\n→ Ratios: a £200,000 loan on a £210,000 house is 95% loan-to-value; on a £500,000 house it's 40%. Above 85% LTV, only 10% completed, against 52%\n→ Time since events: raw dates mean little, but days since last contact means a lot. Applications quiet for over two weeks completed 23% of the time, against 78%\n→ Same model, same data: the score rises from 0.78 to 0.86. The columns got cleverer, not the model\n→ Other moves: group rare categories, count things (documents outstanding), turn text into flags. Each with a reason you can explain\n→ Watch out for leakage: \"completion fee paid\" pushes the score to 0.99, but it only exists after the outcome. And build every feature the same way in training and in use\n\nThe score here is the area under the ROC curve on held-out applications, from a gradient-boosted tree model.\n\nIllustrative data: the applications are simulated.\n\n#MachineLearning #DataScience #FeatureEngineering #Mortgages #FinancialServices #MLEngineering #Apprenticeship"
+}

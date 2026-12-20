@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A mortgage lender wants to predict which applications will complete, so its team can help the ones at risk. It has the raw columns: dates, the property price, the loan, the applicant's income. A model trained on them scores zero point seven eight. Can better columns do better?",
+  "heard": "A mortgage lender wants to predict which applications will complete, so its team can help the ones at risk. It has the raw columns, dates, the property price, the loan, the applicant's income. A model trained on them scores 0.78. Can better columns do better?",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Feature engineering means building new columns from the ones you have, so the pattern is easier for the model to find. It uses what you know about the problem, not just the data.",
+  "heard": "Feature engineering means building new columns from the ones you have, so the pattern is easier for the model to find. It uses what you know about the problem, not just the data.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Lenders think in ratios. A loan of two hundred thousand pounds means something very different on a house worth two hundred and ten thousand pounds than on one worth five hundred thousand pounds. Loan-to-value and loan-to-income capture that in one number each.",
+  "heard": "Lenders think in ratios. A loan of £200,000 means something very different on a house worth £210,000 than on one worth £500,000. Loan-to-value and loan-to-income capture that in one number each.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Raw dates mean little to a model. \"Days since we last heard from the applicant\" means a lot: applications that go quiet are the ones that stall. Dates can also become the day of the week or the month.",
+  "heard": "Raw dates mean little to a model. Days since we last heard from the applicant means a lot. Applications that go quiet are the ones that stall. Dates can also become the day of the week or the month.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "With the same model and the same data, adding these features lifts the score from zero point seven eight to zero point eight six. The model didn't get cleverer; the columns did.",
+  "heard": "With the same model and the same data, adding these features lifts the score from 0.78 to 0.86. The model didn't get cleverer, the columns did.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Other common moves: group rare categories together, count things, like documents still outstanding, and turn text or addresses into useful flags. Each one should have a reason you can explain.",
+  "heard": "Other common moves, group rare categories together, count things like documents still outstanding, and turn text or addresses into useful flags. Each one should have a reason you can explain.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: never build features from information you wouldn't have at prediction time. A column like \"completion fee paid\" looks brilliant but only exists after the outcome. That's leakage. And build every feature the same way in training and in use.",
+  "heard": "Watch out. Never build features from information you wouldn't have at prediction time. A column like completion fee paid looks brilliant, but only exists after the outcome. That's leakage. And build every feature the same way in training and in use.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: feature engineering builds better columns from the ones you have. Ratios, time since events, counts and grouped categories often beat raw values. Use what you know about the problem, and never use information from the future.",
+  "heard": "Recap: feature engineering builds better columns from the ones you have. Ratios, time since events, counts, and grouped categories often beat raw values. Use what you know about the problem, and never use information from the future.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning, visualized.",
+  "issues": []
+ }
+]

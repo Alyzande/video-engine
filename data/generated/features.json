@@ -1,0 +1,97 @@
+{
+ "config": {
+  "seed": 2,
+  "nTrain": 2400,
+  "nTest": 3000,
+  "medianPrice": 290000,
+  "priceSigma": 0.55,
+  "ltvBeta": [
+   5,
+   2
+  ],
+  "ltiMean": 3.9,
+  "ltiSd": 0.8,
+  "maxQuiet": 40,
+  "quietDays": 14,
+  "highLtv": 0.85,
+  "highLti": 4.2,
+  "k": 2.2,
+  "feeNoise": 0.03,
+  "example": {
+   "loan": 200000,
+   "priceA": 210000,
+   "priceB": 500000
+  }
+ },
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ },
+ "nApps": 5400,
+ "completeRate": 0.431481,
+ "aucRawExact": 0.781537,
+ "aucEngExact": 0.856959,
+ "aucLeakExact": 0.990963,
+ "aucRaw": 0.78,
+ "aucEng": 0.86,
+ "aucLeak": 0.99,
+ "rateHighLtv": 0.101277,
+ "rateLowLtv": 0.523314,
+ "rateQuiet": 0.225022,
+ "rateActive": 0.775037,
+ "rateHighLti": 0.361407,
+ "rateLowLti": 0.468785,
+ "exLoan": 200000,
+ "exPriceA": 210000,
+ "exPriceB": 500000,
+ "exLtvA": 0.952381,
+ "exLtvB": 0.4,
+ "rows": [
+  {
+   "applied": 297,
+   "last": 322,
+   "scored": 349,
+   "price": 322000.0,
+   "loan": 234000.0,
+   "income": 67700.0,
+   "complete": false
+  },
+  {
+   "applied": 24,
+   "last": 45,
+   "scored": 77,
+   "price": 218000.0,
+   "loan": 177000.0,
+   "income": 42700.0,
+   "complete": false
+  },
+  {
+   "applied": 252,
+   "last": 256,
+   "scored": 295,
+   "price": 231000.0,
+   "loan": 86000.0,
+   "income": 28000.0,
+   "complete": false
+  },
+  {
+   "applied": 87,
+   "last": 111,
+   "scored": 147,
+   "price": 76000.0,
+   "loan": 53000.0,
+   "income": 17300.0,
+   "complete": false
+  },
+  {
+   "applied": 18,
+   "last": 34,
+   "scored": 63,
+   "price": 780000.0,
+   "loan": 594000.0,
+   "income": 145100.0,
+   "complete": false
+  }
+ ]
+}

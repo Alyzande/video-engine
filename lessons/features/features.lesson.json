@@ -1,0 +1,543 @@
+{
+  "id": "ml.data.features",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "features": "data/generated/features.json"
+  },
+  "references": [
+    {
+      "title": "scikit-learn User Guide: Preprocessing data",
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html"
+    },
+    {
+      "title": "Kaufman et al. (2012), Leakage in data mining: formulation, detection, and avoidance, ACM TKDD",
+      "url": "https://doi.org/10.1145/2382577.2382579"
+    },
+    {
+      "title": "Zheng and Casari (2018), Feature Engineering for Machine Learning, O'Reilly",
+      "url": "https://www.oreilly.com/library/view/feature-engineering-for/9781491953235/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "aucRaw": {
+              "ref": "$data:features.aucRaw",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "MortTable",
+          "slot": "panel",
+          "props": {
+            "rows": "$data:features.rows",
+            "aucRaw": "$data:features.aucRaw",
+            "rowsT": 0,
+            "labels": {
+              "title": "$t:mt.title",
+              "applied": "$t:mt.applied",
+              "last": "$t:mt.last",
+              "price": "$t:mt.price",
+              "loan": "$t:mt.loan",
+              "income": "$t:mt.income",
+              "score": "$t:mt.score"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s1.c1",
+          "offset": 13.5,
+          "dur": 1.0,
+          "tween": {
+            "scoreT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RawToNew",
+          "slot": "panel",
+          "props": {
+            "rawT": 0,
+            "labels": {
+              "title": "$t:rn.title",
+              "raw": "$t:rn.raw",
+              "eng": "$t:rn.eng",
+              "r1": "$t:rn.r1",
+              "r2": "$t:rn.r2",
+              "r3": "$t:rn.r3",
+              "r4": "$t:rn.r4",
+              "r5": "$t:rn.r5",
+              "e1": "$t:rn.e1",
+              "e2": "$t:rn.e2",
+              "e3": "$t:rn.e3",
+              "e4": "$t:rn.e4"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "rawT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s2.c2",
+          "offset": 2.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "engT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "RatioCards",
+          "slot": "panel",
+          "props": {
+            "exLoan": "$data:features.exLoan",
+            "exPriceA": "$data:features.exPriceA",
+            "exPriceB": "$data:features.exPriceB",
+            "rateHighLtv": "$data:features.rateHighLtv",
+            "rateLowLtv": "$data:features.rateLowLtv",
+            "cardsT": 0,
+            "labels": {
+              "title": "$t:rc.title",
+              "loan": "$t:rc.loan",
+              "house": "$t:rc.house",
+              "ltv": "$t:rc.ltv",
+              "rates": "$t:rc.rates",
+              "high": "$t:rc.high",
+              "low": "$t:rc.low"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s3.c3",
+          "offset": 2.0,
+          "dur": 1.5,
+          "tween": {
+            "cardsT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s3.c3",
+          "offset": 7.0,
+          "dur": 1.5,
+          "tween": {
+            "ltvT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s3.c3",
+          "offset": 11.5,
+          "dur": 1.5,
+          "tween": {
+            "ratesT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "q": {
+          "type": "QuietGap",
+          "slot": "panel",
+          "props": {
+            "row": "$data:features.rows.0",
+            "rateQuiet": "$data:features.rateQuiet",
+            "rateActive": "$data:features.rateActive",
+            "lineT": 0,
+            "labels": {
+              "title": "$t:qg.title",
+              "applied": "$t:qg.applied",
+              "last": "$t:qg.last",
+              "today": "$t:qg.today",
+              "quiet": "$t:qg.quiet",
+              "weekday": "$t:qg.weekday",
+              "rates": "$t:qg.rates",
+              "active": "$t:qg.active",
+              "quietRate": "$t:qg.quietRate"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "q",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s4.c4",
+          "offset": 3.0,
+          "dur": 1.0,
+          "tween": {
+            "gapT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s4.c4",
+          "offset": 6.0,
+          "dur": 1.5,
+          "tween": {
+            "ratesT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "aucRaw": {
+              "ref": "$data:features.aucRaw",
+              "format": "fixed2"
+            },
+            "aucEng": {
+              "ref": "$data:features.aucEng",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ScoreLift",
+          "slot": "panel",
+          "props": {
+            "aucRaw": "$data:features.aucRaw",
+            "aucEng": "$data:features.aucEng",
+            "rawT": 0,
+            "labels": {
+              "title": "$t:sl.title",
+              "raw": "$t:sl.raw",
+              "eng": "$t:sl.eng",
+              "axis": "$t:sl.axis",
+              "note": "$t:sl.note"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s5.c5",
+          "offset": 1.5,
+          "dur": 1.2,
+          "tween": {
+            "rawT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s5.c5",
+          "offset": 4.8,
+          "dur": 1.5,
+          "tween": {
+            "engT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "OtherMoves",
+          "slot": "panel",
+          "props": {
+            "labels": {
+              "title": "$t:om.title",
+              "group": "$t:om.group",
+              "other": "$t:om.other",
+              "count": "$t:om.count",
+              "countV": "$t:om.countV",
+              "flag": "$t:om.flag",
+              "flagV": "$t:om.flagV"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s6.c6",
+          "offset": 1.5,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s6.c6",
+          "offset": 4.0,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s6.c6",
+          "offset": 7.0,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "k": {
+          "type": "LeakTrap",
+          "slot": "panel",
+          "props": {
+            "aucLeak": "$data:features.aucLeak",
+            "colT": 0,
+            "labels": {
+              "title": "$t:lt.title",
+              "column": "$t:lt.column",
+              "score": "$t:lt.score",
+              "apply": "$t:lt.apply",
+              "predict": "$t:lt.predict",
+              "complete": "$t:lt.complete",
+              "fee": "$t:lt.fee",
+              "leak": "$t:lt.leak"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "k",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "colT": 1
+          }
+        },
+        {
+          "target": "k",
+          "at": "s7.c7",
+          "offset": 9.0,
+          "dur": 1.5,
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "k",
+          "at": "s7.c7",
+          "offset": 11.2,
+          "dur": 0.8,
+          "tween": {
+            "crossT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

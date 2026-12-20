@@ -122,6 +122,9 @@ import meanmedianLesson from "../lessons/meanmedian/meanmedian.lesson.json";
 import samplingData from "../data/generated/sampling.json";
 import samplingEn from "../i18n/en/sampling.json";
 import samplingLesson from "../lessons/sampling/sampling.lesson.json";
+import featuresData from "../data/generated/features.json";
+import featuresEn from "../i18n/en/features.json";
+import featuresLesson from "../lessons/features/features.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -394,6 +397,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: samplingLesson,
     data: { sampling: samplingData },
     strings: { en: samplingEn as Strings },
+  },
+  "ml.data.features": {
+    lesson: featuresLesson,
+    data: { features: featuresData },
+    strings: { en: featuresEn as Strings },
   },
 };
 
