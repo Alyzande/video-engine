@@ -1,0 +1,140 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Hierarchical clustering",
+ "lesson.titleHighlight": "Hierarchical",
+ "category": "Unsupervised learning",
+ "thumb.title": "Families of clinics",
+ "thumb.highlight": "Families",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe agglomerative clustering: merge the two closest groups, step by step.",
+ "obj.2": "Read a dendrogram and cut it to choose the number of groups.",
+ "obj.3": "Explain how the choice of linkage and the scaling of measures change the result.",
+ "stage.hook": "The question",
+ "stage.definition": "The idea",
+ "stage.principle": "The dendrogram",
+ "stage.mechanism": "Cutting the tree",
+ "stage.configuration": "What the families mean",
+ "stage.application": "Linkage",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "cc.title": "OUTPATIENT CLINICS",
+ "cc.days": "days booked ahead",
+ "cc.dna": "missed",
+ "cc.virtual": "phone or video",
+ "cc.follow": "follow-ups",
+ "cg.title": "MERGE THE CLOSEST, REPEAT",
+ "cg.alone": "every clinic on its own",
+ "cg.step": "merge {n}: {g} groups left",
+ "ct.title": "THE DENDROGRAM",
+ "ct.height": "how different",
+ "ct.cut": "cut here",
+ "ct2.title": "CUT THE TREE: THREE FAMILIES",
+ "ct2.height": "how different",
+ "ct2.cut": "cut here",
+ "fp.title": "WHAT THE FAMILIES MEAN",
+ "fp.f1": "Planned ahead",
+ "fp.f2": "Short notice",
+ "fp.f3": "Virtual follow-ups",
+ "fp.days": "{v} days ahead",
+ "fp.dna": "{v} missed",
+ "fp.virtual": "{v} phone/video",
+ "fp.follow": "{v} follow-ups",
+ "fp.members": "{n} clinics",
+ "lk.title": "DISTANCE BETWEEN TWO GROUPS",
+ "lk.single": "closest members",
+ "lk.complete": "furthest members",
+ "lk.ward": "growth in spread",
+ "sf.title": "SCALE FIRST; MIND THE SIZE",
+ "sf.scaled": "measures scaled",
+ "sf.unscaled": "not scaled",
+ "sf.axisX": "days ahead",
+ "sf.axisY": "missed",
+ "sf.pairs": "{n} clinics: {p} pairs to compare",
+ "sf.bigPairs": "{n} records: {p} billion pairs",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A hospital runs {nClinics} outpatient clinics, and its operations team wants to group them by how they're booked: how far ahead, how many appointments are missed, how many are held by phone or video, how many are follow-ups. Similar clinics could share booking rules.",
+  "emphasis": [
+   "share booking rules"
+  ]
+ },
+ "s2.label": "The idea",
+ "s2.title": "The idea",
+ "s2.highlight": "idea",
+ "s2.c2": {
+  "say": "Hierarchical clustering starts with every clinic in a group of its own. It finds the two most similar and merges them. Then it repeats, merging the two closest groups each time, until everything is one big group.",
+  "emphasis": [
+   "merging the two closest groups"
+  ]
+ },
+ "s3.label": "The dendrogram",
+ "s3.title": "The dendrogram",
+ "s3.highlight": "dendrogram",
+ "s3.c3": {
+  "say": "The result is a family tree called a dendrogram. Clinics sit along the bottom. Each join shows a merge, and the height of the join shows how different the two groups were when they merged. Low joins are close relatives.",
+  "emphasis": [
+   "a family tree"
+  ]
+ },
+ "s4.label": "Cutting the tree",
+ "s4.title": "Cutting the tree",
+ "s4.highlight": "Cutting",
+ "s4.c4": {
+  "say": "To get groups, cut the tree at a chosen height. Cut here, and the clinics fall into {nGroups} families. Cut higher for fewer, broader groups; lower for more, tighter ones. You don't have to choose the number of groups before you start.",
+  "emphasis": [
+   "before you start"
+  ]
+ },
+ "s5.label": "What the families mean",
+ "s5.title": "What the families mean",
+ "s5.highlight": "families",
+ "s5.c5": {
+  "say": "The families make sense. One books far ahead and rarely sees a missed appointment. Another books at short notice, and {highDna}% of its appointments are missed. A third is mostly follow-ups by phone or video. Each could get its own reminder and booking rules.",
+  "emphasis": [
+   "its own reminder and booking rules"
+  ]
+ },
+ "s6.label": "Linkage",
+ "s6.title": "Linkage",
+ "s6.highlight": "Linkage",
+ "s6.c6": {
+  "say": "There's a choice to make: how to measure the distance between two groups. Use their closest members, their furthest members, or how much the spread grows when they merge. Each choice gives a slightly different tree.",
+  "emphasis": [
+   "a slightly different tree"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: scale the measures first, or the one with the biggest numbers, like days ahead, decides everything. Merges are never undone, so an early mistake stays. And comparing every pair gets slow for very large datasets.",
+  "emphasis": [
+   "scale the measures first"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Merge the closest groups, step by step",
+ "s8.i2": "The result: a family tree",
+ "s8.i3": "Cut the tree to choose the groups",
+ "s8.i4": "Pick a linkage; scale the measures",
+ "s8.c8": {
+  "say": "Recap: hierarchical clustering merges the closest groups, step by step, into a family tree. Cut the tree to choose the number of groups. Pick a linkage, scale your measures, and keep it to datasets of a sensible size.",
+  "emphasis": [
+   "Cut the tree"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Hierarchical clustering",
+ "s1.highlight": "Hierarchical",
+ "linkedin.post": "Families of clinics\n\nA hospital's operations team wants to group its 24 outpatient clinics by how they're booked: how far ahead, how many appointments are missed, how many are by phone or video, how many are follow-ups. Similar clinics could share booking rules.\n\n→ Hierarchical clustering starts with every clinic on its own, merges the two most similar, and repeats until everything is one group\n→ The result is a family tree, a dendrogram: the height of each join shows how different the two groups were\n→ Cut the tree at a height to get groups. No need to pick the number of groups in advance\n→ Here, three families: planned ahead (74 days, 5% missed), short notice (16% missed) and virtual follow-ups (67% by phone or video). Each could get its own reminder and booking rules\n→ Choose how to measure the distance between groups: closest members, furthest members, or the growth in spread. Each gives a slightly different tree\n→ Watch out: scale the measures first (unscaled, days ahead decides everything), merges are never undone, and comparing every pair gets slow: 100,000 records means about 5 billion pairs\n\nIllustrative data: the clinics and their booking measures are simulated.\n\n#MachineLearning #DataScience #Clustering #UnsupervisedLearning #HealthcareOperations #MLEngineering #Apprenticeship"
+}

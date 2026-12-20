@@ -1,0 +1,59 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A hospital runs twenty-four outpatient clinics, and its operations team wants to group them by how they're booked: how far ahead, how many appointments are missed, how many are held by phone or video, how many are follow-ups. Similar clinics could share booking rules.",
+  "heard": "A hospital runs 24 outpatient clinics and its operations team wants to group them by how they're booked. How far ahead, how many appointments are missed, how many are held by phone or video, how many are follow-ups. Similar clinics could share booking rules.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Hierarchical clustering starts with every clinic in a group of its own. It finds the two most similar and merges them. Then it repeats, merging the two closest groups each time, until everything is one big group.",
+  "heard": "Hierarchical clustering starts with every clinic in a group of its own. It finds the two most similar, and merges them. Then it repeats, merging the two closest groups each time until everything is one big group.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "The result is a family tree called a dendrogram. Clinics sit along the bottom. Each join shows a merge, and the height of the join shows how different the two groups were when they merged. Low joins are close relatives.",
+  "heard": "The result is a family tree called a dendrogram. Clinics sit along the bottom, each join shows a merge, and the height of the join shows how different the two groups were when they merged. Low joins are close relatives,",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "To get groups, cut the tree at a chosen height. Cut here, and the clinics fall into three families. Cut higher for fewer, broader groups; lower for more, tighter ones. You don't have to choose the number of groups before you start.",
+  "heard": "To get groups, cut the tree at a chosen height. Cut here, and the clinics fall into three families. Cut higher for fewer, broader groups, lower for more, tighter ones. You don't have to choose the number of groups before you start.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "The families make sense. One books far ahead and rarely sees a missed appointment. Another books at short notice, and sixteen percent of its appointments are missed. A third is mostly follow-ups by phone or video. Each could get its own reminder and booking rules.",
+  "heard": "The families make sense. One books far ahead and rarely sees a missed appointment, another books at short notice and 16% of its appointments are missed, a third is mostly follow-ups by phone or video. Each could get its own reminder and booking rules.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "There's a choice to make: how to measure the distance between two groups. Use their closest members, their furthest members, or how much the spread grows when they merge. Each choice gives a slightly different tree.",
+  "heard": "There's a choice to make: how to measure the distance between two groups. Use their closest members, their furthest members, or how much the spread grows when they merge. Each choice gives a slightly different tree.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: scale the measures first, or the one with the biggest numbers, like days ahead, decides everything. Merges are never undone, so an early mistake stays. And comparing every pair gets slow for very large datasets.",
+  "heard": "Watch out. Scale the measures first, or the one with the biggest numbers, like days ahead, decides everything. Merges are never undone, so an early mistake stays, and comparing every pair gets slow for very large data sets.",
+  "issues": [
+   "dropped \"datasets\"",
+   "added \"data sets\""
+  ]
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: hierarchical clustering merges the closest groups, step by step, into a family tree. Cut the tree to choose the number of groups. Pick a linkage, scale your measures, and keep it to datasets of a sensible size.",
+  "heard": "Recap. Hierarchical clustering merges the closest groups step-by-step into a family tree. Cut the tree to choose the number of groups, pick a linkage, scale your measures, and keep it to datasets of a sensible size.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

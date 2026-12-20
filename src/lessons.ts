@@ -131,6 +131,9 @@ import matricesLesson from "../lessons/matrices/matrices.lesson.json";
 import gradientsData from "../data/generated/gradients.json";
 import gradientsEn from "../i18n/en/gradients.json";
 import gradientsLesson from "../lessons/gradients/gradients.lesson.json";
+import hclustData from "../data/generated/hclust.json";
+import hclustEn from "../i18n/en/hclust.json";
+import hclustLesson from "../lessons/hclust/hclust.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -418,6 +421,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: gradientsLesson,
     data: { gradients: gradientsData },
     strings: { en: gradientsEn as Strings },
+  },
+  "ml.unsupervised.hclust": {
+    lesson: hclustLesson,
+    data: { hclust: hclustData },
+    strings: { en: hclustEn as Strings },
   },
 };
 

@@ -1,0 +1,496 @@
+{
+  "id": "ml.unsupervised.hclust",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "hclust": "data/generated/hclust.json"
+  },
+  "references": [
+    {
+      "title": "SciPy: scipy.cluster.hierarchy (linkage, dendrogram, fcluster)",
+      "url": "https://docs.scipy.org/doc/scipy/reference/cluster.hierarchy.html"
+    },
+    {
+      "title": "scikit-learn User Guide: Hierarchical clustering",
+      "url": "https://scikit-learn.org/stable/modules/clustering.html#hierarchical-clustering"
+    },
+    {
+      "title": "James, Witten, Hastie and Tibshirani, An Introduction to Statistical Learning (2nd edition), section 12.4.2",
+      "url": "https://www.statlearning.com/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nClinics": {
+              "ref": "$data:hclust.nClinics",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "c": {
+          "type": "ClinicCards",
+          "slot": "panel",
+          "props": {
+            "names": "$data:hclust.names",
+            "X": "$data:hclust.X",
+            "cardsT": 0,
+            "labels": {
+              "title": "$t:cc.title",
+              "days": "$t:cc.days",
+              "dna": "$t:cc.dna",
+              "virtual": "$t:cc.virtual",
+              "follow": "$t:cc.follow"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "cardsT": 1
+          }
+        },
+        {
+          "target": "c",
+          "at": "s1.c1",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "keyT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "m": {
+          "type": "ClinicMerges",
+          "slot": "panel",
+          "props": {
+            "pc": "$data:hclust.pc",
+            "merges": "$data:hclust.merges",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:cg.title",
+              "step": "$t:cg.step",
+              "alone": "$t:cg.alone"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "m",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "m",
+          "at": "s2.c2",
+          "offset": 3.5,
+          "dur": 8.0,
+          "ease": "linear",
+          "tween": {
+            "mergeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "ClinicTree",
+          "slot": "panel",
+          "props": {
+            "ward": "$data:hclust.ward",
+            "family": "$data:hclust.family",
+            "cut": "$data:hclust.cut",
+            "treeT": 0,
+            "labels": {
+              "title": "$t:ct.title",
+              "height": "$t:ct.height",
+              "cut": "$t:ct.cut"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "treeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.2,
+          "vars": {
+            "nGroups": {
+              "ref": "$data:hclust.nGroups",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "ClinicTree",
+          "slot": "panel",
+          "props": {
+            "ward": "$data:hclust.ward",
+            "family": "$data:hclust.family",
+            "cut": "$data:hclust.cut",
+            "labels": {
+              "title": "$t:ct2.title",
+              "height": "$t:ct2.height",
+              "cut": "$t:ct2.cut"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s4.c4",
+          "offset": 3.0,
+          "dur": 2.0,
+          "tween": {
+            "cutT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "highDna": {
+              "ref": "$data:hclust.highDna",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FamilyProfiles",
+          "slot": "panel",
+          "props": {
+            "families": "$data:hclust.families",
+            "labels": {
+              "title": "$t:fp.title",
+              "f1": "$t:fp.f1",
+              "f2": "$t:fp.f2",
+              "f3": "$t:fp.f3",
+              "days": "$t:fp.days",
+              "dna": "$t:fp.dna",
+              "virtual": "$t:fp.virtual",
+              "follow": "$t:fp.follow",
+              "members": "$t:fp.members"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 2.0,
+          "dur": 1.0,
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 5.0,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 10.0,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "k": {
+          "type": "LinkageTrees",
+          "slot": "panel",
+          "props": {
+            "single": "$data:hclust.single",
+            "complete": "$data:hclust.complete",
+            "ward": "$data:hclust.ward",
+            "family": "$data:hclust.family",
+            "labels": {
+              "title": "$t:lk.title",
+              "single": "$t:lk.single",
+              "complete": "$t:lk.complete",
+              "ward": "$t:lk.ward"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "k",
+          "at": "s6.c6",
+          "offset": 5.0,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "k",
+          "at": "s6.c6",
+          "offset": 6.8,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "k",
+          "at": "s6.c6",
+          "offset": 8.6,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ScaleFirst",
+          "slot": "panel",
+          "props": {
+            "X": "$data:hclust.X",
+            "family": "$data:hclust.family",
+            "unscaledFamily": "$data:hclust.unscaledFamily",
+            "pairs": "$data:hclust.pairs",
+            "bigN": "$data:hclust.bigN",
+            "bigPairs": "$data:hclust.bigPairs",
+            "nClinics": "$data:hclust.nClinics",
+            "labels": {
+              "title": "$t:sf.title",
+              "scaled": "$t:sf.scaled",
+              "unscaled": "$t:sf.unscaled",
+              "axisX": "$t:sf.axisX",
+              "axisY": "$t:sf.axisY",
+              "pairs": "$t:sf.pairs",
+              "bigPairs": "$t:sf.bigPairs"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 0.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "scaleT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s7.c7",
+          "offset": 10.0,
+          "dur": 1.0,
+          "tween": {
+            "pairsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

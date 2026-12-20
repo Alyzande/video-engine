@@ -1,0 +1,169 @@
+1
+00:00:00,267 --> 00:00:02,700
+A hospital runs 24 outpatient clinics,
+
+2
+00:00:02,700 --> 00:00:07,900
+and its operations team wants to group
+them by how they're booked: how far ahead,
+
+3
+00:00:07,900 --> 00:00:12,400
+how many appointments are missed,
+how many are held by phone or video,
+
+4
+00:00:12,400 --> 00:00:13,933
+how many are follow-ups.
+
+5
+00:00:13,933 --> 00:00:17,233
+Similar clinics could share booking rules.
+
+6
+00:00:18,000 --> 00:00:22,533
+Hierarchical clustering starts with
+every clinic in a group of its own.
+
+7
+00:00:22,533 --> 00:00:25,467
+It finds the two most
+similar and merges them.
+
+8
+00:00:25,467 --> 00:00:29,167
+Then it repeats, merging the
+two closest groups each time,
+
+9
+00:00:29,167 --> 00:00:31,967
+until everything is one big group.
+
+10
+00:00:33,133 --> 00:00:36,267
+The result is a family
+tree called a dendrogram.
+
+11
+00:00:36,267 --> 00:00:38,167
+Clinics sit along the bottom.
+
+12
+00:00:38,167 --> 00:00:39,733
+Each join shows a merge,
+
+13
+00:00:39,733 --> 00:00:45,200
+and the height of the join shows how different
+the two groups were when they merged.
+
+14
+00:00:45,200 --> 00:00:47,767
+Low joins are close relatives.
+
+15
+00:00:48,933 --> 00:00:51,967
+To get groups, cut the
+tree at a chosen height.
+
+16
+00:00:51,967 --> 00:00:55,000
+Cut here, and the clinics
+fall into 3 families.
+
+17
+00:00:55,000 --> 00:00:59,333
+Cut higher for fewer, broader
+groups; lower for more, tighter ones.
+
+18
+00:00:59,333 --> 00:01:04,000
+You don't have to choose the
+number of groups before you start.
+
+19
+00:01:05,167 --> 00:01:06,667
+The families make sense.
+
+20
+00:01:06,667 --> 00:01:10,233
+One books far ahead and rarely
+sees a missed appointment.
+
+21
+00:01:10,233 --> 00:01:14,633
+Another books at short notice, and
+16% of its appointments are missed.
+
+22
+00:01:14,633 --> 00:01:17,567
+A third is mostly follow-ups
+by phone or video.
+
+23
+00:01:17,567 --> 00:01:21,300
+Each could get its own
+reminder and booking rules.
+
+24
+00:01:22,767 --> 00:01:27,000
+There's a choice to make: how to
+measure the distance between two groups.
+
+25
+00:01:27,000 --> 00:01:29,900
+Use their closest members,
+their furthest members,
+
+26
+00:01:29,900 --> 00:01:32,500
+or how much the spread
+grows when they merge.
+
+27
+00:01:32,500 --> 00:01:35,667
+Each choice gives a
+slightly different tree.
+
+28
+00:01:36,833 --> 00:01:41,500
+Watch out: scale the measures first,
+or the one with the biggest numbers,
+
+29
+00:01:41,500 --> 00:01:43,800
+like days ahead, decides everything.
+
+30
+00:01:43,800 --> 00:01:47,067
+Merges are never undone,
+so an early mistake stays.
+
+31
+00:01:47,067 --> 00:01:51,400
+And comparing every pair gets
+slow for very large datasets.
+
+32
+00:01:52,867 --> 00:01:57,467
+Recap: hierarchical clustering merges
+the closest groups, step by step,
+
+33
+00:01:57,467 --> 00:01:58,700
+into a family tree.
+
+34
+00:01:58,700 --> 00:02:01,567
+Cut the tree to choose
+the number of groups.
+
+35
+00:02:01,567 --> 00:02:07,267
+Pick a linkage, scale your measures, and
+keep it to datasets of a sensible size.
+
+36
+00:02:07,267 --> 00:02:10,433
+Follow for more machine
+learning, visualised.

@@ -58,6 +58,7 @@ import { BellUses, CaseLoad, DrawSample, ManySamples, SizeCurves, SkewToBell, Ta
 import { LeakTrap, MortTable, OtherMoves, QuietGap, RatioCards, RawToNew, ScoreLift } from "../components/charts/FeatParts";
 import { ChainMats, GridMorph, Holdings, MatVec, MlMatrices, OrderShape, RecipeMatrix } from "../components/charts/MatParts";
 import { ClimbPath, ContourMap, ErrorValley, GradArrow, GradTraps, SlopeNudge, TvDials } from "../components/charts/GradParts";
+import { ClinicCards, ClinicMerges, ClinicTree, FamilyProfiles, LinkageTrees, ScaleFirst } from "../components/charts/HclustParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -319,6 +320,12 @@ export const REGISTRY: Record<string, Renderer> = {
   ClimbPath: (p, c) => <ClimbPath {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ErrorValley: (p, c) => <ErrorValley {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   GradTraps: (p, c) => <GradTraps {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ClinicCards: (p, c) => <ClinicCards {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ClinicMerges: (p, c) => <ClinicMerges {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ClinicTree: (p, c) => <ClinicTree {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  FamilyProfiles: (p, c) => <FamilyProfiles {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LinkageTrees: (p, c) => <LinkageTrees {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ScaleFirst: (p, c) => <ScaleFirst {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BaseRate: (p, c) => <BaseRate {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
