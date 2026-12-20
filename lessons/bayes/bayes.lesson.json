@@ -1,0 +1,569 @@
+{
+  "id": "ml.maths.bayes",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "beginner",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "bayes": "data/generated/bayes.json"
+  },
+  "references": [
+    {
+      "title": "Gigerenzer and Hoffrage (1995), How to improve Bayesian reasoning without instruction: frequency formats, Psychological Review 102(4)",
+      "url": "https://doi.org/10.1037/0033-295X.102.4.684"
+    },
+    {
+      "title": "Blitzstein and Hwang (2019), Introduction to Probability, 2nd ed., CRC Press (ch. 2)",
+      "url": "https://projects.iq.harvard.edu/stat110/home"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "sensPct": {
+              "ref": "$data:bayes.sensPct",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "l": {
+          "type": "LineCamera",
+          "slot": "panel",
+          "props": {
+            "sensPct": "$data:bayes.sensPct",
+            "labels": {
+              "title": "$t:lc.title",
+              "camera": "$t:lc.camera",
+              "catches": "$t:lc.catches",
+              "flagged": "$t:lc.flagged",
+              "ask": "$t:lc.ask",
+              "guess": "$t:lc.guess"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "l",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "moveT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s1.c1",
+          "offset": 6.5,
+          "dur": 0.8,
+          "tween": {
+            "flagT": 1
+          }
+        },
+        {
+          "target": "l",
+          "at": "s1.c1",
+          "offset": 10.5,
+          "dur": 1.0,
+          "tween": {
+            "askT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "perBars": {
+              "ref": "$data:bayes.perBars",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "ProbShare",
+          "slot": "panel",
+          "props": {
+            "perBars": "$data:bayes.perBars",
+            "prior": "$data:bayes.prior",
+            "gridT": 0,
+            "labels": {
+              "title": "$t:ps.title",
+              "share": "$t:ps.share",
+              "scale": "$t:ps.scale"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "gridT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "shareT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.2,
+          "vars": {
+            "sensPct": {
+              "ref": "$data:bayes.sensPct",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "q": {
+          "type": "TwoQuestions",
+          "slot": "panel",
+          "props": {
+            "sensPct": "$data:bayes.sensPct",
+            "knownT": 0,
+            "labels": {
+              "known": "$t:tq.known",
+              "knownQ": "$t:tq.knownQ",
+              "want": "$t:tq.want",
+              "wantQ": "$t:tq.wantQ",
+              "not": "$t:tq.not"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "q",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "knownT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s3.c3",
+          "offset": 6.5,
+          "dur": 1.0,
+          "tween": {
+            "wantT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5,
+          "vars": {
+            "nFaulty": {
+              "ref": "$data:bayes.nFaulty",
+              "format": "int"
+            },
+            "nCaught": {
+              "ref": "$data:bayes.nCaught",
+              "format": "int"
+            },
+            "falsePct": {
+              "ref": "$data:bayes.falsePct",
+              "format": "int"
+            },
+            "nFalse": {
+              "ref": "$data:bayes.nFalse",
+              "format": "int"
+            },
+            "nFlagged": {
+              "ref": "$data:bayes.nFlagged",
+              "format": "int"
+            },
+            "posteriorPct": {
+              "ref": "$data:bayes.posteriorPct",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "CountGrid",
+          "slot": "panel",
+          "props": {
+            "bars": "$data:bayes.bars",
+            "nCaught": "$data:bayes.nCaught",
+            "nMissed": "$data:bayes.nMissed",
+            "nFalse": "$data:bayes.nFalse",
+            "nFlagged": "$data:bayes.nFlagged",
+            "gridT": 0,
+            "labels": {
+              "caught": "$t:cg.caught",
+              "missed": "$t:cg.missed",
+              "falseAlarm": "$t:cg.falseAlarm",
+              "good": "$t:cg.good",
+              "flagged": "$t:cg.flagged",
+              "share": "$t:cg.share"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "gridT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 2.5,
+          "dur": 1.0,
+          "tween": {
+            "faultT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 8.0,
+          "dur": 1.0,
+          "tween": {
+            "falseT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 13.5,
+          "dur": 1.0,
+          "tween": {
+            "sumT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 2.0
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "BayesFormula",
+          "slot": "panel",
+          "props": {
+            "sensitivity": "$data:bayes.sensitivity",
+            "prior": "$data:bayes.prior",
+            "pFlag": "$data:bayes.pFlag",
+            "posterior": "$data:bayes.posterior",
+            "step": 0,
+            "labels": {
+              "post": "$t:bf.post",
+              "like": "$t:bf.like",
+              "prior": "$t:bf.prior",
+              "evidence": "$t:bf.evidence",
+              "lhs": "$t:bf.lhs",
+              "t1": "$t:bf.t1",
+              "t2": "$t:bf.t2",
+              "t3": "$t:bf.t3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "step": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 7.0,
+          "dur": 1.0,
+          "tween": {
+            "step": 2
+          }
+        },
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "step": 3
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5,
+          "vars": {
+            "posterior2Pct": {
+              "ref": "$data:bayes.posterior2Pct",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "u": {
+          "type": "UpdateAgain",
+          "slot": "panel",
+          "props": {
+            "prior": "$data:bayes.prior",
+            "posterior": "$data:bayes.posterior",
+            "posterior2": "$data:bayes.posterior2",
+            "reveal": 0,
+            "labels": {
+              "before": "$t:ua.before",
+              "one": "$t:ua.one",
+              "two": "$t:ua.two",
+              "note": "$t:ua.note"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "u",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 1.5,
+          "tween": {
+            "reveal": 2
+          }
+        },
+        {
+          "target": "u",
+          "at": "s6.c6",
+          "offset": 6.5,
+          "dur": 2.5,
+          "tween": {
+            "reveal": 3
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "b": {
+          "type": "BaseRate",
+          "slot": "panel",
+          "props": {
+            "posterior": "$data:bayes.posterior",
+            "posteriorRare": "$data:bayes.posteriorRare",
+            "perBars": "$data:bayes.perBars",
+            "rarePerBars": "$data:bayes.rarePerBars",
+            "rareOneIn": "$data:bayes.rareOneIn",
+            "firstT": 0,
+            "labels": {
+              "title": "$t:br.title",
+              "rate": "$t:br.rate",
+              "real": "$t:br.real",
+              "oneIn": "$t:br.oneIn",
+              "ask": "$t:br.ask"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "firstT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 3.0,
+          "dur": 1.0,
+          "tween": {
+            "rareT": 1
+          }
+        },
+        {
+          "target": "b",
+          "at": "s7.c7",
+          "offset": 7.5,
+          "dur": 1.0,
+          "tween": {
+            "askT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

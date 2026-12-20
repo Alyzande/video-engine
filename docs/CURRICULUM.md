@@ -23,7 +23,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 13 | Regression metrics · DBSCAN · Retrieval-augmented generation (RAG) | 🟡 all three rendered (deliverables 35–37, awaiting review) · [batch-13-draft.md](scripts/batch-13-draft.md) |
 | 14 | Anomaly detection · A/B testing models · Bias and fairness | 🟡 all three made, awaiting review · [batch-14-draft.md](scripts/batch-14-draft.md) |
 | 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
-| 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🛠 loss functions approved (44) · vectors and distance made (45) · Bayes next · [batch-16-draft.md](scripts/batch-16-draft.md) |
+| 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -88,12 +88,12 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 *Maths and statistics foundations (10)*
 1. Mean, median and spread ○
 2. The normal distribution 🟡 (batch 9)
-3. Probability and Bayes' theorem 🛠 (batch 16)
+3. Probability and Bayes' theorem 🟡
 4. Correlation vs causation ★ 🟡 (batch 10)
 5. Sampling and the central limit theorem ○
 6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ✅
-8. Vectors, dot products and distance ★ 🟡
+8. Vectors, dot products and distance ★ ✅
 9. Matrices as transformations ○
 10. Gradients, the intuition ○
 

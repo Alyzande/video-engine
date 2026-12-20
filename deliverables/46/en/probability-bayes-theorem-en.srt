@@ -1,0 +1,146 @@
+1
+00:00:00,267 --> 00:00:05,333
+A chocolate maker uses a camera
+to spot faulty bars on the line.
+
+2
+00:00:05,333 --> 00:00:08,000
+It catches 96% of the faulty ones.
+
+3
+00:00:08,000 --> 00:00:09,800
+The camera flags a bar.
+
+4
+00:00:09,800 --> 00:00:13,500
+How likely is it that
+the bar really is faulty?
+
+5
+00:00:13,500 --> 00:00:16,333
+Most people guess about 96%.
+
+6
+00:00:17,100 --> 00:00:23,733
+A probability is how often something
+happens, as a share between zero and one.
+
+7
+00:00:23,733 --> 00:00:28,767
+On this line, faults are
+rare: about one bar in 200.
+
+8
+00:00:29,933 --> 00:00:35,933
+The camera's 96% answers one question: if
+a bar is faulty, how often is it flagged?
+
+9
+00:00:35,933 --> 00:00:40,633
+We want the reverse: if a bar is
+flagged, how often is it faulty?
+
+10
+00:00:40,633 --> 00:00:45,900
+Those are different, and mixing
+them up is a very common mistake.
+
+11
+00:00:47,067 --> 00:00:49,867
+Picture ten thousand bars.
+
+12
+00:00:49,867 --> 00:00:54,900
+50 are faulty, and the
+camera flags 48 of them.
+
+13
+00:00:54,900 --> 00:01:01,233
+But it also wrongly flags 4%
+of good bars: that's 398 more.
+
+14
+00:01:01,233 --> 00:01:07,600
+So of 446 flagged bars, only
+48 are faulty: about 11%.
+
+15
+00:01:09,067 --> 00:01:12,167
+Bayes' theorem does that
+counting in one line.
+
+16
+00:01:12,167 --> 00:01:16,500
+Start with what you believed
+before, the prior: faults are rare.
+
+17
+00:01:16,500 --> 00:01:21,500
+Update it with the evidence, how much
+likelier a flag is for a faulty bar.
+
+18
+00:01:21,500 --> 00:01:23,967
+The result is the posterior.
+
+19
+00:01:25,933 --> 00:01:29,967
+Each new piece of evidence
+updates the belief again.
+
+20
+00:01:29,967 --> 00:01:33,867
+If a second, independent
+check also flags the bar,
+
+21
+00:01:33,867 --> 00:01:36,667
+the chance it's faulty rises to 74%.
+
+22
+00:01:36,667 --> 00:01:40,600
+Today's posterior
+becomes tomorrow's prior.
+
+23
+00:01:42,067 --> 00:01:45,767
+Watch out: when the thing
+you're looking for is rare,
+
+24
+00:01:45,767 --> 00:01:49,000
+even a good test produces
+mostly false alarms.
+
+25
+00:01:49,000 --> 00:01:51,933
+Always ask how common it is to begin with.
+
+26
+00:01:51,933 --> 00:01:56,333
+Ignoring that base rate is
+how good tests get misread.
+
+27
+00:01:57,800 --> 00:02:01,200
+Recap: a probability
+is a share of outcomes.
+
+28
+00:02:01,200 --> 00:02:05,300
+"Faulty given flagged" is
+not "flagged given faulty".
+
+29
+00:02:05,300 --> 00:02:10,167
+Bayes' theorem combines what you
+knew before with new evidence,
+
+30
+00:02:10,167 --> 00:02:13,900
+and base rates matter more than they seem.
+
+31
+00:02:13,900 --> 00:02:17,967
+Follow for more machine
+learning, visualised.

@@ -1,0 +1,143 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Probability and Bayes' theorem",
+ "lesson.titleHighlight": "Bayes' theorem",
+ "category": "Maths and statistics",
+ "thumb.title": "The camera says faulty. Is it?",
+ "thumb.highlight": "Is it?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe a probability as a share of outcomes, and distinguish P(A | B) from P(B | A).",
+ "obj.2": "Compute a posterior probability by counting, and with Bayes' theorem.",
+ "obj.3": "Update a belief with new evidence, and explain why base rates matter.",
+ "stage.hook": "The question",
+ "stage.definition": "Probability",
+ "stage.principle": "Two questions",
+ "stage.mechanism": "Counting it out",
+ "stage.configuration": "Bayes' theorem",
+ "stage.application": "Updating again",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "lc.title": "A CHOCOLATE PRODUCTION LINE",
+ "lc.camera": "quality camera",
+ "lc.catches": "catches {n}% of faulty bars",
+ "lc.flagged": "FLAGGED",
+ "lc.ask": "Is this bar faulty?",
+ "lc.guess": "most people guess {n}%",
+ "ps.title": "ONE BAR IN {n} IS FAULTY",
+ "ps.share": "a probability: a share between 0 and 1",
+ "ps.scale": "probability",
+ "tq.known": "WHAT THE CAMERA'S MAKER TELLS YOU",
+ "tq.knownQ": "If faulty, how often flagged?",
+ "tq.want": "WHAT YOU WANT TO KNOW",
+ "tq.wantQ": "If flagged, how often faulty?",
+ "tq.not": "NOT THE SAME QUESTION",
+ "cg.caught": "faulty, flagged: {n}",
+ "cg.missed": "faulty, missed: {n}",
+ "cg.falseAlarm": "good, flagged: {n}",
+ "cg.good": "good",
+ "cg.flagged": "{n} flagged bars",
+ "cg.share": "{p} faulty",
+ "bf.lhs": "P(faulty | flagged)",
+ "bf.post": "posterior",
+ "bf.t1": "P(flagged | faulty)",
+ "bf.t2": "P(faulty)",
+ "bf.t3": "P(flagged)",
+ "bf.like": "likelihood",
+ "bf.prior": "prior",
+ "bf.evidence": "chance of a flag at all",
+ "ua.before": "before",
+ "ua.one": "after 1 flag",
+ "ua.two": "after 2 flags",
+ "ua.note": "today's posterior, tomorrow's prior",
+ "br.title": "OF ALL FLAGGED BARS, HOW MANY ARE FAULTY?",
+ "br.rate": "faults: 1 in {n}",
+ "br.real": "{p} really faulty",
+ "br.oneIn": "about 1 flag in {n}",
+ "br.ask": "ALWAYS ASK: HOW COMMON IS IT?",
+ "s1.label": "The question",
+ "s1.title": "Probability and Bayes' theorem",
+ "s1.highlight": "Bayes' theorem",
+ "s1.c1": {
+  "say": "A chocolate maker uses a camera to spot faulty bars on the line. It catches {sensPct}% of the faulty ones. The camera flags a bar. How likely is it that the bar really is faulty? Most people guess about {sensPct}%.",
+  "emphasis": [
+   "really is faulty?"
+  ]
+ },
+ "s2.label": "Probability",
+ "s2.title": "A share of outcomes",
+ "s2.highlight": "share",
+ "s2.c2": {
+  "say": "A probability is how often something happens, as a share between zero and one. On this line, faults are rare: about one bar in {perBars}.",
+  "emphasis": [
+   "faults are rare"
+  ]
+ },
+ "s3.label": "Two questions",
+ "s3.title": "Conditional probability",
+ "s3.highlight": "Conditional",
+ "s3.c3": {
+  "say": "The camera's {sensPct}% answers one question: if a bar is faulty, how often is it flagged? We want the reverse: if a bar is flagged, how often is it faulty? Those are different, and mixing them up is a very common mistake.",
+  "emphasis": [
+   "Those are different"
+  ]
+ },
+ "s4.label": "Counting it out",
+ "s4.title": "Ten thousand bars",
+ "s4.highlight": "Ten thousand",
+ "s4.c4": {
+  "say": "Picture ten thousand bars. {nFaulty} are faulty, and the camera flags {nCaught} of them. But it also wrongly flags {falsePct}% of good bars: that's {nFalse} more. So of {nFlagged} flagged bars, only {nCaught} are faulty: about {posteriorPct}%.",
+  "emphasis": [
+   "only {nCaught} are faulty"
+  ]
+ },
+ "s5.label": "Bayes' theorem",
+ "s5.title": "Bayes' theorem",
+ "s5.highlight": "Bayes'",
+ "s5.c5": {
+  "say": "Bayes' theorem does that counting in one line. Start with what you believed before, the prior: faults are rare. Update it with the evidence, how much likelier a flag is for a faulty bar. The result is the posterior.",
+  "emphasis": [
+   "in one line"
+  ]
+ },
+ "s6.label": "Updating again",
+ "s6.title": "Updating again",
+ "s6.highlight": "again",
+ "s6.c6": {
+  "say": "Each new piece of evidence updates the belief again. If a second, independent check also flags the bar, the chance it's faulty rises to {posterior2Pct}%. Today's posterior becomes tomorrow's prior.",
+  "emphasis": [
+   "Today's posterior becomes tomorrow's prior"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Base rates matter",
+ "s7.highlight": "Base rates",
+ "s7.c7": {
+  "say": "Watch out: when the thing you're looking for is rare, even a good test produces mostly false alarms. Always ask how common it is to begin with. Ignoring that base rate is how good tests get misread.",
+  "emphasis": [
+   "mostly false alarms"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Probability: a share of outcomes",
+ "s8.i2": "P(faulty | flagged) ≠ P(flagged | faulty)",
+ "s8.i3": "Bayes: prior + evidence → posterior",
+ "s8.i4": "Base rates matter more than they seem",
+ "s8.c8": {
+  "say": "Recap: a probability is a share of outcomes. \"Faulty given flagged\" is not \"flagged given faulty\". Bayes' theorem combines what you knew before with new evidence, and base rates matter more than they seem.",
+  "emphasis": [
+   "base rates matter more than they seem"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "linkedin.post": "The camera says faulty. Is it?\n\nA chocolate maker's camera catches 96% of faulty bars. It flags a bar. How likely is it to be faulty? Most people guess about 96%. The answer here is about 11%.\n\n→ A probability is a share of outcomes between 0 and 1. On this line faults are rare: 1 bar in 200\n→ \"If faulty, how often flagged?\" is not \"if flagged, how often faulty?\". Mixing them up is a very common mistake\n→ Count it out: of 10,000 bars, 50 are faulty and 48 of those are flagged. The camera also wrongly flags 4% of good bars: 398 more. So only 48 of 446 flagged bars are faulty\n→ Bayes' theorem in one line: P(faulty | flagged) = P(flagged | faulty) × P(faulty) / P(flagged) = 0.96 × 0.005 / 0.0446 ≈ 11%\n→ Evidence updates belief: a second independent flag lifts it to 74%. Today's posterior is tomorrow's prior\n→ Watch out: if faults were 1 in 10,000, only about 1 flag in 418 would be real. Always ask how common it is to begin with\n\nIllustrative data: the rates are made up for this video; a simulated million bars agrees with the counts.\n\n#MachineLearning #DataScience #Probability #BayesTheorem #Statistics #MLEngineering #Apprenticeship"
+}

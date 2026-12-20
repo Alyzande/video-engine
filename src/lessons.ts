@@ -113,6 +113,9 @@ import lossLesson from "../lessons/loss/loss.lesson.json";
 import vectorsData from "../data/generated/vectors.json";
 import vectorsEn from "../i18n/en/vectors.json";
 import vectorsLesson from "../lessons/vectors/vectors.lesson.json";
+import bayesData from "../data/generated/bayes.json";
+import bayesEn from "../i18n/en/bayes.json";
+import bayesLesson from "../lessons/bayes/bayes.lesson.json";
 import cvData from "../data/generated/cv.json";
 import cvEn from "../i18n/en/cv.json";
 import cvLesson from "../lessons/cv/cv.lesson.json";
@@ -370,6 +373,11 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
     lesson: vectorsLesson,
     data: { vectors: vectorsData },
     strings: { en: vectorsEn as Strings },
+  },
+  "ml.maths.bayes": {
+    lesson: bayesLesson,
+    data: { bayes: bayesData },
+    strings: { en: bayesEn as Strings },
   },
 };
 

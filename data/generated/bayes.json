@@ -1,0 +1,39 @@
+{
+ "prior": 0.005,
+ "perBars": 200,
+ "sensitivity": 0.96,
+ "falseRate": 0.04,
+ "sensPct": 96,
+ "falsePct": 4,
+ "bars": 10000,
+ "nFaulty": 50,
+ "nCaught": 48,
+ "nMissed": 2,
+ "nGood": 9950,
+ "nFalse": 398,
+ "nFlagged": 446,
+ "pFlag": 0.0446,
+ "posterior": 0.107623,
+ "posteriorPct": 11,
+ "posterior2": 0.743226,
+ "posterior2Pct": 74,
+ "rare": 0.0001,
+ "rarePerBars": 10000,
+ "posteriorRare": 0.002394,
+ "rareOneIn": 418,
+ "simPosterior": 0.106447,
+ "config": {
+  "seed": 2,
+  "perBars": 200,
+  "sensitivity": 0.96,
+  "falseRate": 0.04,
+  "bars": 10000,
+  "rarePerBars": 10000,
+  "simBars": 1000000
+ },
+ "provenance": {
+  "schemaVersion": 1,
+  "numpy": "2.5.3",
+  "python": "3.13.18"
+ }
+}
