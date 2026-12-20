@@ -180,6 +180,8 @@ Sectors follow the preference for industry:
 4. Fine-tuning: keep the editor acceptance rates as illustrative figures, labelled as illustrative in the post.
 5. Tools named on screen: MLflow (experiment tracking and model registry), DVC (data versions), Git (code), Docker (environment), Airflow (scheduling), FastAPI (a model web service).
 
+6. Pipelines (built): the gate passes a new model if it scores as well as the live one (within 0.005 Gini) and similar drivers' prices move under 10%, so scene 5 says "scores as well as" rather than "beats".
+
 ## Original questions
 
 1. **Topics:** fine-tuning vs prompting; ML pipelines, reproducibility and experiment tracking; deploying models, batch vs real-time. OK, or swap one?

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "An insurer retrains its motor pricing model every month. An auditor asks why one driver's premium changed in March, but nobody can rebuild March's model: the notebook has changed, and the data has moved on. Retraining it today gives premiums up to seventy-two percent different.",
+  "heard": "An insurer retrains its motor pricing model every month. An auditor asks why one driver's premium changed in March, but nobody can rebuild March's model. The notebook has changed, and the data has moved on. Retraining it today gives premiums up to 72% different.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "A pipeline turns the steps into code that runs the same way every time: extract the data, check it, build the features, train, evaluate, and register the model. No copying and pasting, no steps done by hand.",
+  "heard": "A pipeline turns the steps into code that runs the same way every time. Extract the data, check it, build the features, train, evaluate, and register the model. No copying and pasting, no steps done by hand,",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "To rebuild a model exactly, pin four things: a snapshot of the data, the version of the code, the settings and random seed, and the software environment. Rerun with all four, and you get the same model and the same premiums.",
+  "heard": "To rebuild a model exactly, pin four things. A snapshot of the data, the version of the code, the settings and random seed, and the software environment. Re-run with all four and you get the same model and the same premiums.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Experiment tracking records every run: what went in, which settings, and how well it scored. Instead of \"I think the March model used the new postcode features\", you can look it up, and compare any two runs side by side.",
+  "heard": "Experiment tracking records every run, what went in, which settings, and how well it scored. Instead of, \"I think the March model used the new postcode features\", you can look it up, and compare any two runs side-by-side.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Then automate it. The pipeline runs on a schedule each month, and a gate decides what happens next: the new model goes live only if it scores as well as the current one and passes the checks, like stable prices for similar drivers.",
+  "heard": "then, automate it. The pipeline runs on a schedule each month, and a gate decides what happens next. The new model goes live only if it scores as well as the current one and passes the checks, like stable prices for similar drivers.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Now any premium can be traced back: to the model version, the run that built it, its data and its code. That answers auditors, makes mistakes easy to roll back, and lets new team members see exactly how the model was made.",
+  "heard": "Now, any premium can be traced back to the model version, the run that built it, its data and its code. That answers auditors, makes mistakes easy to roll back, and lets new team members see exactly how the model was made.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: build features with the same code in training and in live pricing, or they drift apart. A seed alone doesn't make a run reproducible if the data underneath has changed. And a tracker only helps if every run is logged, not just the good ones.",
+  "heard": "Watch out. Build features with the same code in training and in live pricing, or they drift apart. A seed alone doesn't make a run reproducible if the data underneath has changed. And a tracker only helps if every run is logged, not just the good ones.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: a pipeline runs every step as code, the same way each time. Pin data, code, settings and environment to rebuild any model. Track every run, gate what goes live, and you can explain any prediction later.",
+  "heard": "Recap. A pipeline runs every step as code, the same way each time. Pin data, code, settings, and environment to rebuild any model. Track every run, gate what goes live, and you can explain any prediction later.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized.",
+  "issues": []
+ }
+]

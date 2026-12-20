@@ -1,0 +1,153 @@
+1
+00:00:00,267 --> 00:00:04,167
+An insurer retrains its motor
+pricing model every month.
+
+2
+00:00:04,167 --> 00:00:08,200
+An auditor asks why one driver's
+premium changed in March,
+
+3
+00:00:08,200 --> 00:00:12,600
+but nobody can rebuild March's
+model: the notebook has changed,
+
+4
+00:00:12,600 --> 00:00:14,400
+and the data has moved on.
+
+5
+00:00:14,400 --> 00:00:18,833
+Retraining it today gives
+premiums up to 72% different.
+
+6
+00:00:20,000 --> 00:00:24,867
+A pipeline turns the steps into code
+that runs the same way every time:
+
+7
+00:00:24,867 --> 00:00:29,267
+extract the data, check it, build
+the features, train, evaluate,
+
+8
+00:00:29,267 --> 00:00:30,833
+and register the model.
+
+9
+00:00:30,833 --> 00:00:34,600
+No copying and pasting,
+no steps done by hand.
+
+10
+00:00:35,767 --> 00:00:40,100
+To rebuild a model exactly, pin
+four things: a snapshot of the data,
+
+11
+00:00:40,100 --> 00:00:45,433
+the version of the code, the settings and
+random seed, and the software environment.
+
+12
+00:00:45,433 --> 00:00:50,467
+Rerun with all four, and you get the
+same model and the same premiums.
+
+13
+00:00:51,933 --> 00:00:56,933
+Experiment tracking records every
+run: what went in, which settings,
+
+14
+00:00:56,933 --> 00:00:58,633
+and how well it scored.
+
+15
+00:00:58,633 --> 00:01:03,633
+Instead of "I think the March model
+used the new postcode features",
+
+16
+00:01:03,633 --> 00:01:08,467
+you can look it up, and compare
+any two runs side by side.
+
+17
+00:01:09,933 --> 00:01:11,033
+Then automate it.
+
+18
+00:01:11,033 --> 00:01:16,267
+The pipeline runs on a schedule each month,
+and a gate decides what happens next:
+
+19
+00:01:16,267 --> 00:01:21,633
+the new model goes live only if it scores
+as well as the current one and passes the
+
+20
+00:01:21,633 --> 00:01:25,300
+checks, like stable prices
+for similar drivers.
+
+21
+00:01:26,767 --> 00:01:31,600
+Now any premium can be traced back: to
+the model version, the run that built it,
+
+22
+00:01:31,600 --> 00:01:32,933
+its data and its code.
+
+23
+00:01:32,933 --> 00:01:36,333
+That answers auditors, makes
+mistakes easy to roll back,
+
+24
+00:01:36,333 --> 00:01:40,633
+and lets new team members see
+exactly how the model was made.
+
+25
+00:01:41,800 --> 00:01:46,467
+Watch out: build features with the same
+code in training and in live pricing,
+
+26
+00:01:46,467 --> 00:01:47,667
+or they drift apart.
+
+27
+00:01:47,667 --> 00:01:52,500
+A seed alone doesn't make a run reproducible
+if the data underneath has changed.
+
+28
+00:01:52,500 --> 00:01:57,467
+And a tracker only helps if every run
+is logged, not just the good ones.
+
+29
+00:01:58,933 --> 00:02:03,533
+Recap: a pipeline runs every step
+as code, the same way each time.
+
+30
+00:02:03,533 --> 00:02:07,833
+Pin data, code, settings and
+environment to rebuild any model.
+
+31
+00:02:07,833 --> 00:02:13,867
+Track every run, gate what goes live,
+and you can explain any prediction later.
+
+32
+00:02:13,867 --> 00:02:16,833
+Follow for more machine
+learning, visualised.

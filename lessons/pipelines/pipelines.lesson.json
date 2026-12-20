@@ -1,0 +1,535 @@
+{
+  "id": "ml.production.pipelines",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "pipelines": "data/generated/pipelines.json"
+  },
+  "references": [
+    {
+      "title": "MLflow documentation: Tracking and Model Registry",
+      "url": "https://mlflow.org/docs/latest/"
+    },
+    {
+      "title": "DVC documentation: data versioning",
+      "url": "https://dvc.org/doc"
+    },
+    {
+      "title": "Sculley et al., Hidden Technical Debt in Machine Learning Systems (NeurIPS 2015)",
+      "url": "https://papers.nips.cc/paper/2015/hash/86df7dcfd896fcaf2674f757a2463eba-Abstract.html"
+    },
+    {
+      "title": "Apache Airflow documentation",
+      "url": "https://airflow.apache.org/docs/"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s3",
+    "cue": "s3.c3",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 1.2,
+          "vars": {
+            "maxDiff": {
+              "ref": "$data:pipelines.maxDiff",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "RebuildGap",
+          "slot": "panel",
+          "props": {
+            "diffHist": "$data:pipelines.diffHist",
+            "maxDiff": "$data:pipelines.maxDiff",
+            "pMarchExample": "$data:pipelines.pMarchExample",
+            "pTodayExample": "$data:pipelines.pTodayExample",
+            "months": "$data:pipelines.config.monthNames",
+            "lineT": 0,
+            "labels": {
+              "title": "$t:rg.title",
+              "march": "$t:rg.march",
+              "today": "$t:rg.today",
+              "driver": "$t:rg.driver",
+              "hist": "$t:rg.hist",
+              "upTo": "$t:rg.upTo"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "lineT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 5.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "driverT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s1.c1",
+          "offset": 13.5,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "histT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "PipelineSteps",
+          "slot": "panel",
+          "props": {
+            "stepsT": 0,
+            "labels": {
+              "title": "$t:ps.title",
+              "s1": "$t:ps.s1",
+              "s2": "$t:ps.s2",
+              "s3": "$t:ps.s3",
+              "s4": "$t:ps.s4",
+              "s5": "$t:ps.s5",
+              "s6": "$t:ps.s6",
+              "code": "$t:ps.code"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "stepsT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 4.5,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "runT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "PinFour",
+          "slot": "panel",
+          "props": {
+            "runs": "$data:pipelines.runs",
+            "pinnedDiff": "$data:pipelines.pinnedDiff",
+            "pinsT": 0,
+            "labels": {
+              "title": "$t:pf.title",
+              "data": "$t:pf.data",
+              "code": "$t:pf.code",
+              "settings": "$t:pf.settings",
+              "env": "$t:pf.env",
+              "dataTool": "$t:pf.dataTool",
+              "codeTool": "$t:pf.codeTool",
+              "settingsTool": "$t:pf.settingsTool",
+              "envTool": "$t:pf.envTool",
+              "codeVal": "$t:pf.codeVal",
+              "settingsVal": "$t:pf.settingsVal",
+              "envVal": "$t:pf.envVal",
+              "result": "$t:pf.result"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s3.c3",
+          "offset": 3.0,
+          "dur": 7.0,
+          "ease": "linear",
+          "tween": {
+            "pinsT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s3.c3",
+          "offset": 10.5,
+          "dur": 1.0,
+          "tween": {
+            "resultT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "RunTable",
+          "slot": "panel",
+          "props": {
+            "runs": "$data:pipelines.runs",
+            "rowsT": 0,
+            "labels": {
+              "title": "$t:rt.title",
+              "month": "$t:rt.month",
+              "data": "$t:rt.data",
+              "code": "$t:rt.code",
+              "settings": "$t:rt.settings",
+              "score": "$t:rt.score",
+              "compare": "$t:rt.compare",
+              "cmpCode": "$t:rt.cmpCode",
+              "cmpScore": "$t:rt.cmpScore"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "rowsT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s4.c4",
+          "offset": 12.5,
+          "dur": 1.0,
+          "tween": {
+            "cmpT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GateFlow",
+          "slot": "panel",
+          "props": {
+            "runs": "$data:pipelines.runs",
+            "gateLimit": "$data:pipelines.gateLimit",
+            "monthsT": 0,
+            "labels": {
+              "title": "$t:gf.title",
+              "schedule": "$t:gf.schedule",
+              "tool": "$t:gf.tool",
+              "check1": "$t:gf.check1",
+              "check2": "$t:gf.check2",
+              "live": "$t:gf.live",
+              "kept": "$t:gf.kept",
+              "julTitle": "$t:gf.julTitle",
+              "julScore": "$t:gf.julScore",
+              "julPrices": "$t:gf.julPrices"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "monthsT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s5.c5",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "julT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.2
+        }
+      ],
+      "elements": {
+        "a": {
+          "type": "AuditTrail",
+          "slot": "panel",
+          "props": {
+            "runs": "$data:pipelines.runs",
+            "trailT": 0,
+            "labels": {
+              "title": "$t:at.title",
+              "quote": "$t:at.quote",
+              "quoteVal": "$t:at.quoteVal",
+              "model": "$t:at.model",
+              "modelVal": "$t:at.modelVal",
+              "run": "$t:at.run",
+              "runVal": "$t:at.runVal",
+              "inputs": "$t:at.inputs",
+              "inputsVal": "$t:at.inputsVal",
+              "uses": "$t:at.uses"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "a",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 6.0,
+          "ease": "linear",
+          "tween": {
+            "trailT": 1
+          }
+        },
+        {
+          "target": "a",
+          "at": "s6.c6",
+          "offset": 7.5,
+          "dur": 1.0,
+          "tween": {
+            "usesT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "w": {
+          "type": "SkewWatch",
+          "slot": "panel",
+          "props": {
+            "skew": "$data:pipelines.skew",
+            "seedOnlyMax": "$data:pipelines.seedOnlyMax",
+            "skewT": 0,
+            "labels": {
+              "title": "$t:sw.title",
+              "train": "$t:sw.train",
+              "trainRule": "$t:sw.trainRule",
+              "live": "$t:sw.live",
+              "liveRule": "$t:sw.liveRule",
+              "driver": "$t:sw.driver",
+              "seed": "$t:sw.seed",
+              "seedVal": "$t:sw.seedVal",
+              "log": "$t:sw.log"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "skewT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 6.0,
+          "dur": 1.0,
+          "tween": {
+            "seedT": 1
+          }
+        },
+        {
+          "target": "w",
+          "at": "s7.c7",
+          "offset": 11.0,
+          "dur": 1.0,
+          "tween": {
+            "logT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

@@ -26,7 +26,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
 | 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🟡 all three made, awaiting review (47–49) · [batch-17-draft.md](scripts/batch-17-draft.md) |
 | 18 | Matrices as transformations · Gradients, the intuition · Hierarchical clustering | 🟡 matrices approved (50) · gradients (51), hierarchical clustering (52) awaiting review · [batch-18-draft.md](scripts/batch-18-draft.md) |
-| 19 | Fine-tuning vs prompting · ML pipelines, reproducibility and experiment tracking · Deploying models: batch vs real-time | 🛠 fine-tuning made (53, awaiting review) · pipelines next · [batch-19-draft.md](scripts/batch-19-draft.md) |
+| 19 | Fine-tuning vs prompting · ML pipelines, reproducibility and experiment tracking · Deploying models: batch vs real-time | 🛠 fine-tuning (53), pipelines (54) made, awaiting review · deployment next · [batch-19-draft.md](scripts/batch-19-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -177,8 +177,8 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 49. Fine-tuning vs prompting 🟡 (batch 19)
 
 *ML engineering in production (4; experiment tracking folded into pipelines)*
-50. ML pipelines, reproducibility and experiment tracking 🛠 (batch 19)
-51. Deploying models: batch vs real-time 📝 (batch 19)
+50. ML pipelines, reproducibility and experiment tracking 🟡 (batch 19)
+51. Deploying models: batch vs real-time 🛠 (batch 19)
 52. Monitoring and data drift ★ 🟡 (batch 12)
 53. A/B testing models ★ 🟡 (batch 14)
 

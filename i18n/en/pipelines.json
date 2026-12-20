@@ -1,0 +1,172 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "ML pipelines and experiment tracking",
+ "lesson.titleHighlight": "pipelines",
+ "category": "ML in production",
+ "thumb.title": "Can you rebuild last month's model?",
+ "thumb.highlight": "rebuild",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Describe an ML pipeline: every step from data to registered model, run as code.",
+ "obj.2": "Name the four things to pin to reproduce a model: data, code, settings and seed, environment.",
+ "obj.3": "Explain experiment tracking, a promotion gate, and the audit trail they give.",
+ "stage.hook": "The question",
+ "stage.definition": "A pipeline",
+ "stage.principle": "Reproducibility",
+ "stage.mechanism": "Experiment tracking",
+ "stage.configuration": "Automation and checks",
+ "stage.application": "Why it matters",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "rg.title": "MOTOR PRICING, RETRAINED MONTHLY",
+ "rg.driver": "One driver's premium",
+ "rg.march": "March's model, in March",
+ "rg.today": "\"March\" retrained today",
+ "rg.hist": "Change for 1,000 drivers, retrained today",
+ "rg.upTo": "up to {v}",
+ "ps.title": "A PIPELINE: EVERY STEP AS CODE",
+ "ps.s1": "Extract the data",
+ "ps.s2": "Check it",
+ "ps.s3": "Build the features",
+ "ps.s4": "Train",
+ "ps.s5": "Evaluate",
+ "ps.s6": "Register the model",
+ "ps.code": "the same way, every time",
+ "pf.title": "PIN FOUR THINGS",
+ "pf.data": "Data snapshot",
+ "pf.dataTool": "DVC",
+ "pf.code": "Code version",
+ "pf.codeTool": "Git",
+ "pf.codeVal": "pricing code, version 1",
+ "pf.settings": "Settings and seed",
+ "pf.settingsTool": "MLflow",
+ "pf.settingsVal": "depth {d} · rate {lr} · seed {s}",
+ "pf.env": "Environment",
+ "pf.envTool": "Docker",
+ "pf.envVal": "image pricing:2026-03",
+ "pf.result": "March, rebuilt: largest change {v}",
+ "rt.title": "EVERY RUN, LOGGED (MLFLOW)",
+ "rt.month": "run",
+ "rt.data": "data",
+ "rt.code": "code",
+ "rt.settings": "settings",
+ "rt.score": "Gini",
+ "rt.compare": "{a} vs {b}, side by side",
+ "rt.cmpCode": "code {a} → {b}: postcode areas, mileage bands",
+ "rt.cmpScore": "Gini {a} → {b}",
+ "gf.title": "A SCHEDULE AND A GATE",
+ "gf.schedule": "Runs on the 1st of each month",
+ "gf.tool": "Airflow",
+ "gf.check1": "Gate 1: score as good as the live model",
+ "gf.check2": "Gate 2: similar drivers' prices move under {v}",
+ "gf.julTitle": "{m}: trial with depth-{d} trees",
+ "gf.julScore": "Gini {a}, live model {b}  ✗",
+ "gf.julPrices": "similar drivers' prices move {v}  ✗",
+ "gf.kept": "→ the live model stays",
+ "gf.live": "goes live",
+ "gf.kept2": "kept",
+ "at.title": "TRACE ANY PREMIUM BACK",
+ "at.quote": "Quote",
+ "at.quoteVal": "one driver's renewal, March",
+ "at.model": "Model (MLflow registry)",
+ "at.modelVal": "motor-pricing, version 3",
+ "at.run": "Run",
+ "at.runVal": "{m} run · Gini {g}",
+ "at.inputs": "Inputs",
+ "at.inputsVal": "data {d} · code {c} · image",
+ "at.uses": "answer auditors · roll back · onboard",
+ "sw.title": "THREE TRAPS",
+ "sw.train": "Training",
+ "sw.trainRule": "band 1: under {m}",
+ "sw.live": "Live pricing",
+ "sw.liveRule": "band 1: {m} or under",
+ "sw.driver": "A driver doing exactly {m} miles: {v} apart",
+ "sw.seed": "A seed alone isn't enough",
+ "sw.seedVal": "same code and seed, newer data: up to {v} apart",
+ "sw.log": "Log every run, not just the good ones",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "An insurer retrains its motor pricing model every month. An auditor asks why one driver's premium changed in March, but nobody can rebuild March's model: the notebook has changed, and the data has moved on. Retraining it today gives premiums up to {maxDiff} different.",
+  "emphasis": [
+   "nobody can rebuild March's model"
+  ]
+ },
+ "s2.label": "A pipeline",
+ "s2.title": "A pipeline",
+ "s2.highlight": "pipeline",
+ "s2.c2": {
+  "say": "A pipeline turns the steps into code that runs the same way every time: extract the data, check it, build the features, train, evaluate, and register the model. No copying and pasting, no steps done by hand.",
+  "emphasis": [
+   "the same way every time"
+  ]
+ },
+ "s3.label": "Reproducibility",
+ "s3.title": "Reproducibility",
+ "s3.highlight": "Reproducibility",
+ "s3.c3": {
+  "say": "To rebuild a model exactly, pin four things: a snapshot of the data, the version of the code, the settings and random seed, and the software environment. Rerun with all four, and you get the same model and the same premiums.",
+  "emphasis": [
+   "pin four things"
+  ]
+ },
+ "s4.label": "Experiment tracking",
+ "s4.title": "Experiment tracking",
+ "s4.highlight": "tracking",
+ "s4.c4": {
+  "say": "Experiment tracking records every run: what went in, which settings, and how well it scored. Instead of \"I think the March model used the new postcode features\", you can look it up, and compare any two runs side by side.",
+  "emphasis": [
+   "you can look it up"
+  ]
+ },
+ "s5.label": "Automation and checks",
+ "s5.title": "Automation and checks",
+ "s5.highlight": "Automation",
+ "s5.c5": {
+  "say": "Then automate it. The pipeline runs on a schedule each month, and a gate decides what happens next: the new model goes live only if it scores as well as the current one and passes the checks, like stable prices for similar drivers.",
+  "emphasis": [
+   "a gate decides"
+  ]
+ },
+ "s6.label": "Why it matters",
+ "s6.title": "Why it matters",
+ "s6.highlight": "matters",
+ "s6.c6": {
+  "say": "Now any premium can be traced back: to the model version, the run that built it, its data and its code. That answers auditors, makes mistakes easy to roll back, and lets new team members see exactly how the model was made.",
+  "emphasis": [
+   "traced back"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: build features with the same code in training and in live pricing, or they drift apart. A seed alone doesn't make a run reproducible if the data underneath has changed. And a tracker only helps if every run is logged, not just the good ones.",
+  "emphasis": [
+   "the same code"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "A pipeline runs every step as code",
+ "s8.i2": "Pin data, code, settings and environment",
+ "s8.i3": "Track every run",
+ "s8.i4": "Gate what goes live",
+ "s8.c8": {
+  "say": "Recap: a pipeline runs every step as code, the same way each time. Pin data, code, settings and environment to rebuild any model. Track every run, gate what goes live, and you can explain any prediction later.",
+  "emphasis": [
+   "explain any prediction later"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "ML pipelines and experiment tracking",
+ "s1.highlight": "pipelines",
+ "linkedin.post": "Can you rebuild last month's model?\n\nAn insurer retrains its motor pricing model every month. An auditor asks why one driver's premium changed in March. Nobody can rebuild March's model: the notebook has changed and the data has moved on. Retraining it today gives premiums up to 72% different.\n\n→ A pipeline runs every step as code, the same way each time: extract, check, build features, train, evaluate, register\n→ To rebuild a model exactly, pin four things: the data snapshot (DVC), the code version (Git), the settings and seed (MLflow), and the environment (Docker). Rebuilt with all four, March's premiums match to the penny\n→ Experiment tracking (MLflow) logs every run: data, code, settings, score. Look it up instead of guessing, and compare runs side by side\n→ Automate it (Airflow) with a gate: a new model goes live only if it scores as well as the current one and similar drivers' prices stay stable. Here, a July trial with deeper trees scored lower and moved prices by 19%, so it never went live\n→ Any premium can then be traced back to its model version, run, data and code\n→ Watch out: use the same feature code in training and live pricing (a mileage band defined two ways put one driver 16% apart), a seed alone doesn't help if the data has changed, and log every run, not just the good ones\n\nIllustrative data: the policies and claims are simulated; the models, rebuilds and checks are real calculations on that data.\n\n#MachineLearning #MLOps #MLflow #Reproducibility #Insurance #MLEngineering #Apprenticeship"
+}
