@@ -33,12 +33,14 @@ const NUM = String.raw`(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?`;
 
 /**
  * A line of narration as it should be read aloud (English): money ("£31,100" → "thirty-one thousand
- * one hundred pounds"), decades ("1950s" → "nineteen fifties"), percentages and plain numbers.
+ * one hundred pounds"; "£200K" → "two hundred K"), decades ("1950s" → "nineteen fifties"), percentages and plain numbers.
  * The voice drops symbols such as £ when they sit before a number written in words, so they are
  * spelled out here.
  */
 export function speakEnGB(t: string): string {
   return t
+    // House prices and similar round sums are written "£200K" and read "two hundred K".
+    .replace(new RegExp(`£(${NUM})[kK]\\b`, "g"), (_, m) => numberWordsEnGB(m) + " K")
     .replace(new RegExp(`£(${NUM})`, "g"), (_, m) => {
       const [pounds, pence] = m.replace(/,/g, "").split(".");
       const p = numberWordsEnGB(pounds) + (pounds === "1" ? " pound" : " pounds");

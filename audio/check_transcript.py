@@ -86,10 +86,10 @@ def problems(heard: str, script: str) -> list[str]:
 
 
 def _plain(s: str) -> list[str]:
-    return [w for w in _words(s) if not w.isdigit() and w not in NUMBER_WORDS and w not in UNIT_WORDS]
+    return [w for w in _words(s) if not re.fullmatch(r"\d+k?", w) and w not in NUMBER_WORDS and w not in UNIT_WORDS]
 
 
-UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s"}
+UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s", "k"}
 
 
 NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "

@@ -25,6 +25,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 15 | Outliers · Confidence intervals · Explainability: feature importance | 🟡 confidence intervals approved (42) · outliers (41), explainability (43) awaiting review · [batch-15-draft.md](scripts/batch-15-draft.md) |
 | 16 | Loss functions · Vectors, dot products and distance · Probability and Bayes' theorem | 🟡 loss functions (44), vectors and distance (45) approved · Bayes (46) awaiting review · [batch-16-draft.md](scripts/batch-16-draft.md) |
 | 17 | Mean, median and spread · Sampling and the central limit theorem · Feature engineering | 🟡 all three made, awaiting review (47–49) · [batch-17-draft.md](scripts/batch-17-draft.md) |
+| 18 | Matrices as transformations · Gradients, the intuition · Hierarchical clustering | 📝 drafts for review · [batch-18-draft.md](scripts/batch-18-draft.md) |
 
 Code-along versions (type 2) and the companion application series are scheduled separately once the explainer format is settled.
 
@@ -88,6 +89,8 @@ Code-along versions (type 2) and the companion application series are scheduled 
 
 Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
+**House prices in narration:** write round sums as "£200K" (read "two hundred K", not "two hundred thousand pounds"); the narration speller handles this. Applies from batch 18; finished videos are not redone.
+
 **Real figures:** where a script uses real figures, take them from official statistics (ONS, HM Land Registry and similar) or BBC News reports, and credit the source in the LinkedIn post.
 
 **Sectors for the remaining topics (from batch 17):** favour industry: financial services, insurance, asset management and investment, banks, TV and media companies, the civil service, councils, hospitals (operations, not diagnosis) and real estate. Proposed pairing, each confirmed in its batch draft:
@@ -118,8 +121,8 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 6. Hypothesis tests and p-values 🟡 (batch 11)
 7. Confidence intervals ✅
 8. Vectors, dot products and distance ★ ✅
-9. Matrices as transformations ○
-10. Gradients, the intuition ○
+9. Matrices as transformations 📝 (batch 18)
+10. Gradients, the intuition 📝 (batch 18)
 
 *Preparing data (7)*
 11. Train/test splits and data leakage 🟡 (batch 3)
@@ -154,7 +157,7 @@ Avoid: heavy medical examples (e.g. cancer). Light diagnosis is fine.
 
 *Unsupervised learning (5)*
 36. K-means ✅
-37. Hierarchical clustering ○
+37. Hierarchical clustering 📝 (batch 18)
 38. DBSCAN ★ 🟡 (batch 13)
 39. PCA ★ 🟡 (batch 3)
 40. Anomaly detection ★ 🟡 (batch 14)
