@@ -1,0 +1,43 @@
+{
+ "lesson": "ml.applications.fraud",
+ "lang": "en",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "A bank processes two million card payments a day, and about one in two thousand is fraud. For each payment it must decide, in a fraction of a second: let it through, or stop it. Get it wrong one way and a customer loses money; the other way, a genuine payment is declined at the till."
+  },
+  {
+   "id": "s2.c2",
+   "text": "Fraud rarely looks odd on its own; it looks odd for that customer. So the strongest features compare each payment with the cardholder's habits: an unusual amount, a new country, a first payment to this kind of shop, several attempts in a few minutes."
+  },
+  {
+   "id": "s3.c3",
+   "text": "A gradient-boosted tree model, trained on past payments labelled fraud or genuine, gives each payment a risk score. With so few frauds, plain accuracy is useless: a model that never flags anything is right ninety-nine point nine five percent of the time. So the team judges it on the fraud it catches and the genuine payments it stops."
+  },
+  {
+   "id": "s4.c4",
+   "text": "Where to set the threshold is a business decision. A missed fraud costs about one hundred and thirty pounds on average; a wrongly declined payment costs about ten pounds, in calls and annoyed customers. Adding up both costs, the cheapest threshold catches eighty-nine percent of fraud, while stopping two point four genuine payments in every ten thousand."
+  },
+  {
+   "id": "s5.c5",
+   "text": "It doesn't have to be all or nothing. Low scores go through; the highest are declined; in between, the customer is asked to confirm in their banking app. That catches more fraud while annoying fewer genuine customers."
+  },
+  {
+   "id": "s6.c6",
+   "text": "In production, the model runs inside the payment itself, within fifty milliseconds. And the labels arrive late: a fraud is often only confirmed weeks later, when the customer spots it. So the latest data always under-counts fraud, and the team allows for that when it retrains."
+  },
+  {
+   "id": "s7.c7",
+   "text": "Watch out: fraudsters adapt. Once a pattern is blocked, they try another, so the model's catch rate drifts down over time. Monitor it, retrain often, and keep fraud analysts reviewing cases: they spot new tricks before the data does."
+  },
+  {
+   "id": "s8.c8",
+   "text": "Recap: compare each payment with the customer's own habits. Judge the model on fraud caught and genuine payments stopped, not accuracy. Set the threshold by cost, use a middle band, and keep retraining, because fraud keeps changing."
+  },
+  {
+   "id": "s8.c9",
+   "text": "Follow for more machine learning, visualised."
+  }
+ ]
+}

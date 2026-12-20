@@ -1,0 +1,155 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Banking: card fraud detection",
+ "lesson.titleHighlight": "card fraud",
+ "category": "Applications",
+ "thumb.title": "Block it, or let it through?",
+ "thumb.highlight": "Block it",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Build fraud features that compare each payment with the cardholder's own habits.",
+ "obj.2": "Set a decision threshold by cost, and use a middle band for extra checks.",
+ "obj.3": "Allow for late labels and changing fraud patterns in production.",
+ "stage.hook": "The question",
+ "stage.definition": "The data",
+ "stage.principle": "The model",
+ "stage.mechanism": "Setting the threshold by cost",
+ "stage.configuration": "More than block or allow",
+ "stage.application": "In production",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "ps.title": "CARD PAYMENTS AT A BANK",
+ "ps.perDay": "{n} a day",
+ "ps.oneIn": "1 in {n} is fraud",
+ "ps.miss": "Let fraud through",
+ "ps.missBody": "the customer loses money",
+ "ps.block": "Stop a genuine one",
+ "ps.blockBody": "declined at the till",
+ "hc.title": "ODD FOR THIS CUSTOMER?",
+ "hc.payment": "This payment",
+ "hc.usual": "Their usual",
+ "hc.f1": "A country they've never paid in",
+ "hc.f2": "First payment to this kind of shop",
+ "hc.f3": "Three attempts in ten minutes",
+ "hc.f4": "A device they haven't used before",
+ "hc.f5": "Card details typed in, not present",
+ "ss.title": "RISK SCORES FROM THE MODEL",
+ "ss.good": "genuine payments",
+ "ss.fraud": "fraud",
+ "ss.axis": "risk score",
+ "ss.never": "\"Never fraud\": {v} accurate",
+ "ss.neverBody": "and catches no fraud at all",
+ "ct.title": "SET THE THRESHOLD BY COST",
+ "ct.missed": "Missed fraud: about £{v} each",
+ "ct.declined": "Genuine payment declined: about £{v}",
+ "ct.yAxis": "total cost a day",
+ "ct.low": "low threshold",
+ "ct.high": "high threshold",
+ "ct.best": "Cheapest threshold",
+ "ct.bestBody": "catches {r} of fraud; stops {f} genuine in 10,000",
+ "tb.title": "MORE THAN BLOCK OR ALLOW",
+ "tb.allow": "Allow",
+ "tb.check": "Confirm in the app",
+ "tb.decline": "Decline",
+ "tb.low": "risk score: low",
+ "tb.high": "high",
+ "tb.stopped": "Fraud stopped: {v}",
+ "tb.checked": "Genuine customers asked to confirm: {v} in 1,000",
+ "tb.cost": "Cost a day: {a} → {b}",
+ "ll.title": "IN PRODUCTION",
+ "ll.budget": "Scored inside the payment: under {b} ms",
+ "ll.known": "Share of fraud known so far",
+ "ll.axis": "weeks since the payment",
+ "ll.twoWeeks": "two weeks on: {v} known",
+ "fd.title": "FRAUDSTERS ADAPT",
+ "fd.axis": "Fraud caught, same model",
+ "fd.month": "m{n}",
+ "fd.old": "model trained in month 0",
+ "fd.retrained": "retrained on recent fraud",
+ "fd.analysts": "Fraud analysts spot new tricks first",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A bank processes {perDay} card payments a day, and about one in {fraudOneIn} is fraud. For each payment it must decide, in a fraction of a second: let it through, or stop it. Get it wrong one way and a customer loses money; the other way, a genuine payment is declined at the till.",
+  "emphasis": [
+   "let it through, or stop it"
+  ]
+ },
+ "s2.label": "The data",
+ "s2.title": "The data",
+ "s2.highlight": "data",
+ "s2.c2": {
+  "say": "Fraud rarely looks odd on its own; it looks odd for that customer. So the strongest features compare each payment with the cardholder's habits: an unusual amount, a new country, a first payment to this kind of shop, several attempts in a few minutes.",
+  "emphasis": [
+   "odd for that customer"
+  ]
+ },
+ "s3.label": "The model",
+ "s3.title": "The model",
+ "s3.highlight": "model",
+ "s3.c3": {
+  "say": "A gradient-boosted tree model, trained on past payments labelled fraud or genuine, gives each payment a risk score. With so few frauds, plain accuracy is useless: a model that never flags anything is right {accNeverPct}% of the time. So the team judges it on the fraud it catches and the genuine payments it stops.",
+  "emphasis": [
+   "plain accuracy is useless"
+  ]
+ },
+ "s4.label": "Setting the threshold by cost",
+ "s4.title": "Setting the threshold by cost",
+ "s4.highlight": "by cost",
+ "s4.c4": {
+  "say": "Where to set the threshold is a business decision. A missed fraud costs about £{lossAvg} on average; a wrongly declined payment costs about £{declineCost}, in calls and annoyed customers. Adding up both costs, the cheapest threshold catches {recall} of fraud, while stopping {fpPer10k} genuine payments in every ten thousand.",
+  "emphasis": [
+   "a business decision"
+  ]
+ },
+ "s5.label": "More than block or allow",
+ "s5.title": "More than block or allow",
+ "s5.highlight": "block or allow",
+ "s5.c5": {
+  "say": "It doesn't have to be all or nothing. Low scores go through; the highest are declined; in between, the customer is asked to confirm in their banking app. That catches more fraud while annoying fewer genuine customers.",
+  "emphasis": [
+   "confirm in their banking app"
+  ]
+ },
+ "s6.label": "In production",
+ "s6.title": "In production",
+ "s6.highlight": "production",
+ "s6.c6": {
+  "say": "In production, the model runs inside the payment itself, within {budget} milliseconds. And the labels arrive late: a fraud is often only confirmed weeks later, when the customer spots it. So the latest data always under-counts fraud, and the team allows for that when it retrains.",
+  "emphasis": [
+   "the labels arrive late"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: fraudsters adapt. Once a pattern is blocked, they try another, so the model's catch rate drifts down over time. Monitor it, retrain often, and keep fraud analysts reviewing cases: they spot new tricks before the data does.",
+  "emphasis": [
+   "fraudsters adapt"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Compare each payment with the customer's habits",
+ "s8.i2": "Judge by fraud caught and genuine stopped",
+ "s8.i3": "Set the threshold by cost; add a middle band",
+ "s8.i4": "Keep retraining: fraud keeps changing",
+ "s8.c8": {
+  "say": "Recap: compare each payment with the customer's own habits. Judge the model on fraud caught and genuine payments stopped, not accuracy. Set the threshold by cost, use a middle band, and keep retraining, because fraud keeps changing.",
+  "emphasis": [
+   "fraud keeps changing"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Banking: card fraud detection",
+ "s1.highlight": "card fraud",
+ "linkedin.post": "Block it, or let it through?\n\nUK Finance reports that remote purchase card fraud (stolen card details used to buy online) cost £423.5 million in 2025, across 3.2 million cases. Banks have a fraction of a second to decide on every payment.\n\nIn this simulated example, a bank handles 2 million card payments a day and about 1 in 2,000 is fraud:\n\n→ Fraud looks odd for that customer, not on its own: the strongest features compare each payment with the cardholder's habits (amount, country, kind of shop, device, attempts in a few minutes)\n→ Accuracy is useless here: a model that never flags anything is 99.95% accurate and catches nothing\n→ Set the threshold by cost: with a missed fraud at about £130 and a wrongly declined payment at about £10, the cheapest threshold catches 89% of fraud and stops 2.4 genuine payments in 10,000\n→ Add a middle band: asking customers to confirm in their banking app raises fraud stopped to 94% and cuts the daily cost from about £19K to £10K\n→ Labels arrive late: two weeks on, only 49% of the fraud is known, so recent data under-counts it\n→ Fraudsters adapt: as a new pattern spreads, the same model's catch rate falls from 90% to 35%; retrained on recent fraud, it's back to 71%\n\nSource: UK Finance, Annual Fraud Report 2026 (figures for 2025). The bank, payments and costs in the video are simulated; the model, thresholds and rates are real calculations on that data.\n\n#MachineLearning #FraudDetection #Banking #FinancialServices #MLEngineering #Apprenticeship"
+}

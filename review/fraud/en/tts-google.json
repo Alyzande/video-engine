@@ -1,0 +1,12 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-gb-tutor-13",
+ "mode": "block",
+ "style": "[clear, warm, calm teacher]",
+ "warnings": [],
+ "gainDb": 3.2,
+ "totalSpeechSec": 138.97,
+ "repaired": [
+  "s8.c8"
+ ]
+}

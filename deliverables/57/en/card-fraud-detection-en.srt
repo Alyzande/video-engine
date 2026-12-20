@@ -1,0 +1,180 @@
+1
+00:00:00,267 --> 00:00:05,767
+A bank processes 2,000,000 card payments
+a day, and about one in 2,000 is fraud.
+
+2
+00:00:05,767 --> 00:00:10,933
+For each payment it must decide, in a
+fraction of a second: let it through,
+
+3
+00:00:10,933 --> 00:00:11,700
+or stop it.
+
+4
+00:00:11,700 --> 00:00:16,033
+Get it wrong one way and a customer
+loses money; the other way,
+
+5
+00:00:16,033 --> 00:00:19,533
+a genuine payment is declined at the till.
+
+6
+00:00:20,300 --> 00:00:24,567
+Fraud rarely looks odd on its own;
+it looks odd for that customer.
+
+7
+00:00:24,567 --> 00:00:29,467
+So the strongest features compare each
+payment with the cardholder's habits:
+
+8
+00:00:29,467 --> 00:00:34,033
+an unusual amount, a new country, a
+first payment to this kind of shop,
+
+9
+00:00:34,033 --> 00:00:36,833
+several attempts in a few minutes.
+
+10
+00:00:38,000 --> 00:00:43,767
+A gradient-boosted tree model, trained on
+past payments labelled fraud or genuine,
+
+11
+00:00:43,767 --> 00:00:46,033
+gives each payment a risk score.
+
+12
+00:00:46,033 --> 00:00:49,267
+With so few frauds, plain
+accuracy is useless:
+
+13
+00:00:49,267 --> 00:00:53,633
+a model that never flags anything
+is right 99.95% of the time.
+
+14
+00:00:53,633 --> 00:00:59,867
+So the team judges it on the fraud it
+catches and the genuine payments it stops.
+
+15
+00:01:01,333 --> 00:01:04,967
+Where to set the threshold
+is a business decision.
+
+16
+00:01:04,967 --> 00:01:08,067
+A missed fraud costs
+about £130 on average;
+
+17
+00:01:08,067 --> 00:01:13,500
+a wrongly declined payment costs about
+£10, in calls and annoyed customers.
+
+18
+00:01:13,500 --> 00:01:18,267
+Adding up both costs, the cheapest
+threshold catches 89% of fraud,
+
+19
+00:01:18,267 --> 00:01:23,067
+while stopping 2.4 genuine
+payments in every ten thousand.
+
+20
+00:01:24,533 --> 00:01:26,767
+It doesn't have to be all or nothing.
+
+21
+00:01:26,767 --> 00:01:30,400
+Low scores go through; the
+highest are declined; in between,
+
+22
+00:01:30,400 --> 00:01:33,667
+the customer is asked to
+confirm in their banking app.
+
+23
+00:01:33,667 --> 00:01:38,133
+That catches more fraud while
+annoying fewer genuine customers.
+
+24
+00:01:39,600 --> 00:01:44,667
+In production, the model runs inside the
+payment itself, within 50 milliseconds.
+
+25
+00:01:44,667 --> 00:01:49,233
+And the labels arrive late: a fraud
+is often only confirmed weeks later,
+
+26
+00:01:49,233 --> 00:01:50,933
+when the customer spots it.
+
+27
+00:01:50,933 --> 00:01:53,767
+So the latest data always
+under-counts fraud,
+
+28
+00:01:53,767 --> 00:01:57,267
+and the team allows for
+that when it retrains.
+
+29
+00:01:58,733 --> 00:02:00,700
+Watch out: fraudsters adapt.
+
+30
+00:02:00,700 --> 00:02:03,767
+Once a pattern is
+blocked, they try another,
+
+31
+00:02:03,767 --> 00:02:07,133
+so the model's catch rate
+drifts down over time.
+
+32
+00:02:07,133 --> 00:02:11,833
+Monitor it, retrain often, and keep
+fraud analysts reviewing cases:
+
+33
+00:02:11,833 --> 00:02:15,367
+they spot new tricks before the data does.
+
+34
+00:02:16,833 --> 00:02:21,300
+Recap: compare each payment
+with the customer's own habits.
+
+35
+00:02:21,300 --> 00:02:26,967
+Judge the model on fraud caught and
+genuine payments stopped, not accuracy.
+
+36
+00:02:26,967 --> 00:02:31,967
+Set the threshold by cost, use a
+middle band, and keep retraining,
+
+37
+00:02:31,967 --> 00:02:34,667
+because fraud keeps changing.
+
+38
+00:02:34,667 --> 00:02:37,900
+Follow for more machine
+learning, visualised.
