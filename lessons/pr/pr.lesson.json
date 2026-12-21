@@ -284,7 +284,25 @@
                 "colour": "#FFC08A"
               },
               {
-                "text": " = TP ÷ (TP + FP)"
+                "text": " = "
+              },
+              {
+                "text": "$t:grid.tp"
+              },
+              {
+                "text": " ÷ ("
+              },
+              {
+                "text": "$t:grid.tp"
+              },
+              {
+                "text": " + "
+              },
+              {
+                "text": "$t:grid.fp"
+              },
+              {
+                "text": ")"
               }
             ]
           }
@@ -398,7 +416,25 @@
                 "colour": "#FF7F7A"
               },
               {
-                "text": " = TP ÷ (TP + FN)"
+                "text": " = "
+              },
+              {
+                "text": "$t:grid.tp"
+              },
+              {
+                "text": " ÷ ("
+              },
+              {
+                "text": "$t:grid.tp"
+              },
+              {
+                "text": " + "
+              },
+              {
+                "text": "$t:grid.fn"
+              },
+              {
+                "text": ")"
               }
             ]
           }

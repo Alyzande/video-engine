@@ -27,6 +27,6 @@ NOTES = {
  },
  "pr": {
   "ru": {"thumb.title": '"Why 99% correct answers can be worth nothing."', "s1.c2": '"…is right in 99% of cases, and completely useless."',
-         "grid.good": '"CLEAN" (legitimate payments).'},
+         "grid.good": '"CLEAN" (legitimate payments).', "s4.title": '"What share is caught?" (shorter, to fit one line above the formula).'},
  },
 }

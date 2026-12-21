@@ -110,9 +110,11 @@ Address form: "вы". Precision is "точность", recall "полнота" (
   _EN:_ flagged
 - **s4.label**: Полнота  
   _EN:_ Recall
-- **s4.title**: Сколько мошенничества поймано?  
+- **s4.title**: Какая доля поймана?  
   _EN:_ Of all fraud, how much caught?
-- **s4.highlight**: поймано  
+  
+  **Note:** "What share is caught?" (shorter, to fit one line above the formula).
+- **s4.highlight**: поймана  
   _EN:_ caught
 - **s5.label**: Порог  
   _EN:_ The cut-off

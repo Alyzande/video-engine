@@ -66,7 +66,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸⏸
 
-### Scene 4 · Сколько мошенничества поймано?
+### Scene 4 · Какая доля поймана?
 
 **8.** Полнота спрашивает: какую часть всего мошенничества мы поймали?  <sub>`s4.c8`</sub>
 
