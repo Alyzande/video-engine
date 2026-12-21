@@ -87,10 +87,13 @@ def problems(heard: str, script: str) -> list[str]:
 
 def _plain(s: str) -> list[str]:
     return [w for w in _words(s) if not re.fullmatch(r"\d+k?", w) and w not in NUMBER_WORDS and w not in UNIT_WORDS
-            and not DE_NUMBER.fullmatch(w) and w not in FR_NUMBER_WORDS]
+            and not DE_NUMBER.fullmatch(w) and w not in FR_NUMBER_WORDS and not RU_NUMBER.fullmatch(w)
+            and w not in RU_LETTER_WORDS]
 
 
 UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s", "k", "euro", "cent", "prozent"}
+# Russian: the letter K is said "ка" and k-means "кей-минс"; the transcriber may write either in Latin.
+RU_LETTER_WORDS = {"ка", "кей", "минс", "means"}
 
 # French number words (compounds such as "quatre-vingt" are split on the hyphen by _words).
 FR_NUMBER_WORDS = set("zéro un une deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize "
@@ -99,6 +102,13 @@ FR_NUMBER_WORDS = set("zéro un une deux trois quatre cinq six sept huit neuf di
 # German numbers are written as one word ("zweihundertneunundvierzig"), so match them by their parts.
 DE_NUMBER = re.compile(r"(?:null|eins|ein|zwei|drei|vier|fünf|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zwanzig|"
                        r"dreißig|vierzig|fünfzig|sechzig|siebzig|achtzig|neunzig|hundert|tausend|und|komma|millionen|million)+")
+
+
+# Russian number words decline by case ("четырёхсот семи", "двухсот сорока девяти"), so match by stem.
+RU_NUMBER = re.compile(r"ноль|нол[яюеь]|нул[яюеь]|один|одн(а|о|ого|ому|ой|ом|у|им|их)|дв(а|е|ух|ум|умя)|тр(и|[её]х|[её]м|емя)|"
+                       r"четыр\w*|пят\w*|шест\w*|сем(ь|и|ью|ьдесят\w*|исот\w*|ьсот)|восем\w*|восьм\w*|девят\w*|десят\w*|"
+                       r"сорок\w*|девяност\w*|сто|ста|сот\w*|двест\w*|двухсот\w*|тр[её]хсот\w*|тысяч\w*|запят\w*|"
+                       r"рубл\w*|процент\w*")
 
 
 NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "

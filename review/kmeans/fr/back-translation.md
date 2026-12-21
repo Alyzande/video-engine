@@ -277,4 +277,4 @@ English:
 - **s11.c3**: {'say': 'Abonnez-vous pour plus de machine learning, visualisé.', 'emphasis': ['visualisé']}  
   _EN:_ Follow for more machine learning, visualised.
   
-  **Note:** "Abonne-toi" means "Subscribe" (French LinkedIn's usual "follow").
+  **Note:** "Abonnez-vous" means "Subscribe" (French LinkedIn's usual "follow").

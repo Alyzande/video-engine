@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "ru-ru-podcaster-1",
+ "mode": "lines",
+ "style": "[\u0442\u0451\u043f\u043b\u044b\u0439, \u0447\u0451\u0442\u043a\u0438\u0439 \u0433\u043e\u043b\u043e\u0441, \u043b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043d\u043e\u0435 \u043f\u0440\u043e\u0438\u0437\u043d\u043e\u0448\u0435\u043d\u0438\u0435, \u0441\u043f\u043e\u043a\u043e\u0439\u043d\u0430\u044f \u0443\u0447\u0438\u0442\u0435\u043b\u044c\u043d\u0438\u0446\u0430]",
+ "warnings": [
+  "s5.c2: length 2.66\u00d7 expected after retries \u2014 listen to this line"
+ ],
+ "gainDb": 1.0,
+ "totalSpeechSec": 140.13,
+ "repaired": [
+  "s11.c2",
+  "s3.c1",
+  "s7.c2"
+ ]
+}
