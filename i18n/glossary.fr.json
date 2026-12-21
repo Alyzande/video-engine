@@ -1,0 +1,23 @@
+{
+ "_meta": {"language": "fr-FR", "status": "draft-for-review", "note": "Approved French terms. Each entry: English term → French term used on screen and in narration."},
+ "algorithm": "algorithme",
+ "centroid": "centroïde",
+ "cluster": "cluster (le, pluriel : les clusters)",
+ "clustering": "clustering",
+ "converge / converged": "converger / a convergé",
+ "data point": "point de données",
+ "elbow method": "méthode du coude",
+ "feature": "variable",
+ "iteration": "itération",
+ "k-means": "K-means (k-means++ inchangé)",
+ "label": "étiquette",
+ "machine learning": "machine learning",
+ "mean": "moyenne",
+ "outlier": "valeur aberrante",
+ "scale / standardise": "mettre à l'échelle / standardiser",
+ "segment / segmentation": "segment / segmentation",
+ "squared distance": "distance au carré",
+ "unsupervised learning": "apprentissage non supervisé",
+ "assign (step)": "Affecter",
+ "update (step)": "Mettre à jour"
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici 60 points de données. Aucun n'a d'étiquette.",
+  "heard": "Voici 60 points de données. Aucun n'a d'étiquette.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Un algorithme peut-il trouver les groupes tout seul ?",
+  "heard": "Un algorithme peut-il trouver les groupes tout seul ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c1",
+  "script": "K-means répartit les données en K clusters, chacun avec un centre, appelé centroïde.",
+  "heard": "K-means répartit les données en k clusters, chacun avec un centre, appelé centroïde.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "L'objectif : garder chaque point près de son centroïde, en minimisant la somme des distances au carré.",
+  "heard": "L'objectif, garder chaque point près de son centroïde en minimisant la somme des distances au carré.",
+  "issues": []
+ },
+ {
+  "id": "s3.c1",
+  "script": "D'abord, choisis K. Ici, K vaut 3.",
+  "heard": "D'abord, choisis K. Ici, K vaut 3.",
+  "issues": []
+ },
+ {
+  "id": "s3.c2",
+  "script": "Puis place 3 centroïdes au hasard.",
+  "heard": "Puis place trois centroïdes au hasard.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Les bibliothèques utilisent un départ plus malin, K-means plus plus, mais le hasard suffit à montrer l'idée.",
+  "heard": "Les bibliothèques utilisent un départ plus malin, K-means++, mais le hasard suffit à montrer l'idée.",
+  "issues": []
+ },
+ {
+  "id": "s4.c1",
+  "script": "Étape un, l'affectation : chaque point rejoint le centroïde le plus proche.",
+  "heard": "Étape 1, l'affectation. Chaque point rejoint le centroïde le plus proche.",
+  "issues": []
+ },
+ {
+  "id": "s4.c2",
+  "script": "Les pointillés marquent le territoire de chaque centroïde.",
+  "heard": "Les pointillés marquent le territoire de chaque centroïde.",
+  "issues": []
+ },
+ {
+  "id": "s5.c1",
+  "script": "Étape deux, la mise à jour : chaque centroïde se déplace vers la moyenne de ses points.",
+  "heard": "Étape 2, la mise à jour. Chaque centroïde se déplace vers la moyenne de ses points.",
+  "issues": []
+ },
+ {
+  "id": "s5.c2",
+  "script": "La somme des distances au carré passe de 407 à 249.",
+  "heard": "La somme des distances au carré passe de 407 à 249.",
+  "issues": []
+ },
+ {
+  "id": "s6.c1",
+  "script": "Puis on répète : des points changent de cluster, et les centroïdes suivent.",
+  "heard": "Puis on répète. Des points changent de cluster et les centroïdes suivent.",
+  "issues": []
+ },
+ {
+  "id": "s6.c2",
+  "script": "À chaque tour, moins de points bougent.",
+  "heard": "À chaque tour, moins de points bougent.",
+  "issues": []
+ },
+ {
+  "id": "s6.c3",
+  "script": "Au tour 4, plus rien ne change : l'algorithme a convergé.",
+  "heard": "Au tour 4, plus rien ne change. L'algorithme a convergé.",
+  "issues": []
+ },
+ {
+  "id": "s7.c1",
+  "script": "Mais comment choisir K ?",
+  "heard": "Mais comment choisir K ?",
+  "issues": []
+ },
+ {
+  "id": "s7.c2",
+  "script": "Voici les mêmes données, avec K de un à six.",
+  "heard": "Voici les mêmes données avec k de 1 à 6",
+  "issues": []
+ },
+ {
+  "id": "s7.c3",
+  "script": "Plus il y a de clusters, plus l'ajustement est serré : la plus petite distance n'est donc pas la réponse.",
+  "heard": "Plus il y a de clusters, plus l'ajustement est serré. La plus petite distance n'est donc pas la réponse.",
+  "issues": []
+ },
+ {
+  "id": "s8.c1",
+  "script": "Trace la somme des distances au carré pour chaque K.",
+  "heard": "Trace la somme des distances au carré pour chaque cas.",
+  "issues": [
+   "added \"cas\""
+  ]
+ },
+ {
+  "id": "s8.c2",
+  "script": "Elle chute fortement, puis se stabilise.",
+  "heard": "Elle chute fortement puis se stabilise.",
+  "issues": []
+ },
+ {
+  "id": "s8.c3",
+  "script": "La cassure, ou coude, à K égal 3, est un bon choix.",
+  "heard": "La cassure ou coude à k = 3 est un bon choix.",
+  "issues": []
+ },
+ {
+  "id": "s8.c4",
+  "script": "Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle.",
+  "heard": "Les vraies données sont rarement aussi nettes. Prends le coude comme un repère, pas comme une règle.",
+  "issues": []
+ },
+ {
+  "id": "s9.c1",
+  "script": "En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite,",
+  "heard": "En pratique, regroupe des clients selon leur visite par mois et leur dépense par visite.",
+  "issues": []
+ },
+ {
+  "id": "s9.c2",
+  "script": "et trois segments apparaissent : visiteurs occasionnels, habitués fidèles et gros dépensiers.",
+  "heard": "Et trois segments apparaissent : visiteurs occasionnels, habitués fidèles, et gros dépensiers.",
+  "issues": []
+ },
+ {
+  "id": "s10.c1",
+  "script": "Un piège : K-means compare des distances brutes.",
+  "heard": "Un piège, K-means compare des distances brutes.",
+  "issues": []
+ },
+ {
+  "id": "s10.c2",
+  "script": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve.",
+  "heard": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve.",
+  "issues": []
+ },
+ {
+  "id": "s10.c4",
+  "script": "K-means est aussi sensible aux valeurs aberrantes, et suppose des clusters ronds de taille similaire.",
+  "heard": "K-means est aussi sensible aux valeurs aberrantes, et suppose des clusters ronds de taille similaire.",
+  "issues": []
+ },
+ {
+  "id": "s11.c1",
+  "script": "En résumé : choisir K, affecter, mettre à jour, et répéter jusqu'à ce que rien ne change.",
+  "heard": "En résumé, choisir K, affecter, mettre à jour, et répéter jusqu'à ce que rien ne change.",
+  "issues": []
+ },
+ {
+  "id": "s11.c2",
+  "script": "Mets tes variables à l'échelle, et choisis K avec soin.",
+  "heard": "Mets tes variables à l'échelle et choisis K avec soin.",
+  "issues": []
+ },
+ {
+  "id": "s11.c3",
+  "script": "Abonne-toi pour plus de machine learning, visualisé.",
+  "heard": "Abonne-toi pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

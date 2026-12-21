@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "fr-fr-tutor-5",
+ "mode": "block",
+ "style": "[voix claire et chaleureuse, accent fran\u00e7ais standard, ton de professeure calme]",
+ "warnings": [
+  "s8.c1: transcript still differs from the script (added \"cas\") \u2014 listen to this line"
+ ],
+ "gainDb": 3.7,
+ "totalSpeechSec": 110.09
+}

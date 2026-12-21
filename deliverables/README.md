@@ -10,11 +10,11 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · German: 1g made (awaiting review) · French and Russian: not started. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · German: 1g made · French: 1f made (both awaiting review) · Russian: not started. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
-| 1 | K-means | ✅ [1/en](1/en) (posted) | | 🟡 [1/de](1/de) (awaiting review) | |
+| 1 | K-means | ✅ [1/en](1/en) (posted) | 🟡 [1/fr](1/fr) (awaiting review) | 🟡 [1/de](1/de) (awaiting review) | |
 | 2 | Linear regression | ✅ [2/en](2/en) (posted) | | | |
 | 3 | Gradient descent | ✅ [3/en](3/en) (posted) | | | |
 | 4 | Precision and recall | 🟡 [4/en](4/en) (awaiting review) | | | |

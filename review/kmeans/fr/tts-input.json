@@ -1,0 +1,123 @@
+{
+ "lesson": "ml.unsupervised.kmeans",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici 60 points de données. Aucun n'a d'étiquette."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Un algorithme peut-il trouver les groupes tout seul ?"
+  },
+  {
+   "id": "s2.c1",
+   "text": "K-means répartit les données en K clusters, chacun avec un centre, appelé centroïde."
+  },
+  {
+   "id": "s2.c3",
+   "text": "L'objectif : garder chaque point près de son centroïde, en minimisant la somme des distances au carré."
+  },
+  {
+   "id": "s3.c1",
+   "text": "D'abord, choisis K. Ici, K vaut 3."
+  },
+  {
+   "id": "s3.c2",
+   "text": "Puis place 3 centroïdes au hasard."
+  },
+  {
+   "id": "s3.c3",
+   "text": "Les bibliothèques utilisent un départ plus malin, K-means plus plus, mais le hasard suffit à montrer l'idée."
+  },
+  {
+   "id": "s4.c1",
+   "text": "Étape un, l'affectation : chaque point rejoint le centroïde le plus proche."
+  },
+  {
+   "id": "s4.c2",
+   "text": "Les pointillés marquent le territoire de chaque centroïde."
+  },
+  {
+   "id": "s5.c1",
+   "text": "Étape deux, la mise à jour : chaque centroïde se déplace vers la moyenne de ses points."
+  },
+  {
+   "id": "s5.c2",
+   "text": "La somme des distances au carré passe de 407 à 249."
+  },
+  {
+   "id": "s6.c1",
+   "text": "Puis on répète : des points changent de cluster, et les centroïdes suivent."
+  },
+  {
+   "id": "s6.c2",
+   "text": "À chaque tour, moins de points bougent."
+  },
+  {
+   "id": "s6.c3",
+   "text": "Au tour 4, plus rien ne change : l'algorithme a convergé."
+  },
+  {
+   "id": "s7.c1",
+   "text": "Mais comment choisir K ?"
+  },
+  {
+   "id": "s7.c2",
+   "text": "Voici les mêmes données, avec K de un à six."
+  },
+  {
+   "id": "s7.c3",
+   "text": "Plus il y a de clusters, plus l'ajustement est serré : la plus petite distance n'est donc pas la réponse."
+  },
+  {
+   "id": "s8.c1",
+   "text": "Trace la somme des distances au carré pour chaque K."
+  },
+  {
+   "id": "s8.c2",
+   "text": "Elle chute fortement, puis se stabilise."
+  },
+  {
+   "id": "s8.c3",
+   "text": "La cassure, ou coude, à K égal 3, est un bon choix."
+  },
+  {
+   "id": "s8.c4",
+   "text": "Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle."
+  },
+  {
+   "id": "s9.c1",
+   "text": "En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite,"
+  },
+  {
+   "id": "s9.c2",
+   "text": "et trois segments apparaissent : visiteurs occasionnels, habitués fidèles et gros dépensiers."
+  },
+  {
+   "id": "s10.c1",
+   "text": "Un piège : K-means compare des distances brutes."
+  },
+  {
+   "id": "s10.c2",
+   "text": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve."
+  },
+  {
+   "id": "s10.c4",
+   "text": "K-means est aussi sensible aux valeurs aberrantes, et suppose des clusters ronds de taille similaire."
+  },
+  {
+   "id": "s11.c1",
+   "text": "En résumé : choisir K, affecter, mettre à jour, et répéter jusqu'à ce que rien ne change."
+  },
+  {
+   "id": "s11.c2",
+   "text": "Mets tes variables à l'échelle, et choisis K avec soin."
+  },
+  {
+   "id": "s11.c3",
+   "text": "Abonne-toi pour plus de machine learning, visualisé."
+  }
+ ]
+}

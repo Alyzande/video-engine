@@ -87,10 +87,14 @@ def problems(heard: str, script: str) -> list[str]:
 
 def _plain(s: str) -> list[str]:
     return [w for w in _words(s) if not re.fullmatch(r"\d+k?", w) and w not in NUMBER_WORDS and w not in UNIT_WORDS
-            and not DE_NUMBER.fullmatch(w)]
+            and not DE_NUMBER.fullmatch(w) and w not in FR_NUMBER_WORDS]
 
 
 UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s", "k", "euro", "cent", "prozent"}
+
+# French number words (compounds such as "quatre-vingt" are split on the hyphen by _words).
+FR_NUMBER_WORDS = set("zéro un une deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize "
+                      "vingt vingts trente quarante cinquante soixante cent cents mille virgule et euros".split())
 
 # German numbers are written as one word ("zweihundertneunundvierzig"), so match them by their parts.
 DE_NUMBER = re.compile(r"(?:null|eins|ein|zwei|drei|vier|fünf|sechs|sech|sieben|sieb|acht|neun|zehn|elf|zwölf|zwanzig|"
@@ -105,7 +109,7 @@ NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven
 def _words(s: str) -> list[str]:
     # British and American spellings count as the same word (-ise/-ize, -our/-or, -tre/-ter).
     out = []
-    for w in re.findall(r"[a-z0-9äöüß]+", s.lower()):
+    for w in re.findall(r"[a-z0-9äöüßàâæçéèêëîïôœùûÿа-яё]+", s.lower()):
         w = re.sub(r"iz(e|ed|es|ing|ation)$", r"is\1", w)
         w = re.sub(r"our(s?)$", r"or\1", w)
         w = re.sub(r"tre(s?)$", r"ter\1", w)
