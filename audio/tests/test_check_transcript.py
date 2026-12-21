@@ -24,3 +24,11 @@ def test_edges_flagged():
 
 def test_markup_flagged():
     assert 'said "pause"' in problems("Hello long pause world", "Hello world")
+
+
+def test_russian_numbers_letters_and_squared():
+    # declined number words, the letters K and R said "ка"/"эр", and "R squared" written as "r²"
+    assert problems("Сумма падает с четырёхсот семи до двухсот сорока девяти.", "Сумма падает с 407 до 249.") == []
+    assert problems("Сначала выберите k, число кластеров.", "Сначала выберите ка — число кластеров.") == []
+    assert problems("Проверьте r².", "Проверьте эр квадрат.") == []
+    assert problems("Вот те же данные.", "Вот те же данные, от одного до шести кластеров.") != []

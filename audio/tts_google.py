@@ -46,6 +46,11 @@ ROOT = Path(__file__).resolve().parent.parent
 MODEL = "gemini-3.8-flash-tts"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 CACHE = ROOT / ".cache" / "tts"
+# Requests sent to the TTS API in this run (cached clips are free). The account allows 100 a day,
+# so render/repair print this, and a normal video should cost 1–3 per language.
+REQUESTS = 0
+MAX_TAKES = 2  # whole-script takes per render before the cut points are estimated instead
+MAX_REDO_LINES = 5  # more listen-back failures than this means a bad split: stop and ask, don't re-voice
 # Voices are ids from GET v1beta/voices: the library's prebuilt voices (e.g. "en-gb-tutor-4", with a
 # built-in accent) or the user's own custom voices designed in AI Studio ("voice_xxxxxxxx").
 # Shortlist: British English female voices whose library persona fits calm teaching.
@@ -70,6 +75,8 @@ def synthesize(text: str, voice: str, lang: str, model: str = MODEL, refresh: bo
     key = hashlib.sha256((model + json.dumps(body, sort_keys=True)).encode()).hexdigest()[:24]
     cached = CACHE / f"{key}.wav"
     if refresh or not cached.exists():
+        global REQUESTS
+        REQUESTS += 1
         req = urllib.request.Request(API.format(model=model), data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
         for attempt in range(8):
             try:
@@ -120,25 +127,52 @@ def loudness(x: np.ndarray) -> float:
     return float(lines[-1].split()[1])
 
 
-def block_clips(cues: list[dict], voice: str, lang: str) -> list[np.ndarray] | None:
-    """Whole script in ONE request (consistent delivery, ~30 s, no rate-limit waits), split at the
-    gaps between lines with the same splitter as a human take. None if the split looks wrong."""
+def block_clips(cues: list[dict], voice: str, lang: str) -> list[np.ndarray]:
+    """Whole script in ONE request (consistent delivery), split at the gaps between lines with the
+    same splitter as a human take. At most MAX_TAKES takes: if neither splits cleanly, the cut points
+    of the last take are estimated from the expected line lengths (snapped to the quietest nearby
+    moment); the listen-back check then catches any line cut in the wrong place."""
     # Lines are separated by blank lines only. A bracketed "[long pause]" cue was read out loud by
     # the model, so no markup goes between lines; the splitter finds the natural gaps instead.
     prompt = f"{STYLE[lang]}\n\n" + "\n\n".join(c["text"] for c in cues)
-    for attempt in range(4):
+    for attempt in range(MAX_TAKES):
         x = synthesize(prompt, voice, lang, raw_prompt=True, refresh=attempt > 0)
-        for min_gap in (0.5, 0.35):  # the model's line breaks are shorter than a human's deliberate pauses
+        for min_gap in (0.5, 0.35, 0.25, 0.18):  # the model's line breaks are shorter than a human's deliberate pauses
             try:
                 segs, clips, _ = st.split(x, cues, min_gap=min_gap)
             except ValueError as e:
-                print(f"  block attempt {attempt + 1}: {e}")
+                print(f"  take {attempt + 1} (min gap {min_gap}s): {e}")
                 continue
             bad = [s.cue for s in segs if not 0.6 <= s.ratio <= 1.6]
             if not bad:
                 return [trim(c) for c in clips]  # split adds faded margins; trim back to the speech
-            print(f"  block attempt {attempt + 1} (min gap {min_gap}s): suspicious lengths for {', '.join(bad)}")
-    return None
+            print(f"  take {attempt + 1} (min gap {min_gap}s): suspicious lengths for {', '.join(bad)}")
+    print("  no clean split: estimating the cut points of the last take from the line lengths")
+    return [trim(c) for c in estimated_split(x, cues)]
+
+
+def estimated_split(x: np.ndarray, cues: list[dict], window: float = 1.0) -> list[np.ndarray]:
+    """Cut a take into lines where the expected line lengths put each boundary, moved to the longest
+    pause (or failing that the quietest moment) within ±window seconds."""
+    db = st.frame_db(x)
+    mask, _ = st.speech_mask(db)
+    gaps, s0, s1 = st.find_gaps(mask, 0.06)
+    w = st.expected_weights([c["text"] for c in cues])
+    targets = s0 + np.cumsum(w[:-1]) / w.sum() * (s1 - s0)
+    times = []
+    for tg in targets:
+        near = [g for g in gaps if abs((g.start + g.end) / 2 - tg) <= window]
+        if near:
+            g = max(near, key=lambda g: (g.end - g.start) - 0.2 * abs((g.start + g.end) / 2 - tg))
+            times.append((g.start + g.end) / 2)
+        else:
+            frames = np.arange(len(db)) * (len(x) / st.SR / len(db))
+            sel = np.where(np.abs(frames - tg) <= window)[0]
+            times.append(float(frames[sel[np.argmin(db[sel])]]) if len(sel) else float(tg))
+    for i in range(1, len(times)):  # keep the boundaries in order
+        times[i] = max(times[i], times[i - 1] + 0.3)
+    _, clips, _ = st.split(x, cues, overrides={"boundaries": times}, min_gap=0.06)
+    return clips
 
 
 def render(lesson: str, lang: str, voice: str, mode: str = "block", target: float = -16.0, pre: float = 0.10, post: float = 0.20) -> None:
@@ -147,12 +181,7 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
     weights = st.expected_weights([c["text"] for c in cues])
     raw, warnings = [], []
     if mode == "block":
-        clips = block_clips(cues, voice, lang)
-        if clips is None:
-            print("  falling back to one request per line")
-            mode = "lines"
-        else:
-            raw = clips
+        raw = block_clips(cues, voice, lang)  # never falls back to one request per line (that costs ~30 requests)
     for i, c in enumerate(cues if mode == "lines" else [], 1):
         y = trim(synthesize(c["text"], voice, lang))
         # Speech models occasionally add or drop words: a clip far from its expected length is
@@ -172,9 +201,22 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
         raw.append(y)
     # Listen back: transcribe every clip and redo, one line at a time, any clip where the voice said
     # something that isn't in the script (e.g. markup read aloud). Still wrong after two tries → warning.
+    first = {}
+    for i, c in enumerate(cues):
+        heard = ct.transcribe_wav(_wav_bytes(raw[i]))
+        if ct.problems(heard, c["text"]):
+            first[i] = heard
+    if len(first) > MAX_REDO_LINES:
+        for i, heard in first.items():
+            print(f"  {cues[i]['id']}: heard \u201c{heard}\u201d", flush=True)
+        raise SystemExit(f"{len(first)} lines differ from the script, so the take was probably split in the wrong places. "
+                         f"Nothing was saved and no lines were re-voiced (that could cost up to {2 * len(first)} requests). "
+                         f"TTS requests used: {REQUESTS}. Check the split, or re-voice named lines with `repair`.")
     for i, c in enumerate(cues):
         for attempt in range(3):
-            heard = ct.transcribe_wav(_wav_bytes(raw[i]))
+            heard = first.get(i, "") if attempt == 0 else ct.transcribe_wav(_wav_bytes(raw[i]))
+            if attempt == 0 and i not in first:
+                break
             issues = ct.problems(heard, c["text"])
             if not issues:
                 break
@@ -200,6 +242,7 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
     meta = {"model": MODEL, "voice": voice, "mode": mode, "style": STYLE[lang], "warnings": warnings, "gainDb": round(20 * np.log10(gain), 2), "totalSpeechSec": round(sum(len(r) for r in raw) / st.SR, 2)}
     (review / "tts-google.json").write_text(json.dumps(meta, indent=1) + "\n")
     print(f"{len(cues)} clips → {out.relative_to(ROOT)}  ({meta})")
+    print(f"  TTS requests used: {REQUESTS}")
     for w in warnings:
         print("  ⚠", w)
 

@@ -39,6 +39,6 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 
 - Action timings inside a cue are fixed offsets in seconds, set for English. Short cues (as in the early videos) are fine; for long cues in later videos, check that the visuals still land on the right words in German.
 - Spoken numbers are left as digits for the voice to read. The transcript check ignores German, French and Russian number words.
-- Gemini TTS allows 100 requests a day on this account. One video in one language takes about 10–20 requests (more when lines are repaired), so a batch of three videos in three languages may need two days.
+- Gemini TTS allows 100 requests a day on this account (it resets at midnight Pacific time, 08:00 UK). Each video is recorded as one whole take and cut into lines: normally 1 request per language, at most 2 takes, then the cut points are estimated from the line lengths rather than recording line by line. The listen-back re-voices a wrong line on its own (1–2 requests); if more than 5 lines are wrong, nothing is saved and it stops to ask. `render` prints the requests it used.
 - In French, "K" is read "ka", so the transcript check may hear "cas"; that's a false flag.
 - The transcript check ignores Russian number words (by stem, as they decline) and the spoken "ка"/"кей-минс", so a dropped K is not caught automatically: listen to lines with K, or transcribe them one by one.
