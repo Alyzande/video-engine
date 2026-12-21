@@ -3,7 +3,7 @@
 Status: ✅ approved or posted · 🟡 made, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
 ★ = mostly reuses components that already exist.
 
-**Progress (English):** 58 of 60 made · 3 posted · 6 approved · 49 awaiting review · 2 not started (59–60). French, German, Russian: after all English videos.
+**Progress (English):** 58 of 60 made · 3 posted · 6 approved · 49 awaiting review · 2 scripts in draft (59–60). French, German, Russian: after all English videos.
 
 ## Pipeline
 Batches of three, mixed across areas so LinkedIn followers see variety. While Alyzande reviews the scripts for batch N+1, batch N is built:
