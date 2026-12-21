@@ -21,11 +21,11 @@
   },
   {
    "id": "s3.c1",
-   "text": "D'abord, choisis K. Ici, K vaut 3."
+   "text": "D'abord, choisissez K. Ici, K vaut 3."
   },
   {
    "id": "s3.c2",
-   "text": "Puis place 3 centroïdes au hasard."
+   "text": "Puis placez 3 centroïdes au hasard."
   },
   {
    "id": "s3.c3",
@@ -73,7 +73,7 @@
   },
   {
    "id": "s8.c1",
-   "text": "Trace la somme des distances au carré pour chaque K."
+   "text": "Tracez la somme des distances au carré pour chaque K."
   },
   {
    "id": "s8.c2",
@@ -85,11 +85,11 @@
   },
   {
    "id": "s8.c4",
-   "text": "Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle."
+   "text": "Les vraies données sont rarement aussi nettes : prenez le coude comme un repère, pas comme une règle."
   },
   {
    "id": "s9.c1",
-   "text": "En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite,"
+   "text": "En pratique, regroupez des clients selon leurs visites par mois et leur dépense par visite,"
   },
   {
    "id": "s9.c2",
@@ -101,7 +101,7 @@
   },
   {
    "id": "s10.c2",
-   "text": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve."
+   "text": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardisez d'abord, et on les retrouve."
   },
   {
    "id": "s10.c4",
@@ -113,11 +113,11 @@
   },
   {
    "id": "s11.c2",
-   "text": "Mets tes variables à l'échelle, et choisis K avec soin."
+   "text": "Mettez vos variables à l'échelle, et choisissez K avec soin."
   },
   {
    "id": "s11.c3",
-   "text": "Abonne-toi pour plus de machine learning, visualisé."
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
   }
  ]
 }

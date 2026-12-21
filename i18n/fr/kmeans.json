@@ -64,19 +64,19 @@
  "s9.title": "Segmentation client",
  "s9.highlight": "Segmentation",
  "s10.label": "Limites",
- "s10.title": "Mets tes variables à l'échelle",
+ "s10.title": "Mettez vos variables à l'échelle",
  "s10.highlight": "à l'échelle",
  "s10.unscaled": "BRUT",
  "s10.scaled": "À L'ÉCHELLE",
  "s11.label": "Récapitulatif",
  "s11.title": "K-means en bref",
  "s11.highlight": "en bref",
- "s11.i1": "Choisis K et place K centroïdes",
- "s11.i2": "Affecte chaque point au centroïde le plus proche",
- "s11.i3": "Déplace chaque centroïde vers la moyenne de ses points",
- "s11.i4": "Répète jusqu'à ce qu'aucun point ne change de cluster",
- "s11.i5": "Mets à l'échelle d'abord ; le coude n'est qu'un repère",
- "linkedin.post": "Le clustering K-means, visualisé étape par étape.\n\nL'algorithme alterne deux étapes simples :\n1. Affecter chaque point au centroïde le plus proche\n2. Déplacer chaque centroïde vers la moyenne de ses points\n\nIl recommence jusqu'à ce qu'aucun point ne change de cluster. Chaque chiffre de cette vidéo vient d'une vraie exécution de l'algorithme.\n\nDeux choses à retenir : mets tes variables à l'échelle d'abord, et prends la méthode du coude comme un repère, pas comme une règle.\n\n#MachineLearning #DataScience #Clustering #KMeans #IntelligenceArtificielle #Formation",
+ "s11.i1": "Choisissez K et placez K centroïdes",
+ "s11.i2": "Affectez chaque point au centroïde le plus proche",
+ "s11.i3": "Déplacez chaque centroïde vers la moyenne de ses points",
+ "s11.i4": "Répétez jusqu'à ce qu'aucun point ne change de cluster",
+ "s11.i5": "Mettez à l'échelle d'abord ; le coude n'est qu'un repère",
+ "linkedin.post": "Le clustering K-means, visualisé étape par étape.\n\nL'algorithme alterne deux étapes simples :\n1. Affecter chaque point au centroïde le plus proche\n2. Déplacer chaque centroïde vers la moyenne de ses points\n\nIl recommence jusqu'à ce qu'aucun point ne change de cluster. Chaque chiffre de cette vidéo vient d'une vraie exécution de l'algorithme.\n\nDeux choses à retenir : mettez vos variables à l'échelle d'abord, et prenez la méthode du coude comme un repère, pas comme une règle.\n\n#MachineLearning #DataScience #Clustering #KMeans #IntelligenceArtificielle #Formation",
  "sf.intro.caption": "Un algorithme peut-il trouver des groupes que personne n'a étiquetés ?",
  "sf.intro.emphasis": [
   "groupes"
@@ -121,13 +121,13 @@
   ]
  },
  "s3.c1": {
-  "say": "D'abord, choisis K. Ici, K vaut {k}.",
+  "say": "D'abord, choisissez K. Ici, K vaut {k}.",
   "emphasis": [
-   "choisis K"
+   "choisissez K"
   ]
  },
  "s3.c2": {
-  "say": "Puis place {k} centroïdes au hasard.",
+  "say": "Puis placez {k} centroïdes au hasard.",
   "emphasis": [
    "au hasard"
   ]
@@ -201,8 +201,8 @@
   ]
  },
  "s8.c1": {
-  "say": "Trace la somme des distances au carré pour chaque K.",
-  "caption": "Trace Σd² pour chaque K.",
+  "say": "Tracez la somme des distances au carré pour chaque K.",
+  "caption": "Tracez Σd² pour chaque K.",
   "emphasis": [
    "chaque K"
   ]
@@ -221,13 +221,13 @@
   ]
  },
  "s8.c4": {
-  "say": "Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle.",
+  "say": "Les vraies données sont rarement aussi nettes : prenez le coude comme un repère, pas comme une règle.",
   "emphasis": [
    "un repère, pas comme une règle"
   ]
  },
  "s9.c1": {
-  "say": "En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite,",
+  "say": "En pratique, regroupez des clients selon leurs visites par mois et leur dépense par visite,",
   "emphasis": [
    "clients"
   ]
@@ -245,10 +245,10 @@
   ]
  },
  "s10.c2": {
-  "say": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve.",
+  "say": "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardisez d'abord, et on les retrouve.",
   "emphasis": [
    "sont faux",
-   "Standardise"
+   "Standardisez"
   ]
  },
  "s10.c4": {
@@ -265,13 +265,13 @@
   ]
  },
  "s11.c2": {
-  "say": "Mets tes variables à l'échelle, et choisis K avec soin.",
+  "say": "Mettez vos variables à l'échelle, et choisissez K avec soin.",
   "emphasis": [
    "à l'échelle"
   ]
  },
  "s11.c3": {
-  "say": "Abonne-toi pour plus de machine learning, visualisé.",
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
   "emphasis": [
    "visualisé"
   ]

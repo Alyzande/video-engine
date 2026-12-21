@@ -1,184 +1,184 @@
 1
-00:00:00,267 --> 00:00:04,233
+00:00:00,267 --> 00:00:04,267
 Voici 60 points de données.
 Aucun n'a d'étiquette.
 
 2
-00:00:04,233 --> 00:00:06,833
+00:00:04,267 --> 00:00:07,000
 Un algorithme peut-il trouver
 les groupes tout seul ?
 
 3
-00:00:07,400 --> 00:00:13,433
+00:00:07,567 --> 00:00:13,733
 K-means répartit les données en K clusters,
 chacun avec un centre, appelé centroïde.
 
 4
-00:00:13,433 --> 00:00:16,433
+00:00:13,733 --> 00:00:17,133
 L'objectif : garder chaque
 point près de son centroïde,
 
 5
-00:00:16,433 --> 00:00:19,200
+00:00:17,133 --> 00:00:20,267
 en minimisant la somme des
 distances au carré, Σd².
 
 6
-00:00:19,767 --> 00:00:23,133
-D'abord, choisis K. Ici, K vaut 3.
+00:00:20,833 --> 00:00:24,700
+D'abord, choisissez K. Ici, K vaut 3.
 
 7
-00:00:23,133 --> 00:00:25,867
-Puis place 3 centroïdes au hasard.
+00:00:24,700 --> 00:00:27,467
+Puis placez 3 centroïdes au hasard.
 
 8
-00:00:25,900 --> 00:00:29,400
+00:00:27,500 --> 00:00:30,900
 Les bibliothèques utilisent un
 départ plus malin, k-means++,
 
 9
-00:00:29,400 --> 00:00:31,700
+00:00:30,900 --> 00:00:33,100
 mais le hasard suffit à montrer l'idée.
 
 10
-00:00:32,267 --> 00:00:37,500
+00:00:33,667 --> 00:00:39,233
 Étape un, l'affectation : chaque point
 rejoint le centroïde le plus proche.
 
 11
-00:00:37,533 --> 00:00:40,233
+00:00:39,267 --> 00:00:42,000
 Les pointillés marquent le
 territoire de chaque centroïde.
 
 12
-00:00:41,400 --> 00:00:42,933
+00:00:43,167 --> 00:00:44,900
 Étape deux, la mise à jour :
 
 13
-00:00:42,933 --> 00:00:46,733
+00:00:44,900 --> 00:00:49,067
 chaque centroïde se déplace
 vers la moyenne de ses points.
 
 14
-00:00:46,867 --> 00:00:50,767
+00:00:49,200 --> 00:00:53,567
 Σd² passe de 407 à 249.
 
 15
-00:00:51,333 --> 00:00:56,200
+00:00:54,133 --> 00:00:58,967
 Puis on répète : des points changent
 de cluster, et les centroïdes suivent.
 
 16
-00:00:56,633 --> 00:00:59,367
+00:00:59,400 --> 00:01:02,167
 À chaque tour, moins de points bougent.
 
 17
-00:01:00,000 --> 00:01:03,767
+00:01:02,800 --> 00:01:06,833
 Au tour 4, plus rien ne change :
 l'algorithme a convergé.
 
 18
-00:01:04,333 --> 00:01:05,933
+00:01:07,400 --> 00:01:09,700
 Mais comment choisir K ?
 
 19
-00:01:05,933 --> 00:01:09,733
+00:01:09,700 --> 00:01:13,833
 Voici les mêmes données,
 avec K de un à six.
 
 20
-00:01:09,967 --> 00:01:12,800
+00:01:14,067 --> 00:01:16,967
 Plus il y a de clusters,
 plus l'ajustement est serré :
 
 21
-00:01:12,800 --> 00:01:15,400
+00:01:16,967 --> 00:01:19,667
 la plus petite distance
 n'est donc pas la réponse.
 
 22
-00:01:15,967 --> 00:01:20,467
-Trace Σd² pour chaque K.
+00:01:20,233 --> 00:01:24,133
+Tracez Σd² pour chaque K.
 
 23
-00:01:20,500 --> 00:01:22,933
+00:01:24,167 --> 00:01:26,967
 Elle chute fortement, puis se stabilise.
 
 24
-00:01:22,933 --> 00:01:27,200
+00:01:26,967 --> 00:01:30,933
 La cassure, ou coude, à
 K = 3, est un bon choix.
 
 25
-00:01:27,200 --> 00:01:31,067
+00:01:30,933 --> 00:01:34,600
 Les vraies données sont rarement aussi
-nettes : prends le coude comme un repère,
+nettes : prenez le coude comme un repère,
 
 26
-00:01:31,067 --> 00:01:32,033
+00:01:34,600 --> 00:01:35,533
 pas comme une règle.
 
 27
-00:01:32,600 --> 00:01:33,233
+00:01:36,100 --> 00:01:36,767
 En pratique,
 
 28
-00:01:33,233 --> 00:01:37,833
-regroupe des clients selon leurs visites
+00:01:36,767 --> 00:01:41,733
+regroupez des clients selon leurs visites
 par mois et leur dépense par visite,
 
 29
-00:01:37,833 --> 00:01:41,300
+00:01:41,733 --> 00:01:46,000
 et trois segments apparaissent :
 visiteurs occasionnels,
 
 30
-00:01:41,300 --> 00:01:44,133
+00:01:46,000 --> 00:01:49,367
 habitués fidèles et gros dépensiers.
 
 31
-00:01:45,700 --> 00:01:49,000
+00:01:50,933 --> 00:01:54,433
 Un piège : K-means compare
 des distances brutes.
 
 32
-00:01:49,000 --> 00:01:52,700
+00:01:54,433 --> 00:01:58,067
 Sans mise à l'échelle, la dépense
 en euros écrase les visites,
 
 33
-00:01:52,700 --> 00:01:54,267
+00:01:58,067 --> 00:01:59,600
 et les segments sont faux.
 
 34
-00:01:54,267 --> 00:01:57,200
-Standardise d'abord, et on les retrouve.
+00:01:59,600 --> 00:02:02,533
+Standardisez d'abord, et on les retrouve.
 
 35
-00:01:57,200 --> 00:01:59,633
+00:02:02,533 --> 00:02:06,033
 K-means est aussi sensible
 aux valeurs aberrantes,
 
 36
-00:01:59,633 --> 00:02:02,067
+00:02:06,033 --> 00:02:09,533
 et suppose des clusters
 ronds de taille similaire.
 
 37
-00:02:02,633 --> 00:02:06,067
+00:02:10,100 --> 00:02:14,400
 En résumé : choisir K,
 affecter, mettre à jour,
 
 38
-00:02:06,067 --> 00:02:09,300
+00:02:14,400 --> 00:02:18,400
 et répéter jusqu'à ce que rien ne change.
 
 39
-00:02:09,300 --> 00:02:13,967
-Mets tes variables à l'échelle,
-et choisis K avec soin.
+00:02:18,400 --> 00:02:22,800
+Mettez vos variables à l'échelle,
+et choisissez K avec soin.
 
 40
-00:02:13,967 --> 00:02:17,200
-Abonne-toi pour plus de
+00:02:22,800 --> 00:02:26,367
+Abonnez-vous pour plus de
 machine learning, visualisé.

@@ -14,8 +14,8 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 2 | `s1.c2` | Un algorithme peut-il trouver les groupes tout seul ? |
 | 3 | `s2.c1` | K-means répartit les données en K clusters, chacun avec un centre, appelé centroïde. |
 | 4 | `s2.c3` | L'objectif : garder chaque point près de son centroïde, en minimisant la somme des distances au carré. |
-| 5 | `s3.c1` | D'abord, choisis K. Ici, K vaut 3. |
-| 6 | `s3.c2` | Puis place 3 centroïdes au hasard. |
+| 5 | `s3.c1` | D'abord, choisissez K. Ici, K vaut 3. |
+| 6 | `s3.c2` | Puis placez 3 centroïdes au hasard. |
 | 7 | `s3.c3` | Les bibliothèques utilisent un départ plus malin, K-means plus plus, mais le hasard suffit à montrer l'idée. |
 | 8 | `s4.c1` | Étape un, l'affectation : chaque point rejoint le centroïde le plus proche. |
 | 9 | `s4.c2` | Les pointillés marquent le territoire de chaque centroïde. |
@@ -27,15 +27,15 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 15 | `s7.c1` | Mais comment choisir K ? |
 | 16 | `s7.c2` | Voici les mêmes données, avec K de un à six. |
 | 17 | `s7.c3` | Plus il y a de clusters, plus l'ajustement est serré : la plus petite distance n'est donc pas la réponse. |
-| 18 | `s8.c1` | Trace la somme des distances au carré pour chaque K. |
+| 18 | `s8.c1` | Tracez la somme des distances au carré pour chaque K. |
 | 19 | `s8.c2` | Elle chute fortement, puis se stabilise. |
 | 20 | `s8.c3` | La cassure, ou coude, à K égal 3, est un bon choix. |
-| 21 | `s8.c4` | Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle. |
-| 22 | `s9.c1` | En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite, |
+| 21 | `s8.c4` | Les vraies données sont rarement aussi nettes : prenez le coude comme un repère, pas comme une règle. |
+| 22 | `s9.c1` | En pratique, regroupez des clients selon leurs visites par mois et leur dépense par visite, |
 | 23 | `s9.c2` | et trois segments apparaissent : visiteurs occasionnels, habitués fidèles et gros dépensiers. |
 | 24 | `s10.c1` | Un piège : K-means compare des distances brutes. |
-| 25 | `s10.c2` | Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve. |
+| 25 | `s10.c2` | Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardisez d'abord, et on les retrouve. |
 | 26 | `s10.c4` | K-means est aussi sensible aux valeurs aberrantes, et suppose des clusters ronds de taille similaire. |
 | 27 | `s11.c1` | En résumé : choisir K, affecter, mettre à jour, et répéter jusqu'à ce que rien ne change. |
-| 28 | `s11.c2` | Mets tes variables à l'échelle, et choisis K avec soin. |
-| 29 | `s11.c3` | Abonne-toi pour plus de machine learning, visualisé. |
+| 28 | `s11.c2` | Mettez vos variables à l'échelle, et choisissez K avec soin. |
+| 29 | `s11.c3` | Abonnez-vous pour plus de machine learning, visualisé. |

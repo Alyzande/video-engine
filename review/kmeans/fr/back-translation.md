@@ -1,6 +1,6 @@
 # Back-translation: K-means (1f, French)
 
-Each line: the French text, then the English it was translated from. Notes mark anything that differs in meaning. French spacing puts a non-breaking space before : ; ? !
+Each line: the French text, then the English it was translated from. Notes mark anything that differs in meaning. French uses "vous" throughout (polite and plural). French spacing puts a non-breaking space before : ; ? !
 
 - **lesson.title**: Clustering K-means  
   _EN:_ K-Means Clustering
@@ -128,10 +128,10 @@ Each line: the French text, then the English it was translated from. Notes mark 
   _EN:_ segmentation
 - **s10.label**: Limites  
   _EN:_ Limitations
-- **s10.title**: Mets tes variables à l'échelle  
+- **s10.title**: Mettez vos variables à l'échelle  
   _EN:_ Scale your features
   
-  **Note:** "Put your variables to scale" (tu form). French ML usually says "variables" for features.
+  **Note:** "Put your variables to scale" (vous form). French ML usually says "variables" for features.
 - **s10.highlight**: à l'échelle  
   _EN:_ Scale
 - **s10.unscaled**: BRUT  
@@ -146,15 +146,15 @@ Each line: the French text, then the English it was translated from. Notes mark 
   _EN:_ K-means in short
 - **s11.highlight**: en bref  
   _EN:_ in short
-- **s11.i1**: Choisis K et place K centroïdes  
+- **s11.i1**: Choisissez K et placez K centroïdes  
   _EN:_ Choose K and place K centroids
-- **s11.i2**: Affecte chaque point au centroïde le plus proche  
+- **s11.i2**: Affectez chaque point au centroïde le plus proche  
   _EN:_ Assign each point to its nearest centroid
-- **s11.i3**: Déplace chaque centroïde vers la moyenne de ses points  
+- **s11.i3**: Déplacez chaque centroïde vers la moyenne de ses points  
   _EN:_ Move each centroid to the mean of its points
-- **s11.i4**: Répète jusqu'à ce qu'aucun point ne change de cluster  
+- **s11.i4**: Répétez jusqu'à ce qu'aucun point ne change de cluster  
   _EN:_ Repeat until no point changes cluster
-- **s11.i5**: Mets à l'échelle d'abord ; le coude n'est qu'un repère  
+- **s11.i5**: Mettez à l'échelle d'abord ; le coude n'est qu'un repère  
   _EN:_ Scale features first; treat the elbow as a guide
 **linkedin.post**
 
@@ -168,7 +168,7 @@ French:
 > 
 > Il recommence jusqu'à ce qu'aucun point ne change de cluster. Chaque chiffre de cette vidéo vient d'une vraie exécution de l'algorithme.
 > 
-> Deux choses à retenir : mets tes variables à l'échelle d'abord, et prends la méthode du coude comme un repère, pas comme une règle.
+> Deux choses à retenir : mettez vos variables à l'échelle d'abord, et prenez la méthode du coude comme un repère, pas comme une règle.
 > 
 > #MachineLearning #DataScience #Clustering #KMeans #IntelligenceArtificielle #Formation
 
@@ -190,7 +190,7 @@ English:
   **Note:** Hashtag #Apprenticeships replaced by #IntelligenceArtificielle and #Formation (training).
 - **sf.intro.caption**: Un algorithme peut-il trouver des groupes que personne n'a étiquetés ?  
   _EN:_ Can an algorithm find groups that nobody has labelled?
-- **sf.intro.emphasis**: groupes  
+- **sf.intro.emphasis**: ['groupes']  
   _EN:_ groups
 - **sf.assign.label**: Affecter  
   _EN:_ Assign
@@ -200,7 +200,7 @@ English:
   _EN:_ centroid
 - **sf.assign.caption**: Chaque point rejoint le centroïde dont il est le plus proche.  
   _EN:_ Each point joins the centroid it is closest to.
-- **sf.assign.emphasis**: le plus proche  
+- **sf.assign.emphasis**: ['le plus proche']  
   _EN:_ closest
 - **sf.converged.label**: Répéter  
   _EN:_ Repeat
@@ -210,71 +210,71 @@ English:
   _EN:_ nothing changes
 - **sf.converged.caption**: Aucun point n'a changé de cluster : l'algorithme a convergé.  
   _EN:_ No point changed cluster, so the algorithm has converged.
-- **sf.converged.emphasis**: convergé  
+- **sf.converged.emphasis**: ['convergé']  
   _EN:_ converged
-- **s1.c1**: Voici {n} points de données. Aucun n'a d'étiquette.  
+- **s1.c1**: {'say': "Voici {n} points de données. Aucun n'a d'étiquette.", 'emphasis': ['étiquette']}  
   _EN:_ Here are {n} data points. None of them has a label.
-- **s1.c2**: Un algorithme peut-il trouver les groupes tout seul ?  
+- **s1.c2**: {'say': 'Un algorithme peut-il trouver les groupes tout seul\xa0?', 'emphasis': ['groupes']}  
   _EN:_ Can an algorithm find the groups on its own?
-- **s2.c1**: K-means répartit les données en K clusters, chacun avec un centre, appelé centroïde.  
+- **s2.c1**: {'say': 'K-means répartit les données en K clusters, chacun avec un centre, appelé centroïde.', 'emphasis': ['centroïde']}  
   _EN:_ K-means splits data into K clusters, each with a centre, called a centroid.
-- **s2.c3**: L'objectif : garder chaque point près de son centroïde, en minimisant la somme des distances au carré.  
+- **s2.c3**: {'say': "L'objectif\xa0: garder chaque point près de son centroïde, en minimisant la somme des distances au carré.", 'caption': "L'objectif\xa0: garder chaque point près de son centroïde, en minimisant la somme des distances au carré, Σd².", 'emphasis': ['Σd²']}  
   _EN:_ The goal: keep every point close to its centroid, by minimising the total squared distance.
-- **s3.c1**: D'abord, choisis K. Ici, K vaut {k}.  
+- **s3.c1**: {'say': "D'abord, choisissez K. Ici, K vaut {k}.", 'emphasis': ['choisissez K']}  
   _EN:_ First, choose K. Here, it's {k}.
-- **s3.c2**: Puis place {k} centroïdes au hasard.  
+- **s3.c2**: {'say': 'Puis placez {k} centroïdes au hasard.', 'emphasis': ['au hasard']}  
   _EN:_ Then place {k} centroids at random.
-- **s3.c3**: Les bibliothèques utilisent un départ plus malin, K-means plus plus, mais le hasard suffit à montrer l'idée.  
+- **s3.c3**: {'say': "Les bibliothèques utilisent un départ plus malin, K-means plus plus, mais le hasard suffit à montrer l'idée.", 'caption': "Les bibliothèques utilisent un départ plus malin, k-means++, mais le hasard suffit à montrer l'idée.", 'emphasis': ['k-means++']}  
   _EN:_ Libraries use a smarter start, k-means plus plus, but random shows the idea.
-- **s4.c1**: Étape un, l'affectation : chaque point rejoint le centroïde le plus proche.  
+- **s4.c1**: {'say': "Étape un, l'affectation\xa0: chaque point rejoint le centroïde le plus proche.", 'emphasis': ['le plus proche']}  
   _EN:_ Step one, assign: each point joins its nearest centroid.
-- **s4.c2**: Les pointillés marquent le territoire de chaque centroïde.  
+- **s4.c2**: {'say': 'Les pointillés marquent le territoire de chaque centroïde.', 'emphasis': ['territoire']}  
   _EN:_ Dashed lines mark each centroid's territory.
-- **s5.c1**: Étape deux, la mise à jour : chaque centroïde se déplace vers la moyenne de ses points.  
+- **s5.c1**: {'say': 'Étape deux, la mise à jour\xa0: chaque centroïde se déplace vers la moyenne de ses points.', 'emphasis': ['moyenne']}  
   _EN:_ Step two, update: each centroid moves to the mean of its points.
-- **s5.c2**: La somme des distances au carré passe de {a} à {b}.  
+- **s5.c2**: {'say': 'La somme des distances au carré passe de {a} à {b}.', 'caption': 'Σd² passe de {a} à {b}.', 'emphasis': ['{b}']}  
   _EN:_ The total squared distance drops from {a} to {b}.
-- **s6.c1**: Puis on répète : des points changent de cluster, et les centroïdes suivent.  
+- **s6.c1**: {'say': 'Puis on répète\xa0: des points changent de cluster, et les centroïdes suivent.', 'emphasis': ['changent de cluster']}  
   _EN:_ Then repeat: points switch clusters, and the centroids follow.
-- **s6.c2**: À chaque tour, moins de points bougent.  
+- **s6.c2**: {'say': 'À chaque tour, moins de points bougent.', 'emphasis': ['moins']}  
   _EN:_ Each round, fewer points move.
-- **s6.c3**: Au tour {r}, plus rien ne change : l'algorithme a convergé.  
+- **s6.c3**: {'say': "Au tour {r}, plus rien ne change\xa0: l'algorithme a convergé.", 'emphasis': ['convergé']}  
   _EN:_ In round {r}, nothing changes: the algorithm has converged.
-- **s7.c1**: Mais comment choisir K ?  
+- **s7.c1**: {'say': 'Mais comment choisir K\xa0?', 'emphasis': ['choisir K']}  
   _EN:_ But how do we choose K?
-- **s7.c2**: Voici les mêmes données, avec K de un à six.  
+- **s7.c2**: {'say': 'Voici les mêmes données, avec K de un à six.', 'emphasis': ['un à six']}  
   _EN:_ Here's the same data with K from one to six.
-- **s7.c3**: Plus il y a de clusters, plus l'ajustement est serré : la plus petite distance n'est donc pas la réponse.  
+- **s7.c3**: {'say': "Plus il y a de clusters, plus l'ajustement est serré\xa0: la plus petite distance n'est donc pas la réponse.", 'emphasis': ['pas la réponse']}  
   _EN:_ More clusters always fit tighter, so the lowest distance isn't the answer.
   
   **Note:** Reworded: "The more clusters, the tighter the fit, so the smallest distance isn't the answer."
-- **s8.c1**: Trace la somme des distances au carré pour chaque K.  
+- **s8.c1**: {'say': 'Tracez la somme des distances au carré pour chaque K.', 'caption': 'Tracez Σd² pour chaque K.', 'emphasis': ['chaque K']}  
   _EN:_ Plot the total squared distance for each K.
-- **s8.c2**: Elle chute fortement, puis se stabilise.  
+- **s8.c2**: {'say': 'Elle chute fortement, puis se stabilise.', 'emphasis': ['se stabilise']}  
   _EN:_ It falls steeply, then levels off.
-- **s8.c3**: La cassure, ou coude, à K égal {k}, est un bon choix.  
+- **s8.c3**: {'say': 'La cassure, ou coude, à K égal {k}, est un bon choix.', 'caption': 'La cassure, ou coude, à K = {k}, est un bon choix.', 'emphasis': ['coude']}  
   _EN:_ The bend, or elbow, at K equals {k}, is a good choice.
   
   **Note:** "La cassure, ou coude" means "The break, or elbow".
-- **s8.c4**: Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle.  
+- **s8.c4**: {'say': 'Les vraies données sont rarement aussi nettes\xa0: prenez le coude comme un repère, pas comme une règle.', 'emphasis': ['un repère, pas comme une règle']}  
   _EN:_ Real data is rarely this tidy: treat the elbow as a guide, not a rule.
-- **s9.c1**: En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite,  
+- **s9.c1**: {'say': 'En pratique, regroupez des clients selon leurs visites par mois et leur dépense par visite,', 'emphasis': ['clients']}  
   _EN:_ In practice, cluster customers by visits per month and spend per visit,
-- **s9.c2**: et trois segments apparaissent : visiteurs occasionnels, habitués fidèles et gros dépensiers.  
+- **s9.c2**: {'say': 'et trois segments apparaissent\xa0: visiteurs occasionnels, habitués fidèles et gros dépensiers.', 'emphasis': ['trois segments']}  
   _EN:_ and three segments emerge: occasional visitors, loyal regulars and high spenders.
-- **s10.c1**: Un piège : K-means compare des distances brutes.  
+- **s10.c1**: {'say': 'Un piège\xa0: K-means compare des distances brutes.', 'emphasis': ['distances brutes']}  
   _EN:_ One catch: K-means compares raw distances.
-- **s10.c2**: Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve.  
+- **s10.c2**: {'say': "Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardisez d'abord, et on les retrouve.", 'emphasis': ['sont faux', 'Standardisez']}  
   _EN:_ Unscaled, spend in pounds swamps visits, and the segments come out wrong. Standardise first, and they're found.
   
   **Note:** "spend in pounds" becomes "spend in euros".
-- **s10.c4**: K-means est aussi sensible aux valeurs aberrantes, et suppose des clusters ronds de taille similaire.  
+- **s10.c4**: {'say': 'K-means est aussi sensible aux valeurs aberrantes, et suppose des clusters ronds de taille similaire.', 'emphasis': ['valeurs aberrantes', 'clusters ronds']}  
   _EN:_ It's also pulled by outliers, and expects round clusters of similar size.
-- **s11.c1**: En résumé : choisir K, affecter, mettre à jour, et répéter jusqu'à ce que rien ne change.  
+- **s11.c1**: {'say': "En résumé\xa0: choisir K, affecter, mettre à jour, et répéter jusqu'à ce que rien ne change.", 'emphasis': ['répéter']}  
   _EN:_ Recap: choose K, assign, update, and repeat until nothing changes.
-- **s11.c2**: Mets tes variables à l'échelle, et choisis K avec soin.  
+- **s11.c2**: {'say': "Mettez vos variables à l'échelle, et choisissez K avec soin.", 'emphasis': ["à l'échelle"]}  
   _EN:_ Scale your features, and choose K with care.
-- **s11.c3**: Abonne-toi pour plus de machine learning, visualisé.  
+- **s11.c3**: {'say': 'Abonnez-vous pour plus de machine learning, visualisé.', 'emphasis': ['visualisé']}  
   _EN:_ Follow for more machine learning, visualised.
   
   **Note:** "Abonne-toi" means "Subscribe" (French LinkedIn's usual "follow").

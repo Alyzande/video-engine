@@ -54,11 +54,11 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 3 · Placer K centroïdes
 
-**5.** D'abord, choisis K. Ici, K vaut 3.  <sub>`s3.c1`</sub>
+**5.** D'abord, choisissez K. Ici, K vaut 3.  <sub>`s3.c1`</sub>
 
 ⏸
 
-**6.** Puis place 3 centroïdes au hasard.  <sub>`s3.c2`</sub>
+**6.** Puis placez 3 centroïdes au hasard.  <sub>`s3.c2`</sub>
 
 ⏸
 
@@ -66,7 +66,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸⏸
 
-### Scene 4 · Le centroïde le plus proche gagne
+### Scene 4 · Le plus proche l'emporte
 
 **8.** Étape un, l'affectation : chaque point rejoint le centroïde le plus proche.  <sub>`s4.c1`</sub>
 
@@ -116,7 +116,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 8 · La méthode du coude
 
-**18.** Trace la somme des distances au carré pour chaque K.  <sub>`s8.c1`</sub>
+**18.** Tracez la somme des distances au carré pour chaque K.  <sub>`s8.c1`</sub>
 
 ⏸
 
@@ -128,13 +128,13 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸
 
-**21.** Les vraies données sont rarement aussi nettes : prends le coude comme un repère, pas comme une règle.  <sub>`s8.c4`</sub>
+**21.** Les vraies données sont rarement aussi nettes : prenez le coude comme un repère, pas comme une règle.  <sub>`s8.c4`</sub>
 
 ⏸⏸
 
 ### Scene 9 · Segmentation client
 
-**22.** En pratique, regroupe des clients selon leurs visites par mois et leur dépense par visite,  <sub>`s9.c1`</sub>
+**22.** En pratique, regroupez des clients selon leurs visites par mois et leur dépense par visite,  <sub>`s9.c1`</sub>
 
 ⏸
 
@@ -142,13 +142,13 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸⏸
 
-### Scene 10 · Mets tes variables à l'échelle
+### Scene 10 · Mettez vos variables à l'échelle
 
 **24.** Un piège : K-means compare des distances brutes.  <sub>`s10.c1`</sub>
 
 ⏸
 
-**25.** Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardise d'abord, et on les retrouve.  <sub>`s10.c2`</sub>
+**25.** Sans mise à l'échelle, la dépense en euros écrase les visites, et les segments sont faux. Standardisez d'abord, et on les retrouve.  <sub>`s10.c2`</sub>
 
 ⏸
 
@@ -162,11 +162,11 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸
 
-**28.** Mets tes variables à l'échelle, et choisis K avec soin.  <sub>`s11.c2`</sub>
+**28.** Mettez vos variables à l'échelle, et choisissez K avec soin.  <sub>`s11.c2`</sub>
 
 ⏸
 
-**29.** Abonne-toi pour plus de machine learning, visualisé.  <sub>`s11.c3`</sub>
+**29.** Abonnez-vous pour plus de machine learning, visualisé.  <sub>`s11.c3`</sub>
 
 ⏸⏸
 

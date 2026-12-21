@@ -6,6 +6,6 @@
  "warnings": [
   "s8.c1: transcript still differs from the script (added \"cas\") \u2014 listen to this line"
  ],
- "gainDb": 3.7,
- "totalSpeechSec": 110.09
+ "gainDb": 3.2,
+ "totalSpeechSec": 119.15
 }
