@@ -66,6 +66,7 @@ import { CouncilData, PurposeCard, MinimiseFields, DpiaChecklist, HumanInLoop, P
 import { PaymentStream, HabitCard, ScoreSplit, CostThreshold, ThreeBands, LateLabels, FraudDrift } from "../components/charts/FraudParts";
 import { TradeCustomers, StopRule, OrderSigns, CallList, RiskValue, HoldBack, ChurnTraps } from "../components/charts/ChurnParts";
 import { ChainStores, SoldOut, NewItem, ForecastError, SendRange, HoldStock, FashionTraps } from "../components/charts/FashionParts";
+import { LoanQueue, ProfitCutoff, ScoreCheck, GroupSplit, FairTradeOff, OneRule, LendTraps } from "../components/charts/LendingParts";
 import { MetricBars, SectionGrid, SplitCompare } from "../components/charts/ImbalanceParts";
 import { CnnResults, DigitCards, FilterBank, FilterSlide, FlattenView, PoolView } from "../components/charts/CnnParts";
 import { AdvertFeed, CodeBars, OneHotTable, ShrinkView, TitleCounts } from "../components/charts/EncodeParts";
@@ -382,6 +383,13 @@ export const REGISTRY: Record<string, Renderer> = {
   SendRange: (p, c) => <SendRange {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   HoldStock: (p, c) => <HoldStock {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   FashionTraps: (p, c) => <FashionTraps {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LoanQueue: (p, c) => <LoanQueue {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ProfitCutoff: (p, c) => <ProfitCutoff {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  ScoreCheck: (p, c) => <ScoreCheck {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  GroupSplit: (p, c) => <GroupSplit {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  FairTradeOff: (p, c) => <FairTradeOff {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  OneRule: (p, c) => <OneRule {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
+  LendTraps: (p, c) => <LendTraps {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   BaseRate: (p, c) => <BaseRate {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   ScaleView: (p, c) => <ScaleView {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,
   NudgeWalks: (p, c) => <NudgeWalks {...(p as any)} width={c.width} height={c.height} lang={c.lang} />,

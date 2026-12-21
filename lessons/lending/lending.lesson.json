@@ -1,0 +1,596 @@
+{
+  "id": "ml.applications.lending",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "lending": "data/generated/lending.json"
+  },
+  "references": [
+    {
+      "title": "Equality Act 2010, section 13 (direct discrimination)",
+      "url": "https://www.legislation.gov.uk/ukpga/2010/15/section/13"
+    },
+    {
+      "title": "Financial Conduct Authority, FG22/5: Final non-Handbook Guidance for firms on the Consumer Duty",
+      "url": "https://www.fca.org.uk/publication/finalised-guidance/fg22-5.pdf"
+    },
+    {
+      "title": "Hardt, Price & Srebro, Equality of Opportunity in Supervised Learning (NeurIPS, 2016)",
+      "url": "https://arxiv.org/abs/1610.02413"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s4",
+    "cue": "s4.c4",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nApps": {
+              "ref": "$data:lending.nApps",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "q": {
+          "type": "LoanQueue",
+          "slot": "panel",
+          "props": {
+            "nApps": "$data:lending.nApps",
+            "appsT": 0,
+            "labels": {
+              "title": "$t:lq.title",
+              "apps": "$t:lq.apps",
+              "score": "$t:lq.score",
+              "approve": "$t:lq.approve",
+              "decline": "$t:lq.decline",
+              "goals": "$t:lq.goals"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "q",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "appsT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s1.c1",
+          "offset": 8.0,
+          "dur": 1.0,
+          "tween": {
+            "cutT": 1
+          }
+        },
+        {
+          "target": "q",
+          "at": "s1.c1",
+          "offset": 12.2,
+          "dur": 1.0,
+          "tween": {
+            "goalsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "profitGood": {
+              "ref": "$data:lending.profitGood",
+              "format": "int"
+            },
+            "lossBad": {
+              "ref": "$data:lending.lossBad",
+              "format": "int"
+            },
+            "approveRate": {
+              "ref": "$data:lending.approveRate",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "ProfitCutoff",
+          "slot": "panel",
+          "props": {
+            "profitCurve": "$data:lending.profitCurve",
+            "profitGood": "$data:lending.profitGood",
+            "lossBad": "$data:lending.lossBad",
+            "approveRate": "$data:lending.approveRate",
+            "costsT": 0,
+            "labels": {
+              "title": "$t:pc.title",
+              "good": "$t:pc.good",
+              "bad": "$t:pc.bad",
+              "x": "$t:pc.x",
+              "y": "$t:pc.y",
+              "best": "$t:pc.best"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "costsT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 8.8,
+          "dur": 4.0,
+          "ease": "linear",
+          "tween": {
+            "curveT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s2.c2",
+          "offset": 14.0,
+          "dur": 1.0,
+          "tween": {
+            "bestT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5,
+          "vars": {
+            "gini": {
+              "ref": "$data:lending.gini",
+              "format": "fixed2"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "ScoreCheck",
+          "slot": "panel",
+          "props": {
+            "calibration": "$data:lending.calibration",
+            "gini": "$data:lending.gini",
+            "giniT": 0,
+            "labels": {
+              "title": "$t:sc.title",
+              "gini": "$t:sc.gini",
+              "x": "$t:sc.x",
+              "y": "$t:sc.y",
+              "ideal": "$t:sc.ideal"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "giniT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s3.c3",
+          "offset": 9.5,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "calT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5,
+          "vars": {
+            "rateWomen": {
+              "ref": "$data:lending.rateWomen",
+              "format": "percent0"
+            },
+            "rateMen": {
+              "ref": "$data:lending.rateMen",
+              "format": "percent0"
+            },
+            "tprWomen": {
+              "ref": "$data:lending.tprWomen",
+              "format": "percent0"
+            },
+            "tprMen": {
+              "ref": "$data:lending.tprMen",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "g": {
+          "type": "GroupSplit",
+          "slot": "panel",
+          "props": {
+            "rateWomen": "$data:lending.rateWomen",
+            "rateMen": "$data:lending.rateMen",
+            "tprWomen": "$data:lending.tprWomen",
+            "tprMen": "$data:lending.tprMen",
+            "allT": 0,
+            "labels": {
+              "title": "$t:gs.title",
+              "all": "$t:gs.all",
+              "repaid": "$t:gs.repaid",
+              "women": "$t:gs.women",
+              "men": "$t:gs.men",
+              "proxy": "$t:gs.proxy"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 1.5,
+          "tween": {
+            "allT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 6.6,
+          "dur": 1.5,
+          "tween": {
+            "repaidT": 1
+          }
+        },
+        {
+          "target": "g",
+          "at": "s4.c4",
+          "offset": 13.6,
+          "dur": 1.0,
+          "tween": {
+            "proxyT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "dropCost": {
+              "ref": "$data:lending.dropProxies.profitCost",
+              "format": "percent0"
+            },
+            "gapBefore": {
+              "ref": "$data:lending.gapBeforeExact",
+              "format": "fixed1"
+            },
+            "gapAfter": {
+              "ref": "$data:lending.gapAfterExact",
+              "format": "fixed1"
+            },
+            "profitCost": {
+              "ref": "$data:lending.profitCost",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "f": {
+          "type": "FairTradeOff",
+          "slot": "panel",
+          "props": {
+            "candidates": "$data:lending.candidates",
+            "candidateProfitRel": "$data:lending.candidateProfitRel",
+            "gapBeforeExact": "$data:lending.gapBeforeExact",
+            "gapAfterExact": "$data:lending.gapAfterExact",
+            "profitCost": "$data:lending.profitCost",
+            "chosen": "$data:lending.chosen",
+            "dotsT": 0,
+            "labels": {
+              "title": "$t:ft.title",
+              "x": "$t:ft.x",
+              "y": "$t:ft.y",
+              "current": "$t:ft.current",
+              "chosen": "$t:ft.chosen",
+              "dropped": "$t:ft.dropped",
+              "cost": "$t:ft.cost"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 10.5,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "dotsT": 1
+          }
+        },
+        {
+          "target": "f",
+          "at": "s5.c5",
+          "offset": 19.0,
+          "dur": 1.0,
+          "tween": {
+            "chosenT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "o": {
+          "type": "OneRule",
+          "slot": "panel",
+          "props": {
+            "twoT": 0,
+            "labels": {
+              "title": "$t:or.title",
+              "twoCuts": "$t:or.twoCuts",
+              "women": "$t:or.women",
+              "men": "$t:or.men",
+              "oneCut": "$t:or.oneCut",
+              "letter": "$t:or.letter",
+              "r1": "$t:or.r1",
+              "r2": "$t:or.r2",
+              "r3": "$t:or.r3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "o",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "twoT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s6.c6",
+          "offset": 11.8,
+          "dur": 1.0,
+          "tween": {
+            "oneT": 1
+          }
+        },
+        {
+          "target": "o",
+          "at": "s6.c6",
+          "offset": 14.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "letterT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "LendTraps",
+          "slot": "panel",
+          "props": {
+            "t1": 0,
+            "labels": {
+              "title": "$t:lt.title",
+              "t1": "$t:lt.t1",
+              "b1": "$t:lt.b1",
+              "t2": "$t:lt.t2",
+              "b2": "$t:lt.b2",
+              "t3": "$t:lt.t3",
+              "b3": "$t:lt.b3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 7.5,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 13.0,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}

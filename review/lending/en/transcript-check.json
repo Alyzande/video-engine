@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A lender receives ten thousand applications for personal loans a month. A model scores each applicant's chance of repaying, and everyone above a cut-off is approved. The lender wants the model to be accurate, profitable, and fair.",
+  "heard": "A lender receives 10,000 applications for personal loans a month. A model scores each applicant's chance of repaying and everyone above a cut off is approved. The lender wants the model to be accurate, profitable, and fair.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "Where to set the cut-off is a business decision. A loan repaid earns about six hundred pounds in interest; a default loses about four thousand pounds. Lower the cut-off and more people are approved, but more of them default. The most profitable cut-off approves fifty-four percent of applicants.",
+  "heard": "Where to set the cutoff is a business decision. A loan repaid earns about £600 in interest. A default loses about £4,000. Lower the cutoff and more people are approved, but more of them default. The most profitable cutoff approves 54% of applicants.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "Lenders judge a score two ways. Does it rank people well? Here the Gini is zero point five zero, a common measure in credit scoring. And is it calibrated: of applicants given a five percent chance of default, do about five in one hundred actually default? Here, they do.",
+  "heard": "Lenders judge a score two ways. Does it rank people well? Here the Gini is 0.50, a common measure in credit scoring. And is it calibrated? Of applicants given a 5% chance of default, do about five in 100 actually default? Here, they do.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "Now split the results by group. The model approves fifty percent of women and fifty-seven percent of men. Look only at applicants who went on to repay, and it approves fifty-six percent of the women against sixty-two percent of the men. Sex isn't in the model, but features like part-time work and years with the same employer carry some of it.",
+  "heard": "Now split the results by group. The model approves 50% of women and 57% of men. Look only at applicants who went on to repay, and it approves 56% of the women against 62% of the men. Sex isn't in the model, but features like part-time work and years with the same employer carry some of it.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "Fixing it has a cost, so measure it. Train candidate models: without those proxy features, with a fairer feature, like years in work out of the last ten, and with extra weight on women who repaid. Plot each one's profit against its gap. Dropping the proxies outright costs fifteen percent of profit. The best option narrows the gap from six point two to one point five points, for two percent of profit. That's a choice for the business, made openly.",
+  "heard": "Fixing it has a cost, so measure it. Train candidate models without those proxy features, with a fairer feature like years in work out of the last 10, and with extra weight on women who repaid. Plot each one's profit against its gap. Dropping the proxies outright costs 15% of profit. The best option narrows the gap from 6.2 to 1.5 points for 2% of profit. That's a choice for the business, made openly.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "One shortcut isn't allowed: separate cut-offs for men and women. Under the Equality Act two thousand and ten, treating people differently because of their sex is unlawful discrimination. So fix the gap in the data and the model, keep one rule for everyone, and tell declined applicants the main reasons.",
+  "heard": "One shortcut isn't allowed, separate cut-offs for men and women. Under the Equality Act 2010, treating people differently because of their sex is unlawful discrimination. So, fix the gap in the data and the model, keep one rule for everyone, and tell declined applicants the main reasons.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: you only ever see repayments from people you approved, so the data hides how declined applicants would have done. Results drift as the economy changes, so keep monitoring both accuracy and fairness. And the FCA's Consumer Duty expects good outcomes for all groups of customers, so document what you checked.",
+  "heard": "Watch out, you only ever see repayments from people you approved, so the data hides how declined applicants would have done. Results drift as the economy changes, so keep monitoring both accuracy and fairness, and the FCA's Consumer Duty expects good outcomes for all groups of customers, so document what you checked.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: set the cut-off by profit, check that the score ranks well and is calibrated, and split the results by group. Measure what closing a gap costs, keep one rule for everyone, and keep monitoring.",
+  "heard": "Recap: set the cutoff by profit, check that the score ranks well and is calibrated, and split the results by group. Measure what closing a gap costs, keep one rule for everyone, and keep monitoring.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

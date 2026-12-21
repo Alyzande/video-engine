@@ -126,6 +126,7 @@ Sectors, as planned in the curriculum:
 4. Credit scoring legal wording: name the Equality Act 2010 (scene 6) and the FCA's Consumer Duty (scene 7).
 5. Fashion cost scene: words only, no formula.
 6. Fashion (built): the item is a coat throughout, to match the on-screen example (the draft had a jacket in scenes 1 and 5). Scene 5 compares with "sending the forecast itself" rather than "the average". Scene 6 gives both results of holding stock back: 27% fewer lost sales and 6% less left over (the draft gave only the leftover cut).
+7. Credit scoring (built): scene 5 lists the candidates as models without the proxy features, with a fairer feature (years in work out of the last ten, which tells a career break from job-hopping), and with extra weight on women who repaid. It adds that dropping the proxies outright costs 15% of profit. The chosen model narrows the gap among repayers from 6.2 to 1.5 points for 2% of profit. Scene 6 names the Equality Act 2010 and scene 7 the FCA's Consumer Duty.
 
 ## Original questions
 

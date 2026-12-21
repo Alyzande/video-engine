@@ -7,7 +7,7 @@ import { metricValue } from "../src/engine/registry";
 
 const { lesson, data, strings } = loadFromDisk("kmeans", "en");
 
-describe.each(["kmeans", "linreg", "gd", "pr", "dtree", "leak", "pca", "logreg", "scaling", "overfit", "knn", "forest", "cv", "cm", "gb", "neuron", "svm", "missing", "backprop", "nbayes", "encode", "optim", "normal", "roc", "cnn", "imbalance", "attention", "causation", "regularisation", "hypothesis", "tokenise", "timeseries", "drift", "generate", "regmetrics", "dbscan", "rag", "anomaly", "abtest", "fairness", "outliers", "confint", "explain", "loss", "vectors", "bayes", "meanmedian", "sampling", "features", "matrices", "gradients", "hclust", "finetune", "pipelines", "deploying", "gdpr", "fraud", "churn", "fashion"])("lesson definition: %s", (dir) => {
+describe.each(["kmeans", "linreg", "gd", "pr", "dtree", "leak", "pca", "logreg", "scaling", "overfit", "knn", "forest", "cv", "cm", "gb", "neuron", "svm", "missing", "backprop", "nbayes", "encode", "optim", "normal", "roc", "cnn", "imbalance", "attention", "causation", "regularisation", "hypothesis", "tokenise", "timeseries", "drift", "generate", "regmetrics", "dbscan", "rag", "anomaly", "abtest", "fairness", "outliers", "confint", "explain", "loss", "vectors", "bayes", "meanmedian", "sampling", "features", "matrices", "gradients", "hclust", "finetune", "pipelines", "deploying", "gdpr", "fraud", "churn", "fashion", "lending"])("lesson definition: %s", (dir) => {
   const { lesson, data, strings } = loadFromDisk(dir, "en");
   it("every element/action reference resolves and every action targets a real element and cue", () => {
     for (const s of lesson.scenes) {

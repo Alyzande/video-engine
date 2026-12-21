@@ -1,0 +1,189 @@
+1
+00:00:00,267 --> 00:00:05,133
+A lender receives 10,000 applications
+for personal loans a month.
+
+2
+00:00:05,133 --> 00:00:08,967
+A model scores each
+applicant's chance of repaying,
+
+3
+00:00:08,967 --> 00:00:12,033
+and everyone above a cut-off is approved.
+
+4
+00:00:12,033 --> 00:00:17,433
+The lender wants the model to be
+accurate, profitable, and fair.
+
+5
+00:00:18,200 --> 00:00:21,633
+Where to set the cut-off
+is a business decision.
+
+6
+00:00:21,633 --> 00:00:26,833
+A loan repaid earns about £600 in
+interest; a default loses about £4,000.
+
+7
+00:00:26,833 --> 00:00:32,033
+Lower the cut-off and more people are
+approved, but more of them default.
+
+8
+00:00:32,033 --> 00:00:36,567
+The most profitable cut-off
+approves 54% of applicants.
+
+9
+00:00:37,733 --> 00:00:40,133
+Lenders judge a score two ways.
+
+10
+00:00:40,133 --> 00:00:42,067
+Does it rank people well?
+
+11
+00:00:42,067 --> 00:00:46,567
+Here the Gini is 0.50, a common
+measure in credit scoring.
+
+12
+00:00:46,567 --> 00:00:51,600
+And is it calibrated: of applicants
+given a 5% chance of default,
+
+13
+00:00:51,600 --> 00:00:56,067
+do about 5 in 100 actually
+default? Here, they do.
+
+14
+00:00:57,533 --> 00:00:59,733
+Now split the results by group.
+
+15
+00:00:59,733 --> 00:01:03,067
+The model approves 50%
+of women and 57% of men.
+
+16
+00:01:03,067 --> 00:01:06,267
+Look only at applicants
+who went on to repay,
+
+17
+00:01:06,267 --> 00:01:10,233
+and it approves 56% of the
+women against 62% of the men.
+
+18
+00:01:10,233 --> 00:01:11,867
+Sex isn't in the model,
+
+19
+00:01:11,867 --> 00:01:18,400
+but features like part-time work and years
+with the same employer carry some of it.
+
+20
+00:01:19,867 --> 00:01:22,467
+Fixing it has a cost, so measure it.
+
+21
+00:01:22,467 --> 00:01:27,933
+Train candidate models: without those
+proxy features, with a fairer feature,
+
+22
+00:01:27,933 --> 00:01:33,833
+like years in work out of the last ten,
+and with extra weight on women who repaid.
+
+23
+00:01:33,833 --> 00:01:36,633
+Plot each one's profit against its gap.
+
+24
+00:01:36,633 --> 00:01:40,233
+Dropping the proxies
+outright costs 15% of profit.
+
+25
+00:01:40,233 --> 00:01:45,500
+The best option narrows the gap from
+6.2 to 1.5 points, for 2% of profit.
+
+26
+00:01:45,500 --> 00:01:49,400
+That's a choice for the
+business, made openly.
+
+27
+00:01:50,867 --> 00:01:54,900
+One shortcut isn't allowed:
+separate cut-offs for men and women.
+
+28
+00:01:54,900 --> 00:01:56,667
+Under the Equality Act 2010,
+
+29
+00:01:56,667 --> 00:02:01,467
+treating people differently because of
+their sex is unlawful discrimination.
+
+30
+00:02:01,467 --> 00:02:05,833
+So fix the gap in the data and the
+model, keep one rule for everyone,
+
+31
+00:02:05,833 --> 00:02:09,367
+and tell declined
+applicants the main reasons.
+
+32
+00:02:10,833 --> 00:02:14,833
+Watch out: you only ever see
+repayments from people you approved,
+
+33
+00:02:14,833 --> 00:02:18,400
+so the data hides how declined
+applicants would have done.
+
+34
+00:02:18,400 --> 00:02:23,567
+Results drift as the economy changes, so
+keep monitoring both accuracy and fairness.
+
+35
+00:02:23,567 --> 00:02:28,367
+And the FCA's Consumer Duty expects good
+outcomes for all groups of customers,
+
+36
+00:02:28,367 --> 00:02:30,700
+so document what you checked.
+
+37
+00:02:32,167 --> 00:02:37,233
+Recap: set the cut-off by profit, check
+that the score ranks well and is calibrated,
+
+38
+00:02:37,233 --> 00:02:39,100
+and split the results by group.
+
+39
+00:02:39,100 --> 00:02:44,567
+Measure what closing a gap costs, keep one
+rule for everyone, and keep monitoring.
+
+40
+00:02:44,567 --> 00:02:47,433
+Follow for more machine
+learning, visualised.

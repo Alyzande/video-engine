@@ -1,0 +1,152 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Lending: credit scoring, accuracy vs fairness",
+ "lesson.titleHighlight": "accuracy vs fairness",
+ "category": "Applications",
+ "thumb.title": "Accurate. Profitable. Fair?",
+ "thumb.highlight": "Fair?",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Set a credit score cut-off by expected profit, and check the score's ranking and calibration.",
+ "obj.2": "Measure approval by group, including among applicants who repaid, and recognise proxy features.",
+ "obj.3": "Weigh fairness against profit across candidate models, with one rule for everyone.",
+ "stage.hook": "The question",
+ "stage.definition": "Setting the cut-off",
+ "stage.principle": "Is the score any good?",
+ "stage.mechanism": "Check it by group",
+ "stage.configuration": "The trade-off",
+ "stage.application": "The same rule for everyone",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "lq.title": "PERSONAL LOAN APPLICATIONS",
+ "lq.apps": "{n} a month",
+ "lq.score": "score: chance of repaying →",
+ "lq.approve": "approve",
+ "lq.decline": "decline",
+ "lq.goals": "Accurate · profitable · fair",
+ "pc.title": "SET THE CUT-OFF BY PROFIT",
+ "pc.good": "Repaid: +£{v}",
+ "pc.bad": "Default: −£{v}",
+ "pc.x": "share of applicants approved",
+ "pc.y": "profit a month, per 10,000 applications",
+ "pc.best": "most profitable: approve {v}",
+ "sc.title": "IS THE SCORE ANY GOOD?",
+ "sc.gini": "Ranking: Gini {v}",
+ "sc.x": "predicted chance of default",
+ "sc.y": "actual default rate",
+ "sc.ideal": "perfect calibration",
+ "gs.title": "SPLIT BY SEX",
+ "gs.all": "Approved, all applicants",
+ "gs.repaid": "Approved, among those who repaid",
+ "gs.women": "Women",
+ "gs.men": "Men",
+ "gs.proxy": "Sex isn't in the model. Part-time work and years with the employer carry some of it.",
+ "ft.title": "PROFIT AGAINST THE GAP",
+ "ft.x": "gap among repayers (points)",
+ "ft.y": "profit vs current model",
+ "ft.current": "current: {g}",
+ "ft.chosen": "chosen: {g}",
+ "ft.dropped": "proxies dropped",
+ "ft.cost": "Gap {a} → {b} points, for {c} of profit",
+ "or.title": "ONE RULE FOR EVERYONE",
+ "or.twoCuts": "Separate cut-offs by sex",
+ "or.women": "women",
+ "or.men": "men",
+ "or.oneCut": "One cut-off for all",
+ "or.letter": "Your application: main reasons",
+ "or.r1": "Monthly repayments high vs income",
+ "or.r2": "Missed payments in the last year",
+ "or.r3": "Credit cards near their limit",
+ "lt.title": "WATCH OUT",
+ "lt.t1": "Outcomes you never see",
+ "lt.b1": "Only approved loans get repaid or not: declined applicants stay unknown.",
+ "lt.t2": "Results drift",
+ "lt.b2": "As the economy changes, monitor accuracy and the gap every month.",
+ "lt.t3": "Consumer Duty",
+ "lt.b3": "The FCA expects good outcomes for all groups of customers: document your checks.",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A lender receives {nApps} applications for personal loans a month. A model scores each applicant's chance of repaying, and everyone above a cut-off is approved. The lender wants the model to be accurate, profitable, and fair.",
+  "emphasis": [
+   "accurate, profitable, and fair"
+  ]
+ },
+ "s2.label": "Setting the cut-off",
+ "s2.title": "Setting the cut-off",
+ "s2.highlight": "cut-off",
+ "s2.c2": {
+  "say": "Where to set the cut-off is a business decision. A loan repaid earns about £{profitGood} in interest; a default loses about £{lossBad}. Lower the cut-off and more people are approved, but more of them default. The most profitable cut-off approves {approveRate} of applicants.",
+  "emphasis": [
+   "a business decision"
+  ]
+ },
+ "s3.label": "Is the score any good?",
+ "s3.title": "Is the score any good?",
+ "s3.highlight": "any good",
+ "s3.c3": {
+  "say": "Lenders judge a score two ways. Does it rank people well? Here the Gini is {gini}, a common measure in credit scoring. And is it calibrated: of applicants given a 5% chance of default, do about 5 in 100 actually default? Here, they do.",
+  "emphasis": [
+   "is it calibrated"
+  ]
+ },
+ "s4.label": "Check it by group",
+ "s4.title": "Check it by group",
+ "s4.highlight": "by group",
+ "s4.c4": {
+  "say": "Now split the results by group. The model approves {rateWomen} of women and {rateMen} of men. Look only at applicants who went on to repay, and it approves {tprWomen} of the women against {tprMen} of the men. Sex isn't in the model, but features like part-time work and years with the same employer carry some of it.",
+  "emphasis": [
+   "went on to repay"
+  ]
+ },
+ "s5.label": "The trade-off",
+ "s5.title": "The trade-off",
+ "s5.highlight": "trade-off",
+ "s5.c5": {
+  "say": "Fixing it has a cost, so measure it. Train candidate models: without those proxy features, with a fairer feature, like years in work out of the last ten, and with extra weight on women who repaid. Plot each one's profit against its gap. Dropping the proxies outright costs {dropCost} of profit. The best option narrows the gap from {gapBefore} to {gapAfter} points, for {profitCost} of profit. That's a choice for the business, made openly.",
+  "emphasis": [
+   "made openly"
+  ]
+ },
+ "s6.label": "The same rule for everyone",
+ "s6.title": "The same rule for everyone",
+ "s6.highlight": "rule for everyone",
+ "s6.c6": {
+  "say": "One shortcut isn't allowed: separate cut-offs for men and women. Under the Equality Act 2010, treating people differently because of their sex is unlawful discrimination. So fix the gap in the data and the model, keep one rule for everyone, and tell declined applicants the main reasons.",
+  "emphasis": [
+   "one rule for everyone"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: you only ever see repayments from people you approved, so the data hides how declined applicants would have done. Results drift as the economy changes, so keep monitoring both accuracy and fairness. And the FCA's Consumer Duty expects good outcomes for all groups of customers, so document what you checked.",
+  "emphasis": [
+   "keep monitoring"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Set the cut-off by profit",
+ "s8.i2": "Check ranking and calibration",
+ "s8.i3": "Split results by group; measure the cost of closing a gap",
+ "s8.i4": "One rule for everyone; keep monitoring",
+ "s8.c8": {
+  "say": "Recap: set the cut-off by profit, check that the score ranks well and is calibrated, and split the results by group. Measure what closing a gap costs, keep one rule for everyone, and keep monitoring.",
+  "emphasis": [
+   "keep monitoring"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Lending: credit scoring, accuracy vs fairness",
+ "s1.highlight": "accuracy vs fairness",
+ "linkedin.post": "Accurate. Profitable. Fair?\n\nIn this simulated example, a lender scores 10,000 personal loan applications a month and approves everyone above a cut-off.\n\n→ Set the cut-off by profit: with about £600 earned on a repaid loan and £4,000 lost on a default, the most profitable cut-off approves 54% of applicants\n→ Check the score two ways: ranking (a Gini of 0.50) and calibration (of applicants given a 5% chance of default, 5.0% defaulted)\n→ Split by sex: the model approves 50% of women and 57% of men; among applicants who repaid, 56% against 62%. Sex isn't in the model, but part-time work and years with the same employer carry some of it\n→ Measure the trade-off: dropping those features outright costs 15% of profit. Adding years in work out of the last ten, which tells a career break from job-hopping, plus extra weight on women who repaid, narrows the gap from 6.2 to 1.5 points for 2% of profit\n→ No separate cut-offs by sex: under the Equality Act 2010 that's unlawful. Fix the data and the model, and keep one rule for everyone\n→ Watch out: you never see how declined applicants would have done, results drift, and the FCA's Consumer Duty expects good outcomes for all groups of customers\n\nThe lender, applicants and outcomes are simulated; the models, cut-offs and rates are real calculations on that data. General information, not legal advice.\n\n#MachineLearning #CreditScoring #ResponsibleAI #FinancialServices #MLEngineering #Apprenticeship"
+}
