@@ -1,0 +1,23 @@
+{
+ "_meta": {"language": "de-DE", "status": "draft-for-review", "note": "Approved German terms. Each entry: English term → German term used on screen and in narration."},
+ "algorithm": "Algorithmus",
+ "centroid": "Zentroid (Plural: Zentroide)",
+ "cluster": "Cluster (der, Plural: die Cluster)",
+ "clustering": "Clustering",
+ "converge / converged": "konvergieren / ist konvergiert",
+ "data point": "Datenpunkt",
+ "elbow method": "Ellbogenmethode",
+ "feature": "Merkmal",
+ "iteration": "Iteration",
+ "k-means": "K-Means (k-means++ unverändert)",
+ "label": "Label",
+ "machine learning": "Machine Learning",
+ "mean": "Mittelwert",
+ "outlier": "Ausreißer",
+ "scale / standardise": "skalieren / standardisieren",
+ "segment / segmentation": "Segment / Segmentierung",
+ "squared distance": "quadrierter Abstand",
+ "unsupervised learning": "Unüberwachtes Lernen",
+ "assign (step)": "Zuordnen",
+ "update (step)": "Aktualisieren"
+}

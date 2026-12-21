@@ -74,6 +74,7 @@ def ask(script: str, mp4: Path) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--only", nargs="*", type=int)
+    ap.add_argument("--lang", default="en", help="deliverables/<N>/<lang>/ and review/<lesson>/<lang>/")
     a = ap.parse_args()
     outdir = ROOT / "review" / "audit"
     outdir.mkdir(parents=True, exist_ok=True)
@@ -81,12 +82,15 @@ def main() -> int:
     for n, lesson in enumerate(ORDER, 1):
         if a.only and n not in a.only:
             continue
-        mp4 = next((ROOT / "deliverables" / str(n) / "en").glob("*.mp4"))
-        cues = json.loads((ROOT / "review" / lesson / "en" / "tts-input.json").read_text())["cues"]
+        folder = ROOT / "deliverables" / str(n) / a.lang
+        if a.lang != "en" and not folder.exists():
+            continue
+        mp4 = next(folder.glob("*.mp4"))
+        cues = json.loads((ROOT / "review" / lesson / a.lang / "tts-input.json").read_text())["cues"]
         script = "\n".join(c["text"] for c in cues)
         res = ask(script, mp4)
         res.update({"video": n, "lesson": lesson, "file": str(mp4.relative_to(ROOT))})
-        (outdir / f"{n:02d}-{lesson}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+        (outdir / f"{n:02d}-{lesson}{'' if a.lang == 'en' else '-' + a.lang}.json").write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
         diffs = res.get("differences", [])
         total += len(diffs)
         print(f"{n:2} {lesson:9} {'OK' if not diffs else f'{len(diffs)} difference(s)'}", flush=True)

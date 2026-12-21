@@ -1,0 +1,123 @@
+{
+ "lesson": "ml.unsupervised.kmeans",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 60 Datenpunkte. Keiner davon hat ein Label."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Kann ein Algorithmus die Gruppen selbst finden?"
+  },
+  {
+   "id": "s2.c1",
+   "text": "K-Means teilt Daten in K Cluster auf, jeden mit einem Mittelpunkt, dem Zentroid."
+  },
+  {
+   "id": "s2.c3",
+   "text": "Das Ziel: Jeder Punkt soll nah an seinem Zentroid liegen. Dazu wird die Summe der quadrierten Abstände minimiert."
+  },
+  {
+   "id": "s3.c1",
+   "text": "Wähle zuerst K. Hier ist es 3."
+  },
+  {
+   "id": "s3.c2",
+   "text": "Platziere dann 3 Zentroide zufällig."
+  },
+  {
+   "id": "s3.c3",
+   "text": "Bibliotheken nutzen einen klügeren Start, K-Means plus plus, aber der Zufall zeigt die Idee."
+  },
+  {
+   "id": "s4.c1",
+   "text": "Schritt eins, Zuordnen: Jeder Punkt schließt sich seinem nächsten Zentroid an."
+  },
+  {
+   "id": "s4.c2",
+   "text": "Gestrichelte Linien markieren das Gebiet jedes Zentroids."
+  },
+  {
+   "id": "s5.c1",
+   "text": "Schritt zwei, Aktualisieren: Jeder Zentroid wandert zum Mittelwert seiner Punkte."
+  },
+  {
+   "id": "s5.c2",
+   "text": "Die Summe der quadrierten Abstände sinkt von 407 auf 249."
+  },
+  {
+   "id": "s6.c1",
+   "text": "Dann wiederholen: Punkte wechseln den Cluster, und die Zentroide folgen."
+  },
+  {
+   "id": "s6.c2",
+   "text": "Mit jeder Runde bewegen sich weniger Punkte."
+  },
+  {
+   "id": "s6.c3",
+   "text": "In Runde 4 ändert sich nichts mehr: Der Algorithmus ist konvergiert."
+  },
+  {
+   "id": "s7.c1",
+   "text": "Aber wie wählst du K?"
+  },
+  {
+   "id": "s7.c2",
+   "text": "Hier sind dieselben Daten mit K von eins bis sechs."
+  },
+  {
+   "id": "s7.c3",
+   "text": "Mehr Cluster passen immer enger, also ist der kleinste Abstand nicht die Antwort."
+  },
+  {
+   "id": "s8.c1",
+   "text": "Trage die Summe der quadrierten Abstände für jedes K auf."
+  },
+  {
+   "id": "s8.c2",
+   "text": "Sie fällt erst steil ab und flacht dann ab."
+  },
+  {
+   "id": "s8.c3",
+   "text": "Der Knick, der Ellbogen, bei K gleich 3, ist eine gute Wahl."
+  },
+  {
+   "id": "s8.c4",
+   "text": "Echte Daten sind selten so ordentlich: Nimm den Ellbogen als Richtwert, nicht als Regel."
+  },
+  {
+   "id": "s9.c1",
+   "text": "In der Praxis: Clustere Kunden nach Besuchen pro Monat und Ausgaben pro Besuch,"
+  },
+  {
+   "id": "s9.c2",
+   "text": "und es zeigen sich drei Segmente: Gelegenheitskunden, Stammkunden und Großeinkäufer."
+  },
+  {
+   "id": "s10.c1",
+   "text": "Ein Haken: K-Means vergleicht rohe Abstände."
+  },
+  {
+   "id": "s10.c2",
+   "text": "Unskaliert überdecken die Ausgaben in Euro die Besuche, und die Segmente stimmen nicht. Standardisiere zuerst, dann werden sie gefunden."
+  },
+  {
+   "id": "s10.c4",
+   "text": "Außerdem wird es von Ausreißern verzerrt und erwartet runde Cluster ähnlicher Größe."
+  },
+  {
+   "id": "s11.c1",
+   "text": "Kurz gesagt: K wählen, zuordnen, aktualisieren und wiederholen, bis sich nichts mehr ändert."
+  },
+  {
+   "id": "s11.c2",
+   "text": "Skaliere deine Merkmale und wähle K mit Bedacht."
+  },
+  {
+   "id": "s11.c3",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

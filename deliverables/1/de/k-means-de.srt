@@ -1,0 +1,161 @@
+1
+00:00:00,267 --> 00:00:04,967
+Hier sind 60 Datenpunkte.
+Keiner davon hat ein Label.
+
+2
+00:00:04,967 --> 00:00:07,400
+Kann ein Algorithmus die
+Gruppen selbst finden?
+
+3
+00:00:07,967 --> 00:00:13,933
+K-Means teilt Daten in K Cluster auf,
+jeden mit einem Mittelpunkt, dem Zentroid.
+
+4
+00:00:13,933 --> 00:00:17,400
+Das Ziel: Jeder Punkt soll
+nah an seinem Zentroid liegen.
+
+5
+00:00:17,400 --> 00:00:21,033
+Dazu wird die Summe der quadrierten
+Abstände minimiert, Σd².
+
+6
+00:00:21,600 --> 00:00:24,700
+Wähle zuerst K. Hier ist es 3.
+
+7
+00:00:24,700 --> 00:00:28,233
+Platziere dann 3 Zentroide zufällig.
+
+8
+00:00:28,267 --> 00:00:34,533
+Bibliotheken nutzen einen klügeren Start,
+k-means++, aber der Zufall zeigt die Idee.
+
+9
+00:00:35,100 --> 00:00:41,833
+Schritt eins, Zuordnen: Jeder Punkt
+schließt sich seinem nächsten Zentroid an.
+
+10
+00:00:41,867 --> 00:00:44,867
+Gestrichelte Linien markieren
+das Gebiet jedes Zentroids.
+
+11
+00:00:46,033 --> 00:00:51,967
+Schritt zwei, Aktualisieren: Jeder Zentroid
+wandert zum Mittelwert seiner Punkte.
+
+12
+00:00:52,100 --> 00:00:57,233
+Σd² sinkt von 407 auf 249.
+
+13
+00:00:57,800 --> 00:01:03,067
+Dann wiederholen: Punkte wechseln den
+Cluster, und die Zentroide folgen.
+
+14
+00:01:03,500 --> 00:01:06,633
+Mit jeder Runde bewegen
+sich weniger Punkte.
+
+15
+00:01:07,267 --> 00:01:11,633
+In Runde 4 ändert sich nichts mehr:
+Der Algorithmus ist konvergiert.
+
+16
+00:01:12,200 --> 00:01:14,800
+Aber wie wählst du K?
+
+17
+00:01:14,800 --> 00:01:19,633
+Hier sind dieselben Daten
+mit K von eins bis sechs.
+
+18
+00:01:19,867 --> 00:01:24,367
+Mehr Cluster passen immer enger, also ist
+der kleinste Abstand nicht die Antwort.
+
+19
+00:01:24,933 --> 00:01:29,600
+Trage Σd² für jedes K auf.
+
+20
+00:01:29,633 --> 00:01:32,600
+Sie fällt erst steil
+ab und flacht dann ab.
+
+21
+00:01:32,600 --> 00:01:37,533
+Der Knick, der Ellbogen, bei
+K = 3, ist eine gute Wahl.
+
+22
+00:01:37,533 --> 00:01:41,600
+Echte Daten sind selten so ordentlich:
+Nimm den Ellbogen als Richtwert,
+
+23
+00:01:41,600 --> 00:01:42,500
+nicht als Regel.
+
+24
+00:01:43,067 --> 00:01:49,633
+In der Praxis: Clustere Kunden nach
+Besuchen pro Monat und Ausgaben pro Besuch,
+
+25
+00:01:49,633 --> 00:01:55,500
+und es zeigen sich drei Segmente:
+Gelegenheitskunden, Stammkunden und Großeinkäufer.
+
+26
+00:01:57,067 --> 00:02:01,000
+Ein Haken: K-Means
+vergleicht rohe Abstände.
+
+27
+00:02:01,000 --> 00:02:04,000
+Unskaliert überdecken die
+Ausgaben in Euro die Besuche,
+
+28
+00:02:04,000 --> 00:02:05,700
+und die Segmente stimmen nicht.
+
+29
+00:02:05,700 --> 00:02:08,867
+Standardisiere zuerst,
+dann werden sie gefunden.
+
+30
+00:02:08,867 --> 00:02:14,267
+Außerdem wird es von Ausreißern verzerrt
+und erwartet runde Cluster ähnlicher Größe.
+
+31
+00:02:14,833 --> 00:02:19,533
+Kurz gesagt: K wählen, zuordnen,
+aktualisieren und wiederholen,
+
+32
+00:02:19,533 --> 00:02:21,833
+bis sich nichts mehr ändert.
+
+33
+00:02:21,833 --> 00:02:25,533
+Skaliere deine Merkmale
+und wähle K mit Bedacht.
+
+34
+00:02:25,533 --> 00:02:29,400
+Folge mir für mehr Machine
+Learning, visualisiert.

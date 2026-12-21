@@ -4,6 +4,7 @@
  */
 import kmeansData from "../data/generated/kmeans.json";
 import kmeansEn from "../i18n/en/kmeans.json";
+import kmeansDe from "../i18n/de/kmeans.json";
 import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
 import dtreeData from "../data/generated/dtree.json";
 import dtreeEn from "../i18n/en/dtree.json";
@@ -194,7 +195,7 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
   "ml.unsupervised.kmeans": {
     lesson: kmeansLesson,
     data: { kmeans: kmeansData },
-    strings: { en: kmeansEn as Strings },
+    strings: { en: kmeansEn as Strings, de: kmeansDe as Strings },
   },
   "ml.supervised.linreg": {
     lesson: linregLesson,

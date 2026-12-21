@@ -1,0 +1,279 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "K-Means-Clustering",
+ "lesson.titleHighlight": "Clustering",
+ "category": "Unüberwachtes Lernen",
+ "thumb.title": "Wie K-Means Gruppen findet",
+ "thumb.highlight": "K-Means",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, was K-Means optimiert.",
+ "obj.2": "Die Schritte Zuordnen und Aktualisieren bis zur Konvergenz nachvollziehen.",
+ "obj.3": "K mit der Ellbogenmethode wählen und die Grenzen von K-Means erkennen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Das Ziel",
+ "stage.mechanism": "So funktioniert's",
+ "stage.configuration": "K wählen",
+ "stage.application": "In der Praxis",
+ "stage.limitations": "Grenzen",
+ "stage.summary": "Zusammenfassung",
+ "hud.points": "PUNKTE",
+ "hud.labels": "LABELS",
+ "hud.none": "KEINE",
+ "hud.iteration": "ITERATION",
+ "hud.wcss": "Σd²",
+ "step.assign": "Zuordnen",
+ "step.update": "Aktualisieren",
+ "badge.converged": "Konvergiert",
+ "eq.minimise": "minimiere",
+ "axis.k": "K (Anzahl der Cluster)",
+ "axis.visits": "Besuche pro Monat",
+ "axis.spend": "Ausgaben pro Besuch (€)",
+ "seg.occasional": "Gelegenheitskunden",
+ "seg.loyal": "Stammkunden",
+ "seg.highSpender": "Großeinkäufer",
+ "s2.label": "Das Ziel",
+ "s2.title": "Daten in K Cluster gruppieren",
+ "s2.highlight": "K Cluster",
+ "s3.label": "Initialisieren",
+ "s3.title": "K Zentroide platzieren",
+ "s3.highlight": "K Zentroide",
+ "s4.label": "Zuordnen",
+ "s4.title": "Der nächste Zentroid gewinnt",
+ "s4.highlight": "Zentroid",
+ "s5.label": "Aktualisieren",
+ "s5.title": "Ab zum Mittelwert",
+ "s5.highlight": "Mittelwert",
+ "s6.label": "Wiederholen",
+ "s6.title": "Bis sich nichts mehr ändert",
+ "s6.highlight": "nichts mehr ändert",
+ "s7.label": "K wählen",
+ "s7.title": "Wie viele Cluster?",
+ "s7.highlight": "Wie viele",
+ "s8.label": "K wählen",
+ "s8.title": "Die Ellbogenmethode",
+ "s8.highlight": "Ellbogen",
+ "s8.elbowLabel": "Ellbogen",
+ "s9.label": "In der Praxis",
+ "s9.title": "Kundensegmentierung",
+ "s9.highlight": "Segmentierung",
+ "s10.label": "Grenzen",
+ "s10.title": "Skaliere deine Merkmale",
+ "s10.highlight": "Skaliere",
+ "s10.unscaled": "UNSKALIERT",
+ "s10.scaled": "SKALIERT",
+ "s11.label": "Zusammenfassung",
+ "s11.title": "K-Means in Kürze",
+ "s11.highlight": "in Kürze",
+ "s11.i1": "Wähle K und platziere K Zentroide",
+ "s11.i2": "Ordne jeden Punkt seinem nächsten Zentroid zu",
+ "s11.i3": "Verschiebe jeden Zentroid zum Mittelwert seiner Punkte",
+ "s11.i4": "Wiederhole, bis kein Punkt mehr den Cluster wechselt",
+ "s11.i5": "Erst skalieren; der Ellbogen ist nur ein Richtwert",
+ "linkedin.post": "K-Means-Clustering, Schritt für Schritt visualisiert.\n\nDer Algorithmus wechselt zwischen zwei einfachen Schritten:\n1. Ordne jeden Punkt seinem nächsten Zentroid zu\n2. Verschiebe jeden Zentroid zum Mittelwert seiner Punkte\n\nDas wiederholt sich, bis kein Punkt mehr den Cluster wechselt. Jede Zahl in diesem Video stammt aus einem echten Durchlauf des Algorithmus.\n\nZwei Dinge solltest du dir merken: Skaliere zuerst deine Merkmale, und nimm die Ellbogenmethode als Richtwert, nicht als Regel.\n\n#MachineLearning #DataScience #Clustering #KMeans #KünstlicheIntelligenz #Weiterbildung",
+ "sf.intro.caption": "Kann ein Algorithmus Gruppen finden, die niemand gelabelt hat?",
+ "sf.intro.emphasis": [
+  "Gruppen"
+ ],
+ "sf.assign.label": "Zuordnen",
+ "sf.assign.title": "Der nächste Zentroid gewinnt",
+ "sf.assign.highlight": "Zentroid",
+ "sf.assign.caption": "Jeder Punkt schließt sich dem Zentroid an, der ihm am nächsten ist.",
+ "sf.assign.emphasis": [
+  "am nächsten"
+ ],
+ "sf.converged.label": "Wiederholen",
+ "sf.converged.title": "Bis sich nichts mehr ändert",
+ "sf.converged.highlight": "nichts mehr ändert",
+ "sf.converged.caption": "Kein Punkt hat den Cluster gewechselt: Der Algorithmus ist konvergiert.",
+ "sf.converged.emphasis": [
+  "konvergiert"
+ ],
+ "s1.c1": {
+  "say": "Hier sind {n} Datenpunkte. Keiner davon hat ein Label.",
+  "emphasis": [
+   "Label"
+  ]
+ },
+ "s1.c2": {
+  "say": "Kann ein Algorithmus die Gruppen selbst finden?",
+  "emphasis": [
+   "Gruppen"
+  ]
+ },
+ "s2.c1": {
+  "say": "K-Means teilt Daten in K Cluster auf, jeden mit einem Mittelpunkt, dem Zentroid.",
+  "emphasis": [
+   "Zentroid"
+  ]
+ },
+ "s2.c3": {
+  "say": "Das Ziel: Jeder Punkt soll nah an seinem Zentroid liegen. Dazu wird die Summe der quadrierten Abstände minimiert.",
+  "caption": "Das Ziel: Jeder Punkt soll nah an seinem Zentroid liegen. Dazu wird die Summe der quadrierten Abstände minimiert, Σd².",
+  "emphasis": [
+   "Σd²"
+  ]
+ },
+ "s3.c1": {
+  "say": "Wähle zuerst K. Hier ist es {k}.",
+  "emphasis": [
+   "Wähle zuerst K"
+  ]
+ },
+ "s3.c2": {
+  "say": "Platziere dann {k} Zentroide zufällig.",
+  "emphasis": [
+   "zufällig"
+  ]
+ },
+ "s3.c3": {
+  "say": "Bibliotheken nutzen einen klügeren Start, K-Means plus plus, aber der Zufall zeigt die Idee.",
+  "caption": "Bibliotheken nutzen einen klügeren Start, k-means++, aber der Zufall zeigt die Idee.",
+  "emphasis": [
+   "k-means++"
+  ]
+ },
+ "s4.c1": {
+  "say": "Schritt eins, Zuordnen: Jeder Punkt schließt sich seinem nächsten Zentroid an.",
+  "emphasis": [
+   "nächsten"
+  ]
+ },
+ "s4.c2": {
+  "say": "Gestrichelte Linien markieren das Gebiet jedes Zentroids.",
+  "emphasis": [
+   "Gebiet"
+  ]
+ },
+ "s5.c1": {
+  "say": "Schritt zwei, Aktualisieren: Jeder Zentroid wandert zum Mittelwert seiner Punkte.",
+  "emphasis": [
+   "Mittelwert"
+  ]
+ },
+ "s5.c2": {
+  "say": "Die Summe der quadrierten Abstände sinkt von {a} auf {b}.",
+  "caption": "Σd² sinkt von {a} auf {b}.",
+  "emphasis": [
+   "{b}"
+  ]
+ },
+ "s6.c1": {
+  "say": "Dann wiederholen: Punkte wechseln den Cluster, und die Zentroide folgen.",
+  "emphasis": [
+   "wechseln den Cluster"
+  ]
+ },
+ "s6.c2": {
+  "say": "Mit jeder Runde bewegen sich weniger Punkte.",
+  "emphasis": [
+   "weniger"
+  ]
+ },
+ "s6.c3": {
+  "say": "In Runde {r} ändert sich nichts mehr: Der Algorithmus ist konvergiert.",
+  "emphasis": [
+   "konvergiert"
+  ]
+ },
+ "s7.c1": {
+  "say": "Aber wie wählst du K?",
+  "emphasis": [
+   "wählst du K"
+  ]
+ },
+ "s7.c2": {
+  "say": "Hier sind dieselben Daten mit K von eins bis sechs.",
+  "emphasis": [
+   "eins bis sechs"
+  ]
+ },
+ "s7.c3": {
+  "say": "Mehr Cluster passen immer enger, also ist der kleinste Abstand nicht die Antwort.",
+  "emphasis": [
+   "nicht die Antwort"
+  ]
+ },
+ "s8.c1": {
+  "say": "Trage die Summe der quadrierten Abstände für jedes K auf.",
+  "caption": "Trage Σd² für jedes K auf.",
+  "emphasis": [
+   "jedes K"
+  ]
+ },
+ "s8.c2": {
+  "say": "Sie fällt erst steil ab und flacht dann ab.",
+  "emphasis": [
+   "flacht dann ab"
+  ]
+ },
+ "s8.c3": {
+  "say": "Der Knick, der Ellbogen, bei K gleich {k}, ist eine gute Wahl.",
+  "caption": "Der Knick, der Ellbogen, bei K = {k}, ist eine gute Wahl.",
+  "emphasis": [
+   "Ellbogen"
+  ]
+ },
+ "s8.c4": {
+  "say": "Echte Daten sind selten so ordentlich: Nimm den Ellbogen als Richtwert, nicht als Regel.",
+  "emphasis": [
+   "als Richtwert, nicht als Regel"
+  ]
+ },
+ "s9.c1": {
+  "say": "In der Praxis: Clustere Kunden nach Besuchen pro Monat und Ausgaben pro Besuch,",
+  "emphasis": [
+   "Kunden"
+  ]
+ },
+ "s9.c2": {
+  "say": "und es zeigen sich drei Segmente: Gelegenheitskunden, Stammkunden und Großeinkäufer.",
+  "emphasis": [
+   "drei Segmente"
+  ]
+ },
+ "s10.c1": {
+  "say": "Ein Haken: K-Means vergleicht rohe Abstände.",
+  "emphasis": [
+   "rohe Abstände"
+  ]
+ },
+ "s10.c2": {
+  "say": "Unskaliert überdecken die Ausgaben in Euro die Besuche, und die Segmente stimmen nicht. Standardisiere zuerst, dann werden sie gefunden.",
+  "emphasis": [
+   "stimmen nicht",
+   "Standardisiere"
+  ]
+ },
+ "s10.c4": {
+  "say": "Außerdem wird es von Ausreißern verzerrt und erwartet runde Cluster ähnlicher Größe.",
+  "emphasis": [
+   "Ausreißern",
+   "runde Cluster"
+  ]
+ },
+ "s11.c1": {
+  "say": "Kurz gesagt: K wählen, zuordnen, aktualisieren und wiederholen, bis sich nichts mehr ändert.",
+  "emphasis": [
+   "wiederholen"
+  ]
+ },
+ "s11.c2": {
+  "say": "Skaliere deine Merkmale und wähle K mit Bedacht.",
+  "emphasis": [
+   "Skaliere"
+  ]
+ },
+ "s11.c3": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ }
+}
