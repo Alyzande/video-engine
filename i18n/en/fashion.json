@@ -1,0 +1,160 @@
+{
+ "_meta": {
+  "language": "en-GB",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1
+ },
+ "lesson.title": "Fashion retail: store demand forecasting",
+ "lesson.titleHighlight": "demand forecasting",
+ "category": "Applications",
+ "thumb.title": "How many to send to each store?",
+ "thumb.highlight": "each store",
+ "thumb.tagline": "Machine learning, visualised",
+ "obj.1": "Recognise that sales under-count demand when items sell out, and correct for it.",
+ "obj.2": "Forecast new items from their features, and send stock by weighing the cost of running out against marking down.",
+ "obj.3": "Use early sales and held-back stock to correct the forecast during the season.",
+ "stage.hook": "The question",
+ "stage.definition": "Sales aren't demand",
+ "stage.principle": "New items have no history",
+ "stage.mechanism": "The model",
+ "stage.configuration": "Don't send the average",
+ "stage.application": "Hold some back",
+ "stage.limitations": "Watch out",
+ "stage.summary": "Recap",
+ "cs.title": "A CLOTHING CHAIN, A NEW RANGE",
+ "cs.stores": "{n} stores",
+ "cs.sizes": "each item, in each size",
+ "cs.few": "Too few",
+ "cs.fewBody": "customers leave empty-handed",
+ "cs.many": "Too many",
+ "cs.manyBody": "the rest is marked down",
+ "so.title": "ONE STORE, ONE COAT",
+ "so.axis": "days into the season",
+ "so.sales": "sales a day",
+ "so.demand": "demand",
+ "so.out": "sold out",
+ "so.under": "Raw sales under-count demand by {v}",
+ "ni.title": "A NEW ITEM: NO SALES YET",
+ "ni.item": "New coat",
+ "ni.cat": "Category: coats",
+ "ni.price": "Price: £{v}",
+ "ni.colour": "Colour: bright",
+ "ni.weight": "Fabric: heavy",
+ "ni.past": "Similar coats, last season",
+ "ni.unitsSold": "{v} sold",
+ "ni.store": "And each store",
+ "ni.s1": "Size of the store",
+ "ni.s2": "Where it is",
+ "ni.s3": "How well it sold coats before",
+ "fe.title": "TESTED ON LAST SEASON",
+ "fe.sub": "average error, units per store per item",
+ "fe.base": "Simple rule",
+ "fe.baseBody": "as much as last year's most similar item",
+ "fe.model": "Model",
+ "fe.modelBody": "item features + store features",
+ "fe.units": "{v}",
+ "sr.title": "THE COSTS AREN'T EQUAL",
+ "sr.lost": "Lost sale: about £{v} margin",
+ "sr.left": "Leftover: about £{v} lost",
+ "sr.axis": "demand for this coat in one store",
+ "sr.forecast": "forecast {v}",
+ "sr.send": "send {v}",
+ "sr.covers": "covers demand {v} of the time",
+ "sr.saving": "Total cost: {v} lower than sending the forecast",
+ "hs.title": "HOLD SOME BACK",
+ "hs.flow": "Keep {v} in the warehouse; after 2 weeks, send it where it sells",
+ "hs.all": "All at launch",
+ "hs.hold": "Hold back",
+ "hs.lost": "Lost sales",
+ "hs.left": "Left over",
+ "hs.cut": "−{v}",
+ "ft.title": "WATCH OUT",
+ "ft.t1": "Weather and trends",
+ "ft.b1": "A cold snap can change a season: update the forecast as sales come in.",
+ "ft.t2": "Promotions in the history",
+ "ft.b2": "Past promotions inflate sales: mark them in the data.",
+ "ft.t3": "One store is noisy",
+ "ft.b3": "Error for one item in one store: {s}. For a range in a region: {r}.",
+ "s1.label": "The question",
+ "s1.c1": {
+  "say": "A fashion retailer with {nStores} stores is launching a new range. Before the season starts, it must decide how many of each item, in each size, to send to each store. Send too few and customers leave empty-handed. Send too many and the rest ends up marked down.",
+  "emphasis": [
+   "to send to each store"
+  ]
+ },
+ "s2.label": "Sales aren't demand",
+ "s2.title": "Sales aren't demand",
+ "s2.highlight": "aren't demand",
+ "s2.c2": {
+  "say": "First, a trap in the data. Sales aren't demand. When a store sells out on Thursday, Friday's sales are zero, but customers still wanted it. Treating those days as real zeros teaches the model to send less next time. Here, the raw sales under-count demand by {underCount}.",
+  "emphasis": [
+   "Sales aren't demand"
+  ]
+ },
+ "s3.label": "New items have no history",
+ "s3.title": "New items have no history",
+ "s3.highlight": "no history",
+ "s3.c3": {
+  "say": "New items have no sales history at all. So describe each one by its features, like category, price, colour and fabric weight, and learn from similar items in past seasons. Each store gets features too: its size, its location, and how well it sold that category before.",
+  "emphasis": [
+   "describe each one by its features"
+  ]
+ },
+ "s4.label": "The model",
+ "s4.title": "The model",
+ "s4.highlight": "model",
+ "s4.c4": {
+  "say": "A gradient-boosted model, trained on past seasons and tested on the most recent one, predicts each item's demand in each store. Against a simple rule, sell as much as last year's most similar item, the average error falls from {maeBase} to {maeModel} units per store.",
+  "emphasis": [
+   "tested on the most recent one"
+  ]
+ },
+ "s5.label": "Don't send the average",
+ "s5.title": "Don't send the average",
+ "s5.highlight": "the average",
+ "s5.c5": {
+  "say": "The forecast is a range, not one number, and the costs aren't equal. A lost sale costs about £{lostMargin} in margin; a leftover coat loses about £{markdownCost} when it's marked down. So send more than the middle of the range: here, enough to cover demand {serviceLevel} of the time. That cuts the total cost by {saving}, compared with sending the forecast itself.",
+  "emphasis": [
+   "the costs aren't equal"
+  ]
+ },
+ "s6.label": "Hold some back",
+ "s6.title": "Hold some back",
+ "s6.highlight": "Hold some back",
+ "s6.c6": {
+  "say": "Early sales are the best signal of all. So keep some stock back in the warehouse, and after the first two weeks, send it to the stores where the item is selling fastest. Holding back {holdBack} at launch means {lostCut} fewer lost sales, and {leftoverCut} less stock left over.",
+  "emphasis": [
+   "Early sales are the best signal"
+  ]
+ },
+ "s7.label": "Watch out",
+ "s7.title": "Watch out",
+ "s7.highlight": "Watch out",
+ "s7.c7": {
+  "say": "Watch out: weather and trends can change a season quickly, so update the forecast as sales come in. Past promotions inflate history, so mark them in the data. And one item in one store is very noisy: check accuracy for whole regions and ranges too.",
+  "emphasis": [
+   "update the forecast"
+  ]
+ },
+ "s8.label": "Recap",
+ "s8.title": "Recap",
+ "s8.highlight": "Recap",
+ "s8.i1": "Sales aren't demand: correct sold-out days",
+ "s8.i2": "Describe new items by their features",
+ "s8.i3": "Forecast a range; weigh running out against markdowns",
+ "s8.i4": "Hold some back; follow early sales",
+ "s8.c8": {
+  "say": "Recap: remember that sales aren't demand. Describe new items by their features, forecast a range, and send what balances the cost of running out against marking down. Hold some back, and let early sales guide the rest.",
+  "emphasis": [
+   "let early sales guide the rest"
+  ]
+ },
+ "s8.c9": {
+  "say": "Follow for more machine learning, visualised.",
+  "emphasis": []
+ },
+ "s1.title": "Fashion retail: store demand forecasting",
+ "s1.highlight": "demand forecasting",
+ "linkedin.post": "How many to send to each store?\n\nIn this simulated example, a clothing chain with 60 stores launches a new range. Before the season, it must decide how much of each item to send to each store.\n\n→ Sales aren't demand: when a store sells out, sales stop but customers keep coming. Raw sales under-count demand by 28%, and a model trained on them sends too little\n→ New items have no history, so describe them by their features (category, price, colour, fabric) and learn from similar past items, plus store features\n→ Tested on last season, a gradient-boosted model cuts the average error from 13.3 to 10.4 units per store, against \"sell as much as last year's most similar item\"\n→ The costs aren't equal: a lost sale costs about £50 of margin, a leftover about £15. Sending enough to cover demand 80% of the time cuts the total cost by 9% compared with sending the forecast itself\n→ Hold back 30% and send it after two weeks to the stores selling fastest: 27% fewer lost sales and 6% less left over\n→ One item in one store is noisy (49% error); a range in a region is far steadier (6%)\n\nThe retailer, stores and sales are simulated; the model, forecasts and costs are real calculations on that data.\n\n#MachineLearning #DemandForecasting #Retail #Fashion #MLEngineering #Apprenticeship"
+}

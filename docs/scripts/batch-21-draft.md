@@ -118,7 +118,15 @@ Sectors, as planned in the curriculum:
 
 ---
 
-## Questions
+## Decisions (review)
+
+1. Topics and sectors approved: a clothing chain; a personal-loan lender.
+2. Data: simulated, with real calculations. No quick BBC News figure was found for either topic, so neither post quotes a real figure.
+3. Credit scoring group: women and men, as drafted.
+4. Credit scoring legal wording: name the Equality Act 2010 (scene 6) and the FCA's Consumer Duty (scene 7).
+5. Fashion cost scene: words only, no formula.
+
+## Original questions
 
 1. **Topics and sectors:** fashion retail store demand forecasting (a clothing chain) and personal-loan credit scoring, as planned in the curriculum. OK?
 2. **Data:** simulated, with real calculations, as before. Should either LinkedIn post quote a real headline figure, credited? For example, UK Finance's household lending figures for the credit scoring video. Or keep both posts simulation only?

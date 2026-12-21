@@ -1,0 +1,602 @@
+{
+  "id": "ml.applications.fashion",
+  "version": 1,
+  "titleKey": "lesson.title",
+  "titleHighlightKey": "lesson.titleHighlight",
+  "categoryKey": "category",
+  "difficulty": "intermediate",
+  "prerequisites": [],
+  "objectiveKeys": [
+    "obj.1",
+    "obj.2",
+    "obj.3"
+  ],
+  "targetDurationSec": [
+    80,
+    170
+  ],
+  "data": {
+    "fashion": "data/generated/fashion.json"
+  },
+  "references": [
+    {
+      "title": "Caro & Gallien, Clearance Pricing Optimization for a Fast-Fashion Retailer (Operations Research, 2012)",
+      "url": "https://doi.org/10.1287/opre.1120.1102"
+    },
+    {
+      "title": "Hyndman & Athanasopoulos, Forecasting: Principles and Practice (3rd ed.), Chapter 5: evaluating forecast accuracy",
+      "url": "https://otexts.com/fpp3/accuracy.html"
+    },
+    {
+      "title": "scikit-learn User Guide: Histogram-based gradient boosting (Poisson loss)",
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html#histogram-based-gradient-boosting"
+    }
+  ],
+  "linkedinPostKey": "linkedin.post",
+  "thumbnail": {
+    "scene": "s5",
+    "cue": "s5.c5",
+    "titleKey": "thumb.title"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "stage": "hook",
+      "labelKey": "category",
+      "titleKey": "lesson.title",
+      "titleHighlightKey": "lesson.titleHighlight",
+      "accent": "brand",
+      "cues": [
+        {
+          "id": "s1.c1",
+          "hold": 0.8,
+          "vars": {
+            "nStores": {
+              "ref": "$data:fashion.nStores",
+              "format": "int"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "p": {
+          "type": "ChainStores",
+          "slot": "panel",
+          "props": {
+            "nStores": "$data:fashion.nStores",
+            "storesT": 0,
+            "labels": {
+              "title": "$t:cs.title",
+              "stores": "$t:cs.stores",
+              "sizes": "$t:cs.sizes",
+              "few": "$t:cs.few",
+              "fewBody": "$t:cs.fewBody",
+              "many": "$t:cs.many",
+              "manyBody": "$t:cs.manyBody"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 0.3,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "storesT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 7.0,
+          "dur": 1.0,
+          "tween": {
+            "sizesT": 1
+          }
+        },
+        {
+          "target": "p",
+          "at": "s1.c1",
+          "offset": 11.0,
+          "dur": 2.5,
+          "ease": "linear",
+          "tween": {
+            "wrongT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s2",
+      "stage": "definition",
+      "labelKey": "s2.label",
+      "titleKey": "s2.title",
+      "titleHighlightKey": "s2.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s2.c2",
+          "hold": 1.2,
+          "vars": {
+            "underCount": {
+              "ref": "$data:fashion.underCount",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "s": {
+          "type": "SoldOut",
+          "slot": "panel",
+          "props": {
+            "example": "$data:fashion.example",
+            "underCount": "$data:fashion.underCount",
+            "barsT": 0,
+            "labels": {
+              "title": "$t:so.title",
+              "axis": "$t:so.axis",
+              "sales": "$t:so.sales",
+              "demand": "$t:so.demand",
+              "out": "$t:so.out",
+              "under": "$t:so.under"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "s",
+          "at": "s2.c2",
+          "offset": 0.3,
+          "dur": 5.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s2.c2",
+          "offset": 7.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "demandT": 1
+          }
+        },
+        {
+          "target": "s",
+          "at": "s2.c2",
+          "offset": 14.0,
+          "dur": 1.0,
+          "tween": {
+            "underT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s3",
+      "stage": "principle",
+      "labelKey": "s3.label",
+      "titleKey": "s3.title",
+      "titleHighlightKey": "s3.highlight",
+      "accent": "dusk",
+      "cues": [
+        {
+          "id": "s3.c3",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "n": {
+          "type": "NewItem",
+          "slot": "panel",
+          "props": {
+            "similar": "$data:fashion.similar",
+            "cardT": 0,
+            "labels": {
+              "title": "$t:ni.title",
+              "item": "$t:ni.item",
+              "cat": "$t:ni.cat",
+              "price": "$t:ni.price",
+              "colour": "$t:ni.colour",
+              "weight": "$t:ni.weight",
+              "past": "$t:ni.past",
+              "unitsSold": "$t:ni.unitsSold",
+              "store": "$t:ni.store",
+              "s1": "$t:ni.s1",
+              "s2": "$t:ni.s2",
+              "s3": "$t:ni.s3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "n",
+          "at": "s3.c3",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "cardT": 1
+          }
+        },
+        {
+          "target": "n",
+          "at": "s3.c3",
+          "offset": 7.0,
+          "dur": 2.0,
+          "ease": "linear",
+          "tween": {
+            "pastT": 1
+          }
+        },
+        {
+          "target": "n",
+          "at": "s3.c3",
+          "offset": 11.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "storeT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s4",
+      "stage": "mechanism",
+      "labelKey": "s4.label",
+      "titleKey": "s4.title",
+      "titleHighlightKey": "s4.highlight",
+      "accent": "lime",
+      "cues": [
+        {
+          "id": "s4.c4",
+          "hold": 1.5,
+          "vars": {
+            "maeBase": {
+              "ref": "$data:fashion.maeBase",
+              "format": "fixed1"
+            },
+            "maeModel": {
+              "ref": "$data:fashion.maeModel",
+              "format": "fixed1"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "e": {
+          "type": "ForecastError",
+          "slot": "panel",
+          "props": {
+            "maeBase": "$data:fashion.maeBase",
+            "maeModel": "$data:fashion.maeModel",
+            "barsT": 0,
+            "labels": {
+              "title": "$t:fe.title",
+              "sub": "$t:fe.sub",
+              "base": "$t:fe.base",
+              "baseBody": "$t:fe.baseBody",
+              "model": "$t:fe.model",
+              "modelBody": "$t:fe.modelBody",
+              "units": "$t:fe.units"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "e",
+          "at": "s4.c4",
+          "offset": 0.3,
+          "dur": 12.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s5",
+      "stage": "configuration",
+      "labelKey": "s5.label",
+      "titleKey": "s5.title",
+      "titleHighlightKey": "s5.highlight",
+      "accent": "peach",
+      "cues": [
+        {
+          "id": "s5.c5",
+          "hold": 1.5,
+          "vars": {
+            "lostMargin": {
+              "ref": "$data:fashion.lostMargin",
+              "format": "int"
+            },
+            "markdownCost": {
+              "ref": "$data:fashion.markdownCost",
+              "format": "int"
+            },
+            "serviceLevel": {
+              "ref": "$data:fashion.serviceLevel",
+              "format": "percent0"
+            },
+            "saving": {
+              "ref": "$data:fashion.saving",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "r": {
+          "type": "SendRange",
+          "slot": "panel",
+          "props": {
+            "lostMargin": "$data:fashion.lostMargin",
+            "markdownCost": "$data:fashion.markdownCost",
+            "rangeExample": "$data:fashion.rangeExample",
+            "serviceLevel": "$data:fashion.serviceLevel",
+            "saving": "$data:fashion.saving",
+            "costsT": 0,
+            "labels": {
+              "title": "$t:sr.title",
+              "lost": "$t:sr.lost",
+              "left": "$t:sr.left",
+              "axis": "$t:sr.axis",
+              "forecast": "$t:sr.forecast",
+              "send": "$t:sr.send",
+              "covers": "$t:sr.covers",
+              "saving": "$t:sr.saving"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 0.3,
+          "dur": 1.0,
+          "ease": "linear",
+          "tween": {
+            "rangeT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 6.0,
+          "dur": 1.5,
+          "ease": "linear",
+          "tween": {
+            "costsT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 12.0,
+          "dur": 1.0,
+          "tween": {
+            "sendT": 1
+          }
+        },
+        {
+          "target": "r",
+          "at": "s5.c5",
+          "offset": 15.0,
+          "dur": 1.0,
+          "tween": {
+            "saveT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s6",
+      "stage": "application",
+      "labelKey": "s6.label",
+      "titleKey": "s6.title",
+      "titleHighlightKey": "s6.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s6.c6",
+          "hold": 1.5,
+          "vars": {
+            "holdBack": {
+              "ref": "$data:fashion.holdBack",
+              "format": "percent0"
+            },
+            "lostCut": {
+              "ref": "$data:fashion.lostCut",
+              "format": "percent0"
+            },
+            "leftoverCut": {
+              "ref": "$data:fashion.leftoverCut",
+              "format": "percent0"
+            }
+          }
+        }
+      ],
+      "elements": {
+        "h": {
+          "type": "HoldStock",
+          "slot": "panel",
+          "props": {
+            "holdBack": "$data:fashion.holdBack",
+            "lostFull": "$data:fashion.lostFull",
+            "lostHold": "$data:fashion.lostHold",
+            "leftFull": "$data:fashion.leftFull",
+            "leftHold": "$data:fashion.leftHold",
+            "lostCut": "$data:fashion.lostCut",
+            "leftoverCut": "$data:fashion.leftoverCut",
+            "flowT": 0,
+            "labels": {
+              "title": "$t:hs.title",
+              "flow": "$t:hs.flow",
+              "all": "$t:hs.all",
+              "hold": "$t:hs.hold",
+              "lost": "$t:hs.lost",
+              "left": "$t:hs.left",
+              "cut": "$t:hs.cut"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "h",
+          "at": "s6.c6",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "flowT": 1
+          }
+        },
+        {
+          "target": "h",
+          "at": "s6.c6",
+          "offset": 7.0,
+          "dur": 3.0,
+          "ease": "linear",
+          "tween": {
+            "barsT": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s7",
+      "stage": "limitations",
+      "labelKey": "s7.label",
+      "titleKey": "s7.title",
+      "titleHighlightKey": "s7.highlight",
+      "accent": "coral",
+      "cues": [
+        {
+          "id": "s7.c7",
+          "hold": 1.5
+        }
+      ],
+      "elements": {
+        "t": {
+          "type": "FashionTraps",
+          "slot": "panel",
+          "props": {
+            "storeErr": "$data:fashion.storeErr",
+            "regionErr": "$data:fashion.regionErr",
+            "t1": 0,
+            "labels": {
+              "title": "$t:ft.title",
+              "t1": "$t:ft.t1",
+              "b1": "$t:ft.b1",
+              "t2": "$t:ft.t2",
+              "b2": "$t:ft.b2",
+              "t3": "$t:ft.t3",
+              "b3": "$t:ft.b3"
+            }
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 0.3,
+          "dur": 1.0,
+          "tween": {
+            "t1": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 5.5,
+          "dur": 1.0,
+          "tween": {
+            "t2": 1
+          }
+        },
+        {
+          "target": "t",
+          "at": "s7.c7",
+          "offset": 10.0,
+          "dur": 1.0,
+          "tween": {
+            "t3": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    },
+    {
+      "id": "s8",
+      "stage": "summary",
+      "labelKey": "s8.label",
+      "titleKey": "s8.title",
+      "titleHighlightKey": "s8.highlight",
+      "accent": "aqua",
+      "cues": [
+        {
+          "id": "s8.c8",
+          "hold": 0.3
+        },
+        {
+          "id": "s8.c9",
+          "hold": 1.0
+        }
+      ],
+      "elements": {
+        "card": {
+          "type": "SummaryCard",
+          "slot": "panel",
+          "props": {
+            "items": [
+              "$t:s8.i1",
+              "$t:s8.i2",
+              "$t:s8.i3",
+              "$t:s8.i4"
+            ],
+            "reveal": 0
+          }
+        }
+      },
+      "actions": [
+        {
+          "target": "card",
+          "at": "s8.c8",
+          "offset": 0.1,
+          "dur": 9.0,
+          "ease": "linear",
+          "tween": {
+            "reveal": 1
+          }
+        }
+      ],
+      "leadIn": 0.25,
+      "padAfter": 0.3
+    }
+  ]
+}
