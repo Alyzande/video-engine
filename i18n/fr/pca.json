@@ -1,0 +1,187 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Analyse en composantes principales",
+ "lesson.titleHighlight": "composantes",
+ "category": "Apprentissage non supervisé",
+ "thumb.title": "L'ACP : moins de colonnes, même histoire",
+ "thumb.highlight": "moins de colonnes",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Décrire une composante principale comme la direction de plus grande dispersion.",
+ "obj.2": "Lire la variance expliquée pour choisir combien de composantes garder.",
+ "obj.3": "Standardiser les variables avant l'ACP, et connaître ses limites.",
+ "stage.hook": "La question",
+ "stage.definition": "L'idée",
+ "stage.principle": "Projeter",
+ "stage.mechanism": "Deuxième composante",
+ "stage.application": "Beaucoup de colonnes",
+ "stage.configuration": "D'abord l'échelle",
+ "stage.limitations": "Compromis",
+ "stage.summary": "Récapitulatif",
+ "axis.height": "Taille (cm)",
+ "axis.span": "Envergure (cm)",
+ "axis.component": "Composante",
+ "axis.variation": "Variation expliquée",
+ "pc1": "CP1",
+ "pc2": "CP2",
+ "hud.spread": "DISPERSION (CM)",
+ "hud.kept": "CONSERVÉ",
+ "hud.weights": "POIDS DE CP1",
+ "digit.title": "UN CHIFFRE MANUSCRIT",
+ "digit.caption": "8 × 8 pixels = 64 colonnes",
+ "scree.keep": "composantes :",
+ "digit.n0": "0",
+ "digit.n1": "1",
+ "digit.n4": "4",
+ "digit.n6": "6",
+ "bar.rawSpend": "Dépenses (€), brutes",
+ "bar.rawDisc": "Usage des remises (%), brut",
+ "bar.stdSpend": "Dépenses, standardisées",
+ "bar.stdDisc": "Usage des remises, standardisé",
+ "weights.title": "CHIFFRES : CP1 EST UN MÉLANGE",
+ "weights.caption": "poids de chacun des 64 pixels",
+ "eq.height": "taille",
+ "eq.span": "envergure",
+ "s2.label": "Plus grande dispersion",
+ "s2.title": "Trouvez la direction de plus grande dispersion",
+ "s2.highlight": "plus grande dispersion",
+ "s3.label": "Projeter",
+ "s3.title": "Un nombre au lieu de deux",
+ "s3.highlight": "Un nombre",
+ "s4.label": "Deuxième composante",
+ "s4.title": "À angle droit",
+ "s4.highlight": "angle droit",
+ "s5.label": "Beaucoup de colonnes",
+ "s5.title": "Quelques composantes portent l'essentiel",
+ "s5.highlight": "l'essentiel",
+ "s6.label": "Voir des groupes",
+ "s6.title": "64 colonnes, vues en 2",
+ "s6.highlight": "vues en 2",
+ "s7.label": "D'abord l'échelle",
+ "s7.title": "Les euros écrasent les pourcentages",
+ "s7.highlight": "écrasent",
+ "s8.label": "Compromis",
+ "s8.title": "Plus difficile à expliquer",
+ "s8.highlight": "expliquer",
+ "s9.label": "Récapitulatif",
+ "s9.title": "L'ACP en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Trouvez les directions de plus grande dispersion",
+ "s9.i2": "Chacune est à angle droit de la précédente",
+ "s9.i3": "Gardez les quelques premières composantes",
+ "s9.i4": "Standardisez d'abord vos variables",
+ "s1.c1": {
+  "say": "Les vrais jeux de données peuvent avoir des centaines de colonnes, et beaucoup disent presque la même chose, comme la taille et l'envergure d'une personne.",
+  "emphasis": [
+   "presque la même chose"
+  ]
+ },
+ "s1.c2": {
+  "say": "Peut-on garder l'histoire, et supprimer la répétition ?",
+  "emphasis": [
+   "supprimer la répétition"
+  ]
+ },
+ "s2.c3": {
+  "say": "Cherchez la direction dans laquelle les données s'étalent le plus.",
+  "emphasis": [
+   "s'étalent le plus"
+  ]
+ },
+ "s2.c4": {
+  "say": "C'est la première composante principale.",
+  "emphasis": [
+   "première composante principale"
+  ]
+ },
+ "s3.c5": {
+  "say": "Projetez chaque point sur cette droite, et un nombre remplace deux.",
+  "emphasis": [
+   "un nombre remplace deux"
+  ]
+ },
+ "s3.c6": {
+  "say": "Ici, elle conserve {pc1} de la variation.",
+  "emphasis": [
+   "{pc1}"
+  ]
+ },
+ "s4.c7": {
+  "say": "La deuxième composante est à angle droit de la première, et capte ce qui reste.",
+  "emphasis": [
+   "angle droit"
+  ]
+ },
+ "s4.c8": {
+  "say": "Ensemble, elles décrivent entièrement les données, simplement sous un meilleur angle.",
+  "emphasis": [
+   "meilleur angle"
+  ]
+ },
+ "s5.c9": {
+  "say": "Prenons maintenant des images de chiffres manuscrits : 8 pixels sur 8, soit {d} colonnes.",
+  "emphasis": [
+   "{d} colonnes"
+  ]
+ },
+ "s5.c10": {
+  "say": "Les premières composantes portent l'essentiel de l'information.",
+  "emphasis": [
+   "premières composantes"
+  ]
+ },
+ "s5.c11": {
+  "say": "Ici, {k} composantes en conservent {cum}.",
+  "emphasis": [
+   "{cum}"
+  ]
+ },
+ "s6.c12": {
+  "say": "Réduisez à deux composantes, et vous pouvez enfin les voir, et repérer des groupes.",
+  "emphasis": [
+   "repérer des groupes"
+  ]
+ },
+ "s7.c13": {
+  "say": "Comme le K-means, l'ACP est sensible aux unités. Les euros écrasent les pourcentages.",
+  "emphasis": [
+   "Les euros écrasent les pourcentages"
+  ]
+ },
+ "s7.c14": {
+  "say": "Standardisez d'abord vos variables.",
+  "emphasis": [
+   "Standardisez"
+  ]
+ },
+ "s8.c15": {
+  "say": "Le revers : chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer.",
+  "emphasis": [
+   "plus difficile à expliquer"
+  ]
+ },
+ "s8.c16": {
+  "say": "Et l'ACP ne trouve que des tendances en ligne droite.",
+  "emphasis": [
+   "en ligne droite"
+  ]
+ },
+ "s9.c17": {
+  "say": "En résumé : trouvez les directions de plus grande dispersion, gardez les premières, et mettez d'abord à l'échelle.",
+  "emphasis": [
+   "d'abord à l'échelle"
+  ]
+ },
+ "s9.c18": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "L'ACP : moins de colonnes, même histoire.\n\nBeaucoup de colonnes disent presque la même chose, comme la taille et l'envergure. L'analyse en composantes principales (ACP) trouve la direction dans laquelle les données s'étalent le plus, et y projette chaque point : un nombre au lieu de deux, qui conserve 96 % de la variation.\n\nSur 1 797 chiffres manuscrits (8 × 8 pixels, soit 64 colonnes), 10 composantes conservent 74 % de la variation, et 2 suffisent pour voir les chiffres former des groupes.\n\nDeux mises en garde : standardisez d'abord, sinon la colonne aux plus grandes unités prend le dessus ; et chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer.\n\nLes chiffres sont le vrai jeu de données de scikit-learn ; chaque valeur est calculée et vérifiée avec scikit-learn.\n\n#MachineLearning #DataScience #ACP #ReductionDeDimension #Formation"
+}

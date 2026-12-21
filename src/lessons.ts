@@ -10,12 +10,22 @@ import kmeansRu from "../i18n/ru/kmeans.json";
 import kmeansLesson from "../lessons/kmeans/kmeans.lesson.json";
 import dtreeData from "../data/generated/dtree.json";
 import dtreeEn from "../i18n/en/dtree.json";
+import dtreeFr from "../i18n/fr/dtree.json";
+import dtreeDe from "../i18n/de/dtree.json";
+import dtreeRu from "../i18n/ru/dtree.json";
 import dtreeLesson from "../lessons/dtree/dtree.lesson.json";
 import leakData from "../data/generated/leak.json";
+import leakDataRu from "../data/generated/leak.ru.json";
 import leakEn from "../i18n/en/leak.json";
+import leakFr from "../i18n/fr/leak.json";
+import leakDe from "../i18n/de/leak.json";
+import leakRu from "../i18n/ru/leak.json";
 import leakLesson from "../lessons/leak/leak.lesson.json";
 import pcaData from "../data/generated/pca.json";
 import pcaEn from "../i18n/en/pca.json";
+import pcaFr from "../i18n/fr/pca.json";
+import pcaDe from "../i18n/de/pca.json";
+import pcaRu from "../i18n/ru/pca.json";
 import pcaLesson from "../lessons/pca/pca.lesson.json";
 import logregData from "../data/generated/logreg.json";
 import logregEn from "../i18n/en/logreg.json";
@@ -232,17 +242,18 @@ const raw: Record<string, Omit<LessonBundle, "lesson"> & { lesson: unknown }> = 
   "ml.supervised.dtree": {
     lesson: dtreeLesson,
     data: { dtree: dtreeData },
-    strings: { en: dtreeEn as Strings },
+    strings: { en: dtreeEn as Strings, fr: dtreeFr as Strings, de: dtreeDe as Strings, ru: dtreeRu as Strings },
   },
   "ml.data.leak": {
     lesson: leakLesson,
     data: { leak: leakData },
-    strings: { en: leakEn as Strings },
+    dataByLang: { ru: { leak: leakDataRu } },
+    strings: { en: leakEn as Strings, fr: leakFr as Strings, de: leakDe as Strings, ru: leakRu as Strings },
   },
   "ml.unsupervised.pca": {
     lesson: pcaLesson,
     data: { pca: pcaData },
-    strings: { en: pcaEn as Strings },
+    strings: { en: pcaEn as Strings, fr: pcaFr as Strings, de: pcaDe as Strings, ru: pcaRu as Strings },
   },
   "ml.supervised.logreg": {
     lesson: logregLesson,

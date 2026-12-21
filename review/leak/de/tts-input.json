@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.data.leak",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Ein Modell erreicht im Test 99 Prozent und scheitert dann in der echten Welt."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Was ist schiefgelaufen?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Ein Modell muss an Daten gemessen werden, die es nie gesehen hat."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Leg also vor dem Training ein Testset beiseite, und rühr es nicht an."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Das Testset zeigt dir, ob das passiert."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Das Modell wirkt brillant, weil es die Antworten schon gesehen hat."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Ein häufiges Leck: Skalieren oder Lücken füllen mit Statistiken aus allen Daten, das Testset eingeschlossen."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Pass diese Schritte nur auf den Trainingsdaten an. Dann wende sie auf die Testdaten an."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Bei Zeitreihen lässt ein zufälliger Split das Modell aus der Zukunft lernen."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Teil lieber nach Datum: Trainier auf der Vergangenheit, teste auf dem, was danach kam."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Manchmal gibt es ein Merkmal nur wegen des Ergebnisses, etwa das Kündigungsdatum, wenn du vorhersagen willst, wer kündigt."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Frag bei jedem Merkmal: Wüsste ich das wirklich im Moment der Vorhersage?"
+  },
+  {
+   "id": "s8.c15",
+   "text": "Tune dein Modell auf einem eigenen Validierungsset, und fass das Testset nur einmal an, ganz am Ende."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Kurz gesagt: zuerst teilen, Vorverarbeitung nur auf Trainingsdaten anpassen, Zeitreihen nach Datum teilen, und jedes Merkmal hinterfragen."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

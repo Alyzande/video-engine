@@ -1,0 +1,79 @@
+{
+ "lesson": "ml.unsupervised.pca",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Echte Datensätze können Hunderte Spalten haben, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Können wir die Geschichte behalten und die Wiederholung weglassen?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Such die Richtung, in der die Daten am stärksten streuen."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Das ist die erste Hauptkomponente."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Projizier jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Hier behält sie 96 % der Streuung."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Die zweite Komponente steht im rechten Winkel zur ersten und erfasst den Rest."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Zusammen beschreiben sie die Daten vollständig, nur aus einem besseren Blickwinkel."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Jetzt nehmen wir Bilder handgeschriebener Ziffern: 8 mal 8 Pixel, also 64 Spalten."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Die ersten paar Komponenten tragen den Großteil der Information."
+  },
+  {
+   "id": "s5.c11",
+   "text": "Hier behalten 10 Komponenten 74 % davon."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Drück alles auf zwei Komponenten zusammen, dann siehst du es endlich und erkennst Gruppen."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Wie K-Means reagiert PCA empfindlich auf Einheiten. Euro erdrücken Prozente."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Standardisiere zuerst deine Merkmale."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Der Haken: Jede Komponente ist eine Mischung der ursprünglichen Spalten und daher schwerer zu erklären."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Und PCA findet nur geradlinige Muster."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Kurz gesagt: Finde die Richtungen der größten Streuung, behalte die ersten paar, und skaliere zuerst."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

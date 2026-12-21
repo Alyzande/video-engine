@@ -6,7 +6,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "compute"))
 
-from edu.topics import gd, linreg  # noqa: E402
+from edu.topics import gd, leak, linreg  # noqa: E402
 
 
 def test_linreg_ru_is_english_times_100():
@@ -23,3 +23,11 @@ def test_gd_ru_is_english_times_100():
     assert np.isclose(ru["bowl"]["slopeGap"], 100 * en["bowl"]["slopeGap"])
     assert np.allclose(ru["minibatch"]["path"], 100 * np.asarray(en["minibatch"]["path"]))
     assert np.allclose(ru["curve"]["steps"], 100 * np.asarray(en["curve"]["steps"]))
+
+
+def test_leak_ru_is_english_times_100():
+    en, ru = leak.build(), leak.build(**leak.VARIANTS["ru"])
+    assert np.array_equal(np.asarray(ru["rows"]["spend"]), 100 * np.asarray(en["rows"]["spend"]))
+    assert np.allclose(ru["scaling"]["train"], 100 * np.asarray(en["scaling"]["train"]))
+    assert np.isclose(ru["scaling"]["meanAll"], 100 * en["scaling"]["meanAll"])
+    assert ru["rows"]["left"].tolist() == en["rows"]["left"].tolist()

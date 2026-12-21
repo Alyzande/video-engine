@@ -1,0 +1,189 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Train/Test-Split und Data Leakage",
+ "lesson.titleHighlight": "Data Leakage",
+ "category": "Daten vorbereiten",
+ "thumb.title": "Warum dein Modell 99 % hatte und trotzdem scheiterte",
+ "thumb.highlight": "99 %",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, warum ein Modell auf Daten getestet werden muss, die es nie gesehen hat.",
+ "obj.2": "Drei häufige Lecks erkennen: Vorverarbeitung, Zeit und aus dem Ziel abgeleitete Merkmale.",
+ "obj.3": "Ein Validierungsset zum Tunen nutzen und das Testset für eine einzige Schlussprüfung aufheben.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Overfitting",
+ "stage.mechanism": "Leck eins",
+ "stage.configuration": "Leck zwei",
+ "stage.limitations": "Leck drei",
+ "stage.application": "In der Praxis",
+ "stage.summary": "Zusammenfassung",
+ "card.test.title": "Im Test",
+ "card.test.tag": "ACCURACY",
+ "card.test.body": "Sieht bereit für den Einsatz aus.",
+ "card.prod.title": "Im Einsatz",
+ "card.prod.tag": "ACCURACY",
+ "card.prod.body": "Bei echten Kunden, einen Monat später.",
+ "col.signup": "SEIT",
+ "col.plan": "TARIF",
+ "col.spend": "UMSATZ",
+ "col.closed": "GEKÜNDIGT",
+ "col.left": "WEG?",
+ "plan.basic": "Basic",
+ "plan.plus": "Plus",
+ "yes": "Ja",
+ "no": "Nein",
+ "pile.train": "TRAINING",
+ "pile.val": "VALIDIERUNG",
+ "pile.test": "TEST",
+ "axis.input": "Eingabe",
+ "axis.output": "Ausgabe",
+ "axis.spend": "MONATLICHER UMSATZ",
+ "hud.trainErr": "TRAININGSFEHLER",
+ "hud.testErr": "TESTFEHLER",
+ "dots.train": "Trainingszeilen",
+ "dots.test": "Testzeilen",
+ "mean.all": "MITTEL GESAMT",
+ "mean.train": "MITTEL TRAINING",
+ "s2.label": "Warum wir teilen",
+ "s2.title": "Schließ das Testset weg",
+ "s2.highlight": "weg",
+ "s3.label": "Overfitting",
+ "s3.title": "Perfekt im Training, falsch bei neuen Daten",
+ "s3.highlight": "falsch",
+ "s4.label": "Leakage",
+ "s4.title": "Wenn das Testset durchsickert",
+ "s4.highlight": "durchsickert",
+ "s5.label": "Vorverarbeitung",
+ "s5.title": "Vorverarbeitung nur auf Trainingsdaten",
+ "s5.highlight": "Trainingsdaten",
+ "s6.label": "Zeit",
+ "s6.title": "Lern nicht aus der Zukunft",
+ "s6.highlight": "Zukunft",
+ "s7.label": "Undichte Merkmale",
+ "s7.title": "Die Antwort, gut getarnt",
+ "s7.highlight": "getarnt",
+ "s8.label": "Validierung",
+ "s8.title": "Drei Stapel, nicht zwei",
+ "s8.highlight": "Drei Stapel",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Leakage vermeiden, kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Zuerst teilen, Testset wegschließen",
+ "s9.i2": "Vorverarbeitung nur auf Trainingsdaten anpassen",
+ "s9.i3": "Zeitreihen nach Datum teilen",
+ "s9.i4": "Wüsstest du jedes Merkmal rechtzeitig?",
+ "s1.c1": {
+  "say": "Ein Modell erreicht im Test 99 Prozent und scheitert dann in der echten Welt.",
+  "emphasis": [
+   "scheitert"
+  ],
+  "caption": "Ein Modell erreicht im Test 99 % und scheitert dann in der echten Welt."
+ },
+ "s1.c2": {
+  "say": "Was ist schiefgelaufen?",
+  "emphasis": [
+   "schiefgelaufen"
+  ]
+ },
+ "s2.c3": {
+  "say": "Ein Modell muss an Daten gemessen werden, die es nie gesehen hat.",
+  "emphasis": [
+   "nie gesehen"
+  ]
+ },
+ "s2.c4": {
+  "say": "Leg also vor dem Training ein Testset beiseite, und rühr es nicht an.",
+  "emphasis": [
+   "rühr es nicht an"
+  ]
+ },
+ "s3.c5": {
+  "say": "Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern.",
+  "emphasis": [
+   "perfekt"
+  ]
+ },
+ "s3.c6": {
+  "say": "Das Testset zeigt dir, ob das passiert.",
+  "emphasis": [
+   "zeigt dir"
+  ]
+ },
+ "s4.c7": {
+  "say": "Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training.",
+  "emphasis": [
+   "schleichen sich ins Training"
+  ]
+ },
+ "s4.c8": {
+  "say": "Das Modell wirkt brillant, weil es die Antworten schon gesehen hat.",
+  "emphasis": [
+   "die Antworten"
+  ]
+ },
+ "s5.c9": {
+  "say": "Ein häufiges Leck: Skalieren oder Lücken füllen mit Statistiken aus allen Daten, das Testset eingeschlossen.",
+  "emphasis": [
+   "das Testset eingeschlossen"
+  ]
+ },
+ "s5.c10": {
+  "say": "Pass diese Schritte nur auf den Trainingsdaten an. Dann wende sie auf die Testdaten an.",
+  "emphasis": [
+   "nur auf den Trainingsdaten"
+  ]
+ },
+ "s6.c11": {
+  "say": "Bei Zeitreihen lässt ein zufälliger Split das Modell aus der Zukunft lernen.",
+  "emphasis": [
+   "aus der Zukunft"
+  ]
+ },
+ "s6.c12": {
+  "say": "Teil lieber nach Datum: Trainier auf der Vergangenheit, teste auf dem, was danach kam.",
+  "emphasis": [
+   "nach Datum"
+  ]
+ },
+ "s7.c13": {
+  "say": "Manchmal gibt es ein Merkmal nur wegen des Ergebnisses, etwa das Kündigungsdatum, wenn du vorhersagen willst, wer kündigt.",
+  "emphasis": [
+   "wegen des Ergebnisses"
+  ]
+ },
+ "s7.c14": {
+  "say": "Frag bei jedem Merkmal: Wüsste ich das wirklich im Moment der Vorhersage?",
+  "emphasis": [
+   "im Moment der Vorhersage"
+  ]
+ },
+ "s8.c15": {
+  "say": "Tune dein Modell auf einem eigenen Validierungsset, und fass das Testset nur einmal an, ganz am Ende.",
+  "emphasis": [
+   "nur einmal"
+  ]
+ },
+ "s9.c16": {
+  "say": "Kurz gesagt: zuerst teilen, Vorverarbeitung nur auf Trainingsdaten anpassen, Zeitreihen nach Datum teilen, und jedes Merkmal hinterfragen.",
+  "emphasis": [
+   "jedes Merkmal hinterfragen"
+  ]
+ },
+ "s9.c17": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Warum dein Modell 99 % hatte und trotzdem scheiterte.\n\nEin Testergebnis sagt nur etwas, wenn das Modell die Testdaten nie gesehen hat. Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training, und das Ergebnis sieht viel besser aus als die Realität.\n\nDrei Lecks, auf die du achten solltest:\n• Vorverarbeitung: Skalieren oder Lücken füllen mit Statistiken aus allen Daten. Pass diese Schritte nur auf den Trainingsdaten an.\n• Zeit: Ein zufälliger Split lässt das Modell aus der Zukunft lernen. Teil nach Datum.\n• Undichte Merkmale: eine Spalte, die es nur wegen des Ergebnisses gibt, etwa das Kündigungsdatum, wenn du vorhersagst, wer kündigt.\n\nTune auf einem Validierungsset, und fass das Testset nur einmal an, ganz am Ende.\n\n#MachineLearning #DataScience #DataLeakage #MLOps #Weiterbildung",
+ "card.test.big": "99 %",
+ "card.prod.big": "61 %",
+ "cur.prefix": "",
+ "cur.suffix": " €"
+}

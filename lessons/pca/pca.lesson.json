@@ -360,7 +360,7 @@
           "type": "Metric",
           "slot": "panelHeaderLeft",
           "props": {
-            "label": "PC1",
+            "label": "$t:pc1",
             "format": "percent0",
             "colour": "lime",
             "opacity": 0,
@@ -371,7 +371,7 @@
           "type": "Metric",
           "slot": "panelHeaderRight",
           "props": {
-            "label": "PC2",
+            "label": "$t:pc2",
             "format": "percent0",
             "colour": "dusk",
             "opacity": 0,
@@ -563,8 +563,8 @@
             "reveal": 0,
             "revealStagger": 0.6,
             "axes": {
-              "x": "PC1",
-              "y": "PC2"
+              "x": "$t:pc1",
+              "y": "$t:pc2"
             },
             "axesT": 1,
             "calloutT": 0,
@@ -761,7 +761,7 @@
             "size": 40,
             "parts": [
               {
-                "text": "PC1",
+                "text": "$t:pc1",
                 "colour": "#D7F27A"
               },
               {

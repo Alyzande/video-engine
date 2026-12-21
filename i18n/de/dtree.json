@@ -1,0 +1,196 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Entscheidungsbäume",
+ "lesson.titleHighlight": "bäume",
+ "category": "Überwachtes Lernen",
+ "thumb.title": "Wie ein Entscheidungsbaum entscheidet",
+ "thumb.highlight": "Entscheidungsbaum",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, wie ein Baum eine Teilung wählt, indem er die Gini-Unreinheit senkt.",
+ "obj.2": "Die Regeln eines Baums lesen und die Bereiche, die sie abgrenzen.",
+ "obj.3": "Overfitting bei tiefen Bäumen erkennen und es mit Tiefe oder Blattgröße begrenzen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Reinheit messen",
+ "stage.mechanism": "So funktioniert's",
+ "stage.configuration": "Einstellungen",
+ "stage.application": "Vorhersagen",
+ "stage.limitations": "Grenzen",
+ "stage.summary": "Zusammenfassung",
+ "hud.deliveries": "LIEFERUNGEN",
+ "hud.late": "VERSPÄTET",
+ "hud.gini": "GINI",
+ "hud.before": "GINI VORHER",
+ "hud.train": "TRAINING",
+ "hud.test": "NEUE DATEN",
+ "hud.bestDepth": "BESTE TIEFE",
+ "axis.km": "Routenlänge (km)",
+ "axis.stops": "Stopps auf der Route",
+ "axis.depth": "Baumtiefe",
+ "axis.accuracy": "Accuracy",
+ "feat.km": "Strecke",
+ "feat.stops": "Stopps",
+ "cls.ontime": "Pünktlich",
+ "cls.late": "Verspätet",
+ "tree.yes": "ja",
+ "tree.no": "nein",
+ "line.train": "Trainingsdaten",
+ "line.test": "Neue Lieferungen",
+ "card.good.title": "Stärken",
+ "card.good.tag": "LEICHT ZU ERKLÄREN",
+ "card.good.body": "Regeln, die jeder lesen kann.\nKeine Skalierung der Merkmale nötig.",
+ "card.bad.title": "Grenzen",
+ "card.bad.tag": "INSTABIL",
+ "card.bad.body": "Kleine Änderungen an den Daten können den Baum stark verändern.\nRandom Forests lösen das.",
+ "s2.label": "Die erste Frage",
+ "s2.title": "Probier jede Teilung",
+ "s2.highlight": "jede Teilung",
+ "s3.label": "Das Beste messen",
+ "s3.title": "Mach jede Seite rein",
+ "s3.highlight": "rein",
+ "s4.label": "Weiter teilen",
+ "s4.title": "Wiederhol es auf jeder Seite",
+ "s4.highlight": "Wiederhol",
+ "s5.label": "Den Baum lesen",
+ "s5.title": "Folge den Fragen",
+ "s5.highlight": "Fragen",
+ "s6.label": "Zu weit gewachsen",
+ "s6.title": "Ein Kästchen pro Punkt",
+ "s6.highlight": "pro Punkt",
+ "s7.label": "Im Zaum halten",
+ "s7.title": "Begrenz die Tiefe",
+ "s7.highlight": "Tiefe",
+ "s8.label": "Stärken und Grenzen",
+ "s8.title": "Einfach, aber instabil",
+ "s8.highlight": "instabil",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Entscheidungsbäume kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Stell die Frage, die die Gruppen am besten trennt",
+ "s9.i2": "Am besten = niedrigste Gini-Unreinheit auf jeder Seite",
+ "s9.i3": "Wiederhol das auf jeder Seite, damit der Baum wächst",
+ "s9.i4": "Früh stoppen: Tiefe oder Blattgröße begrenzen",
+ "s1.c1": {
+  "say": "Hier sind {n} Paketlieferungen. Manche kamen pünktlich, manche verspätet.",
+  "emphasis": [
+   "verspätet"
+  ]
+ },
+ "s1.c2": {
+  "say": "Finden wir einfache Regeln, die sie unterscheiden?",
+  "emphasis": [
+   "einfache Regeln"
+  ]
+ },
+ "s2.c3": {
+  "say": "Ein Entscheidungsbaum stellt immer nur eine Ja-oder-Nein-Frage.",
+  "emphasis": [
+   "Ja-oder-Nein-Frage"
+  ]
+ },
+ "s2.c4": {
+  "say": "Er probiert jede mögliche Teilung und behält die, die die Gruppen am besten trennt.",
+  "emphasis": [
+   "jede mögliche Teilung"
+  ]
+ },
+ "s3.c5": {
+  "say": "„Am besten“ heißt: Die Gruppen auf beiden Seiten sind so rein wie möglich.",
+  "emphasis": [
+   "rein"
+  ]
+ },
+ "s3.c6": {
+  "say": "Ein gängiges Maß ist die Gini-Unreinheit: Null heißt nur eine Farbe.",
+  "emphasis": [
+   "Gini-Unreinheit"
+  ]
+ },
+ "s4.c7": {
+  "say": "Dann wiederholt er das auf jeder Seite mit einer neuen Frage.",
+  "emphasis": [
+   "wiederholt"
+  ]
+ },
+ "s4.c8": {
+  "say": "Jede Antwort fügt einen Ast hinzu, und das Diagramm wird zu lauter Rechtecken.",
+  "emphasis": [
+   "Rechtecken"
+  ]
+ },
+ "s5.c9": {
+  "say": "Für eine Vorhersage folgst du den Fragen von oben.",
+  "emphasis": [
+   "folgst"
+  ]
+ },
+ "s5.c10": {
+  "say": "Mehr als {km} Kilometer und mehr als {stops} Stopps? Wahrscheinlich verspätet.",
+  "emphasis": [
+   "Wahrscheinlich verspätet"
+  ],
+  "caption": "Mehr als {km} km und mehr als {stops} Stopps? Wahrscheinlich verspätet."
+ },
+ "s6.c11": {
+  "say": "Teilst du immer weiter, kann der Baum für jede einzelne Lieferung ein eigenes Kästchen schneiden.",
+  "emphasis": [
+   "jede einzelne Lieferung"
+  ]
+ },
+ "s6.c12": {
+  "say": "Auf seinen Trainingsdaten erreicht er 100 Prozent, auf neuen Lieferungen nur {test_acc}.",
+  "emphasis": [
+   "{test_acc}"
+  ],
+  "caption": "Auf seinen Trainingsdaten erreicht er 100 %, auf neuen Lieferungen nur {test_acc}."
+ },
+ "s6.c13": {
+  "say": "Das ist Overfitting: Er hat das Rauschen auswendig gelernt.",
+  "emphasis": [
+   "Overfitting"
+  ]
+ },
+ "s7.c14": {
+  "say": "Begrenz die Tiefe, oder verlang eine Mindestzahl an Lieferungen pro Blatt.",
+  "emphasis": [
+   "Begrenz die Tiefe"
+  ]
+ },
+ "s7.c15": {
+  "say": "Hier funktioniert eine Tiefe von {best_depth} auf neuen Daten am besten.",
+  "emphasis": [
+   "{best_depth}"
+  ]
+ },
+ "s8.c16": {
+  "say": "Bäume sind leicht zu erklären und brauchen keine Skalierung der Merkmale.",
+  "emphasis": [
+   "leicht zu erklären"
+  ]
+ },
+ "s8.c17": {
+  "say": "Aber ein einzelner Baum ist instabil: Kleine Änderungen an den Daten können ihn stark verändern. Random Forests lösen das.",
+  "emphasis": [
+   "instabil"
+  ]
+ },
+ "s9.c18": {
+  "say": "Kurz gesagt: Stell die Frage, die die Gruppen am besten trennt, wiederhol das, und hör auf, bevor er auswendig lernt.",
+  "emphasis": [
+   "hör auf"
+  ]
+ },
+ "s9.c19": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Wie ein Entscheidungsbaum entscheidet, visualisiert.\n\nEin Baum stellt immer nur eine Ja-oder-Nein-Frage. Er wählt die Teilung, nach der jede Seite so rein wie möglich ist (niedrigste Gini-Unreinheit), und wiederholt das dann auf jeder Seite.\n\nIm Video: 120 Paketlieferungen. Lange Routen mit vielen Stopps kommen eher zu spät. Ohne Grenzen erreicht der Baum 100 % auf seinen Trainingsdaten, auf neuen Lieferungen aber nur 78 %. Auf Tiefe 2 begrenzt, sind es 87 %.\n\nJeder Baum im Video ist mit scikit-learn gebaut, du kannst ihn also nachbauen.\n\n#MachineLearning #DataScience #Entscheidungsbaum #Overfitting #Weiterbildung"
+}

@@ -152,7 +152,10 @@
               "$t:pile.val",
               "$t:pile.test"
             ],
-            "reveal": 0
+            "reveal": 0,
+            "prefix": "$t:cur.prefix",
+            "suffix": "$t:cur.suffix",
+            "spendMax": "$data:leak.scaling.spendMax"
           }
         }
       },
@@ -411,7 +414,10 @@
             ],
             "pileT": 1,
             "colourT": 1,
-            "lockT": 1
+            "lockT": 1,
+            "prefix": "$t:cur.prefix",
+            "suffix": "$t:cur.suffix",
+            "spendMax": "$data:leak.scaling.spendMax"
           }
         }
       },
@@ -471,17 +477,9 @@
           "props": {
             "a": "$data:leak.scaling.train",
             "b": "$data:leak.scaling.test",
-            "domain": [
-              10,
-              90
-            ],
-            "ticks": [
-              20,
-              40,
-              60,
-              80
-            ],
-            "prefix": "£",
+            "domain": "$data:leak.scaling.domain.x",
+            "ticks": "$data:leak.scaling.ticks",
+            "prefix": "$t:cur.prefix",
             "reveal": 0,
             "bT": 0,
             "bDim": 0,
@@ -513,7 +511,8 @@
                 "side": "left",
                 "level": 1
               }
-            ]
+            ],
+            "suffix": "$t:cur.suffix"
           }
         }
       },
@@ -621,7 +620,10 @@
             "prevAssign": "$data:leak.rows.random",
             "assignT": 0,
             "column": "signup",
-            "columnT": 0
+            "columnT": 0,
+            "prefix": "$t:cur.prefix",
+            "suffix": "$t:cur.suffix",
+            "spendMax": "$data:leak.scaling.spendMax"
           }
         }
       },
@@ -709,7 +711,10 @@
               "$t:pile.test"
             ],
             "column": "closed",
-            "columnT": 0
+            "columnT": 0,
+            "prefix": "$t:cur.prefix",
+            "suffix": "$t:cur.suffix",
+            "spendMax": "$data:leak.scaling.spendMax"
           }
         }
       },
@@ -777,7 +782,10 @@
             "assignT": 0,
             "pileT": 1,
             "colourT": 1,
-            "lockT": 1
+            "lockT": 1,
+            "prefix": "$t:cur.prefix",
+            "suffix": "$t:cur.suffix",
+            "spendMax": "$data:leak.scaling.spendMax"
           }
         }
       },

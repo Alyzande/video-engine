@@ -1,0 +1,187 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Hauptkomponentenanalyse",
+ "lesson.titleHighlight": "komponenten",
+ "category": "Unüberwachtes Lernen",
+ "thumb.title": "PCA: weniger Spalten, gleiche Geschichte",
+ "thumb.highlight": "weniger Spalten",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Eine Hauptkomponente als Richtung der größten Streuung beschreiben.",
+ "obj.2": "Die erklärte Varianz lesen, um zu entscheiden, wie viele Komponenten man behält.",
+ "obj.3": "Merkmale vor der PCA standardisieren und ihre Grenzen kennen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Projizieren",
+ "stage.mechanism": "Zweite Komponente",
+ "stage.application": "Viele Spalten",
+ "stage.configuration": "Erst skalieren",
+ "stage.limitations": "Abwägungen",
+ "stage.summary": "Zusammenfassung",
+ "axis.height": "Körpergröße (cm)",
+ "axis.span": "Armspannweite (cm)",
+ "axis.component": "Komponente",
+ "axis.variation": "Erklärte Streuung",
+ "pc1": "PC1",
+ "pc2": "PC2",
+ "hud.spread": "STREUUNG (CM)",
+ "hud.kept": "BEHALTEN",
+ "hud.weights": "PC1-GEWICHTE",
+ "digit.title": "EINE HANDGESCHRIEBENE ZIFFER",
+ "digit.caption": "8 × 8 Pixel = 64 Spalten",
+ "scree.keep": "Komponenten:",
+ "digit.n0": "0",
+ "digit.n1": "1",
+ "digit.n4": "4",
+ "digit.n6": "6",
+ "bar.rawSpend": "Ausgaben (€), unskaliert",
+ "bar.rawDisc": "Rabattnutzung (%), unskaliert",
+ "bar.stdSpend": "Ausgaben, standardisiert",
+ "bar.stdDisc": "Rabattnutzung, standardisiert",
+ "weights.title": "ZIFFERN: PC1 IST EINE MISCHUNG",
+ "weights.caption": "Gewicht jedes der 64 Pixel",
+ "eq.height": "Größe",
+ "eq.span": "Spannweite",
+ "s2.label": "Größte Streuung",
+ "s2.title": "Finde die Richtung der größten Streuung",
+ "s2.highlight": "größten Streuung",
+ "s3.label": "Projizieren",
+ "s3.title": "Eine Zahl statt zwei",
+ "s3.highlight": "Eine Zahl",
+ "s4.label": "Zweite Komponente",
+ "s4.title": "Im rechten Winkel",
+ "s4.highlight": "rechten Winkel",
+ "s5.label": "Viele Spalten",
+ "s5.title": "Wenige Komponenten tragen das meiste",
+ "s5.highlight": "das meiste",
+ "s6.label": "Gruppen sehen",
+ "s6.title": "64 Spalten, in 2 gesehen",
+ "s6.highlight": "in 2 gesehen",
+ "s7.label": "Erst skalieren",
+ "s7.title": "Euro erdrücken Prozente",
+ "s7.highlight": "erdrücken",
+ "s8.label": "Abwägungen",
+ "s8.title": "Schwerer zu erklären",
+ "s8.highlight": "erklären",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "PCA kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Finde die Richtungen der größten Streuung",
+ "s9.i2": "Jede steht im rechten Winkel zur vorigen",
+ "s9.i3": "Behalte die ersten paar Komponenten",
+ "s9.i4": "Standardisiere zuerst deine Merkmale",
+ "s1.c1": {
+  "say": "Echte Datensätze können Hunderte Spalten haben, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.",
+  "emphasis": [
+   "fast dasselbe"
+  ]
+ },
+ "s1.c2": {
+  "say": "Können wir die Geschichte behalten und die Wiederholung weglassen?",
+  "emphasis": [
+   "die Wiederholung weglassen"
+  ]
+ },
+ "s2.c3": {
+  "say": "Such die Richtung, in der die Daten am stärksten streuen.",
+  "emphasis": [
+   "am stärksten streuen"
+  ]
+ },
+ "s2.c4": {
+  "say": "Das ist die erste Hauptkomponente.",
+  "emphasis": [
+   "erste Hauptkomponente"
+  ]
+ },
+ "s3.c5": {
+  "say": "Projizier jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.",
+  "emphasis": [
+   "eine Zahl ersetzt zwei"
+  ]
+ },
+ "s3.c6": {
+  "say": "Hier behält sie {pc1} der Streuung.",
+  "emphasis": [
+   "{pc1}"
+  ]
+ },
+ "s4.c7": {
+  "say": "Die zweite Komponente steht im rechten Winkel zur ersten und erfasst den Rest.",
+  "emphasis": [
+   "rechten Winkel"
+  ]
+ },
+ "s4.c8": {
+  "say": "Zusammen beschreiben sie die Daten vollständig, nur aus einem besseren Blickwinkel.",
+  "emphasis": [
+   "besseren Blickwinkel"
+  ]
+ },
+ "s5.c9": {
+  "say": "Jetzt nehmen wir Bilder handgeschriebener Ziffern: 8 mal 8 Pixel, also {d} Spalten.",
+  "emphasis": [
+   "{d} Spalten"
+  ]
+ },
+ "s5.c10": {
+  "say": "Die ersten paar Komponenten tragen den Großteil der Information.",
+  "emphasis": [
+   "ersten paar"
+  ]
+ },
+ "s5.c11": {
+  "say": "Hier behalten {k} Komponenten {cum} davon.",
+  "emphasis": [
+   "{cum}"
+  ]
+ },
+ "s6.c12": {
+  "say": "Drück alles auf zwei Komponenten zusammen, dann siehst du es endlich und erkennst Gruppen.",
+  "emphasis": [
+   "erkennst Gruppen"
+  ]
+ },
+ "s7.c13": {
+  "say": "Wie K-Means reagiert PCA empfindlich auf Einheiten. Euro erdrücken Prozente.",
+  "emphasis": [
+   "Euro erdrücken Prozente"
+  ]
+ },
+ "s7.c14": {
+  "say": "Standardisiere zuerst deine Merkmale.",
+  "emphasis": [
+   "Standardisiere"
+  ]
+ },
+ "s8.c15": {
+  "say": "Der Haken: Jede Komponente ist eine Mischung der ursprünglichen Spalten und daher schwerer zu erklären.",
+  "emphasis": [
+   "schwerer zu erklären"
+  ]
+ },
+ "s8.c16": {
+  "say": "Und PCA findet nur geradlinige Muster.",
+  "emphasis": [
+   "geradlinige"
+  ]
+ },
+ "s9.c17": {
+  "say": "Kurz gesagt: Finde die Richtungen der größten Streuung, behalte die ersten paar, und skaliere zuerst.",
+  "emphasis": [
+   "skaliere zuerst"
+  ]
+ },
+ "s9.c18": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "PCA: weniger Spalten, gleiche Geschichte.\n\nViele Spalten sagen fast dasselbe, zum Beispiel Körpergröße und Armspannweite. Die Hauptkomponentenanalyse (PCA) findet die Richtung, in der die Daten am stärksten streuen, und projiziert jeden Punkt darauf: eine Zahl statt zwei, die 96 % der Streuung behält.\n\nBei 1.797 handgeschriebenen Ziffern (8 × 8 Pixel, also 64 Spalten) behalten 10 Komponenten 74 % der Streuung, und schon 2 reichen, um die Ziffern Gruppen bilden zu sehen.\n\nZwei Warnungen: Standardisiere zuerst, sonst übernimmt die Spalte mit den größten Einheiten. Und jede Komponente ist eine Mischung der ursprünglichen Spalten, also schwerer zu erklären.\n\nDie Ziffern sind der echte Datensatz aus scikit-learn; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n#MachineLearning #DataScience #PCA #Dimensionsreduktion #Weiterbildung"
+}

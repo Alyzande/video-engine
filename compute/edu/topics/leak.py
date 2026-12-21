@@ -25,6 +25,10 @@ CONFIG = {
 }
 
 
+# Russian variant: the same customers in roubles (money ×100); see linreg.VARIANTS.
+VARIANTS = {"ru": {"config": {**CONFIG, "money": 100.0}}}
+
+
 def truth(x):
     return 2.0 + 0.8 * np.sin(x * 0.7) + 0.12 * x
 
@@ -49,7 +53,8 @@ def build(config: dict = CONFIG) -> dict:
     month = np.round(np.linspace(0, 23, n)).astype(int)
     signup = [f"{2024 + m // 12}-{m % 12 + 1:02d}" for m in month]
     plan = rng.integers(0, 2, n)
-    spend = np.round(rng.uniform(15, 80, n)).astype(int)
+    m = float(config.get("money", 1.0))
+    spend = (np.round(rng.uniform(15, 80, n)) * m).astype(int)
     left = np.zeros(n, dtype=int)
     left[rng.choice(n, n // 3, replace=False)] = 1
     closed = [None if not left[i] else (lambda m: f"{2024 + m // 12}-{m % 12 + 1:02d}")(int(min(month[i] + rng.integers(2, 9), 35)))
@@ -74,8 +79,8 @@ def build(config: dict = CONFIG) -> dict:
 
     s = config["scaling"]
     rng = np.random.default_rng([config["seed"], s["seed"]])
-    tr = np.round(rng.normal(s["trainMean"], s["sd"], s["nTrain"]), 1)
-    te = np.round(rng.normal(s["testMean"], s["sd"], s["nTest"]), 1)
+    tr = np.round(rng.normal(s["trainMean"], s["sd"], s["nTrain"]), 1) * m
+    te = np.round(rng.normal(s["testMean"], s["sd"], s["nTest"]), 1) * m
     mean_train = float(tr.mean())
     mean_all = float(np.concatenate([tr, te]).mean())
 
@@ -97,6 +102,8 @@ def build(config: dict = CONFIG) -> dict:
         "scaling": {
             "train": tr, "test": te, "meanTrain": mean_train, "meanAll": mean_all,
             "trainPoints": np.column_stack([tr, np.zeros_like(tr)]), "testPoints": np.column_stack([te, np.zeros_like(te)]),
-            "domain": {"x": [10.0, 90.0], "y": [-1.0, 1.0]},
+            "domain": {"x": [10.0 * m, 90.0 * m], "y": [-1.0, 1.0]},
+            "ticks": [int(t * m) for t in (20, 40, 60, 80)],
+            "spendMax": int(90 * m),
         },
     }

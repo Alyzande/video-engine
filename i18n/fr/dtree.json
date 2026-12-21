@@ -1,0 +1,196 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Arbres de décision",
+ "lesson.titleHighlight": "Arbres",
+ "category": "Apprentissage supervisé",
+ "thumb.title": "Comment décide un arbre de décision",
+ "thumb.highlight": "arbre de décision",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer comment un arbre choisit une coupure en réduisant l'impureté de Gini.",
+ "obj.2": "Lire les règles d'un arbre et les régions qu'elles découpent.",
+ "obj.3": "Reconnaître le surapprentissage des arbres profonds et le limiter par la profondeur ou la taille des feuilles.",
+ "stage.hook": "La question",
+ "stage.definition": "L'idée",
+ "stage.principle": "Mesurer la pureté",
+ "stage.mechanism": "Le fonctionnement",
+ "stage.configuration": "Réglages",
+ "stage.application": "Prédire",
+ "stage.limitations": "Limites",
+ "stage.summary": "Récapitulatif",
+ "hud.deliveries": "LIVRAISONS",
+ "hud.late": "EN RETARD",
+ "hud.gini": "GINI",
+ "hud.before": "GINI AVANT",
+ "hud.train": "ENTRAÎNEMENT",
+ "hud.test": "NOUVELLES DONNÉES",
+ "hud.bestDepth": "MEILLEURE PROFONDEUR",
+ "axis.km": "Distance du trajet (km)",
+ "axis.stops": "Arrêts sur le trajet",
+ "axis.depth": "Profondeur de l'arbre",
+ "axis.accuracy": "Exactitude",
+ "feat.km": "Distance",
+ "feat.stops": "Arrêts",
+ "cls.ontime": "À l'heure",
+ "cls.late": "En retard",
+ "tree.yes": "oui",
+ "tree.no": "non",
+ "line.train": "Données d'entraînement",
+ "line.test": "Nouvelles livraisons",
+ "card.good.title": "Atouts",
+ "card.good.tag": "FACILE À EXPLIQUER",
+ "card.good.body": "Des règles lisibles par tous.\nPas besoin de mettre les variables à l'échelle.",
+ "card.bad.title": "Limites",
+ "card.bad.tag": "INSTABLE",
+ "card.bad.body": "Un petit changement dans les données peut beaucoup changer l'arbre.\nLes forêts aléatoires corrigent cela.",
+ "s2.label": "La première question",
+ "s2.title": "Essayez toutes les coupures",
+ "s2.highlight": "toutes les coupures",
+ "s3.label": "Mesurer le meilleur",
+ "s3.title": "Rendez chaque côté pur",
+ "s3.highlight": "pur",
+ "s4.label": "Recouper",
+ "s4.title": "Répétez de chaque côté",
+ "s4.highlight": "Répétez",
+ "s5.label": "Lire l'arbre",
+ "s5.title": "Suivez les questions",
+ "s5.highlight": "questions",
+ "s6.label": "Trop de croissance",
+ "s6.title": "Une case par point",
+ "s6.highlight": "par point",
+ "s7.label": "Garder le contrôle",
+ "s7.title": "Limitez la profondeur",
+ "s7.highlight": "profondeur",
+ "s8.label": "Atouts et limites",
+ "s8.title": "Simple, mais instable",
+ "s8.highlight": "instable",
+ "s9.label": "Récapitulatif",
+ "s9.title": "Les arbres de décision en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Posez la question qui sépare le mieux les groupes",
+ "s9.i2": "Le mieux = l'impureté de Gini la plus basse de chaque côté",
+ "s9.i3": "Répétez de chaque côté pour faire pousser l'arbre",
+ "s9.i4": "Arrêtez tôt : limitez la profondeur ou la taille des feuilles",
+ "s1.c1": {
+  "say": "Voici {n} livraisons de colis. Certaines sont arrivées à l'heure, d'autres en retard.",
+  "emphasis": [
+   "en retard"
+  ]
+ },
+ "s1.c2": {
+  "say": "Peut-on trouver des règles simples pour les distinguer ?",
+  "emphasis": [
+   "règles simples"
+  ]
+ },
+ "s2.c3": {
+  "say": "Un arbre de décision pose une seule question à la fois, à laquelle on répond par oui ou par non.",
+  "emphasis": [
+   "oui ou par non"
+  ]
+ },
+ "s2.c4": {
+  "say": "Il essaie toutes les coupures possibles, et garde celle qui sépare le mieux les groupes.",
+  "emphasis": [
+   "toutes les coupures possibles"
+  ]
+ },
+ "s3.c5": {
+  "say": "« Le mieux », c'est quand les groupes de chaque côté sont aussi purs que possible.",
+  "emphasis": [
+   "purs"
+  ]
+ },
+ "s3.c6": {
+  "say": "Une mesure courante est l'impureté de Gini : zéro veut dire une seule couleur.",
+  "emphasis": [
+   "l'impureté de Gini"
+  ]
+ },
+ "s4.c7": {
+  "say": "Puis il recommence de chaque côté, avec une nouvelle question.",
+  "emphasis": [
+   "recommence"
+  ]
+ },
+ "s4.c8": {
+  "say": "Chaque réponse ajoute une branche, et le graphique devient un ensemble de rectangles.",
+  "emphasis": [
+   "rectangles"
+  ]
+ },
+ "s5.c9": {
+  "say": "Pour prédire, suivez les questions depuis le haut.",
+  "emphasis": [
+   "suivez"
+  ]
+ },
+ "s5.c10": {
+  "say": "Plus de {km} kilomètres, et plus de {stops} arrêts ? Probablement en retard.",
+  "emphasis": [
+   "Probablement en retard"
+  ],
+  "caption": "Plus de {km} km, et plus de {stops} arrêts ? Probablement en retard."
+ },
+ "s6.c11": {
+  "say": "Continuez à couper, et l'arbre peut tailler une case pour chaque livraison.",
+  "emphasis": [
+   "chaque livraison"
+  ]
+ },
+ "s6.c12": {
+  "say": "Il obtient 100 pour cent sur les données apprises, et seulement {test_acc} sur les nouvelles livraisons.",
+  "emphasis": [
+   "{test_acc}"
+  ],
+  "caption": "Il obtient 100 % sur les données apprises, et seulement {test_acc} sur les nouvelles livraisons."
+ },
+ "s6.c13": {
+  "say": "C'est le surapprentissage : il a mémorisé le bruit.",
+  "emphasis": [
+   "surapprentissage"
+  ]
+ },
+ "s7.c14": {
+  "say": "Limitez la profondeur, ou exigez un nombre minimum de livraisons par feuille.",
+  "emphasis": [
+   "Limitez la profondeur"
+  ]
+ },
+ "s7.c15": {
+  "say": "Ici, une profondeur de {best_depth} fonctionne le mieux sur de nouvelles données.",
+  "emphasis": [
+   "{best_depth}"
+  ]
+ },
+ "s8.c16": {
+  "say": "Les arbres sont faciles à expliquer, et n'exigent aucune mise à l'échelle.",
+  "emphasis": [
+   "faciles à expliquer"
+  ]
+ },
+ "s8.c17": {
+  "say": "Mais un arbre seul est instable : un petit changement dans les données peut beaucoup le modifier. Les forêts aléatoires corrigent cela.",
+  "emphasis": [
+   "instable"
+  ]
+ },
+ "s9.c18": {
+  "say": "En résumé : posez la question qui sépare le mieux les groupes, répétez, et arrêtez avant qu'il ne mémorise.",
+  "emphasis": [
+   "arrêtez"
+  ]
+ },
+ "s9.c19": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Comment décide un arbre de décision, visualisé.\n\nUn arbre pose une question oui/non à la fois, en choisissant la coupure qui rend chaque côté aussi pur que possible (l'impureté de Gini la plus basse), puis recommence de chaque côté.\n\nDans la vidéo, 120 livraisons de colis : les longs trajets avec beaucoup d'arrêts risquent d'être en retard. Sans limite, l'arbre obtient 100 % sur ses données d'entraînement, mais seulement 78 % sur de nouvelles livraisons. Limité à une profondeur de 2, il obtient 87 %.\n\nChaque arbre de la vidéo est construit avec scikit-learn : vous pouvez le reproduire.\n\n#MachineLearning #DataScience #ArbresDeDecision #Surapprentissage #Formation"
+}

@@ -1,5 +1,10 @@
 EUR = "Setting: euros (€) with the same figures as the English pounds; rents of about €15 per m² a month are realistic in large French and German cities."
 RUB = "Setting: roubles (₽). The Russian video uses its own copy of the data with every money amount ×100 (same flats, same fit, R² unchanged), and shows whole roubles where English shows pence. Axis ticks show the number only; the axis title gives the currency (₽)."
+NOREF = 'The English line "Forests fix that, in another video" is translated without "in another video" (no references to other videos).'
+EURL = "Setting: euros (€), same figures as the English pounds (monthly spend €15–80)."
+RUBL = "Setting: roubles (₽). The Russian video uses its own copy of the data with every spend amount ×100 (same customers and splits); 4-digit amounts are written without a thousands space."
+EURP = "Setting: the spend example is relabelled in euros (€). Only the PC1 weights are shown, so no figures change."
+RUBP = "Setting: the spend example is relabelled in roubles (₽). Only the PC1 weights are shown; in roubles the spend column would dominate even more, so the point holds."
 HEAD = {
  "linreg": {"fr": [EUR, 'Address form: "vous". "R squared" is said "R carré".'], "de": [EUR, 'Address form: "du". "R squared" is said "R-Quadrat".'],
             "ru": [RUB, 'Address form: "вы". "R squared" is said "эр квадрат".']},
@@ -9,6 +14,18 @@ HEAD = {
         "de": ['Address form: "du". Accuracy is "Genauigkeit"; "Precision" and "Recall" stay in English, as is usual in German ML (they are easily confused in translation).'],
         "ru": ['Address form: "вы". Precision is "точность", recall "полнота" (the standard Russian terms). Because "точность" is taken, accuracy is said "доля верных ответов" (share of correct answers) and kept as "ACCURACY" on screen. F1 is said "эф-один".']},
 }
+HEAD.update({
+ "dtree": {"fr": ['Address form: "vous". Overfitting is "surapprentissage"; Gini impurity "impureté de Gini". No money in this video.', NOREF],
+           "de": ['Address form: "du". "Overfitting" stays in English (usual in German ML); Gini impurity is "Gini-Unreinheit".', NOREF],
+           "ru": ['Address form: "вы". Overfitting is "переобучение"; Gini impurity "неоднородность Джини".', NOREF]},
+ "leak": {"fr": [EURL, 'Address form: "vous". Data leakage is "fuite de données".'],
+          "de": [EURL, 'Address form: "du". "Data Leakage", "Overfitting", "Split" and "Accuracy" stay in English (usual in German ML).'],
+          "ru": [RUBL, 'Address form: "вы". Data leakage is "утечка данных"; accuracy is "доля верных (ответов)", as in the precision and recall video.']},
+ "pca": {"fr": [EURP, 'Address form: "vous". PCA is "ACP" (analyse en composantes principales); PC1/PC2 are "CP1/CP2".'],
+         "de": [EURP, 'Address form: "du". PCA keeps the English abbreviation, as is usual in German ("Hauptkomponentenanalyse" in full).'],
+         "ru": [RUBP, 'Address form: "вы". PCA stays "PCA" on screen; it is spoken in full as "метод главных компонент". PC1/PC2 are "ГК1/ГК2" (главная компонента). K-means is said "кей-минс".']},
+})
+
 NOTES = {
  "linreg": {
   "fr": {"hud.intercept": '"ORIGINE" is short for "ordonnée à l\'origine" (intercept), to fit the panel.', "s9.c18": '"Paris" means "bets" (guesses).'},
@@ -30,3 +47,17 @@ NOTES = {
          "grid.good": '"CLEAN" (legitimate payments).', "s4.title": '"What share is caught?" (shorter, to fit one line above the formula).'},
  },
 }
+NOTES.update({
+ "dtree": {"ru": {"axis.accuracy": '"Share correct" (accuracy).', "s5.c10": '"Route longer than 30.3 km, and more than 35 stops? Most likely late."'}},
+ "leak": {
+  "fr": {"col.signup": '"SIGNED UP".', "col.left": '"LEFT?"', "pile.train": '"ENTRAÎN." is short for "entraînement" (training), to fit beside the validation pile.',
+         "hud.trainErr": '"TRAINING ERROR", abbreviated to fit the panel.', "mean.all": '"OVERALL MEAN" (shorter, to fit the chart).', "mean.train": '"TRAINING MEAN", abbreviated to fit the chart.'},
+  "de": {"col.signup": '"SINCE" (signup month).', "col.spend": '"UMSATZ" = revenue/spend per customer.', "col.closed": '"CANCELLED" (date of cancellation).', "col.left": '"GONE?"', "mean.all": '"MEAN, OVERALL" (shorter, to fit the chart).', "mean.train": '"MEAN, TRAINING" (shorter, to fit the chart).'},
+  "ru": {"col.signup": '"START" (signup month).', "plan.basic": '"Start" / "Plus" (plan names).', "s8.title": '"Three piles, not two."', "s7.title": '"The answer in a mask."', "mean.all": '"MEAN OVER ALL" (shorter, to fit the chart).', "mean.train": '"TRAINING MEAN" (shorter, to fit the chart).'},
+ },
+ "pca": {
+  "fr": {"s7.title": '"Euros crush percentages."'},
+  "de": {"s7.title": '"Euros crush percentages."'},
+  "ru": {"s7.title": '"Roubles drown out percentages."', "s7.c13": 'Caption: "Like K-means, PCA is sensitive to units. Roubles drown out percentages." (spoken: "Like K-means, the principal component method…")'},
+ },
+})

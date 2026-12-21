@@ -16,6 +16,7 @@ export const DotPlot: React.FC<{
   domain: readonly [number, number];
   ticks?: readonly number[];
   prefix?: string;
+  suffix?: string;
   reveal?: number;
   /** 0..1 reveal of group b. */
   bT?: number;
@@ -34,7 +35,7 @@ export const DotPlot: React.FC<{
   /** Baseline of the first group label. */
   labelY?: number;
   labelAlign?: "left" | "right";
-}> = ({ width, height, a, b, domain, ticks = [], prefix = "", reveal = 1, bT = 0, bDim = 0, colours: cols, groupLabels, axis, markers = [], digits = 0, markerT0, markerT1, markerT2, labelY = 110, labelAlign = "left" }) => {
+}> = ({ width, height, a, b, domain, ticks = [], prefix = "", suffix = "", reveal = 1, bT = 0, bDim = 0, colours: cols, groupLabels, axis, markers = [], digits = 0, markerT0, markerT1, markerT2, labelY = 110, labelAlign = "left" }) => {
   const colOf = (c?: string) => series.find((s) => s.name === c)?.colour ?? c ?? colours.text.primary;
   const ca = colOf(cols?.[0] ?? "aqua");
   const cb = colOf(cols?.[1] ?? "coral");
@@ -59,7 +60,7 @@ export const DotPlot: React.FC<{
       {ticks.map((t) => (
         <g key={t}>
           <line x1={sx(t)} x2={sx(t)} y1={axisY} y2={axisY + 10} stroke={colours.text.muted} strokeWidth={2} />
-          <text x={sx(t)} y={axisY + 44} textAnchor="middle" fontFamily={fonts.mono} fontSize={fs} fill={colours.text.muted}>{prefix}{t}</text>
+          <text x={sx(t)} y={axisY + 44} textAnchor="middle" fontFamily={fonts.mono} fontSize={fs} fill={colours.text.muted}>{prefix}{t}{suffix}</text>
         </g>
       ))}
       {axis && <text x={width / 2} y={axisY + 92} textAnchor="middle" fontFamily={fonts.mono} fontSize={fs} letterSpacing="0.08em" fill={colours.text.muted}>{axis}</text>}
@@ -88,7 +89,7 @@ export const DotPlot: React.FC<{
           <g key={i} opacity={t}>
             <line x1={x} x2={x} y1={axisY} y2={axisY - (axisY - yTop) * clamp01(t / 0.3)} stroke={c} strokeWidth={5} strokeLinecap="round" strokeDasharray={m.dashed ? "12 10" : undefined} />
             <text x={x + (right ? 14 : -14)} y={yTop + 10} textAnchor={right ? "start" : "end"} fontFamily={fonts.mono} fontWeight={700} fontSize={fs} fill={c}>
-              {m.label} {prefix}{m.value.toFixed(digits)}
+              {m.label} {prefix}{m.value.toFixed(digits)}{suffix}
             </text>
           </g>
         );

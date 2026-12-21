@@ -1,0 +1,79 @@
+{
+ "lesson": "ml.unsupervised.pca",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Les vrais jeux de données peuvent avoir des centaines de colonnes, et beaucoup disent presque la même chose, comme la taille et l'envergure d'une personne."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Peut-on garder l'histoire, et supprimer la répétition ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Cherchez la direction dans laquelle les données s'étalent le plus."
+  },
+  {
+   "id": "s2.c4",
+   "text": "C'est la première composante principale."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Projetez chaque point sur cette droite, et un nombre remplace deux."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Ici, elle conserve 96 % de la variation."
+  },
+  {
+   "id": "s4.c7",
+   "text": "La deuxième composante est à angle droit de la première, et capte ce qui reste."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Ensemble, elles décrivent entièrement les données, simplement sous un meilleur angle."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Prenons maintenant des images de chiffres manuscrits : 8 pixels sur 8, soit 64 colonnes."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Les premières composantes portent l'essentiel de l'information."
+  },
+  {
+   "id": "s5.c11",
+   "text": "Ici, 10 composantes en conservent 74 %."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Réduisez à deux composantes, et vous pouvez enfin les voir, et repérer des groupes."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Comme le K-means, l'ACP est sensible aux unités. Les euros écrasent les pourcentages."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Standardisez d'abord vos variables."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Le revers : chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Et l'ACP ne trouve que des tendances en ligne droite."
+  },
+  {
+   "id": "s9.c17",
+   "text": "En résumé : trouvez les directions de plus grande dispersion, gardez les premières, et mettez d'abord à l'échelle."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

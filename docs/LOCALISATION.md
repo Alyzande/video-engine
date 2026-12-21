@@ -7,7 +7,8 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 - **Same topic and visuals.** The maths and data are shared; only text and narration change.
 - **Localised setting.** Use the local currency (€ for German and French) and local regulations and institutions (for German: DSGVO, BaFin, the AGG and so on) in place of UK ones. Videos built on UK law need their legal scenes rewritten for the local rules, not just translated.
 - **Money amounts.** French and German use euros with the same figures as the English pounds (realistic for rents and prices). Russian uses roubles with **rescaled** figures (agreed for the whole series): a Russian copy of the data, with every money amount multiplied (×100 for rents), so the maths is exactly the English fit rescaled. Russian shows whole roubles where English shows pence.
-- **Batches.** Localisation goes batch by batch: a few videos at a time, each in all three languages.
+- **Batches.** Localisation goes batch by batch: a few videos at a time, each in all three languages. Batch L1 = videos 2–4, batch L2 = videos 5–7.
+- **No references to other videos.** Where an English line points to another video ("…in another video"), the translation leaves that out.
 - **German address form: "du".** It fits LinkedIn.
 - **German voice:** Gemini TTS `de-de-tutor-8` (female, medium pitch, warm; the closest match to the English `en-gb-tutor-13`). Alternatives auditioned: `de-de-tutor-2`, `de-de-tutor-10`, `de-de-tutor-9`, `de-de-storyteller-1` (`out/audition/de-voices.mp3`).
 - **French address form: "vous"** (polite, and it also works as the plural for a LinkedIn audience; German keeps "du"). French spacing: a non-breaking space before : ; ? !
@@ -34,6 +35,8 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 - Money values the lesson file used to hard-code (axis ticks, read-off rounding) come from the data instead (`$data:<topic>.ticks.y`), so they rescale too.
 - A cue variable or Metric can take `formatByLang: { "ru": "int" }` to show whole roubles.
 - Russian tick labels show the number only (the axis title carries ₽), as "200 000 ₽" is too wide for the chart margin.
+- Currency signs around figures can come from the strings too: the data-leakage table and dot plot take `prefix`/`suffix` from `cur.prefix`/`cur.suffix` (£ before in English, " €" or " ₽" after in the others), and the table's bar starts after the widest amount.
+- Where only a label names the currency and no amounts are shown (the PCA scaling bars), the label is translated and the data is left as it is.
 
 ## Known limits
 

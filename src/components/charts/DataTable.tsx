@@ -42,15 +42,24 @@ export const DataTable: React.FC<{
   yesNo: readonly [string, string];
   pileLabels: readonly string[];
   lang?: string;
+  /** Currency around the spend figures (e.g. "£" / "" or "" / " €"). */
+  prefix?: string;
+  suffix?: string;
+  /** Spend that fills the bar (scales with the currency's amounts). */
+  spendMax?: number;
 }> = ({
   width, height, rows, assign, prevAssign = null, assignT = 1, reveal = 1, colourT = 0, pileT = 0, lockT = 0, dripT = 0, contamT = 0,
-  column = null, columnT = 0, headers, planNames, yesNo, pileLabels, lang = "en",
+  column = null, columnT = 0, headers, planNames, yesNo, pileLabels, lang = "en", prefix = "£", suffix = "", spendMax = 90,
 }) => {
   const n = assign.length;
   const prev = prevAssign ?? assign;
   const month = new Intl.DateTimeFormat(lang, { month: "short", year: "numeric", timeZone: "UTC" });
-  const fmtMonth = (s: string) => month.format(Date.UTC(Number(s.slice(0, 4)), Number(s.slice(5, 7)) - 1, 1));
+  // Russian adds " г." (year) after the year: dropped, to fit the column.
+  const fmtMonth = (s: string) => month.format(Date.UTC(Number(s.slice(0, 4)), Number(s.slice(5, 7)) - 1, 1)).replace(/\s*г\.$/, "");
   const fs = type.minimum;
+  const money = (v: number) => `${prefix}${v}${suffix}`;
+  // The bar starts after the widest spend label (monospace: about 0.6 em a character).
+  const barX = Math.max(74, Math.ceil(Math.max(...rows.spend.map((v) => money(v).length)) * fs * 0.6) + 14);
 
   // Table geometry.
   const side = 22;
@@ -140,7 +149,7 @@ export const DataTable: React.FC<{
         let fillC = mixColour(NEUTRAL, sc, tint);
         if (assign[i] === 0 && contam > 0) fillC = mixColour(fillC, SPLIT_COLOUR[2], contam * 0.55);
         const cy = r.y + r.h / 2 + fs * 0.35;
-        const spendW = ((colX.spend[1] - colX.spend[0] - 78) * rows.spend[i]) / 90;
+        const spendW = ((colX.spend[1] - colX.spend[0] - barX - 4) * rows.spend[i]) / spendMax;
         return (
           <g key={i} opacity={t}>
             <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={8} fill={withAlpha(fillC, 0.1 + 0.25 * pt)} stroke={withAlpha(fillC, 0.35 + 0.4 * tint)} strokeWidth={2} />
@@ -150,8 +159,8 @@ export const DataTable: React.FC<{
                 <text x={colX.signup[0] + 10} y={cy} fill={colours.text.primary} opacity={colHi("signup")}>{fmtMonth(rows.signup[i])}</text>
                 <text x={colX.plan[0] + 4} y={cy} fill={colours.text.warm} opacity={colHi("plan")}>{planNames[rows.plan[i]]}</text>
                 <g opacity={colHi("spend")}>
-                  <rect x={colX.spend[0] + 74} y={r.y + r.h * 0.3} width={spendW} height={r.h * 0.4} rx={4} fill={withAlpha(series[2].colour, 0.7)} />
-                  <text x={colX.spend[0] + 4} y={cy} fill={colours.text.warm}>£{rows.spend[i]}</text>
+                  <rect x={colX.spend[0] + barX} y={r.y + r.h * 0.3} width={spendW} height={r.h * 0.4} rx={4} fill={withAlpha(series[2].colour, 0.7)} />
+                  <text x={colX.spend[0] + 4} y={cy} fill={colours.text.warm}>{money(rows.spend[i])}</text>
                 </g>
                 <text x={colX.closed[0] + 4} y={cy} fill={rows.closed[i] ? series[1].colour : colours.text.muted} fontWeight={rows.closed[i] ? 700 : 400} opacity={colHi("closed")}>
                   {rows.closed[i] ? fmtMonth(rows.closed[i]!) : "—"}

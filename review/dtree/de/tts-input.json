@@ -1,0 +1,83 @@
+{
+ "lesson": "ml.supervised.dtree",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 120 Paketlieferungen. Manche kamen pünktlich, manche verspätet."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Finden wir einfache Regeln, die sie unterscheiden?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Ein Entscheidungsbaum stellt immer nur eine Ja-oder-Nein-Frage."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Er probiert jede mögliche Teilung und behält die, die die Gruppen am besten trennt."
+  },
+  {
+   "id": "s3.c5",
+   "text": "„Am besten“ heißt: Die Gruppen auf beiden Seiten sind so rein wie möglich."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Ein gängiges Maß ist die Gini-Unreinheit: Null heißt nur eine Farbe."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Dann wiederholt er das auf jeder Seite mit einer neuen Frage."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Jede Antwort fügt einen Ast hinzu, und das Diagramm wird zu lauter Rechtecken."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Für eine Vorhersage folgst du den Fragen von oben."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Mehr als 30,3 Kilometer und mehr als 35 Stopps? Wahrscheinlich verspätet."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Teilst du immer weiter, kann der Baum für jede einzelne Lieferung ein eigenes Kästchen schneiden."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Auf seinen Trainingsdaten erreicht er 100 Prozent, auf neuen Lieferungen nur 78 %."
+  },
+  {
+   "id": "s6.c13",
+   "text": "Das ist Overfitting: Er hat das Rauschen auswendig gelernt."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Begrenz die Tiefe, oder verlang eine Mindestzahl an Lieferungen pro Blatt."
+  },
+  {
+   "id": "s7.c15",
+   "text": "Hier funktioniert eine Tiefe von 2 auf neuen Daten am besten."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Bäume sind leicht zu erklären und brauchen keine Skalierung der Merkmale."
+  },
+  {
+   "id": "s8.c17",
+   "text": "Aber ein einzelner Baum ist instabil: Kleine Änderungen an den Daten können ihn stark verändern. Random Forests lösen das."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Kurz gesagt: Stell die Frage, die die Gruppen am besten trennt, wiederhol das, und hör auf, bevor er auswendig lernt."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}
