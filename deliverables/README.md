@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 58 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55, 57 and 58 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 59 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–59 awaiting review) · French, German, Russian: not started (after all English videos). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -72,3 +72,4 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 56 | UK GDPR and data protection for ML | ✅ [56/en](56/en) (approved) | | | |
 | 57 | Banking: card fraud detection | 🟡 [57/en](57/en) (awaiting review) | | | |
 | 58 | Wholesale: which customers are about to stop ordering | 🟡 [58/en](58/en) (awaiting review) | | | |
+| 59 | Fashion retail: store demand forecasting | 🟡 [59/en](59/en) (awaiting review) | | | |

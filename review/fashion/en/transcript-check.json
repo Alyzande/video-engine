@@ -1,0 +1,56 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "A fashion retailer with sixty stores is launching a new range. Before the season starts, it must decide how many of each item, in each size, to send to each store. Send too few and customers leave empty-handed. Send too many and the rest ends up marked down.",
+  "heard": "A fashion retailer with 60 stores is launching a new range. Before the season starts, it must decide how many of each item, in each size, to send to each store. Send too few, and customers leave empty-handed. Send too many, and the rest ends up marked down.",
+  "issues": []
+ },
+ {
+  "id": "s2.c2",
+  "script": "First, a trap in the data. Sales aren't demand. When a store sells out on Thursday, Friday's sales are zero, but customers still wanted it. Treating those days as real zeros teaches the model to send less next time. Here, the raw sales under-count demand by twenty-eight percent.",
+  "heard": "First, a trap in the data: sales aren't demand. When a store sells out on Thursday, Friday sales are zero, but customers still wanted it. Treating those days as real zeros teaches the model to send less next time. Here, the raw sales undercount demand by 28%.",
+  "issues": []
+ },
+ {
+  "id": "s3.c3",
+  "script": "New items have no sales history at all. So describe each one by its features, like category, price, colour and fabric weight, and learn from similar items in past seasons. Each store gets features too: its size, its location, and how well it sold that category before.",
+  "heard": "New items have no sales history at all, so describe each one by its features, like category, price, color, and fabric weight, and learn from similar items in past seasons. Each store gets features, too: its size, its location, and how well it's sold that category before.",
+  "issues": []
+ },
+ {
+  "id": "s4.c4",
+  "script": "A gradient-boosted model, trained on past seasons and tested on the most recent one, predicts each item's demand in each store. Against a simple rule, sell as much as last year's most similar item, the average error falls from thirteen point three to ten point four units per store.",
+  "heard": "A gradient boosted model, trained on past seasons and tested on the most recent one, predicts each item's demand in each store. Against a simple rule, sell as much as last year's most similar item, the average error falls from 13.3 to 10.4 units per store.",
+  "issues": []
+ },
+ {
+  "id": "s5.c5",
+  "script": "The forecast is a range, not one number, and the costs aren't equal. A lost sale costs about fifty pounds in margin; a leftover coat loses about fifteen pounds when it's marked down. So send more than the middle of the range: here, enough to cover demand eighty percent of the time. That cuts the total cost by nine percent, compared with sending the forecast itself.",
+  "heard": "The forecast is a range, not one number, and the costs aren't equal. A lost sale costs about £50 in margin, a leftover coat loses about £15 when it's marked down. So, send more than the middle of the range. Here, enough to cover demand 80% of the time, that cuts the total cost by 9% compared with sending the forecast itself.",
+  "issues": []
+ },
+ {
+  "id": "s6.c6",
+  "script": "Early sales are the best signal of all. So keep some stock back in the warehouse, and after the first two weeks, send it to the stores where the item is selling fastest. Holding back thirty percent at launch means twenty-seven percent fewer lost sales, and six percent less stock left over.",
+  "heard": "Early sales are the best signal of all. So keep some stock back in the warehouse, and after the first two weeks, send it to the stores where the item is selling fastest. Holding back 30% at launch means 27% fewer lost sales and 6% less stock left over.",
+  "issues": []
+ },
+ {
+  "id": "s7.c7",
+  "script": "Watch out: weather and trends can change a season quickly, so update the forecast as sales come in. Past promotions inflate history, so mark them in the data. And one item in one store is very noisy: check accuracy for whole regions and ranges too.",
+  "heard": "Watch out. Weather and trends can change a season quickly, so update the forecast as sales come in. Past promotions inflate history, so mark them in the data. And one item in one store is very noisy. Check accuracy for whole regions and ranges, too.",
+  "issues": []
+ },
+ {
+  "id": "s8.c8",
+  "script": "Recap: remember that sales aren't demand. Describe new items by their features, forecast a range, and send what balances the cost of running out against marking down. Hold some back, and let early sales guide the rest.",
+  "heard": "Recap. Remember that sales aren't demand. Describe new items by their features. Forecast a range, and send what balances the cost of running out against marking down. Hold some back, and let early sales guide the rest.",
+  "issues": []
+ },
+ {
+  "id": "s8.c9",
+  "script": "Follow for more machine learning, visualised.",
+  "heard": "Follow for more machine learning visualized",
+  "issues": []
+ }
+]

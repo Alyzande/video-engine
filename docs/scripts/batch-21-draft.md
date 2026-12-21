@@ -125,6 +125,7 @@ Sectors, as planned in the curriculum:
 3. Credit scoring group: women and men, as drafted.
 4. Credit scoring legal wording: name the Equality Act 2010 (scene 6) and the FCA's Consumer Duty (scene 7).
 5. Fashion cost scene: words only, no formula.
+6. Fashion (built): the item is a coat throughout, to match the on-screen example (the draft had a jacket in scenes 1 and 5). Scene 5 compares with "sending the forecast itself" rather than "the average". Scene 6 gives both results of holding stock back: 27% fewer lost sales and 6% less left over (the draft gave only the leftover cut).
 
 ## Original questions
 

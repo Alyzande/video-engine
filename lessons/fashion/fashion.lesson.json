@@ -20,8 +20,8 @@
   },
   "references": [
     {
-      "title": "Caro & Gallien, Clearance Pricing Optimization for a Fast-Fashion Retailer (Operations Research, 2012)",
-      "url": "https://doi.org/10.1287/opre.1120.1102"
+      "title": "Caro & Gallien, Inventory Management of a Fast-Fashion Retail Network (Operations Research, 2010)",
+      "url": "https://doi.org/10.1287/opre.1090.0698"
     },
     {
       "title": "Hyndman & Athanasopoulos, Forecasting: Principles and Practice (3rd ed.), Chapter 5: evaluating forecast accuracy",
@@ -91,7 +91,7 @@
         {
           "target": "p",
           "at": "s1.c1",
-          "offset": 7.0,
+          "offset": 10.0,
           "dur": 1.0,
           "tween": {
             "sizesT": 1
@@ -100,7 +100,7 @@
         {
           "target": "p",
           "at": "s1.c1",
-          "offset": 11.0,
+          "offset": 12.0,
           "dur": 2.5,
           "ease": "linear",
           "tween": {
@@ -163,7 +163,7 @@
         {
           "target": "s",
           "at": "s2.c2",
-          "offset": 7.0,
+          "offset": 8.0,
           "dur": 2.0,
           "ease": "linear",
           "tween": {
@@ -173,7 +173,7 @@
         {
           "target": "s",
           "at": "s2.c2",
-          "offset": 14.0,
+          "offset": 15.2,
           "dur": 1.0,
           "tween": {
             "underT": 1
@@ -233,7 +233,7 @@
         {
           "target": "n",
           "at": "s3.c3",
-          "offset": 7.0,
+          "offset": 8.0,
           "dur": 2.0,
           "ease": "linear",
           "tween": {
@@ -243,7 +243,7 @@
         {
           "target": "n",
           "at": "s3.c3",
-          "offset": 11.0,
+          "offset": 12.0,
           "dur": 3.0,
           "ease": "linear",
           "tween": {
@@ -301,8 +301,8 @@
         {
           "target": "e",
           "at": "s4.c4",
-          "offset": 0.3,
-          "dur": 12.0,
+          "offset": 9.6,
+          "dur": 5.0,
           "ease": "linear",
           "tween": {
             "barsT": 1
@@ -381,7 +381,7 @@
         {
           "target": "r",
           "at": "s5.c5",
-          "offset": 6.0,
+          "offset": 6.3,
           "dur": 1.5,
           "ease": "linear",
           "tween": {
@@ -391,7 +391,7 @@
         {
           "target": "r",
           "at": "s5.c5",
-          "offset": 12.0,
+          "offset": 12.5,
           "dur": 1.0,
           "tween": {
             "sendT": 1
@@ -400,7 +400,7 @@
         {
           "target": "r",
           "at": "s5.c5",
-          "offset": 15.0,
+          "offset": 18.0,
           "dur": 1.0,
           "tween": {
             "saveT": 1
@@ -466,7 +466,7 @@
         {
           "target": "h",
           "at": "s6.c6",
-          "offset": 0.3,
+          "offset": 3.0,
           "dur": 1.0,
           "tween": {
             "flowT": 1
@@ -475,7 +475,7 @@
         {
           "target": "h",
           "at": "s6.c6",
-          "offset": 7.0,
+          "offset": 14.0,
           "dur": 3.0,
           "ease": "linear",
           "tween": {
@@ -532,7 +532,7 @@
         {
           "target": "t",
           "at": "s7.c7",
-          "offset": 5.5,
+          "offset": 7.0,
           "dur": 1.0,
           "tween": {
             "t2": 1
@@ -541,7 +541,7 @@
         {
           "target": "t",
           "at": "s7.c7",
-          "offset": 10.0,
+          "offset": 11.4,
           "dur": 1.0,
           "tween": {
             "t3": 1

@@ -211,9 +211,9 @@ def build(config: dict = CONFIG) -> dict:
 
     # an example for scene 2: a store-item that sold out early in a past season
     s1 = seasons[1]
-    cand = np.argwhere((s1["out"] >= 17) & (s1["out"] <= 31) & (s1["out"] % 7 == 3) & (s1["stock"] >= 30))  # day 0 is a Monday
+    cand = np.argwhere((s1["out"] >= 17) & (s1["out"] <= 26) & (s1["out"] % 7 == 3) & (s1["stock"] >= 30))  # day 0 is a Monday
     ei, ej = cand[0]
-    ex_days = 35
+    ex_days = 42
     example = {"sales": s1["sales"][ei, ej, :ex_days], "demand": s1["demand"][ei, ej, :ex_days],
                "expected": s1["mu"][ei, ej] * prof[:ex_days],
                "outDay": int(s1["out"][ei, ej]), "stock": int(s1["stock"][ei, ej])}

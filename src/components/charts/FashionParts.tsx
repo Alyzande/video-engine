@@ -15,7 +15,7 @@ const plain = { fontFamily: fonts.mono, fontSize: fs } as const;
 const FRAME = "rgba(230,246,245,0.45)";
 const GRID = "rgba(230,246,245,0.14)";
 const MUTED = "rgba(230,246,245,0.6)";
-const REGION = [AQUA, CORAL, DUSK, PEACH, LIME, "rgba(230,246,245,0.8)"];
+const REGION = [AQUA, CORAL, DUSK, PEACH, LIME, "#E6F6F5"];
 
 const fill = (s: string, vars: Record<string, string>) => s.replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? `{${k}}`);
 const int = (v: number, lang: string) => formatNumber(v, "int", lang);
@@ -88,21 +88,21 @@ export const ChainStores: React.FC<{
 export const SoldOut: React.FC<{
   width: number;
   lang: string;
-  example: { sales: number[]; expected: number[]; outDay: number; stock: number };
+  example: { sales: number[]; demand: number[]; outDay: number; stock: number };
   underCount: number;
   labels: { title: string; axis: string; sales: string; demand: string; out: string; under: string };
   barsT?: number;
   demandT?: number;
   underT?: number;
 }> = ({ width, lang, example, underCount, labels, barsT = 1, demandT = 0, underT = 0 }) => {
-  const { sales, expected, outDay } = example;
+  const { sales, demand, outDay } = example;
   const n = sales.length, L = 70, R = width - 40, B = 420, T = 130;
   const maxY = 5;
   const bw = (R - L) / n;
   const sy = (v: number) => B - (v / maxY) * (B - T);
   const shown = Math.ceil(clamp01(barsT) * n);
-  const after = expected.map((v, i) => [L + bw * (i + 0.5), sy(v)] as const).slice(outDay);
-  const k = Math.max(2, Math.ceil(clamp01(demandT) * after.length));
+  const lost = demand.map((v, i) => (i > outDay ? v : 0));
+  const k = Math.ceil(clamp01(demandT) * (n - outDay - 1));
   const ox = L + bw * (outDay + 1);
   return (
     <svg width={width} height={720} style={{ position: "absolute", inset: 0 }}>
@@ -126,8 +126,10 @@ export const SoldOut: React.FC<{
         <text x={ox - 10} y={T - 18} textAnchor="end" {...mono} fontSize={fs - 2} fill={CORAL}>{labels.out}</text>
       </g>
       <g opacity={clamp01(demandT * 3)}>
-        <polyline points={after.slice(0, k).map(([x, y]) => `${x},${y}`).join(" ")} fill="none" stroke={PEACH} strokeWidth={4} strokeDasharray="10 8" />
-        <text x={R} y={sy(2.6)} textAnchor="end" {...mono} fontSize={fs - 2} fill={PEACH}>{labels.demand}</text>
+        {lost.map((v, i) => (i > outDay && i <= outDay + k && v > 0 ? (
+          <rect key={i} x={L + bw * i + 3} y={sy(v)} width={bw - 6} height={B - sy(v)} fill={withAlpha(PEACH, 0.12)} stroke={PEACH} strokeWidth={2} strokeDasharray="5 4" />
+        ) : null))}
+        <text x={R} y={sy(4.6)} textAnchor="end" {...mono} fontSize={fs - 2} fill={PEACH}>{labels.demand}</text>
       </g>
       <text x={L} y={T - 18} {...plain} fontSize={fs - 3} fill={AQUA}>{labels.sales}</text>
       <g opacity={clamp01(underT * 2)}>
@@ -294,8 +296,10 @@ export const HoldStock: React.FC<{
     <svg width={width} height={720} style={{ position: "absolute", inset: 0 }}>
       <Title width={width} text={labels.title} />
       <g opacity={clamp01(flowT * 2)}>
-        <rect x={40} y={74} width={width - 80} height={72} rx={10} fill={withAlpha(PEACH, 0.08)} stroke={PEACH} />
-        <text x={width / 2} y={119} textAnchor="middle" {...mono} fontSize={fs - 2} fill={PEACH}>{fill(labels.flow, { v: pct0(holdBack, lang) })}</text>
+        <rect x={40} y={70} width={width - 80} height={90} rx={10} fill={withAlpha(PEACH, 0.08)} stroke={PEACH} />
+        {wrap(fill(labels.flow, { v: pct0(holdBack, lang) }), 42).map((l, j, a) => (
+          <text key={j} x={width / 2} y={115 - ((a.length - 1) * 30) / 2 + 9 + j * 30} textAnchor="middle" {...mono} fontSize={fs - 2} fill={PEACH}>{l}</text>
+        ))}
       </g>
       {groups.map(([h, a, b, cut, c], g) => {
         const maxV = Math.max(a, b);
