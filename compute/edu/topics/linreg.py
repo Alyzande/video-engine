@@ -38,12 +38,18 @@ def sse(x, y, slope, intercept) -> float:
     return float((r ** 2).sum())
 
 
+# Language variants with a different currency: every money amount is multiplied by "money"
+# (the same random draws, so the fit is exactly the English one rescaled; R² is unchanged).
+VARIANTS = {"ru": {"config": {**CONFIG, "money": 100.0, "currency": "₽"}}}
+
+
 def build(config: dict = CONFIG) -> dict:
+    m = config.get("money", 1.0)
     rng = np.random.default_rng(config["seed"])
     f = config["flats"]
     x = np.sort(rng.uniform(*f["areaRange"], f["n"]))
-    y = f["baseRent"] + f["perM2"] * x + rng.normal(0, f["noiseSd"], f["n"])
-    x, y = np.round(x, 1), np.round(y / 5) * 5  # whole m² tenths, rents to the nearest £5
+    y = m * (f["baseRent"] + f["perM2"] * x + rng.normal(0, f["noiseSd"], f["n"]))
+    x, y = np.round(x, 1), np.round(y / (5 * m)) * (5 * m)  # whole m² tenths, rents to the nearest £5
 
     slope, intercept = ols(x, y)
     fitted = intercept + slope * x
@@ -55,10 +61,10 @@ def build(config: dict = CONFIG) -> dict:
     xm, ym = float(x.mean()), float(y.mean())
     search = []
     for off in config["searchOffsets"]:
-        b = slope + off
+        b = slope + off * m
         a = ym - b * xm
         search.append({"slope": b, "intercept": a, "sse": sse(x, y, b, a)})
-    grid = np.linspace(slope - 9, slope + 9, 61)
+    grid = np.linspace(slope - 9 * m, slope + 9 * m, 61)
     sse_curve = [[float(b), sse(x, y, b, ym - b * xm)] for b in grid]
 
     x_new = config["predictAt"]
@@ -66,7 +72,7 @@ def build(config: dict = CONFIG) -> dict:
 
     # Limitations: one outlier; a curved pattern; extrapolation.
     o = config["outlier"]
-    xo, yo = np.append(x, o["area"]), np.append(y, o["rent"])
+    xo, yo = np.append(x, o["area"]), np.append(y, o["rent"] * m)
     so, io = ols(xo, yo)
     c = config["curve"]
     rng2 = np.random.default_rng(config["seed"] + 1)
@@ -75,11 +81,11 @@ def build(config: dict = CONFIG) -> dict:
     sc, ic = ols(xc, yc)
     x_far = config["extrapolateTo"]
 
-    domain = {"x": [20.0, 120.0], "y": nice_domain(y, pad=0.1, step=250.0)}
+    domain = {"x": [20.0, 120.0], "y": nice_domain(y, pad=0.1, step=250.0 * m)}
     return {
         "provenance": provenance(),
         "config": config,
-        "units": {"x": "m²", "y": "£ per month"},
+        "units": {"x": "m²", "y": f"{config.get('currency', '£')} per month"},
         "points": np.column_stack([x, y]),
         "n": int(len(x)),
         "domain": domain,
@@ -94,13 +100,15 @@ def build(config: dict = CONFIG) -> dict:
         },
         "search": search,
         "sseCurve": sse_curve,
-        "predict": {"x": x_new, "y": y_new, "yRounded": round(y_new / 10) * 10},
+        # Axis ticks and read-off rounding in the data's currency (the lesson refers to these).
+        "ticks": {"y": [1000.0 * m, 1500.0 * m, 2000.0 * m], "yCoarse": [1000.0 * m, 2000.0 * m], "yRound": 10 * m},
+        "predict": {"x": x_new, "y": y_new, "yRounded": int(round(y_new / (10 * m)) * (10 * m))},
         "limits": {
-            "outlier": {"point": [o["area"], o["rent"]], "points": np.column_stack([xo, yo]),
-                        "domain": {"x": domain["x"], "y": nice_domain(yo, pad=0.1, step=250.0)}, "slope": so, "intercept": io, "slopeChange": so - slope},
+            "outlier": {"point": [o["area"], o["rent"] * m], "points": np.column_stack([xo, yo]),
+                        "domain": {"x": domain["x"], "y": nice_domain(yo, pad=0.1, step=250.0 * m)}, "slope": so, "intercept": io, "slopeChange": so - slope},
             "curve": {"points": np.column_stack([xc, yc]), "slope": sc, "intercept": ic,
                       "domain": {"x": nice_domain(xc, step=1.0), "y": nice_domain(yc, step=1.0)}},
             "extrapolate": {"x": x_far, "y": intercept + slope * x_far, "dataMaxX": float(x.max()),
-                            "domain": {"x": [0.0, 260.0], "y": [0.0, 4500.0]}},
+                            "domain": {"x": [0.0, 260.0], "y": [0.0, 4500.0 * m]}},
         },
     }

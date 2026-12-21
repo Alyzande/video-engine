@@ -1,0 +1,87 @@
+{
+ "lesson": "ml.supervised.linreg",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici 40 appartements. Plus ils sont grands, plus le loyer est élevé."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Mais de combien, pour chaque mètre carré en plus ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "La régression linéaire trace la droite qui suit le mieux les données."
+  },
+  {
+   "id": "s2.c4",
+   "text": "La droite a deux nombres : son point de départ, l'ordonnée à l'origine, et sa raideur, la pente."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Aucune droite ne passe par tous les points."
+  },
+  {
+   "id": "s3.c6",
+   "text": "L'écart entre un point et la droite est son erreur, appelée résidu."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Élevez chaque erreur au carré, pour que les grands écarts comptent bien plus que les petits, puis additionnez-les."
+  },
+  {
+   "id": "s4.c8",
+   "text": "La meilleure droite est celle qui a le plus petit total. Ce sont les moindres carrés."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Inclinez trop la droite, dans un sens ou dans l'autre, et le total grandit."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Avec la meilleure droite, le total est le plus petit possible."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Ici, la pente est de 14,84 euros par mètre carré."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Chaque mètre carré en plus ajoute donc environ 15 euros par mois."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Pour prédire, lisez la droite : un appartement de 75 mètres carrés devrait se louer environ 1 540 euros."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Le R carré indique quelle part de la variation la droite explique."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Ici, 87 % : la surface explique l'essentiel des écarts de loyer, mais pas tout."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Attention : un seul point extrême peut tirer la droite."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Une droite ne peut pas suivre une courbe."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Et les prédictions loin de vos données sont des paris."
+  },
+  {
+   "id": "s10.c19",
+   "text": "En résumé : ajustez la droite qui minimise les erreurs au carré, lisez la pente, vérifiez le R carré."
+  },
+  {
+   "id": "s10.c20",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Hier sind 40 Wohnungen. Größere Wohnungen kosten mehr Miete.",
+  "heard": "Hier sind 40 Wohnungen. Größere Wohnungen kosten mehr Miete.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Aber wie viel mehr, für jeden zusätzlichen Quadratmeter?",
+  "heard": "Aber wie viel mehr für jeden zusätzlichen Quadratmeter?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Die lineare Regression zeichnet die Gerade, die den Daten am besten folgt.",
+  "heard": "Die lineare Regression zeichnet die Gerade, die den Daten am besten folgt.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Die Gerade hat zwei Zahlen: wo sie beginnt, den Achsenabschnitt, und wie steil sie ansteigt, die Steigung.",
+  "heard": "Die Gerade hat zwei Zahlen, wo sie beginnt, den Achsenabschnitt, und wie steil sie ansteigt, die Steigung.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Keine Gerade geht durch jeden Punkt.",
+  "heard": "Keine Gerade geht durch jeden Punkt.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Der Abstand zwischen Punkt und Gerade ist sein Fehler, das Residuum.",
+  "heard": "Der Abstand zwischen Punkt und Gerade ist ein Fehler, das Residuum.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Quadriere jeden Fehler, damit große Abweichungen viel stärker zählen als kleine, und addiere sie.",
+  "heard": "Quadriere jeden Fehler, damit große Abweichungen viel stärker zählen als kleine, und addiere sie.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Die beste Gerade hat die kleinste Summe. Das ist die Methode der kleinsten Quadrate.",
+  "heard": "Die beste Gerade hat die kleinste Summe. Das ist die Methode der kleinsten Quadrate.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Kippst du die Gerade zu weit in eine Richtung, wächst die Summe.",
+  "heard": "Kippst du die Gerade zu weit in eine Richtung, wächst die Summe",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Bei der besten Geraden ist die Summe so klein wie möglich.",
+  "heard": "Bei der besten Geraden ist die Summe so klein wie möglich.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Hier beträgt die Steigung 14,84 Euro pro Quadratmeter.",
+  "heard": "Hier beträgt die Steigung 14,84 Euro pro Quadratmeter.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Jeder zusätzliche Quadratmeter kostet also etwa 15 Euro im Monat mehr.",
+  "heard": "Jeder zusätzliche Quadratmeter kostet also etwa 15 Euro im Monat mehr.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Für eine Vorhersage liest du die Gerade ab: Eine Wohnung mit 75 Quadratmetern sollte etwa 1.540 Euro Miete kosten.",
+  "heard": "Für eine Vorhersage liest du die Gerade ab. Eine Wohnung mit 75 m² sollte etwa 1540 € Miete kosten.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "R-Quadrat zeigt, wie viel der Streuung die Gerade erklärt.",
+  "heard": "R-Quadrat zeigt, wie viel der Streuung die Gerade erklärt.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Hier sind es 87 %: Die Fläche erklärt den Großteil der Mietunterschiede, aber nicht alles.",
+  "heard": "Hier sind es 87 %. Die Fläche erklärt den Großteil der Mietunterschiede, aber nicht alles.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Vorsicht: Ein einziger Extrempunkt kann die Gerade wegziehen.",
+  "heard": "Vorsicht! Ein einziger Extrempunkt kann die Gerade wegziehen,",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Eine Gerade kann keiner Kurve folgen.",
+  "heard": "Eine Gerade kann keiner Kurve folgen.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Und Vorhersagen weit außerhalb deiner Daten sind geraten.",
+  "heard": "Und Vorhersagen weit außerhalb deiner Daten sind geraten.",
+  "issues": []
+ },
+ {
+  "id": "s10.c19",
+  "script": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R-Quadrat.",
+  "heard": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an. Lies die Steigung ab, prüfe R-Quadrat.",
+  "issues": []
+ },
+ {
+  "id": "s10.c20",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert",
+  "issues": []
+ }
+]

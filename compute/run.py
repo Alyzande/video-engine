@@ -22,17 +22,21 @@ def main() -> int:
     ap.add_argument("--check", action="store_true")
     args = ap.parse_args()
     mod = importlib.import_module(f"edu.topics.{args.topic}")
-    payload = mod.build()
-    out = ROOT / "data" / "generated" / f"{args.topic}.json"
-    if args.check:
-        fresh = json.dumps(to_jsonable(payload), indent=1, ensure_ascii=False) + "\n"
-        if not out.exists() or out.read_text(encoding="utf-8") != fresh:
-            print(f"STALE: {out} differs from regenerated data. Run without --check.")
-            return 1
-        print(f"OK: {out} is up to date.")
-        return 0
-    write_json(out, payload)
-    print(f"wrote {out.relative_to(ROOT)}")
+    # The main data, then any language variants (e.g. Russian amounts in roubles): <topic>.<lang>.json
+    jobs = [(ROOT / "data" / "generated" / f"{args.topic}.json", {})]
+    for lang, kwargs in getattr(mod, "VARIANTS", {}).items():
+        jobs.append((ROOT / "data" / "generated" / f"{args.topic}.{lang}.json", kwargs))
+    for out, kwargs in jobs:
+        payload = mod.build(**kwargs)
+        if args.check:
+            fresh = json.dumps(to_jsonable(payload), indent=1, ensure_ascii=False) + "\n"
+            if not out.exists() or out.read_text(encoding="utf-8") != fresh:
+                print(f"STALE: {out} differs from regenerated data. Run without --check.")
+                return 1
+            print(f"OK: {out} is up to date.")
+            continue
+        write_json(out, payload)
+        print(f"wrote {out.relative_to(ROOT)}")
     return 0
 
 

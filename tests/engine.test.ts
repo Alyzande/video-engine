@@ -43,6 +43,17 @@ describe("linear regression readout", () => {
   });
 });
 
+describe("language data variants", () => {
+  it("Russian linear regression uses the rouble data and whole-rouble numbers", () => {
+    const en = loadFromDisk("linreg", "en");
+    const ru = loadFromDisk("linreg", "ru");
+    expect((ru.data.linreg as any).fit.slope).toBeCloseTo(100 * (en.data.linreg as any).fit.slope, 3);
+    const tl = buildTimeline(ru.lesson, ru.strings, ru.data, "ru", 30);
+    const c = tl.cues.find((c) => c.id === "s6.c11")!;
+    expect(c.say.replace(/\s/g, "")).toContain(String(Math.round((ru.data.linreg as any).fit.slope)));
+  });
+});
+
 describe("timeline", () => {
   const tl = buildTimeline(lesson, strings, data, "en", 30);
   it("scenes and cues are contiguous and increasing", () => {

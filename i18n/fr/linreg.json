@@ -1,0 +1,204 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Régression linéaire",
+ "lesson.titleHighlight": "Régression",
+ "category": "Apprentissage supervisé",
+ "thumb.title": "Comment une droite apprend des données",
+ "thumb.highlight": "droite",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer ce que signifient la pente et l'ordonnée à l'origine d'une droite ajustée.",
+ "obj.2": "Décrire les moindres carrés : la droite qui minimise la somme des résidus au carré.",
+ "obj.3": "Prédire avec une droite ajustée, lire le R², et repérer valeurs aberrantes, courbure et extrapolation.",
+ "stage.hook": "La question",
+ "stage.definition": "L'idée",
+ "stage.principle": "Moindres carrés",
+ "stage.mechanism": "Comment ça marche",
+ "stage.configuration": "Qualité de l'ajustement",
+ "stage.application": "Prédire",
+ "stage.limitations": "Limites",
+ "stage.summary": "Récapitulatif",
+ "hud.flats": "APPARTEMENTS",
+ "hud.total": "Σe²",
+ "hud.slope": "PENTE €/m²",
+ "hud.intercept": "ORIGINE €",
+ "axis.area": "Surface (m²)",
+ "axis.rent": "Loyer (€ par mois)",
+ "tick.yPrefix": "",
+ "tick.ySuffix": " €",
+ "unit.area": " m²",
+ "eq.rent": "loyer",
+ "eq.intercept": "origine",
+ "eq.slope": "pente",
+ "eq.area": "surface",
+ "eq.explained": "expliquée",
+ "eq.total": "totale",
+ "bar.total": "Variation totale du loyer",
+ "bar.explained": "Expliquée par la droite",
+ "s2.label": "L'idée",
+ "s2.title": "Ajuster une droite",
+ "s2.highlight": "droite",
+ "s3.label": "Erreurs",
+ "s3.title": "Chaque point rate un peu",
+ "s3.highlight": "rate",
+ "s4.label": "Moindres carrés",
+ "s4.title": "Élevez au carré, additionnez",
+ "s4.highlight": "au carré",
+ "s5.label": "Recherche",
+ "s5.title": "Trouvez le plus petit total",
+ "s5.highlight": "plus petit",
+ "s6.label": "La réponse",
+ "s6.title": "Pente et ordonnée à l'origine",
+ "s6.highlight": "Pente",
+ "s7.label": "Prédire",
+ "s7.title": "Lisez la droite",
+ "s7.highlight": "Lisez",
+ "s8.label": "Qualité de l'ajustement",
+ "s8.title": "L'ajustement est-il bon ?",
+ "s8.highlight": "bon",
+ "s9.label": "Limites",
+ "s9.title": "Quand la droite se trompe",
+ "s9.highlight": "se trompe",
+ "s9.outlier": "ABERRANT",
+ "s9.curve": "COURBE",
+ "s9.far": "TROP LOIN",
+ "s10.label": "Récapitulatif",
+ "s10.title": "La régression linéaire en bref",
+ "s10.highlight": "en bref",
+ "s10.i1": "Ajustez la droite qui minimise les erreurs au carré",
+ "s10.i2": "Pente : variation de y par unité de x",
+ "s10.i3": "Prédisez en lisant la droite",
+ "s10.i4": "Vérifiez le R², les valeurs aberrantes, les courbes et le domaine",
+ "s1.c1": {
+  "say": "Voici {n} appartements. Plus ils sont grands, plus le loyer est élevé.",
+  "emphasis": [
+   "plus le loyer est élevé"
+  ]
+ },
+ "s1.c2": {
+  "say": "Mais de combien, pour chaque mètre carré en plus ?",
+  "emphasis": [
+   "de combien"
+  ]
+ },
+ "s2.c3": {
+  "say": "La régression linéaire trace la droite qui suit le mieux les données.",
+  "emphasis": [
+   "droite"
+  ]
+ },
+ "s2.c4": {
+  "say": "La droite a deux nombres : son point de départ, l'ordonnée à l'origine, et sa raideur, la pente.",
+  "emphasis": [
+   "l'ordonnée à l'origine",
+   "la pente"
+  ]
+ },
+ "s3.c5": {
+  "say": "Aucune droite ne passe par tous les points.",
+  "emphasis": [
+   "tous les points"
+  ]
+ },
+ "s3.c6": {
+  "say": "L'écart entre un point et la droite est son erreur, appelée résidu.",
+  "emphasis": [
+   "résidu"
+  ]
+ },
+ "s4.c7": {
+  "say": "Élevez chaque erreur au carré, pour que les grands écarts comptent bien plus que les petits, puis additionnez-les.",
+  "emphasis": [
+   "au carré"
+  ]
+ },
+ "s4.c8": {
+  "say": "La meilleure droite est celle qui a le plus petit total. Ce sont les moindres carrés.",
+  "emphasis": [
+   "moindres carrés"
+  ]
+ },
+ "s5.c9": {
+  "say": "Inclinez trop la droite, dans un sens ou dans l'autre, et le total grandit.",
+  "emphasis": [
+   "grandit"
+  ]
+ },
+ "s5.c10": {
+  "say": "Avec la meilleure droite, le total est le plus petit possible.",
+  "emphasis": [
+   "le plus petit possible"
+  ]
+ },
+ "s6.c11": {
+  "say": "Ici, la pente est de {slope} euros par mètre carré.",
+  "caption": "Ici, la pente est de {slope} € par mètre carré.",
+  "emphasis": [
+   "pente"
+  ]
+ },
+ "s6.c12": {
+  "say": "Chaque mètre carré en plus ajoute donc environ {slope_int} euros par mois.",
+  "caption": "Chaque mètre carré en plus ajoute donc environ {slope_int} € par mois.",
+  "emphasis": [
+   "environ"
+  ]
+ },
+ "s7.c13": {
+  "say": "Pour prédire, lisez la droite : un appartement de {x_new} mètres carrés devrait se louer environ {y_new} euros.",
+  "caption": "Pour prédire, lisez la droite : un appartement de {x_new} m² devrait se louer environ {y_new} €.",
+  "emphasis": [
+   "prédire"
+  ]
+ },
+ "s8.c14": {
+  "say": "Le R carré indique quelle part de la variation la droite explique.",
+  "caption": "Le R² indique quelle part de la variation la droite explique.",
+  "emphasis": [
+   "R²"
+  ]
+ },
+ "s8.c15": {
+  "say": "Ici, {r2_percent} : la surface explique l'essentiel des écarts de loyer, mais pas tout.",
+  "emphasis": [
+   "pas tout"
+  ]
+ },
+ "s9.c16": {
+  "say": "Attention : un seul point extrême peut tirer la droite.",
+  "emphasis": [
+   "tirer"
+  ]
+ },
+ "s9.c17": {
+  "say": "Une droite ne peut pas suivre une courbe.",
+  "emphasis": [
+   "courbe"
+  ]
+ },
+ "s9.c18": {
+  "say": "Et les prédictions loin de vos données sont des paris.",
+  "emphasis": [
+   "paris"
+  ]
+ },
+ "s10.c19": {
+  "say": "En résumé : ajustez la droite qui minimise les erreurs au carré, lisez la pente, vérifiez le R carré.",
+  "caption": "En résumé : ajustez la droite qui minimise les erreurs au carré, lisez la pente, vérifiez le R².",
+  "emphasis": [
+   "erreurs au carré"
+  ]
+ },
+ "s10.c20": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "La régression linéaire, visualisée.\n\nL'idée est simple : tracer la droite qui suit le mieux les données. « Le mieux » a un sens précis : élever chaque erreur au carré, les additionner, et choisir la droite au plus petit total. Ce sont les moindres carrés.\n\nDans cet exemple, 40 appartements : chaque mètre carré en plus ajoute environ 15 € de loyer par mois, et la surface explique 87 % de la variation. Chaque chiffre de la vidéo vient d'un vrai ajustement, vérifié avec scikit-learn.\n\nTrois pièges à surveiller : les valeurs aberrantes qui tirent la droite, les relations courbes, et les prédictions loin de vos données.\n\n#MachineLearning #DataScience #RegressionLineaire #Statistiques #Formation"
+}

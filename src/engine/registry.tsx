@@ -410,7 +410,7 @@ export const REGISTRY: Record<string, Renderer> = {
       label={p.label}
       value={(() => {
         const v = metricValue(p);
-        return typeof v === "number" ? formatNumber(v, p.format ?? "fixed1", c.lang) : String(v ?? "");
+        return typeof v === "number" ? formatNumber(v, p.formatByLang?.[c.lang] ?? p.format ?? "fixed1", c.lang) : String(v ?? "");
       })()}
       colour={seriesColour(p.colour) ?? colours.text.warm}
     />

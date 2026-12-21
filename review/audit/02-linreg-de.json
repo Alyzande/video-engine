@@ -1,0 +1,7 @@
+{
+ "transcript": "Hier sind 40 Wohnungen. Größere Wohnungen kosten mehr Miete. Aber wie viel mehr, für jeden zusätzlichen Quadratmeter? Die lineare Regression zeichnet die Gerade, die den Daten am besten folgt. Die Gerade hat zwei Zahlen: wo sie beginnt, den Achsenabschnitt, und wie steil sie ansteigt, die Steigung. Keine Gerade geht durch jeden Punkt. Der Abstand zwischen Punkt und Gerade ist sein Fehler, das Residuum. Quadriere jeden Fehler, damit große Abweichungen viel stärker zählen als kleine, und addiere sie. Die beste Gerade hat die kleinste Summe. Das ist die Methode der kleinsten Quadrate. Kippst du die Gerade zu weit in eine Richtung, wächst die Summe. Bei der besten Geraden ist die Summe so klein wie möglich. Hier beträgt die Steigung 14,84 Euro pro Quadratmeter. Jeder zusätzliche Quadratmeter kostet also etwa 15 Euro im Monat mehr. Für eine Vorhersage liest du die Gerade ab: Eine Wohnung mit 75 Quadratmetern sollte etwa 1.540 Euro Miete kosten. R-Quadrat zeigt, wie viel der Streuung die Gerade erklärt. Hier sind es 87 %: Die Fläche erklärt den Großteil der Mietunterschiede, aber nicht alles. Vorsicht: Ein einziger Extrempunkt kann die Gerade wegziehen. Eine Gerade kann keiner Kurve folgen. Und Vorhersagen weit außerhalb deiner Daten sind geraten. Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R-Quadrat. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 2,
+ "lesson": "linreg",
+ "file": "deliverables/2/de/linear-regression-de.mp4"
+}

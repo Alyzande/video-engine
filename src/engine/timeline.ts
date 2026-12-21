@@ -105,7 +105,7 @@ export function cueTexts(lesson: Lesson, strings: Strings, data: DataBag, lang: 
       for (const [name, v] of Object.entries(cue.vars)) {
         const val = getPath(data, v.ref.replace(/^\$data:/, ""));
         if (typeof val !== "number") throw new RefError(`cue ${cue.id}: {${name}} → ${v.ref} is not a number`);
-        values[name] = formatNumber(val, v.format, lang);
+        values[name] = formatNumber(val, v.formatByLang?.[lang] ?? v.format, lang);
       }
       const say = fillPlaceholders(parsed.say, values, cue.id);
       const caption = fillPlaceholders(parsed.caption ?? parsed.say, values, cue.id);

@@ -34,8 +34,9 @@ export function loadLesson(lessonId: string, lang: string, audio?: AudioManifest
   if (!b) throw new Error(`Unknown lesson ${lessonId}`);
   const strings = b.strings[lang];
   if (!strings) throw new Error(`Lesson ${lessonId} has no "${lang}" language file`);
-  const timeline = buildTimeline(b.lesson, strings, b.data, lang, video.fps, audio);
-  return { ...b, strings, timeline };
+  const data = { ...b.data, ...(b.dataByLang?.[lang] ?? {}) };
+  const timeline = buildTimeline(b.lesson, strings, data, lang, video.fps, audio);
+  return { ...b, data, strings, timeline };
 }
 
 export const calculateLessonMetadata: CalculateMetadataFunction<LessonVideoProps> = async ({ props }) => {

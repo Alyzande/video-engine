@@ -1,0 +1,188 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Descente de gradient",
+ "lesson.titleHighlight": "Descente",
+ "category": "Optimisation",
+ "thumb.title": "Comment les modèles apprennent : en descendant",
+ "thumb.highlight": "en descendant",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer la surface de perte et le gradient comme la direction locale de plus forte hausse.",
+ "obj.2": "Suivre les pas de la descente de gradient et l'effet du taux d'apprentissage.",
+ "obj.3": "Expliquer pourquoi la mise à l'échelle et les mini-lots comptent en pratique.",
+ "stage.hook": "La question",
+ "stage.definition": "L'idée",
+ "stage.principle": "Le gradient",
+ "stage.mechanism": "Comment ça marche",
+ "stage.configuration": "Taux d'apprentissage",
+ "stage.application": "En pratique",
+ "stage.limitations": "Pièges",
+ "stage.summary": "Récapitulatif",
+ "hud.flats": "APPARTEMENTS",
+ "hud.step": "PAS",
+ "hud.slope": "PENTE €/m²",
+ "axis.area": "Surface (m²)",
+ "axis.rent": "Loyer (€ par mois)",
+ "tick.yPrefix": "",
+ "tick.ySuffix": " €",
+ "axis.slope": "Pente (€ par m²)",
+ "axis.error": "Erreur",
+ "axis.w": "Pente (surface standardisée)",
+ "axis.a": "Ordonnée à l'origine (€)",
+ "axis.wArea": "Poids de la surface",
+ "axis.wFloor": "Poids de l'étage",
+ "s2.label": "La courbe de perte",
+ "s2.title": "L'erreur forme une vallée",
+ "s2.highlight": "vallée",
+ "s3.label": "Le gradient",
+ "s3.title": "Sentez la pente",
+ "s3.highlight": "pente",
+ "s4.label": "Faire un pas",
+ "s4.title": "Descendez d'un pas",
+ "s4.highlight": "Descendez",
+ "s5.label": "Taux d'apprentissage",
+ "s5.title": "Quelle taille de pas ?",
+ "s5.highlight": "Quelle taille",
+ "s5.small": "TROP PETIT",
+ "s5.good": "BON",
+ "s5.large": "TROP GRAND",
+ "s6.label": "Deux paramètres",
+ "s6.title": "La vallée devient un bol",
+ "s6.highlight": "bol",
+ "s7.label": "Pièges",
+ "s7.title": "Mettez vos variables à l'échelle",
+ "s7.highlight": "à l'échelle",
+ "s7.unscaled": "BRUT",
+ "s7.scaled": "À L'ÉCHELLE",
+ "s8.label": "En pratique",
+ "s8.title": "Les mini-lots",
+ "s8.highlight": "mini-lots",
+ "s9.label": "Récapitulatif",
+ "s9.title": "La descente de gradient en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Mesurez le gradient : de quel côté ça descend",
+ "s9.i2": "Faites un pas à l'opposé, réglé par le taux d'apprentissage",
+ "s9.i3": "Répétez jusqu'à ce que les pas deviennent minuscules",
+ "s9.i4": "Mettez à l'échelle ; mini-lots pour les gros volumes",
+ "s1.c1": {
+  "say": "La régression linéaire a une formule pour la meilleure droite.",
+  "emphasis": [
+   "formule"
+  ]
+ },
+ "s1.c2": {
+  "say": "La plupart des modèles n'en ont pas. Alors comment apprennent-ils ?",
+  "emphasis": [
+   "comment apprennent-ils"
+  ]
+ },
+ "s2.c3": {
+  "say": "Tracez l'erreur pour chaque pente possible, et vous obtenez une vallée.",
+  "emphasis": [
+   "vallée"
+  ]
+ },
+ "s2.c4": {
+  "say": "La meilleure pente est tout en bas.",
+  "emphasis": [
+   "tout en bas"
+  ]
+ },
+ "s3.c5": {
+  "say": "Partez de n'importe où. Vous ne voyez pas toute la vallée, mais vous sentez de quel côté ça descend.",
+  "emphasis": [
+   "ça descend"
+  ]
+ },
+ "s3.c6": {
+  "say": "Cette inclinaison, c'est le gradient.",
+  "emphasis": [
+   "gradient"
+  ]
+ },
+ "s4.c7": {
+  "say": "Faites un pas vers le bas, proportionnel au gradient. Puis mesurez à nouveau.",
+  "emphasis": [
+   "un pas vers le bas"
+  ]
+ },
+ "s4.c8": {
+  "say": "Près du fond, le terrain s'aplatit, donc les pas raccourcissent d'eux-mêmes.",
+  "emphasis": [
+   "raccourcissent"
+  ]
+ },
+ "s5.c9": {
+  "say": "La taille du pas est fixée par le taux d'apprentissage.",
+  "emphasis": [
+   "taux d'apprentissage"
+  ]
+ },
+ "s5.c10": {
+  "say": "Trop petit, et c'est interminable. Trop grand, et ça dépasse le fond, voire s'envole.",
+  "emphasis": [
+   "dépasse"
+  ]
+ },
+ "s6.c11": {
+  "say": "Avec deux paramètres, la vallée devient un bol, et le chemin file vers le point le plus bas.",
+  "emphasis": [
+   "bol"
+  ]
+ },
+ "s6.c12": {
+  "say": "Après {steps} pas, sa pente est à {gap} euro par mètre carré près de la réponse exacte de la formule.",
+  "caption": "Après {steps} pas, sa pente est à {gap} € par m² près de la réponse exacte de la formule.",
+  "emphasis": [
+   "réponse exacte"
+  ]
+ },
+ "s7.c13": {
+  "say": "Si une variable se mesure en unités bien plus grandes que l'autre, le bol s'étire et le chemin zigzague.",
+  "emphasis": [
+   "zigzague"
+  ]
+ },
+ "s7.c14": {
+  "say": "Mettez vos variables à l'échelle, et il descend tout droit.",
+  "emphasis": [
+   "à l'échelle"
+  ]
+ },
+ "s8.c15": {
+  "say": "Avec des millions de lignes, les modèles estiment le gradient sur un petit lot aléatoire.",
+  "emphasis": [
+   "petit lot aléatoire"
+  ]
+ },
+ "s8.c16": {
+  "say": "Chaque pas est un peu bruité, mais bien moins coûteux.",
+  "emphasis": [
+   "moins coûteux"
+  ]
+ },
+ "s9.c17": {
+  "say": "En résumé : mesurez le gradient, descendez d'un pas, recommencez.",
+  "emphasis": [
+   "recommencez"
+  ]
+ },
+ "s9.c18": {
+  "say": "Choisissez le taux d'apprentissage avec soin, et mettez vos variables à l'échelle.",
+  "emphasis": [
+   "taux d'apprentissage"
+  ]
+ },
+ "s9.c19": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "La descente de gradient, visualisée.\n\nLa plupart des modèles n'ont pas de formule pour leurs meilleurs paramètres. Ils apprennent en descendant : mesurer le gradient, faire un pas à l'opposé, recommencer.\n\nLa vidéo reprend les 40 appartements de la régression linéaire : on voit la descente de gradient retrouver la réponse de la formule, à un centime par mètre carré près, en 32 pas.\n\nDeux leçons pratiques : le taux d'apprentissage décide si l'on rampe, si l'on converge ou si l'on s'envole, et des variables non mises à l'échelle étirent le bol, si bien que le chemin zigzague.\n\n#MachineLearning #DataScience #DescenteDeGradient #DeepLearning #Formation"
+}

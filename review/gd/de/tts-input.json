@@ -1,0 +1,83 @@
+{
+ "lesson": "ml.optimisation.gd",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Für die lineare Regression gibt es eine Formel für die beste Gerade."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Für die meisten Modelle nicht. Wie lernen sie also?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Trag den Fehler für jede mögliche Steigung auf, und du bekommst ein Tal."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Die beste Steigung liegt ganz unten."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Fang irgendwo an. Du siehst nicht das ganze Tal, aber du spürst, wo es bergab geht."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Diese Steilheit ist der Gradient."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Mach einen Schritt bergab, proportional zum Gradienten. Dann miss erneut."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Nahe dem Grund wird das Gelände flacher, also werden die Schritte von selbst kleiner."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Die Schrittweite bestimmt die Lernrate."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Zu klein, und es dauert ewig. Zu groß, und es schießt übers Ziel hinaus und kann davonfliegen."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Mit zwei Parametern wird aus dem Tal eine Schüssel, und der Pfad steuert auf den tiefsten Punkt zu."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Nach 32 Schritten liegt seine Steigung bis auf 0,01 Euro pro Quadratmeter an der exakten Antwort der Formel."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Wird ein Merkmal in viel größeren Einheiten gemessen als das andere, wird die Schüssel gestreckt, und der Pfad läuft im Zickzack."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Skaliere deine Merkmale, und er geht direkt nach unten."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Mini-Batch."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Jeder Schritt ist etwas verrauscht, aber viel günstiger."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Zusammengefasst: Gradienten messen, bergab gehen, wiederholen."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Wähle die Lernrate mit Bedacht, und skaliere deine Merkmale."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

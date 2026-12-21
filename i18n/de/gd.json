@@ -1,0 +1,188 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Gradientenabstieg",
+ "lesson.titleHighlight": "Gradientenabstieg",
+ "category": "Optimierung",
+ "thumb.title": "Wie Modelle lernen: bergab gehen",
+ "thumb.highlight": "bergab",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Die Verlustfläche erklären und den Gradienten als lokale Richtung des steilsten Anstiegs.",
+ "obj.2": "Die Schritte des Gradientenabstiegs und den Einfluss der Lernrate nachvollziehen.",
+ "obj.3": "Erklären, warum Skalierung und Mini-Batches in der Praxis wichtig sind.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Der Gradient",
+ "stage.mechanism": "So funktioniert's",
+ "stage.configuration": "Lernrate",
+ "stage.application": "In der Praxis",
+ "stage.limitations": "Fallstricke",
+ "stage.summary": "Zusammenfassung",
+ "hud.flats": "WOHNUNGEN",
+ "hud.step": "SCHRITT",
+ "hud.slope": "STEIGUNG €/m²",
+ "axis.area": "Wohnfläche (m²)",
+ "axis.rent": "Miete (€ pro Monat)",
+ "tick.yPrefix": "",
+ "tick.ySuffix": " €",
+ "axis.slope": "Steigung (€ pro m²)",
+ "axis.error": "Fehler",
+ "axis.w": "Steigung (skalierte Fläche)",
+ "axis.a": "Achsenabschnitt (€)",
+ "axis.wArea": "Gewicht Fläche",
+ "axis.wFloor": "Gewicht Stockwerk",
+ "s2.label": "Die Verlustkurve",
+ "s2.title": "Der Fehler bildet ein Tal",
+ "s2.highlight": "Tal",
+ "s3.label": "Der Gradient",
+ "s3.title": "Spür das Gefälle",
+ "s3.highlight": "Gefälle",
+ "s4.label": "Ein Schritt",
+ "s4.title": "Schritt bergab",
+ "s4.highlight": "bergab",
+ "s5.label": "Lernrate",
+ "s5.title": "Wie groß ist der Schritt?",
+ "s5.highlight": "Wie groß",
+ "s5.small": "ZU KLEIN",
+ "s5.good": "GUT",
+ "s5.large": "ZU GROSS",
+ "s6.label": "Zwei Parameter",
+ "s6.title": "Aus dem Tal wird eine Schüssel",
+ "s6.highlight": "Schüssel",
+ "s7.label": "Fallstricke",
+ "s7.title": "Skaliere deine Merkmale",
+ "s7.highlight": "Skaliere",
+ "s7.unscaled": "UNSKALIERT",
+ "s7.scaled": "SKALIERT",
+ "s8.label": "In der Praxis",
+ "s8.title": "Mini-Batches",
+ "s8.highlight": "Mini-Batches",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Gradientenabstieg kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Miss den Gradienten: Wo geht es bergab?",
+ "s9.i2": "Geh entgegen, skaliert mit der Lernrate",
+ "s9.i3": "Wiederhole, bis die Schritte winzig werden",
+ "s9.i4": "Skaliere Merkmale; Mini-Batches für große Daten",
+ "s1.c1": {
+  "say": "Für die lineare Regression gibt es eine Formel für die beste Gerade.",
+  "emphasis": [
+   "Formel"
+  ]
+ },
+ "s1.c2": {
+  "say": "Für die meisten Modelle nicht. Wie lernen sie also?",
+  "emphasis": [
+   "Wie lernen sie"
+  ]
+ },
+ "s2.c3": {
+  "say": "Trag den Fehler für jede mögliche Steigung auf, und du bekommst ein Tal.",
+  "emphasis": [
+   "Tal"
+  ]
+ },
+ "s2.c4": {
+  "say": "Die beste Steigung liegt ganz unten.",
+  "emphasis": [
+   "ganz unten"
+  ]
+ },
+ "s3.c5": {
+  "say": "Fang irgendwo an. Du siehst nicht das ganze Tal, aber du spürst, wo es bergab geht.",
+  "emphasis": [
+   "bergab"
+  ]
+ },
+ "s3.c6": {
+  "say": "Diese Steilheit ist der Gradient.",
+  "emphasis": [
+   "Gradient"
+  ]
+ },
+ "s4.c7": {
+  "say": "Mach einen Schritt bergab, proportional zum Gradienten. Dann miss erneut.",
+  "emphasis": [
+   "Schritt bergab"
+  ]
+ },
+ "s4.c8": {
+  "say": "Nahe dem Grund wird das Gelände flacher, also werden die Schritte von selbst kleiner.",
+  "emphasis": [
+   "kleiner"
+  ]
+ },
+ "s5.c9": {
+  "say": "Die Schrittweite bestimmt die Lernrate.",
+  "emphasis": [
+   "Lernrate"
+  ]
+ },
+ "s5.c10": {
+  "say": "Zu klein, und es dauert ewig. Zu groß, und es schießt übers Ziel hinaus und kann davonfliegen.",
+  "emphasis": [
+   "übers Ziel hinaus"
+  ]
+ },
+ "s6.c11": {
+  "say": "Mit zwei Parametern wird aus dem Tal eine Schüssel, und der Pfad steuert auf den tiefsten Punkt zu.",
+  "emphasis": [
+   "Schüssel"
+  ]
+ },
+ "s6.c12": {
+  "say": "Nach {steps} Schritten liegt seine Steigung bis auf {gap} Euro pro Quadratmeter an der exakten Antwort der Formel.",
+  "caption": "Nach {steps} Schritten liegt seine Steigung bis auf {gap} € pro m² an der exakten Antwort der Formel.",
+  "emphasis": [
+   "exakten Antwort"
+  ]
+ },
+ "s7.c13": {
+  "say": "Wird ein Merkmal in viel größeren Einheiten gemessen als das andere, wird die Schüssel gestreckt, und der Pfad läuft im Zickzack.",
+  "emphasis": [
+   "Zickzack"
+  ]
+ },
+ "s7.c14": {
+  "say": "Skaliere deine Merkmale, und er geht direkt nach unten.",
+  "emphasis": [
+   "Skaliere"
+  ]
+ },
+ "s8.c15": {
+  "say": "Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Mini-Batch.",
+  "emphasis": [
+   "kleinen Zufallsstapel"
+  ]
+ },
+ "s8.c16": {
+  "say": "Jeder Schritt ist etwas verrauscht, aber viel günstiger.",
+  "emphasis": [
+   "günstiger"
+  ]
+ },
+ "s9.c17": {
+  "say": "Zusammengefasst: Gradienten messen, bergab gehen, wiederholen.",
+  "emphasis": [
+   "wiederholen"
+  ]
+ },
+ "s9.c18": {
+  "say": "Wähle die Lernrate mit Bedacht, und skaliere deine Merkmale.",
+  "emphasis": [
+   "Lernrate"
+  ]
+ },
+ "s9.c19": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Gradientenabstieg, visualisiert.\n\nFür die meisten Modelle gibt es keine Formel für die besten Parameter. Sie lernen, indem sie bergab gehen: Gradienten messen, einen Schritt dagegen machen, wiederholen.\n\nDas Video nutzt dieselben 40 Wohnungen wie das Video zur linearen Regression. So siehst du, wie der Gradientenabstieg die Antwort der Formel findet: nach 32 Schritten bis auf einen Cent pro Quadratmeter genau.\n\nZwei Lehren für die Praxis: Die Lernrate entscheidet, ob du kriechst, ankommst oder davonfliegst, und unskalierte Merkmale strecken die Schüssel, sodass der Pfad im Zickzack läuft.\n\n#MachineLearning #DataScience #Gradientenabstieg #DeepLearning #Weiterbildung"
+}

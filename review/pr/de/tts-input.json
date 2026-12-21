@@ -1,0 +1,87 @@
+{
+ "lesson": "ml.evaluation.pr",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Stell dir 1.000 Kartenzahlungen vor, und 10 davon sind Betrug."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Ein Modell, das „nie Betrug“ sagt, ist zu 99 % genau, und völlig nutzlos."
+  },
+  {
+   "id": "s2.c3",
+   "text": "Teile die Vorhersagen also in vier Gruppen."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Erkannter Betrug: richtig positiv. Markierte echte Zahlungen: falsch positiv."
+  },
+  {
+   "id": "s2.c5",
+   "text": "Übersehener Betrug: falsch negativ. Und unbehelligte echte Zahlungen: richtig negativ."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Die Precision fragt: Von den markierten Zahlungen, wie viele waren wirklich Betrug?"
+  },
+  {
+   "id": "s3.c7",
+   "text": "Hier 8 von 14: 57 %."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Der Recall fragt: Wie viel vom gesamten Betrug haben wir erwischt?"
+  },
+  {
+   "id": "s4.c9",
+   "text": "Hier 8 von 10: 80 %."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Das Modell gibt jeder Zahlung einen Risikoscore, und wir wählen die Schwelle."
+  },
+  {
+   "id": "s5.c11",
+   "text": "Senkst du sie, erwischst du mehr Betrug, markierst aber mehr gute Kunden."
+  },
+  {
+   "id": "s5.c12",
+   "text": "Hebst du sie, markierst du weniger gute Kunden, übersiehst aber mehr Betrug."
+  },
+  {
+   "id": "s6.c13",
+   "text": "Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen."
+  },
+  {
+   "id": "s7.c15",
+   "text": "Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall: Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beiden."
+  },
+  {
+   "id": "s8.c17",
+   "text": "Hier liegt der F1-Score bei 0,67."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers."
+  },
+  {
+   "id": "s9.c20",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

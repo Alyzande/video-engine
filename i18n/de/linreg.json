@@ -1,0 +1,204 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Lineare Regression",
+ "lesson.titleHighlight": "Regression",
+ "category": "Überwachtes Lernen",
+ "thumb.title": "Wie eine Gerade aus Daten lernt",
+ "thumb.highlight": "Gerade",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, was Steigung und Achsenabschnitt einer angepassten Geraden bedeuten.",
+ "obj.2": "Die Methode der kleinsten Quadrate beschreiben: die Gerade mit der kleinsten Summe der quadrierten Residuen.",
+ "obj.3": "Mit einer Geraden vorhersagen, R² lesen und Ausreißer, Krümmung und Extrapolation erkennen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Kleinste Quadrate",
+ "stage.mechanism": "So funktioniert's",
+ "stage.configuration": "Anpassungsgüte",
+ "stage.application": "Vorhersagen",
+ "stage.limitations": "Grenzen",
+ "stage.summary": "Zusammenfassung",
+ "hud.flats": "WOHNUNGEN",
+ "hud.total": "Σe²",
+ "hud.slope": "STEIGUNG €/m²",
+ "hud.intercept": "ACHSENABSCHN. €",
+ "axis.area": "Wohnfläche (m²)",
+ "axis.rent": "Miete (€ pro Monat)",
+ "tick.yPrefix": "",
+ "tick.ySuffix": " €",
+ "unit.area": " m²",
+ "eq.rent": "Miete",
+ "eq.intercept": "Achsenabschnitt",
+ "eq.slope": "Steigung",
+ "eq.area": "Fläche",
+ "eq.explained": "erklärt",
+ "eq.total": "gesamt",
+ "bar.total": "Gesamte Streuung der Miete",
+ "bar.explained": "Von der Geraden erklärt",
+ "s2.label": "Die Idee",
+ "s2.title": "Eine Gerade anpassen",
+ "s2.highlight": "Gerade",
+ "s3.label": "Fehler",
+ "s3.title": "Jeder Punkt liegt etwas daneben",
+ "s3.highlight": "daneben",
+ "s4.label": "Kleinste Quadrate",
+ "s4.title": "Fehler quadrieren, aufaddieren",
+ "s4.highlight": "quadrieren",
+ "s5.label": "Suchen",
+ "s5.title": "Die kleinste Summe finden",
+ "s5.highlight": "kleinste",
+ "s6.label": "Die Antwort",
+ "s6.title": "Steigung und Achsenabschnitt",
+ "s6.highlight": "Steigung",
+ "s7.label": "Vorhersagen",
+ "s7.title": "Lies die Gerade ab",
+ "s7.highlight": "Lies",
+ "s8.label": "Anpassungsgüte",
+ "s8.title": "Wie gut passt sie?",
+ "s8.highlight": "Wie gut",
+ "s9.label": "Grenzen",
+ "s9.title": "Wo Geraden scheitern",
+ "s9.highlight": "scheitern",
+ "s9.outlier": "AUSREISSER",
+ "s9.curve": "KURVE",
+ "s9.far": "ZU WEIT",
+ "s10.label": "Zusammenfassung",
+ "s10.title": "Lineare Regression kurz gefasst",
+ "s10.highlight": "kurz gefasst",
+ "s10.i1": "Passe die Gerade mit den kleinsten quadrierten Fehlern an",
+ "s10.i2": "Steigung: Änderung von y pro Einheit x",
+ "s10.i3": "Sage vorher, indem du die Gerade abliest",
+ "s10.i4": "Prüfe R², Ausreißer, Kurven und Wertebereich",
+ "s1.c1": {
+  "say": "Hier sind {n} Wohnungen. Größere Wohnungen kosten mehr Miete.",
+  "emphasis": [
+   "mehr Miete"
+  ]
+ },
+ "s1.c2": {
+  "say": "Aber wie viel mehr, für jeden zusätzlichen Quadratmeter?",
+  "emphasis": [
+   "wie viel mehr"
+  ]
+ },
+ "s2.c3": {
+  "say": "Die lineare Regression zeichnet die Gerade, die den Daten am besten folgt.",
+  "emphasis": [
+   "Gerade"
+  ]
+ },
+ "s2.c4": {
+  "say": "Die Gerade hat zwei Zahlen: wo sie beginnt, den Achsenabschnitt, und wie steil sie ansteigt, die Steigung.",
+  "emphasis": [
+   "Achsenabschnitt",
+   "Steigung"
+  ]
+ },
+ "s3.c5": {
+  "say": "Keine Gerade geht durch jeden Punkt.",
+  "emphasis": [
+   "jeden Punkt"
+  ]
+ },
+ "s3.c6": {
+  "say": "Der Abstand zwischen Punkt und Gerade ist sein Fehler, das Residuum.",
+  "emphasis": [
+   "Residuum"
+  ]
+ },
+ "s4.c7": {
+  "say": "Quadriere jeden Fehler, damit große Abweichungen viel stärker zählen als kleine, und addiere sie.",
+  "emphasis": [
+   "Quadriere"
+  ]
+ },
+ "s4.c8": {
+  "say": "Die beste Gerade hat die kleinste Summe. Das ist die Methode der kleinsten Quadrate.",
+  "emphasis": [
+   "kleinsten Quadrate"
+  ]
+ },
+ "s5.c9": {
+  "say": "Kippst du die Gerade zu weit in eine Richtung, wächst die Summe.",
+  "emphasis": [
+   "wächst"
+  ]
+ },
+ "s5.c10": {
+  "say": "Bei der besten Geraden ist die Summe so klein wie möglich.",
+  "emphasis": [
+   "so klein wie möglich"
+  ]
+ },
+ "s6.c11": {
+  "say": "Hier beträgt die Steigung {slope} Euro pro Quadratmeter.",
+  "caption": "Hier beträgt die Steigung {slope} € pro Quadratmeter.",
+  "emphasis": [
+   "Steigung"
+  ]
+ },
+ "s6.c12": {
+  "say": "Jeder zusätzliche Quadratmeter kostet also etwa {slope_int} Euro im Monat mehr.",
+  "caption": "Jeder zusätzliche Quadratmeter kostet also etwa {slope_int} € im Monat mehr.",
+  "emphasis": [
+   "etwa"
+  ]
+ },
+ "s7.c13": {
+  "say": "Für eine Vorhersage liest du die Gerade ab: Eine Wohnung mit {x_new} Quadratmetern sollte etwa {y_new} Euro Miete kosten.",
+  "caption": "Für eine Vorhersage liest du die Gerade ab: Eine Wohnung mit {x_new} m² sollte etwa {y_new} € Miete kosten.",
+  "emphasis": [
+   "Vorhersage"
+  ]
+ },
+ "s8.c14": {
+  "say": "R-Quadrat zeigt, wie viel der Streuung die Gerade erklärt.",
+  "caption": "R² zeigt, wie viel der Streuung die Gerade erklärt.",
+  "emphasis": [
+   "R²"
+  ]
+ },
+ "s8.c15": {
+  "say": "Hier sind es {r2_percent}: Die Fläche erklärt den Großteil der Mietunterschiede, aber nicht alles.",
+  "emphasis": [
+   "nicht alles"
+  ]
+ },
+ "s9.c16": {
+  "say": "Vorsicht: Ein einziger Extrempunkt kann die Gerade wegziehen.",
+  "emphasis": [
+   "wegziehen"
+  ]
+ },
+ "s9.c17": {
+  "say": "Eine Gerade kann keiner Kurve folgen.",
+  "emphasis": [
+   "Kurve"
+  ]
+ },
+ "s9.c18": {
+  "say": "Und Vorhersagen weit außerhalb deiner Daten sind geraten.",
+  "emphasis": [
+   "geraten"
+  ]
+ },
+ "s10.c19": {
+  "say": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R-Quadrat.",
+  "caption": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R².",
+  "emphasis": [
+   "quadrierten Fehlern"
+  ]
+ },
+ "s10.c20": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Lineare Regression, visualisiert.\n\nDie Idee ist einfach: Zeichne die Gerade, die den Daten am besten folgt. „Am besten“ heißt hier etwas Genaues: Jeden Fehler quadrieren, alle aufaddieren und die Gerade mit der kleinsten Summe wählen. Das ist die Methode der kleinsten Quadrate.\n\nIn diesem Beispiel mit 40 Wohnungen kostet jeder zusätzliche Quadratmeter etwa 15 € Miete im Monat, und die Fläche erklärt 87 % der Streuung. Jede Zahl im Video stammt aus einer echten Anpassung, gegengeprüft mit scikit-learn.\n\nDrei Dinge, auf die du achten solltest: Ausreißer, die die Gerade wegziehen, gekrümmte Zusammenhänge und Vorhersagen weit außerhalb deiner Daten.\n\n#MachineLearning #DataScience #LineareRegression #Statistik #Weiterbildung"
+}

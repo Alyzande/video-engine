@@ -67,6 +67,9 @@ def problems(heard: str, script: str) -> list[str]:
     """Reasons a clip looks wrong: markup words read out, words added or dropped at either end (a block
     split in the wrong place), or a run of several words added or dropped in the middle."""
     out = []
+    # The transcriber may write a spoken "squared" as "²" ("R²"); read it back as the word in the script's language.
+    sq = "квадрат" if re.search(r"[а-яё]", script.lower()) else "carré" if " carré" in script else "squared"
+    heard = heard.replace("²", f" {sq}")
     if not SUSPECT.search(script):
         out += [f'said "{w}"' for w in SUSPECT.findall(heard)]
     # Compare words with numbers, units and "and" removed: the transcriber writes numbers as digits.
@@ -92,8 +95,8 @@ def _plain(s: str) -> list[str]:
 
 
 UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s", "k", "euro", "cent", "prozent"}
-# Russian: the letter K is said "ка" and k-means "кей-минс"; the transcriber may write either in Latin.
-RU_LETTER_WORDS = {"ка", "кей", "минс", "means"}
+# Russian letter names: K is said "ка" (k-means "кей-минс"), R "эр", F "эф"; the transcriber may write them in Latin.
+RU_LETTER_WORDS = {"ка", "кей", "минс", "means", "эр", "р", "r", "эф", "f", "f1"}
 
 # French number words (compounds such as "quatre-vingt" are split on the hyphen by _words).
 FR_NUMBER_WORDS = set("zéro un une deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize "

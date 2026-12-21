@@ -1,0 +1,204 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Precision und Recall",
+ "lesson.titleHighlight": "Recall",
+ "category": "Modellbewertung",
+ "thumb.title": "Warum 99 % Genauigkeit nutzlos sein kann",
+ "thumb.highlight": "99 % Genauigkeit",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, warum die Genauigkeit täuscht, wenn eine Klasse selten ist.",
+ "obj.2": "Precision und Recall aus einer Konfusionsmatrix berechnen.",
+ "obj.3": "Einen Schwellenwert nach den Kosten von Fehlalarmen und übersehenen Fällen wählen; mit dem F1-Score zusammenfassen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Die Kennzahlen",
+ "stage.mechanism": "Der Schwellenwert",
+ "stage.configuration": "Zielkonflikt",
+ "stage.application": "In der Praxis",
+ "stage.limitations": "Grenzen",
+ "stage.summary": "Zusammenfassung",
+ "hud.never": "GENAUIGKEIT",
+ "hud.precision": "PRECISION",
+ "hud.recall": "RECALL",
+ "hud.precisionWord": "Precision",
+ "hud.recallWord": "Recall",
+ "grid.tp": "TP",
+ "grid.fp": "FP",
+ "grid.fn": "FN",
+ "grid.tn": "TN",
+ "grid.fraud": "BETRUG",
+ "grid.good": "ECHT",
+ "grid.flagged": "MARKIERT",
+ "grid.notFlagged": "NICHT MARKIERT",
+ "eq.precision": "Precision",
+ "eq.recall": "Recall",
+ "curve.good": "Echte Zahlungen",
+ "curve.fraud": "Betrug",
+ "curve.cutoff": "SCHWELLE",
+ "axis.score": "Risikoscore",
+ "axis.recall": "Recall",
+ "axis.precision": "Precision",
+ "card.spam.title": "Spamfilter",
+ "card.spam.tag": "PRECISION",
+ "card.spam.body": "Ein Fehlalarm löscht eine echte E-Mail.",
+ "card.screen.title": "Diabetes-Screening",
+ "card.screen.tag": "RECALL",
+ "card.screen.body": "Ein Fehlalarm bedeutet einen zweiten Test. Ein übersehener Fall bleibt unbehandelt.",
+ "s2.label": "Vier Ergebnisse",
+ "s2.title": "Teile die Vorhersagen in vier",
+ "s2.highlight": "in vier",
+ "s3.label": "Precision",
+ "s3.title": "Von den Markierten: wie viele?",
+ "s3.highlight": "Markierten",
+ "s4.label": "Recall",
+ "s4.title": "Wie viel Betrug erwischt?",
+ "s4.highlight": "erwischt",
+ "s5.label": "Der Schwellenwert",
+ "s5.title": "Wähle die Schwelle",
+ "s5.highlight": "Schwelle",
+ "s6.label": "Zielkonflikt",
+ "s6.title": "Beides maximal geht nicht",
+ "s6.highlight": "Beides",
+ "s7.label": "In der Praxis",
+ "s7.title": "Welcher Fehler kostet mehr?",
+ "s7.highlight": "kostet mehr",
+ "s8.label": "Eine Zahl",
+ "s8.title": "Der F1-Score",
+ "s8.highlight": "F1",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Precision und Recall kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Genauigkeit täuscht, wenn eine Klasse selten ist",
+ "s9.i2": "Precision: Wie viele Markierte waren richtig?",
+ "s9.i3": "Recall: Wie viele Positive wurden erkannt?",
+ "s9.i4": "Setze die Schwelle nach den Kosten jedes Fehlers",
+ "s1.c1": {
+  "say": "Stell dir {n} Kartenzahlungen vor, und {fraud} davon sind Betrug.",
+  "emphasis": [
+   "Betrug"
+  ]
+ },
+ "s1.c2": {
+  "say": "Ein Modell, das „nie Betrug“ sagt, ist zu {baseline} genau, und völlig nutzlos.",
+  "emphasis": [
+   "völlig nutzlos"
+  ]
+ },
+ "s2.c3": {
+  "say": "Teile die Vorhersagen also in vier Gruppen.",
+  "emphasis": [
+   "vier Gruppen"
+  ]
+ },
+ "s2.c4": {
+  "say": "Erkannter Betrug: richtig positiv. Markierte echte Zahlungen: falsch positiv.",
+  "emphasis": [
+   "richtig positiv",
+   "falsch positiv"
+  ]
+ },
+ "s2.c5": {
+  "say": "Übersehener Betrug: falsch negativ. Und unbehelligte echte Zahlungen: richtig negativ.",
+  "emphasis": [
+   "falsch negativ",
+   "richtig negativ"
+  ]
+ },
+ "s3.c6": {
+  "say": "Die Precision fragt: Von den markierten Zahlungen, wie viele waren wirklich Betrug?",
+  "emphasis": [
+   "Precision"
+  ]
+ },
+ "s3.c7": {
+  "say": "Hier {tp} von {flagged}: {precision}.",
+  "emphasis": [
+   "{precision}"
+  ]
+ },
+ "s4.c8": {
+  "say": "Der Recall fragt: Wie viel vom gesamten Betrug haben wir erwischt?",
+  "emphasis": [
+   "Recall"
+  ]
+ },
+ "s4.c9": {
+  "say": "Hier {tp} von {positives}: {recall}.",
+  "emphasis": [
+   "{recall}"
+  ]
+ },
+ "s5.c10": {
+  "say": "Das Modell gibt jeder Zahlung einen Risikoscore, und wir wählen die Schwelle.",
+  "emphasis": [
+   "Schwelle"
+  ]
+ },
+ "s5.c11": {
+  "say": "Senkst du sie, erwischst du mehr Betrug, markierst aber mehr gute Kunden.",
+  "emphasis": [
+   "Senkst"
+  ]
+ },
+ "s5.c12": {
+  "say": "Hebst du sie, markierst du weniger gute Kunden, übersiehst aber mehr Betrug.",
+  "emphasis": [
+   "Hebst"
+  ]
+ },
+ "s6.c13": {
+  "say": "Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt.",
+  "emphasis": [
+   "Zielkonflikt"
+  ]
+ },
+ "s7.c14": {
+  "say": "Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen.",
+  "emphasis": [
+   "hohe Precision"
+  ]
+ },
+ "s7.c15": {
+  "say": "Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall: Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt.",
+  "emphasis": [
+   "hohen Recall"
+  ]
+ },
+ "s8.c16": {
+  "say": "Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beiden.",
+  "emphasis": [
+   "F1-Score"
+  ]
+ },
+ "s8.c17": {
+  "say": "Hier liegt der F1-Score bei {f1}.",
+  "emphasis": [
+   "{f1}"
+  ]
+ },
+ "s9.c18": {
+  "say": "Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist.",
+  "emphasis": [
+   "selten"
+  ]
+ },
+ "s9.c19": {
+  "say": "Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers.",
+  "emphasis": [
+   "Kosten jedes Fehlers"
+  ]
+ },
+ "s9.c20": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Warum 99 % Genauigkeit nutzlos sein kann.\n\nBei 1.000 Kartenzahlungen mit 10 Betrugsfällen ist ein Modell, das nie etwas markiert, zu 99 % genau, und erkennt nichts.\n\nDie Precision fragt: Von den markierten Zahlungen, wie viele waren wirklich Betrug? Der Recall fragt: Wie viel vom gesamten Betrug haben wir erwischt? Wer die Schwelle verschiebt, tauscht das eine gegen das andere, also wähle sie nach den Kosten jedes Fehlers: Ein Spamfilter braucht Precision, ein Screening auf eine Krankheit wie Diabetes braucht Recall.\n\nJede Zahl im Video stammt aus einem echten Durchlauf, gegengeprüft mit scikit-learn.\n\n#MachineLearning #DataScience #Modellbewertung #Klassifikation #Weiterbildung"
+}

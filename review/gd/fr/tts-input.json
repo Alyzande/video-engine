@@ -1,0 +1,83 @@
+{
+ "lesson": "ml.optimisation.gd",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "La régression linéaire a une formule pour la meilleure droite."
+  },
+  {
+   "id": "s1.c2",
+   "text": "La plupart des modèles n'en ont pas. Alors comment apprennent-ils ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Tracez l'erreur pour chaque pente possible, et vous obtenez une vallée."
+  },
+  {
+   "id": "s2.c4",
+   "text": "La meilleure pente est tout en bas."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Partez de n'importe où. Vous ne voyez pas toute la vallée, mais vous sentez de quel côté ça descend."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Cette inclinaison, c'est le gradient."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Faites un pas vers le bas, proportionnel au gradient. Puis mesurez à nouveau."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Près du fond, le terrain s'aplatit, donc les pas raccourcissent d'eux-mêmes."
+  },
+  {
+   "id": "s5.c9",
+   "text": "La taille du pas est fixée par le taux d'apprentissage."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Trop petit, et c'est interminable. Trop grand, et ça dépasse le fond, voire s'envole."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Avec deux paramètres, la vallée devient un bol, et le chemin file vers le point le plus bas."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Après 32 pas, sa pente est à 0,01 euro par mètre carré près de la réponse exacte de la formule."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Si une variable se mesure en unités bien plus grandes que l'autre, le bol s'étire et le chemin zigzague."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Mettez vos variables à l'échelle, et il descend tout droit."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Avec des millions de lignes, les modèles estiment le gradient sur un petit lot aléatoire."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Chaque pas est un peu bruité, mais bien moins coûteux."
+  },
+  {
+   "id": "s9.c17",
+   "text": "En résumé : mesurez le gradient, descendez d'un pas, recommencez."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Choisissez le taux d'apprentissage avec soin, et mettez vos variables à l'échelle."
+  },
+  {
+   "id": "s9.c19",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

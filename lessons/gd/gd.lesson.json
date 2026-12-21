@@ -83,11 +83,7 @@
               80,
               100
             ],
-            "yTicks": [
-              1000,
-              1500,
-              2000
-            ],
+            "yTicks": "$data:gd.ticks.y",
             "tickPrefix": {
               "y": "$t:tick.yPrefix"
             },
@@ -214,10 +210,7 @@
                 80,
                 100
               ],
-              "yTicks": [
-                1000,
-                2000
-              ],
+              "yTicks": "$data:gd.ticks.yCoarse",
               "tickPrefix": {
                 "y": "$t:tick.yPrefix"
               },
@@ -310,10 +303,7 @@
                 80,
                 100
               ],
-              "yTicks": [
-                1000,
-                2000
-              ],
+              "yTicks": "$data:gd.ticks.yCoarse",
               "tickPrefix": {
                 "y": "$t:tick.yPrefix"
               },
@@ -397,10 +387,7 @@
                 80,
                 100
               ],
-              "yTicks": [
-                1000,
-                2000
-              ],
+              "yTicks": "$data:gd.ticks.yCoarse",
               "tickPrefix": {
                 "y": "$t:tick.yPrefix"
               },
@@ -448,7 +435,10 @@
             "format": "fixed2",
             "colour": "aqua",
             "opacity": 0,
-            "value": "$data:gd.curve.steps[0]"
+            "value": "$data:gd.curve.steps[0]",
+            "formatByLang": {
+              "ru": "int"
+            }
           }
         }
       },

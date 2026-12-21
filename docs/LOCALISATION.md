@@ -6,6 +6,8 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 
 - **Same topic and visuals.** The maths and data are shared; only text and narration change.
 - **Localised setting.** Use the local currency (€ for German and French) and local regulations and institutions (for German: DSGVO, BaFin, the AGG and so on) in place of UK ones. Videos built on UK law need their legal scenes rewritten for the local rules, not just translated.
+- **Money amounts.** French and German use euros with the same figures as the English pounds (realistic for rents and prices). Russian uses roubles with **rescaled** figures (agreed for the whole series): a Russian copy of the data, with every money amount multiplied (×100 for rents), so the maths is exactly the English fit rescaled. Russian shows whole roubles where English shows pence.
+- **Batches.** Localisation goes batch by batch: a few videos at a time, each in all three languages.
 - **German address form: "du".** It fits LinkedIn.
 - **German voice:** Gemini TTS `de-de-tutor-8` (female, medium pitch, warm; the closest match to the English `en-gb-tutor-13`). Alternatives auditioned: `de-de-tutor-2`, `de-de-tutor-10`, `de-de-tutor-9`, `de-de-storyteller-1` (`out/audition/de-voices.mp3`).
 - **French address form: "vous"** (polite, and it also works as the plural for a LinkedIn audience; German keeps "du"). French spacing: a non-breaking space before : ; ? !
@@ -25,9 +27,18 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 6. Package to `deliverables/<N>/de/` (mp4 at −16 LUFS, thumbnail, srt, `linkedin-post.md`), then `python3 audio/audit_deliverables.py --only <N> --lang de`.
 7. Write a back-translation (`review/<lesson>/de/back-translation.md`) for review, update the deliverables README, run `npm run check`, then commit.
 
+## Russian money data (how it works)
+
+- A topic module declares `VARIANTS = {"ru": {"config": {**CONFIG, "money": 100.0}}}`; `build()` multiplies every money input by `config["money"]`. `python3 compute/run.py <topic>` then also writes `data/generated/<topic>.ru.json`, and `--check` checks it. `compute/tests/test_variants.py` checks the variant is the English data exactly rescaled.
+- `src/lessons.ts` registers it as `dataByLang: { ru: { <topic>: <topic>DataRu } }`; `loadLesson` and `scripts/lib.ts` use it for that language.
+- Money values the lesson file used to hard-code (axis ticks, read-off rounding) come from the data instead (`$data:<topic>.ticks.y`), so they rescale too.
+- A cue variable or Metric can take `formatByLang: { "ru": "int" }` to show whole roubles.
+- Russian tick labels show the number only (the axis title carries ₽), as "200 000 ₽" is too wide for the chart margin.
+
 ## Known limits
 
 - Action timings inside a cue are fixed offsets in seconds, set for English. Short cues (as in the early videos) are fine; for long cues in later videos, check that the visuals still land on the right words in German.
 - Spoken numbers are left as digits for the voice to read. The transcript check ignores German, French and Russian number words.
+- Gemini TTS allows 100 requests a day on this account. One video in one language takes about 10–20 requests (more when lines are repaired), so a batch of three videos in three languages may need two days.
 - In French, "K" is read "ka", so the transcript check may hear "cas"; that's a false flag.
 - The transcript check ignores Russian number words (by stem, as they decline) and the spoken "ка"/"кей-минс", so a dropped K is not caught automatically: listen to lines with K, or transcribe them one by one.

@@ -1,0 +1,118 @@
+1
+00:00:00,267 --> 00:00:05,167
+Voici 40 appartements. Plus ils sont
+grands, plus le loyer est élevé.
+
+2
+00:00:05,167 --> 00:00:08,233
+Mais de combien, pour
+chaque mètre carré en plus ?
+
+3
+00:00:08,800 --> 00:00:12,433
+La régression linéaire trace la
+droite qui suit le mieux les données.
+
+4
+00:00:12,433 --> 00:00:17,600
+La droite a deux nombres : son point
+de départ, l'ordonnée à l'origine,
+
+5
+00:00:17,600 --> 00:00:19,667
+et sa raideur, la pente.
+
+6
+00:00:20,233 --> 00:00:22,467
+Aucune droite ne passe
+par tous les points.
+
+7
+00:00:22,467 --> 00:00:27,233
+L'écart entre un point et la droite
+est son erreur, appelée résidu.
+
+8
+00:00:27,800 --> 00:00:29,533
+Élevez chaque erreur au carré,
+
+9
+00:00:29,533 --> 00:00:34,500
+pour que les grands écarts comptent bien
+plus que les petits, puis additionnez-les.
+
+10
+00:00:34,500 --> 00:00:37,667
+La meilleure droite est celle
+qui a le plus petit total.
+
+11
+00:00:37,667 --> 00:00:39,567
+Ce sont les moindres carrés.
+
+12
+00:00:40,133 --> 00:00:44,867
+Inclinez trop la droite, dans un sens
+ou dans l'autre, et le total grandit.
+
+13
+00:00:44,867 --> 00:00:49,233
+Avec la meilleure droite, le
+total est le plus petit possible.
+
+14
+00:00:50,400 --> 00:00:55,000
+Ici, la pente est de
+14,84 € par mètre carré.
+
+15
+00:00:55,000 --> 00:00:58,900
+Chaque mètre carré en plus ajoute
+donc environ 15 € par mois.
+
+16
+00:00:59,467 --> 00:01:02,000
+Pour prédire, lisez la droite :
+
+17
+00:01:02,000 --> 00:01:07,300
+un appartement de 75 m² devrait
+se louer environ 1 540 €.
+
+18
+00:01:07,867 --> 00:01:12,667
+Le R² indique quelle part de la
+variation la droite explique.
+
+19
+00:01:12,667 --> 00:01:18,333
+Ici, 87 % : la surface explique l'essentiel
+des écarts de loyer, mais pas tout.
+
+20
+00:01:18,900 --> 00:01:22,433
+Attention : un seul point
+extrême peut tirer la droite.
+
+21
+00:01:22,433 --> 00:01:24,667
+Une droite ne peut pas suivre une courbe.
+
+22
+00:01:24,667 --> 00:01:27,700
+Et les prédictions loin de
+vos données sont des paris.
+
+23
+00:01:28,267 --> 00:01:34,033
+En résumé : ajustez la droite qui minimise
+les erreurs au carré, lisez la pente,
+
+24
+00:01:34,033 --> 00:01:35,667
+vérifiez le R².
+
+25
+00:01:35,667 --> 00:01:38,900
+Abonnez-vous pour plus de
+machine learning, visualisé.

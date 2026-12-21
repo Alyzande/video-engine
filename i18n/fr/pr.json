@@ -1,0 +1,204 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Précision et rappel",
+ "lesson.titleHighlight": "rappel",
+ "category": "Évaluation des modèles",
+ "thumb.title": "Pourquoi 99 % d'exactitude peut ne servir à rien",
+ "thumb.highlight": "99 % d'exactitude",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer pourquoi l'exactitude trompe quand une classe est rare.",
+ "obj.2": "Calculer la précision et le rappel à partir d'une matrice de confusion.",
+ "obj.3": "Choisir un seuil selon le coût des faux positifs et des faux négatifs ; résumer avec le F1.",
+ "stage.hook": "La question",
+ "stage.definition": "L'idée",
+ "stage.principle": "Les métriques",
+ "stage.mechanism": "Le seuil",
+ "stage.configuration": "Compromis",
+ "stage.application": "En pratique",
+ "stage.limitations": "Limites",
+ "stage.summary": "Récapitulatif",
+ "hud.never": "EXACTITUDE",
+ "hud.precision": "PRÉCISION",
+ "hud.recall": "RAPPEL",
+ "hud.precisionWord": "Précision",
+ "hud.recallWord": "Rappel",
+ "grid.tp": "VP",
+ "grid.fp": "FP",
+ "grid.fn": "FN",
+ "grid.tn": "VN",
+ "grid.fraud": "FRAUDE",
+ "grid.good": "LÉGITIME",
+ "grid.flagged": "SIGNALÉ",
+ "grid.notFlagged": "NON SIGNALÉ",
+ "eq.precision": "précision",
+ "eq.recall": "rappel",
+ "curve.good": "Paiements légitimes",
+ "curve.fraud": "Fraude",
+ "curve.cutoff": "SEUIL",
+ "axis.score": "Score de risque",
+ "axis.recall": "Rappel",
+ "axis.precision": "Précision",
+ "card.spam.title": "Filtre anti-spam",
+ "card.spam.tag": "PRÉCISION",
+ "card.spam.body": "Une fausse alerte jette un vrai e-mail.",
+ "card.screen.title": "Dépistage du diabète",
+ "card.screen.tag": "RAPPEL",
+ "card.screen.body": "Une fausse alerte, c'est un second test. Un cas manqué n'est pas soigné.",
+ "s2.label": "Quatre issues",
+ "s2.title": "Classez les prédictions en quatre",
+ "s2.highlight": "en quatre",
+ "s3.label": "Précision",
+ "s3.title": "Parmi les signalés, combien ?",
+ "s3.highlight": "signalés",
+ "s4.label": "Rappel",
+ "s4.title": "Quelle part de la fraude ?",
+ "s4.highlight": "fraude",
+ "s5.label": "Le seuil",
+ "s5.title": "Choisissez le seuil",
+ "s5.highlight": "seuil",
+ "s6.label": "Compromis",
+ "s6.title": "Impossible de maximiser les deux",
+ "s6.highlight": "les deux",
+ "s7.label": "En pratique",
+ "s7.title": "Quelle erreur coûte le plus ?",
+ "s7.highlight": "coûte le plus",
+ "s8.label": "Un seul nombre",
+ "s8.title": "Le score F1",
+ "s8.highlight": "F1",
+ "s9.label": "Récapitulatif",
+ "s9.title": "Précision et rappel en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "L'exactitude trompe quand une classe est rare",
+ "s9.i2": "Précision : parmi les signalés, combien à raison",
+ "s9.i3": "Rappel : parmi tous les positifs, combien détectés",
+ "s9.i4": "Réglez le seuil selon le coût de chaque erreur",
+ "s1.c1": {
+  "say": "Imaginez {n} paiements par carte, dont {fraud} frauduleux.",
+  "emphasis": [
+   "frauduleux"
+  ]
+ },
+ "s1.c2": {
+  "say": "Un modèle qui dit « jamais de fraude » est exact à {baseline}, et totalement inutile.",
+  "emphasis": [
+   "totalement inutile"
+  ]
+ },
+ "s2.c3": {
+  "say": "Classez donc les prédictions en quatre cas.",
+  "emphasis": [
+   "quatre cas"
+  ]
+ },
+ "s2.c4": {
+  "say": "Fraude détectée : vrais positifs. Paiements légitimes signalés : faux positifs.",
+  "emphasis": [
+   "vrais positifs",
+   "faux positifs"
+  ]
+ },
+ "s2.c5": {
+  "say": "Fraude manquée : faux négatifs. Et paiements légitimes laissés tranquilles : vrais négatifs.",
+  "emphasis": [
+   "faux négatifs",
+   "vrais négatifs"
+  ]
+ },
+ "s3.c6": {
+  "say": "La précision demande : parmi les paiements signalés, combien étaient vraiment frauduleux ?",
+  "emphasis": [
+   "précision"
+  ]
+ },
+ "s3.c7": {
+  "say": "Ici, {tp} sur {flagged} : {precision}.",
+  "emphasis": [
+   "{precision}"
+  ]
+ },
+ "s4.c8": {
+  "say": "Le rappel demande : de toute la fraude, quelle part a-t-on détectée ?",
+  "emphasis": [
+   "rappel"
+  ]
+ },
+ "s4.c9": {
+  "say": "Ici, {tp} sur {positives} : {recall}.",
+  "emphasis": [
+   "{recall}"
+  ]
+ },
+ "s5.c10": {
+  "say": "Le modèle donne à chaque paiement un score de risque, et nous choisissons le seuil.",
+  "emphasis": [
+   "seuil"
+  ]
+ },
+ "s5.c11": {
+  "say": "Baissez-le, et on détecte plus de fraude, mais on signale plus de bons clients.",
+  "emphasis": [
+   "Baissez-le"
+  ]
+ },
+ "s5.c12": {
+  "say": "Montez-le, et on signale moins de bons clients, mais on manque plus de fraude.",
+  "emphasis": [
+   "Montez-le"
+  ]
+ },
+ "s6.c13": {
+  "say": "En général, impossible de maximiser les deux. Cette courbe montre le compromis.",
+  "emphasis": [
+   "compromis"
+  ]
+ },
+ "s7.c14": {
+  "say": "Un filtre anti-spam a besoin d'une haute précision, pour ne pas jeter de vrais e-mails.",
+  "emphasis": [
+   "haute précision"
+  ]
+ },
+ "s7.c15": {
+  "say": "Le dépistage d'une maladie courante, comme le diabète, exige un rappel élevé : une fausse alerte, c'est un second test, mais un cas manqué n'est pas soigné.",
+  "emphasis": [
+   "rappel élevé"
+  ]
+ },
+ "s8.c16": {
+  "say": "Pour résumer les deux en un seul nombre, utilisez le score F1, un équilibre entre les deux.",
+  "emphasis": [
+   "score F1"
+  ]
+ },
+ "s8.c17": {
+  "say": "Ici, le F1 vaut {f1}.",
+  "emphasis": [
+   "{f1}"
+  ]
+ },
+ "s9.c18": {
+  "say": "En résumé : l'exactitude peut tromper quand une classe est rare.",
+  "emphasis": [
+   "rare"
+  ]
+ },
+ "s9.c19": {
+  "say": "Vérifiez la précision et le rappel, et choisissez le seuil selon le coût de chaque erreur.",
+  "emphasis": [
+   "coût de chaque erreur"
+  ]
+ },
+ "s9.c20": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Pourquoi 99 % d'exactitude peut ne servir à rien.\n\nSur 1 000 paiements par carte dont 10 frauduleux, un modèle qui ne signale jamais rien est exact à 99 %, et ne détecte rien.\n\nLa précision demande : parmi les paiements signalés, combien étaient vraiment frauduleux ? Le rappel demande : de toute la fraude, quelle part a-t-on détectée ? Déplacer le seuil échange l'une contre l'autre : choisissez-le selon le coût de chaque erreur. Un filtre anti-spam a besoin de précision, le dépistage d'une maladie comme le diabète a besoin de rappel.\n\nChaque chiffre de la vidéo vient d'une vraie exécution, vérifiée avec scikit-learn.\n\n#MachineLearning #DataScience #EvaluationDesModeles #Classification #Formation"
+}

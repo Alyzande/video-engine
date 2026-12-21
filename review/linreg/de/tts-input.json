@@ -1,0 +1,87 @@
+{
+ "lesson": "ml.supervised.linreg",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 40 Wohnungen. Größere Wohnungen kosten mehr Miete."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Aber wie viel mehr, für jeden zusätzlichen Quadratmeter?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Die lineare Regression zeichnet die Gerade, die den Daten am besten folgt."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Die Gerade hat zwei Zahlen: wo sie beginnt, den Achsenabschnitt, und wie steil sie ansteigt, die Steigung."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Keine Gerade geht durch jeden Punkt."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Der Abstand zwischen Punkt und Gerade ist sein Fehler, das Residuum."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Quadriere jeden Fehler, damit große Abweichungen viel stärker zählen als kleine, und addiere sie."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Die beste Gerade hat die kleinste Summe. Das ist die Methode der kleinsten Quadrate."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Kippst du die Gerade zu weit in eine Richtung, wächst die Summe."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Bei der besten Geraden ist die Summe so klein wie möglich."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Hier beträgt die Steigung 14,84 Euro pro Quadratmeter."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Jeder zusätzliche Quadratmeter kostet also etwa 15 Euro im Monat mehr."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Für eine Vorhersage liest du die Gerade ab: Eine Wohnung mit 75 Quadratmetern sollte etwa 1.540 Euro Miete kosten."
+  },
+  {
+   "id": "s8.c14",
+   "text": "R-Quadrat zeigt, wie viel der Streuung die Gerade erklärt."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Hier sind es 87 %: Die Fläche erklärt den Großteil der Mietunterschiede, aber nicht alles."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Vorsicht: Ein einziger Extrempunkt kann die Gerade wegziehen."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Eine Gerade kann keiner Kurve folgen."
+  },
+  {
+   "id": "s9.c18",
+   "text": "Und Vorhersagen weit außerhalb deiner Daten sind geraten."
+  },
+  {
+   "id": "s10.c19",
+   "text": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R-Quadrat."
+  },
+  {
+   "id": "s10.c20",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

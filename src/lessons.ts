@@ -178,22 +178,35 @@ import overfitEn from "../i18n/en/overfit.json";
 import overfitLesson from "../lessons/overfit/overfit.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
+import gdFr from "../i18n/fr/gd.json";
+import gdDe from "../i18n/de/gd.json";
+import gdRu from "../i18n/ru/gd.json";
 import gdLesson from "../lessons/gd/gd.lesson.json";
 import linregData from "../data/generated/linreg.json";
+import linregDataRu from "../data/generated/linreg.ru.json";
+import gdDataRu from "../data/generated/gd.ru.json";
 import prData from "../data/generated/pr.json";
 import prEn from "../i18n/en/pr.json";
+import prFr from "../i18n/fr/pr.json";
+import prDe from "../i18n/de/pr.json";
+import prRu from "../i18n/ru/pr.json";
 import prLesson from "../lessons/pr/pr.lesson.json";
 import linregEn from "../i18n/en/linreg.json";
+import linregFr from "../i18n/fr/linreg.json";
+import linregDe from "../i18n/de/linreg.json";
+import linregRu from "../i18n/ru/linreg.json";
 import linregLesson from "../lessons/linreg/linreg.lesson.json";
 import { Lesson, LessonSchema, Strings } from "./engine/schema";
 
 export type LessonBundle = {
   lesson: Lesson;
   data: Record<string, unknown>;
+  // Per-language data that replaces entries of `data` (e.g. Russian amounts in roubles: <topic>.ru.json).
+  dataByLang?: Record<string, Record<string, unknown>>;
   strings: Record<string, Strings>; // by language code
 };
 
-const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; strings: Record<string, Strings> }> = {
+const raw: Record<string, Omit<LessonBundle, "lesson"> & { lesson: unknown }> = {
   "ml.unsupervised.kmeans": {
     lesson: kmeansLesson,
     data: { kmeans: kmeansData },
@@ -202,17 +215,19 @@ const raw: Record<string, { lesson: unknown; data: Record<string, unknown>; stri
   "ml.supervised.linreg": {
     lesson: linregLesson,
     data: { linreg: linregData },
-    strings: { en: linregEn as Strings },
+    dataByLang: { ru: { linreg: linregDataRu } },
+    strings: { en: linregEn as Strings, fr: linregFr as Strings, de: linregDe as Strings, ru: linregRu as Strings },
   },
   "ml.optimisation.gd": {
     lesson: gdLesson,
     data: { gd: gdData },
-    strings: { en: gdEn as Strings },
+    dataByLang: { ru: { gd: gdDataRu } },
+    strings: { en: gdEn as Strings, fr: gdFr as Strings, de: gdDe as Strings, ru: gdRu as Strings },
   },
   "ml.evaluation.pr": {
     lesson: prLesson,
     data: { pr: prData },
-    strings: { en: prEn as Strings },
+    strings: { en: prEn as Strings, fr: prFr as Strings, de: prDe as Strings, ru: prRu as Strings },
   },
   "ml.supervised.dtree": {
     lesson: dtreeLesson,
