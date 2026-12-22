@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "fr-fr-tutor-5",
+ "mode": "block",
+ "style": "[voix claire et chaleureuse, accent fran\u00e7ais standard, ton de professeure calme]",
+ "warnings": [
+  "s2.c4: transcript still differs from the script (dropped \"vrais positifs paiements l\u00e9gitimes signal\u00e9s\", added \"vrai positif paiement l\u00e9gitime signal\u00e9\", dropped \"positifs\", added \"positif\") \u2014 listen to this line",
+  "s2.c5: transcript still differs from the script (dropped \"n\u00e9gatifs paiements l\u00e9gitimes laiss\u00e9s tranquilles vrais n\u00e9gatifs\", added \"n\u00e9gatif paiement l\u00e9gitime laiss\u00e9 tranquille vrai n\u00e9gatif\") \u2014 listen to this line",
+  "s5.c12: transcript still differs from the script (dropped \"fraude\", added \"fraudes\") \u2014 listen to this line"
+ ],
+ "gainDb": 2.6,
+ "totalSpeechSec": 88.7,
+ "repaired": [
+  "s4.c8"
+ ]
+}

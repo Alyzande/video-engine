@@ -1,6 +1,6 @@
 # Voiceover script — Hauptkomponentenanalyse (de) — Alyzande
 
-Version 1 · 18 lines · 181 words · about 92 s of video.
+Version 1 · 18 lines · 180 words · about 92 s of video.
 
 ## Before you press record
 
@@ -34,7 +34,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 1 · Hauptkomponentenanalyse
 
-**1.** Echte Datensätze können Hunderte Spalten haben, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.  <sub>`s1.c1`</sub>
+**1.** Echte Datensätze haben Hunderte Spalten, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.  <sub>`s1.c1`</sub>
 
 ⏸
 
@@ -54,7 +54,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 3 · Eine Zahl statt zwei
 
-**5.** Projizier jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.  <sub>`s3.c5`</sub>
+**5.** Projiziere jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.  <sub>`s3.c5`</sub>
 
 ⏸
 

@@ -10,17 +10,17 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–2 made (1f/g/r, 2f/g/r, awaiting review); 3–7 translated and visuals checked, narration next. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–7 made (1f/g/r to 7f/g/r, awaiting review). Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
 | 1 | K-means | ✅ [1/en](1/en) (posted) | 🟡 [1/fr](1/fr) (awaiting review) | 🟡 [1/de](1/de) (awaiting review) | 🟡 [1/ru](1/ru) (awaiting review) |
 | 2 | Linear regression | ✅ [2/en](2/en) (posted) | 🟡 [2/fr](2/fr) (awaiting review) | 🟡 [2/de](2/de) (awaiting review) | 🟡 [2/ru](2/ru) (awaiting review) |
-| 3 | Gradient descent | ✅ [3/en](3/en) (posted) | | | |
-| 4 | Precision and recall | 🟡 [4/en](4/en) (awaiting review) | | | |
-| 5 | Decision trees | 🟡 [5/en](5/en) (awaiting review) | | | |
-| 6 | Train/test splits and data leakage | 🟡 [6/en](6/en) (awaiting review) | | | |
-| 7 | Principal component analysis | 🟡 [7/en](7/en) (awaiting review) | | | |
+| 3 | Gradient descent | ✅ [3/en](3/en) (posted) | 🟡 [3/fr](3/fr) (awaiting review) | 🟡 [3/de](3/de) (awaiting review) | 🟡 [3/ru](3/ru) (awaiting review) |
+| 4 | Precision and recall | 🟡 [4/en](4/en) (awaiting review) | 🟡 [4/fr](4/fr) (awaiting review) | 🟡 [4/de](4/de) (awaiting review) | 🟡 [4/ru](4/ru) (awaiting review) |
+| 5 | Decision trees | 🟡 [5/en](5/en) (awaiting review) | 🟡 [5/fr](5/fr) (awaiting review) | 🟡 [5/de](5/de) (awaiting review) | 🟡 [5/ru](5/ru) (awaiting review) |
+| 6 | Train/test splits and data leakage | 🟡 [6/en](6/en) (awaiting review) | 🟡 [6/fr](6/fr) (awaiting review) | 🟡 [6/de](6/de) (awaiting review) | 🟡 [6/ru](6/ru) (awaiting review) |
+| 7 | Principal component analysis | 🟡 [7/en](7/en) (awaiting review) | 🟡 [7/fr](7/fr) (awaiting review) | 🟡 [7/de](7/de) (awaiting review) | 🟡 [7/ru](7/ru) (awaiting review) |
 | 8 | Logistic regression | 🟡 [8/en](8/en) (awaiting review) | | | |
 | 9 | Feature scaling | 🟡 [9/en](9/en) (awaiting review) | | | |
 | 10 | Overfitting and the bias–variance trade-off | 🟡 [10/en](10/en) (awaiting review) | | | |

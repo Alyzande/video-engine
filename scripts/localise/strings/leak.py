@@ -90,7 +90,7 @@ DE = {
  "s1.c1": {"say": "Ein Modell erreicht im Test 99 Prozent und scheitert dann in der echten Welt.", "emphasis": ["scheitert"], "caption": "Ein Modell erreicht im Test 99 % und scheitert dann in der echten Welt."},
  "s1.c2": {"say": "Was ist schiefgelaufen?", "emphasis": ["schiefgelaufen"]},
  "s2.c3": {"say": "Ein Modell muss an Daten gemessen werden, die es nie gesehen hat.", "emphasis": ["nie gesehen"]},
- "s2.c4": {"say": "Leg also vor dem Training ein Testset beiseite, und rühr es nicht an.", "emphasis": ["rühr es nicht an"]},
+ "s2.c4": {"say": "Leg also vor dem Training ein Testset beiseite, und rühre es nicht an.", "emphasis": ["rühre es nicht an"]},
  "s3.c5": {"say": "Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern.", "emphasis": ["perfekt"]},
  "s3.c6": {"say": "Das Testset zeigt dir, ob das passiert.", "emphasis": ["zeigt dir"]},
  "s4.c7": {"say": "Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training.", "emphasis": ["schleichen sich ins Training"]},

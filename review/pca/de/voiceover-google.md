@@ -10,11 +10,11 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 
 | # | Cue | Text sent to TTS |
 |---|-----|------------------|
-| 1 | `s1.c1` | Echte Datensätze können Hunderte Spalten haben, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite. |
+| 1 | `s1.c1` | Echte Datensätze haben Hunderte Spalten, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite. |
 | 2 | `s1.c2` | Können wir die Geschichte behalten und die Wiederholung weglassen? |
 | 3 | `s2.c3` | Such die Richtung, in der die Daten am stärksten streuen. |
 | 4 | `s2.c4` | Das ist die erste Hauptkomponente. |
-| 5 | `s3.c5` | Projizier jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei. |
+| 5 | `s3.c5` | Projiziere jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei. |
 | 6 | `s3.c6` | Hier behält sie 96 % der Streuung. |
 | 7 | `s4.c7` | Die zweite Komponente steht im rechten Winkel zur ersten und erfasst den Rest. |
 | 8 | `s4.c8` | Zusammen beschreiben sie die Daten vollständig, nur aus einem besseren Blickwinkel. |

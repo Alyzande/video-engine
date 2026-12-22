@@ -1,0 +1,7 @@
+{
+ "transcript": "Stell dir 1.000 Kartenzahlungen vor, und 10 davon sind Betrug. Ein Modell, das nie Betrug sagt, ist zu 99 % genau, und völlig nutzlos. Teile die Vorhersagen also in vier Gruppen. Erkannter Betrug: richtig positiv. Markierte echte Zahlungen: falsch positiv. Übersehener Betrug: falsch negativ. Und unbehelligte echte Zahlungen: richtig negativ. Die Precision fragt: Von den markierten Zahlungen, wie viele waren wirklich Betrug? Hier 8 von 14: 57 %. Der Recall fragt: Wie viel vom gesamten Betrug haben wir erwischt? Hier 8 von 10: 80 %. Das Modell gibt jeder Zahlung einen Risikoscore, und wir wählen die Schwelle. Senkst du sie, erwischst du mehr Betrug, markierst aber mehr gute Kunden. Hebst du sie, markierst du weniger gute Kunden, übersiehst aber mehr Betrug. Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt. Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen. Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall: Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt. Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beidem. Hier liegt der F1-Score bei 0,67. Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist. Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 4,
+ "lesson": "pr",
+ "file": "deliverables/4/de/precision-and-recall-de.mp4"
+}

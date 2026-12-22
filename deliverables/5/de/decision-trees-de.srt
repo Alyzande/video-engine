@@ -1,0 +1,110 @@
+1
+00:00:00,267 --> 00:00:05,567
+Hier sind 120 Paketlieferungen. Manche
+kamen pünktlich, manche verspätet.
+
+2
+00:00:05,567 --> 00:00:08,933
+Finden wir einfache Regeln,
+die sie unterscheiden?
+
+3
+00:00:09,500 --> 00:00:13,967
+Ein Entscheidungsbaum stellt
+immer nur eine Ja-oder-Nein-Frage.
+
+4
+00:00:13,967 --> 00:00:18,900
+Er probiert jede mögliche Teilung und behält
+die, die die Gruppen am besten trennt.
+
+5
+00:00:19,767 --> 00:00:24,767
+„Am besten“ heißt: Die Gruppen auf
+beiden Seiten sind so rein wie möglich.
+
+6
+00:00:24,767 --> 00:00:30,300
+Ein gängiges Maß ist die Gini-Unreinheit:
+Null heißt nur eine Farbe.
+
+7
+00:00:30,867 --> 00:00:34,500
+Dann wiederholt er das auf jeder
+Seite mit einer neuen Frage.
+
+8
+00:00:34,500 --> 00:00:39,767
+Jede Antwort fügt einen Ast hinzu, und
+das Diagramm wird zu lauter Rechtecken.
+
+9
+00:00:40,333 --> 00:00:44,033
+Für eine Vorhersage folgst
+du den Fragen von oben.
+
+10
+00:00:44,033 --> 00:00:49,567
+Mehr als 30,3 km und mehr als 35
+Stopps? Wahrscheinlich verspätet.
+
+11
+00:00:50,133 --> 00:00:51,533
+Teilst du immer weiter,
+
+12
+00:00:51,533 --> 00:00:56,200
+kann der Baum für jede einzelne
+Lieferung ein eigenes Kästchen schneiden.
+
+13
+00:00:56,200 --> 00:01:01,500
+Auf seinen Trainingsdaten erreicht er
+100 %, auf neuen Lieferungen nur 78 %.
+
+14
+00:01:01,500 --> 00:01:06,300
+Das ist Overfitting: Er hat
+das Rauschen auswendig gelernt.
+
+15
+00:01:06,867 --> 00:01:11,900
+Begrenz die Tiefe, oder verlang eine
+Mindestzahl an Lieferungen pro Blatt.
+
+16
+00:01:11,900 --> 00:01:16,333
+Hier funktioniert eine Tiefe
+von 2 auf neuen Daten am besten.
+
+17
+00:01:16,900 --> 00:01:21,967
+Bäume sind leicht zu erklären und
+brauchen keine Skalierung der Merkmale.
+
+18
+00:01:21,967 --> 00:01:24,300
+Aber ein einzelner Baum ist instabil:
+
+19
+00:01:24,300 --> 00:01:27,967
+Kleine Änderungen an den Daten
+können ihn stark verändern.
+
+20
+00:01:27,967 --> 00:01:30,133
+Random Forests lösen das.
+
+21
+00:01:30,700 --> 00:01:35,800
+Kurz gesagt: Stell die Frage, die die
+Gruppen am besten trennt, wiederhol das,
+
+22
+00:01:35,800 --> 00:01:38,800
+und hör auf, bevor er auswendig lernt.
+
+23
+00:01:38,800 --> 00:01:42,200
+Folge mir für mehr Machine
+Learning, visualisiert.

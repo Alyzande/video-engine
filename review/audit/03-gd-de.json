@@ -1,0 +1,7 @@
+{
+ "transcript": "Für die lineare Regression gibt es eine Formel für die beste Gerade. Für die meisten Modelle nicht. Wie lernen sie also? Trag den Fehler für jede mögliche Steigung auf, und du bekommst ein Tal. Die beste Steigung liegt ganz unten. Fang irgendwo an. Du siehst nicht das ganze Tal, aber du spürst, wo es bergab geht. Diese Steilheit ist der Gradient. Mach einen Schritt bergab, proportional zum Gradienten. Dann miss erneut. Nahe dem Grund wird das Gelände flacher, also werden die Schritte von selbst kleiner. Die Schrittweite bestimmt die Lernrate. Zu klein, und es dauert ewig. Zu groß, und es schießt übers Ziel hinaus und kann davonfliegen. Mit zwei Parametern wird aus dem Tal eine Schüssel, und der Pfad steuert auf den tiefsten Punkt zu. Nach 32 Schritten liegt seine Steigung bis auf 0,01 Euro pro Quadratmeter an der exakten Antwort der Formel. Wird ein Merkmal in viel größeren Einheiten gemessen als das andere, wird die Schüssel gestreckt, und der Pfad läuft im Zickzack. Skaliere deine Merkmale, und er geht direkt nach unten. Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Mini-Batch. Jeder Schritt ist etwas verrauscht, aber viel günstiger. Zusammengefasst: Gradienten messen, bergab gehen, wiederholen. Wähle die Lernrate mit Bedacht, und skaliere deine Merkmale. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 3,
+ "lesson": "gd",
+ "file": "deliverables/3/de/gradient-descent-de.mp4"
+}

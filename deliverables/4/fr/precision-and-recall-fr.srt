@@ -1,0 +1,121 @@
+1
+00:00:00,267 --> 00:00:03,967
+Imaginez 1 000 paiements par
+carte, dont 10 frauduleux.
+
+2
+00:00:03,967 --> 00:00:10,567
+Un modèle qui dit « jamais de fraude »
+est exact à 99 %, et totalement inutile.
+
+3
+00:00:11,133 --> 00:00:14,167
+Classez donc les
+prédictions en quatre cas.
+
+4
+00:00:14,167 --> 00:00:20,267
+Fraude détectée : vrais positifs. Paiements
+légitimes signalés : faux positifs.
+
+5
+00:00:20,267 --> 00:00:22,333
+Fraude manquée : faux négatifs.
+
+6
+00:00:22,333 --> 00:00:26,767
+Et paiements légitimes laissés
+tranquilles : vrais négatifs.
+
+7
+00:00:27,333 --> 00:00:30,533
+La précision demande : parmi
+les paiements signalés,
+
+8
+00:00:30,533 --> 00:00:33,033
+combien étaient vraiment frauduleux ?
+
+9
+00:00:33,033 --> 00:00:36,500
+Ici, 8 sur 14 : 57 %.
+
+10
+00:00:37,067 --> 00:00:41,767
+Le rappel demande : de toute la
+fraude, quelle part a-t-on détectée ?
+
+11
+00:00:41,767 --> 00:00:44,900
+Ici, 8 sur 10 : 80 %.
+
+12
+00:00:45,467 --> 00:00:50,733
+Le modèle donne à chaque paiement un score
+de risque, et nous choisissons le seuil.
+
+13
+00:00:50,733 --> 00:00:55,500
+Baissez-le, et on détecte plus de fraude,
+mais on signale plus de bons clients.
+
+14
+00:00:55,500 --> 00:01:00,733
+Montez-le, et on signale moins de bons
+clients, mais on manque plus de fraude.
+
+15
+00:01:02,300 --> 00:01:08,033
+En général, impossible de maximiser les
+deux. Cette courbe montre le compromis.
+
+16
+00:01:10,200 --> 00:01:13,433
+Un filtre anti-spam a besoin
+d'une haute précision,
+
+17
+00:01:13,433 --> 00:01:16,200
+pour ne pas jeter de vrais e-mails.
+
+18
+00:01:16,200 --> 00:01:20,800
+Le dépistage d'une maladie courante,
+comme le diabète, exige un rappel élevé :
+
+19
+00:01:20,800 --> 00:01:25,933
+une fausse alerte, c'est un second test,
+mais un cas manqué n'est pas soigné.
+
+20
+00:01:26,500 --> 00:01:30,733
+Pour résumer les deux en un seul
+nombre, utilisez le score F1,
+
+21
+00:01:30,733 --> 00:01:32,867
+un équilibre entre les deux.
+
+22
+00:01:32,867 --> 00:01:36,033
+Ici, le F1 vaut 0,67.
+
+23
+00:01:36,600 --> 00:01:40,900
+En résumé : l'exactitude peut
+tromper quand une classe est rare.
+
+24
+00:01:40,900 --> 00:01:43,100
+Vérifiez la précision et le rappel,
+
+25
+00:01:43,100 --> 00:01:47,033
+et choisissez le seuil selon
+le coût de chaque erreur.
+
+26
+00:01:47,033 --> 00:01:50,067
+Abonnez-vous pour plus de
+machine learning, visualisé.

@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici 120 livraisons de colis. Certaines sont arrivées à l'heure, d'autres en retard.",
+  "heard": "Voici 120 livraisons de colis. Certaines sont arrivées à l'heure, d'autres en retard.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Peut-on trouver des règles simples pour les distinguer ?",
+  "heard": "Peut-on trouver des règles simples pour les distinguer ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Un arbre de décision pose une seule question à la fois, à laquelle on répond par oui ou par non.",
+  "heard": "Un arbre de décision pose une seule question à la fois, à laquelle on répond par oui ou par non.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Il essaie toutes les coupures possibles, et garde celle qui sépare le mieux les groupes.",
+  "heard": "Il essaie toutes les coupures possibles et garde celle qui sépare le mieux les groupes.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "« Le mieux », c'est quand les groupes de chaque côté sont aussi purs que possible.",
+  "heard": "Le mieux, c'est quand les groupes de chaque côté sont aussi purs que possible.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Une mesure courante est l'impureté de Gini : zéro veut dire une seule couleur.",
+  "heard": "Une mesure courante est l'impureté de Gini. Zéro veut dire une seule couleur.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Puis il recommence de chaque côté, avec une nouvelle question.",
+  "heard": "Puis ils recommencent de chaque côté avec une nouvelle question",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Chaque réponse ajoute une branche, et le graphique devient un ensemble de rectangles.",
+  "heard": "Chaque réponse ajoute une branche et le graphique devient un ensemble de rectangles.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Pour prédire, suivez les questions depuis le haut.",
+  "heard": "Pour prédire, suivez les questions depuis le haut",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Plus de 30,3 kilomètres, et plus de 35 arrêts ? Probablement en retard.",
+  "heard": "Plus de 30,3 km et plus de 35 arrêts ? Probablement en retard.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Continuez à couper, et l'arbre peut tailler une case pour chaque livraison.",
+  "heard": "Continuez à couper et l'arbre peut tailler une case pour chaque livraison.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Il obtient 100 pour cent sur les données apprises, et seulement 78 % sur les nouvelles livraisons.",
+  "heard": "Il obtient 100 % sur les données apprises et seulement 78 % sur les nouvelles livraisons.",
+  "issues": []
+ },
+ {
+  "id": "s6.c13",
+  "script": "C'est le surapprentissage : il a mémorisé le bruit.",
+  "heard": "C'est le surapprentissage. Il a mémorisé le bruit",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Limitez la profondeur, ou exigez un nombre minimum de livraisons par feuille.",
+  "heard": "Limiter la profondeur, ou exiger un nombre minimum de livraisons par foyer.",
+  "issues": [
+   "dropped \"feuille\"",
+   "added \"foyé\""
+  ]
+ },
+ {
+  "id": "s7.c15",
+  "script": "Ici, une profondeur de 2 fonctionne le mieux sur de nouvelles données.",
+  "heard": "Ici, une profondeur de deux fonctionne le mieux sur de nouvelles données.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Les arbres sont faciles à expliquer, et n'exigent aucune mise à l'échelle.",
+  "heard": "Les arbres sont faciles à expliquer et n'exigent aucune mise à l'échelle.",
+  "issues": []
+ },
+ {
+  "id": "s8.c17",
+  "script": "Mais un arbre seul est instable : un petit changement dans les données peut beaucoup le modifier. Les forêts aléatoires corrigent cela.",
+  "heard": "Mais un arbre seul est instable. Un petit changement dans les données peut beaucoup le modifier. Les forêts aléatoires corrigent cela.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "En résumé : posez la question qui sépare le mieux les groupes, répétez, et arrêtez avant qu'il ne mémorise.",
+  "heard": "En résumé, posez la question qui sépare le mieux les groupes. Répétez, et arrêtez avant qu'ils ne mémorisent.",
+  "issues": [
+   "dropped \"mémorise\"",
+   "added \"mémorisent\""
+  ]
+ },
+ {
+  "id": "s9.c19",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

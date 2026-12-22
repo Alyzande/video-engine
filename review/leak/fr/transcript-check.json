@@ -1,0 +1,104 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Un modèle obtient 99 pour cent en test, puis échoue dans le monde réel.",
+  "heard": "Un modèle obtient 99 % en test, puis échoue dans le monde réel.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Qu'est-ce qui n'a pas marché ?",
+  "heard": "Qu'est-ce qui n'a pas marché ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Un modèle doit être jugé sur des données qu'il n'a jamais vues.",
+  "heard": "Un modèle doit être jugé sur des données qu'il n'a jamais vues.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Alors, avant l'entraînement, mettez de côté un jeu de test, et n'y touchez pas.",
+  "heard": "Alors avant l'entraînement, mettez de côté un jeu de test et n'y touchez pas.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Un modèle peut coller parfaitement à ses données d'entraînement, et pourtant échouer sur de nouvelles données.",
+  "heard": "Un modèle peut coller parfaitement à ses données d'entraînement et pourtant échouer sur de nouvelles données.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "C'est le jeu de test qui vous le révèle.",
+  "heard": "C'est le jeu de test qui vous le révèle.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Il y a fuite de données quand une information du jeu de test, ou du futur, se glisse dans l'entraînement.",
+  "heard": "Il y a fuite de données quand une information du jeu de test ou du futur se glisse dans l'entraînement.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Le modèle semble brillant, parce qu'il a vu les réponses.",
+  "heard": "Le modèle semble brillant parce qu'il a vu les réponses.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Une fuite courante : mettre à l'échelle, ou combler les trous, avec des statistiques calculées sur toutes les données, test compris.",
+  "heard": "Une fuite courante : mettre à l'échelle ou combler les trous avec des statistiques calculées sur toutes les données, test compris.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Ajustez ces étapes sur les données d'entraînement seulement, puis appliquez-les aux données de test.",
+  "heard": "Ajustez ces étapes sur les données d'entraînement seulement, puis appliquez-les aux données de test.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Avec des séries temporelles, un découpage aléatoire laisse le modèle apprendre du futur.",
+  "heard": "Avec des séries temporelles, un découpage aléatoire laisse le modèle apprendre du futur.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Découpez plutôt par date : entraînez sur le passé, testez sur ce qui a suivi.",
+  "heard": "Découpez plutôt par date, entraînez sur le passé, testez sur ce qui a suivi.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Parfois, une variable n'existe qu'à cause du résultat, comme la date de clôture d'un compte, quand on prédit qui va partir.",
+  "heard": "Parfois une variable n'existe qu'à cause du résultat, comme la date de clôture d'un compte quand on prédit qui va partir.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Demandez-vous pour chaque variable : la connaîtrais-je vraiment au moment de la prédiction ?",
+  "heard": "Demandez-vous pour chaque variable, la connaîtrai-je vraiment au moment de la prédiction ?",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Réglez votre modèle sur un jeu de validation à part, et ne touchez au jeu de test qu'une fois, à la fin.",
+  "heard": "Réglez votre modèle sur un jeu de validation à part, et ne touchez au jeu de test qu'une fois, à la fin.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "En résumé : découpez d'abord, ajustez le prétraitement sur l'entraînement seulement, découpez le temps par date, et questionnez chaque variable.",
+  "heard": "En résumé, découpez d'abord, ajustez le prétraitement sur l'entraînement seulement, découpez le temps par date, et questionnez chaque variable.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

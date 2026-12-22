@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Imaginez 1 000 paiements par carte, dont 10 frauduleux.",
+  "heard": "Imaginez 1000 paiements par carte, dont 10 frauduleux.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Un modèle qui dit « jamais de fraude » est exact à 99 %, et totalement inutile.",
+  "heard": "Un modèle qui dit jamais de fraude est exact à 99 % est totalement inutile.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Classez donc les prédictions en quatre cas.",
+  "heard": "Classer donc les prédictions en quatre cas.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Fraude détectée : vrais positifs. Paiements légitimes signalés : faux positifs.",
+  "heard": "Fraude détectée, vrai positif. Paiement légitime signalé, faux positif.",
+  "issues": []
+ },
+ {
+  "id": "s2.c5",
+  "script": "Fraude manquée : faux négatifs. Et paiements légitimes laissés tranquilles : vrais négatifs.",
+  "heard": "Fraudes manquées, faux négatifs, et paiements légitimes laissés tranquilles, vrais négatifs.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "La précision demande : parmi les paiements signalés, combien étaient vraiment frauduleux ?",
+  "heard": "La précision demande, parmi les paiements signalés, combien étaient vraiment frauduleux ?",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Ici, 8 sur 14 : 57 %.",
+  "heard": "Ici, 8 sur 14, 57 %.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Le rappel demande : de toute la fraude, quelle part a-t-on détectée ?",
+  "heard": "Le rappel demande : de toute la fraude, quelle part a-t-on détectée ?",
+  "issues": []
+ },
+ {
+  "id": "s4.c9",
+  "script": "Ici, 8 sur 10 : 80 %.",
+  "heard": "Ici, 8 sur 10, 80 %.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Le modèle donne à chaque paiement un score de risque, et nous choisissons le seuil.",
+  "heard": "Le modèle donne à chaque paiement un score de risque, et nous choisissons le seuil.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Baissez-le, et on détecte plus de fraude, mais on signale plus de bons clients.",
+  "heard": "Baissez-le, et on détecte plus de fraudes, mais on signale plus de bons clients.",
+  "issues": []
+ },
+ {
+  "id": "s5.c12",
+  "script": "Montez-le, et on signale moins de bons clients, mais on manque plus de fraude.",
+  "heard": "Montez-le, et on signale moins de bons clients, mais on manque plus de fraudes.",
+  "issues": []
+ },
+ {
+  "id": "s6.c13",
+  "script": "En général, impossible de maximiser les deux. Cette courbe montre le compromis.",
+  "heard": "En général, impossible de maximiser les deux. Cette courbe montre le compromis.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Un filtre anti-spam a besoin d'une haute précision, pour ne pas jeter de vrais e-mails.",
+  "heard": "Un filtre anti-spam a besoin d'une haute précision pour ne pas jeter de vrais emails.",
+  "issues": []
+ },
+ {
+  "id": "s7.c15",
+  "script": "Le dépistage d'une maladie courante, comme le diabète, exige un rappel élevé : une fausse alerte, c'est un second test, mais un cas manqué n'est pas soigné.",
+  "heard": "Le dépistage d'une maladie courante comme le diabète exige un rappel élevé. Une fausse alerte, c'est un second test, mais un cas manqué n'est pas soigné.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Pour résumer les deux en un seul nombre, utilisez le score F1, un équilibre entre les deux.",
+  "heard": "Pour résumer les deux en un seul nombre, utilisez le score F1, un équilibre entre les deux.",
+  "issues": []
+ },
+ {
+  "id": "s8.c17",
+  "script": "Ici, le F1 vaut 0,67.",
+  "heard": "Ici le F1 vaut 0,67",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "En résumé : l'exactitude peut tromper quand une classe est rare.",
+  "heard": "En résumé, l'exactitude peut tromper quand une classe est rare.",
+  "issues": []
+ },
+ {
+  "id": "s9.c19",
+  "script": "Vérifiez la précision et le rappel, et choisissez le seuil selon le coût de chaque erreur.",
+  "heard": "Vérifiez la précision et le rappel, et choisissez le seuil selon le coût de chaque erreur.",
+  "issues": []
+ },
+ {
+  "id": "s9.c20",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

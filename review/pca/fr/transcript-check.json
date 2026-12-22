@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Les vrais jeux de données peuvent avoir des centaines de colonnes, et beaucoup disent presque la même chose, comme la taille et l'envergure d'une personne.",
+  "heard": "Les vrais jeux de données peuvent avoir des centaines de colonnes et beaucoup disent presque la même chose, comme la taille et l'envergure d'une personne.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Peut-on garder l'histoire, et supprimer la répétition ?",
+  "heard": "Peut-on garder l'histoire et supprimer la répétition ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Cherchez la direction dans laquelle les données s'étalent le plus.",
+  "heard": "Cherchez la direction dans laquelle les données s'étalent le plus.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "C'est la première composante principale.",
+  "heard": "C'est la première composante principale.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Projetez chaque point sur cette droite, et un nombre remplace deux.",
+  "heard": "Projetez chaque point sur cette droite et un nombre remplace deux.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Ici, elle conserve 96 % de la variation.",
+  "heard": "Ici, elle conserve 96 % de la variation.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "La deuxième composante est à angle droit de la première, et capte ce qui reste.",
+  "heard": "La deuxième composante est à angle droit de la première et capte ce qui reste",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Ensemble, elles décrivent entièrement les données, simplement sous un meilleur angle.",
+  "heard": "Ensemble, elles décrivent entièrement les données. Simplement sous un meilleur angle.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Prenons maintenant des images de chiffres manuscrits : 8 pixels sur 8, soit 64 colonnes.",
+  "heard": "Prenons maintenant des images de chiffres manuscrits, 8 pixels sur 8, soit 64 colonnes.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Les premières composantes portent l'essentiel de l'information.",
+  "heard": "Les premières composantes portent l'essentiel de l'information.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Ici, 10 composantes en conservent 74 %.",
+  "heard": "Ici, 10 composantes en conservent 74 %.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Réduisez à deux composantes, et vous pouvez enfin les voir, et repérer des groupes.",
+  "heard": "Réduisez à deux composantes et vous pouvez enfin les voir et repérer des groupes.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Comme le K-means, l'ACP est sensible aux unités. Les euros écrasent les pourcentages.",
+  "heard": "Comme le k-means, l'ACP est sensible aux unités. Les euros écrasent les pourcentages.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Standardisez d'abord vos variables.",
+  "heard": "Standardisez d'abord vos variables",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Le revers : chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer.",
+  "heard": "Le revers, chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Et l'ACP ne trouve que des tendances en ligne droite.",
+  "heard": "Et l'ACP ne trouve que des tendances en ligne droite.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "En résumé : trouvez les directions de plus grande dispersion, gardez les premières, et mettez d'abord à l'échelle.",
+  "heard": "En résumé, trouvez les directions de plus grande dispersion, gardez les premières, et mettez d'abord à l'échelle.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

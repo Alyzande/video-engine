@@ -148,6 +148,28 @@ def expected_speech(lang: str, cues: list[dict], exclude: str = "") -> float | N
     return float(np.median(rates)) * float(st.expected_weights([c["text"] for c in cues]).sum()) if rates else None
 
 
+def spoken_tag(x: np.ndarray) -> np.ndarray:
+    """Some voices read the style instruction aloud before the script. Listen to the start of the
+    take up to each early pause (a few short transcriptions, no TTS requests) and cut off whatever
+    is made only of the instruction's words."""
+    tag = {w for style in STYLE.values() for w in ct._words(style)}
+    db = st.frame_db(x)
+    mask, _ = st.speech_mask(db)
+    gaps, s0, _ = st.find_gaps(mask, 0.2)
+    cut = None
+    for g in gaps:
+        if g.start > s0 + 10:
+            break
+        heard = ct._words(ct.transcribe_wav(_wav_bytes(x[int(s0 * st.SR): int((g.start + 0.05) * st.SR)])))
+        if not heard or sum(w in tag for w in heard) < 0.8 * len(heard):
+            break
+        cut = g.end
+    if cut is None:
+        return x
+    print(f"  the voice read the style instruction aloud first; starting the take at {cut:.1f}s", flush=True)
+    return x[max(0, int((cut - 0.1) * st.SR)):]
+
+
 def ended_early(x: np.ndarray, cues: list[dict], expected: float | None) -> list[np.ndarray]:
     """A take far longer than expected usually means the voice read the script and then started part
     of it again. Find where the first full reading stops: listen just before each pause near the
@@ -184,6 +206,7 @@ def cuttings(x: np.ndarray, cues: list[dict], limit: int = 4, expected: float | 
     The splitter aligns all lines at once, favouring long pauses (gap_weight); a pause inside a line
     can win, so later candidates weigh pause length less and lengths more. Only cuttings whose line
     lengths look right are kept; the estimated cut points come last. The listen-back picks the best."""
+    x = spoken_tag(x)
     x = (ended_early(x, cues, expected) or [x])[0]
     out, seen = [], set()
     for gap_weight in (0.35, 0.1, 0.0):
@@ -297,7 +320,7 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
             for k, (xs, times) in enumerate(cuttings(x, cues, expected=expected_speech(lang, cues, exclude=lesson))):
                 heard = listen(clips_at(xs, cues, times), cues)
                 print(f"  take {take + 1}, cutting {k + 1}: {len(heard)} line(s) differ from the script", flush=True)
-                if heard:
+                if heard and len(heard) <= MAX_REDO_LINES + 1:  # many wrong lines: this cutting is off, try the next
                     times, heard = recut(xs, cues, times, heard)
                 clips = clips_at(xs, cues, times)
                 if best is None or len(heard) < len(best[1]):

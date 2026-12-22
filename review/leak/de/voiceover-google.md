@@ -13,7 +13,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 1 | `s1.c1` | Ein Modell erreicht im Test 99 Prozent und scheitert dann in der echten Welt. |
 | 2 | `s1.c2` | Was ist schiefgelaufen? |
 | 3 | `s2.c3` | Ein Modell muss an Daten gemessen werden, die es nie gesehen hat. |
-| 4 | `s2.c4` | Leg also vor dem Training ein Testset beiseite, und rühr es nicht an. |
+| 4 | `s2.c4` | Leg also vor dem Training ein Testset beiseite, und rühre es nicht an. |
 | 5 | `s3.c5` | Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern. |
 | 6 | `s3.c6` | Das Testset zeigt dir, ob das passiert. |
 | 7 | `s4.c7` | Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training. |

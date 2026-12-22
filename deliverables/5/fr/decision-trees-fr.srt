@@ -1,0 +1,126 @@
+1
+00:00:00,267 --> 00:00:01,867
+Voici 120 livraisons de colis.
+
+2
+00:00:01,867 --> 00:00:05,000
+Certaines sont arrivées à
+l'heure, d'autres en retard.
+
+3
+00:00:05,000 --> 00:00:07,667
+Peut-on trouver des règles
+simples pour les distinguer ?
+
+4
+00:00:08,233 --> 00:00:11,267
+Un arbre de décision pose
+une seule question à la fois,
+
+5
+00:00:11,267 --> 00:00:13,700
+à laquelle on répond par oui ou par non.
+
+6
+00:00:13,700 --> 00:00:15,700
+Il essaie toutes les coupures possibles,
+
+7
+00:00:15,700 --> 00:00:18,633
+et garde celle qui sépare
+le mieux les groupes.
+
+8
+00:00:19,500 --> 00:00:23,567
+« Le mieux », c'est quand les groupes de
+chaque côté sont aussi purs que possible.
+
+9
+00:00:23,567 --> 00:00:28,567
+Une mesure courante est l'impureté de
+Gini : zéro veut dire une seule couleur.
+
+10
+00:00:29,133 --> 00:00:33,133
+Puis il recommence de chaque
+côté, avec une nouvelle question.
+
+11
+00:00:33,133 --> 00:00:34,833
+Chaque réponse ajoute une branche,
+
+12
+00:00:34,833 --> 00:00:37,867
+et le graphique devient
+un ensemble de rectangles.
+
+13
+00:00:38,433 --> 00:00:41,767
+Pour prédire, suivez les
+questions depuis le haut.
+
+14
+00:00:41,767 --> 00:00:47,433
+Plus de 30,3 km, et plus de 35
+arrêts ? Probablement en retard.
+
+15
+00:00:48,000 --> 00:00:51,900
+Continuez à couper, et l'arbre peut
+tailler une case pour chaque livraison.
+
+16
+00:00:51,900 --> 00:00:54,600
+Il obtient 100 % sur les données apprises,
+
+17
+00:00:54,600 --> 00:00:57,833
+et seulement 78 % sur
+les nouvelles livraisons.
+
+18
+00:00:57,833 --> 00:01:01,333
+C'est le surapprentissage :
+il a mémorisé le bruit.
+
+19
+00:01:01,900 --> 00:01:07,700
+Limitez la profondeur, ou exigez un
+nombre minimum de livraisons par feuille.
+
+20
+00:01:07,700 --> 00:01:12,300
+Ici, une profondeur de 2 fonctionne
+le mieux sur de nouvelles données.
+
+21
+00:01:12,867 --> 00:01:17,100
+Les arbres sont faciles à expliquer,
+et n'exigent aucune mise à l'échelle.
+
+22
+00:01:17,100 --> 00:01:18,833
+Mais un arbre seul est instable :
+
+23
+00:01:18,833 --> 00:01:22,133
+un petit changement dans les
+données peut beaucoup le modifier.
+
+24
+00:01:22,133 --> 00:01:24,667
+Les forêts aléatoires corrigent cela.
+
+25
+00:01:25,233 --> 00:01:30,100
+En résumé : posez la question qui
+sépare le mieux les groupes, répétez,
+
+26
+00:01:30,100 --> 00:01:33,033
+et arrêtez avant qu'il ne mémorise.
+
+27
+00:01:33,033 --> 00:01:36,000
+Abonnez-vous pour plus de
+machine learning, visualisé.

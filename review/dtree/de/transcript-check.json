@@ -1,0 +1,119 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Hier sind 120 Paketlieferungen. Manche kamen pünktlich, manche verspätet.",
+  "heard": "Hier sind 120 Paketlieferungen. Manche kamen pünktlich, manche verspätet.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Finden wir einfache Regeln, die sie unterscheiden?",
+  "heard": "Finden wir einfache Regeln, die sie unterscheiden?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Ein Entscheidungsbaum stellt immer nur eine Ja-oder-Nein-Frage.",
+  "heard": "Ein Entscheidungsbaum stellt immer nur eine Ja- oder Nein-Frage.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Er probiert jede mögliche Teilung und behält die, die die Gruppen am besten trennt.",
+  "heard": "Er probiert jede mögliche Teilung und behält die, die die Gruppen am besten trennt.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "„Am besten“ heißt: Die Gruppen auf beiden Seiten sind so rein wie möglich.",
+  "heard": "Am besten heißt, die Gruppen auf beiden Seiten sind so rein wie möglich.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Ein gängiges Maß ist die Gini-Unreinheit: Null heißt nur eine Farbe.",
+  "heard": "Ein gängiges Maß ist die Gini-Unreinheit. Null heißt nur eine Farbe.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Dann wiederholt er das auf jeder Seite mit einer neuen Frage.",
+  "heard": "dann wiederholt er das auf jeder Seite mit einer neuen Frage",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Jede Antwort fügt einen Ast hinzu, und das Diagramm wird zu lauter Rechtecken.",
+  "heard": "Jede Antwort fügt einen Ast hinzu, und das Diagramm wird zu lauter Rechtecken.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Für eine Vorhersage folgst du den Fragen von oben.",
+  "heard": "Für eine Vorhersage folgst du den Fragen von oben.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Mehr als 30,3 Kilometer und mehr als 35 Stopps? Wahrscheinlich verspätet.",
+  "heard": "mehr als 30,3 km und mehr als 35 Stopps, wahrscheinlich verspätet.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Teilst du immer weiter, kann der Baum für jede einzelne Lieferung ein eigenes Kästchen schneiden.",
+  "heard": "Teilst du immer weiter, kann der Baum für jede einzelne Lieferung ein eigenes Kästchen schneiden.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Auf seinen Trainingsdaten erreicht er 100 Prozent, auf neuen Lieferungen nur 78 %.",
+  "heard": "Auf seinen Trainingsdaten erreicht er 100 Prozent, auf neuen Lieferungen nur 78.",
+  "issues": []
+ },
+ {
+  "id": "s6.c13",
+  "script": "Das ist Overfitting: Er hat das Rauschen auswendig gelernt.",
+  "heard": "Prozent. Das ist Overfitting. Er hat das Rauschen auswendig gelernt.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Begrenz die Tiefe, oder verlang eine Mindestzahl an Lieferungen pro Blatt.",
+  "heard": "Begrenzt die Tiefe oder verlangt eine Mindestzahl an Lieferungen pro Blatt",
+  "issues": [
+   "dropped \"begrenz\"",
+   "added \"begrenzt\""
+  ]
+ },
+ {
+  "id": "s7.c15",
+  "script": "Hier funktioniert eine Tiefe von 2 auf neuen Daten am besten.",
+  "heard": "Hier funktioniert eine Tiefe von zwei auf neuen Daten am besten.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Bäume sind leicht zu erklären und brauchen keine Skalierung der Merkmale.",
+  "heard": "Bäume sind leicht zu erklären und brauchen keine Skalierung der Merkmale.",
+  "issues": []
+ },
+ {
+  "id": "s8.c17",
+  "script": "Aber ein einzelner Baum ist instabil: Kleine Änderungen an den Daten können ihn stark verändern. Random Forests lösen das.",
+  "heard": "Aber ein einzelner Baum ist instabil. Kleine Änderungen an den Daten können ihn stark verändern. Random Forests lösen das",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Kurz gesagt: Stell die Frage, die die Gruppen am besten trennt, wiederhol das, und hör auf, bevor er auswendig lernt.",
+  "heard": "Kurz gesagt, stell die Frage, die die Gruppen am besten trennt, wiederhol das und hör auf, bevor er auswendig lernt.",
+  "issues": []
+ },
+ {
+  "id": "s9.c19",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert",
+  "issues": []
+ }
+]

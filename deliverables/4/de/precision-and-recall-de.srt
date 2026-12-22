@@ -1,0 +1,114 @@
+1
+00:00:00,267 --> 00:00:05,833
+Stell dir 1.000 Kartenzahlungen
+vor, und 10 davon sind Betrug.
+
+2
+00:00:05,833 --> 00:00:12,200
+Ein Modell, das „nie Betrug“ sagt,
+ist zu 99 % genau, und völlig nutzlos.
+
+3
+00:00:12,767 --> 00:00:16,000
+Teile die Vorhersagen
+also in vier Gruppen.
+
+4
+00:00:16,000 --> 00:00:22,100
+Erkannter Betrug: richtig positiv.
+Markierte echte Zahlungen: falsch positiv.
+
+5
+00:00:22,100 --> 00:00:24,567
+Übersehener Betrug: falsch negativ.
+
+6
+00:00:24,567 --> 00:00:28,500
+Und unbehelligte echte
+Zahlungen: richtig negativ.
+
+7
+00:00:29,067 --> 00:00:34,600
+Die Precision fragt: Von den markierten
+Zahlungen, wie viele waren wirklich Betrug?
+
+8
+00:00:34,600 --> 00:00:36,600
+Hier 8 von 14: 57 %.
+
+9
+00:00:37,167 --> 00:00:43,467
+Der Recall fragt: Wie viel vom
+gesamten Betrug haben wir erwischt?
+
+10
+00:00:43,467 --> 00:00:45,300
+Hier 8 von 10: 80 %.
+
+11
+00:00:45,867 --> 00:00:52,000
+Das Modell gibt jeder Zahlung einen
+Risikoscore, und wir wählen die Schwelle.
+
+12
+00:00:52,000 --> 00:00:56,267
+Senkst du sie, erwischst du mehr
+Betrug, markierst aber mehr gute Kunden.
+
+13
+00:00:56,267 --> 00:01:01,167
+Hebst du sie, markierst du weniger gute
+Kunden, übersiehst aber mehr Betrug.
+
+14
+00:01:02,733 --> 00:01:07,633
+Beides zu maximieren geht meist nicht.
+Diese Kurve zeigt den Zielkonflikt.
+
+15
+00:01:09,800 --> 00:01:12,400
+Ein Spamfilter braucht
+eine hohe Precision,
+
+16
+00:01:12,400 --> 00:01:15,867
+damit keine echten E-Mails
+im Papierkorb landen.
+
+17
+00:01:15,867 --> 00:01:20,633
+Ein Screening auf eine häufige Krankheit
+wie Diabetes braucht einen hohen Recall:
+
+18
+00:01:20,633 --> 00:01:26,133
+Ein Fehlalarm bedeutet einen zweiten Test,
+ein übersehener Fall bleibt unbehandelt.
+
+19
+00:01:26,700 --> 00:01:30,933
+Um beides in einer Zahl
+zusammenzufassen, nimm den F1-Score,
+
+20
+00:01:30,933 --> 00:01:32,867
+eine Balance aus beidem.
+
+21
+00:01:32,867 --> 00:01:35,933
+Hier liegt der F1-Score bei 0,67.
+
+22
+00:01:36,500 --> 00:01:41,500
+Zusammengefasst: Die Genauigkeit kann
+täuschen, wenn eine Klasse selten ist.
+
+23
+00:01:41,500 --> 00:01:46,633
+Prüfe Precision und Recall, und wähle die
+Schwelle nach den Kosten jedes Fehlers.
+
+24
+00:01:46,633 --> 00:01:50,067
+Folge mir für mehr Machine
+Learning, visualisiert.

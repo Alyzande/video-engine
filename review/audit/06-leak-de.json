@@ -1,0 +1,7 @@
+{
+ "transcript": "Ein Modell erreicht im Test 99 Prozent und scheitert dann in der echten Welt. Was ist schiefgelaufen? Ein Modell muss an Daten gemessen werden, die es nie gesehen hat. Leg also vor dem Training ein Testset beiseite, und rühre es nicht an. Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern. Das Testset zeigt dir, ob das passiert. Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training. Das Modell wirkt brillant, weil es die Antworten schon gesehen hat. Ein häufiges Leck: Skalieren oder Lücken füllen mit Statistiken aus allen Daten, das Testset eingeschlossen. Pass diese Schritte nur auf den Trainingsdaten an. Dann wende sie auf die Testdaten an. Bei Zeitreihen lässt ein zufälliger Split das Modell aus der Zukunft lernen. Teil lieber nach Datum: Trainier auf der Vergangenheit, teste auf dem, was danach kam. Manchmal gibt es ein Merkmal nur wegen des Ergebnisses, etwa das Kündigungsdatum, wenn du vorhersagen willst, wer kündigt. Frag bei jedem Merkmal: Wüsste ich das wirklich im Moment der Vorhersage? Tune dein Modell auf einem eigenen Validierungsset, und fass das Testset nur einmal an, ganz am Ende. Kurz gesagt: zuerst teilen, Vorverarbeitung nur auf Trainingsdaten anpassen, Zeitreihen nach Datum teilen, und jedes Merkmal hinterfragen. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 6,
+ "lesson": "leak",
+ "file": "deliverables/6/de/train-test-splits-and-data-leakage-de.mp4"
+}

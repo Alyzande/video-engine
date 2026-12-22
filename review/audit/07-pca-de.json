@@ -1,0 +1,7 @@
+{
+ "transcript": "Echte Datensätze haben Hunderte Spalten, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite. Können wir die Geschichte behalten und die Wiederholung weglassen? Such die Richtung, in der die Daten am stärksten streuen. Das ist die erste Hauptkomponente. Projiziere jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei. Hier behält sie 96 % der Streuung. Die zweite Komponente steht im rechten Winkel zur ersten und erfasst den Rest. Zusammen beschreiben sie die Daten vollständig, nur aus einem besseren Blickwinkel. Jetzt nehmen wir Bilder handgeschriebener Ziffern: 8 mal 8 Pixel, also 64 Spalten. Die ersten paar Komponenten tragen den Großteil der Information. Hier behalten 10 Komponenten 74 % davon. Drück alles auf zwei Komponenten zusammen, dann siehst du es endlich und erkennst Gruppen. Wie K-Means reagiert PCA empfindlich auf Einheiten. Euro erdrücken Prozente. Standardisiere zuerst deine Merkmale. Der Haken: Jede Komponente ist eine Mischung der ursprünglichen Spalten und daher schwerer zu erklären. Und PCA findet nur geradlinige Muster. Kurz gesagt: Finde die Richtungen der größten Streuung, behalte die ersten paar, und skaliere zuerst. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 7,
+ "lesson": "pca",
+ "file": "deliverables/7/de/principal-component-analysis-de.mp4"
+}

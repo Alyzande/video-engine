@@ -1,0 +1,110 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Echte Datensätze haben Hunderte Spalten, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.",
+  "heard": "Echte Datensätze haben hunderte Spalten und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Können wir die Geschichte behalten und die Wiederholung weglassen?",
+  "heard": "Können wir die Geschichte behalten und die Wiederholung weglassen?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Such die Richtung, in der die Daten am stärksten streuen.",
+  "heard": "Such die Richtung, in der die Daten am stärksten streuen.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Das ist die erste Hauptkomponente.",
+  "heard": "Das ist die erste Hauptkomponente",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Projiziere jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.",
+  "heard": "Projiziere jeden Punkt auf diese Gerade und eine Zahl ersetzt zwei.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Hier behält sie 96 % der Streuung.",
+  "heard": "Hier behält sie 96 % der Streuung.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Die zweite Komponente steht im rechten Winkel zur ersten und erfasst den Rest.",
+  "heard": "Die zweite Komponente steht im rechten Winkel zur ersten und erfasst den Rest.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Zusammen beschreiben sie die Daten vollständig, nur aus einem besseren Blickwinkel.",
+  "heard": "Zusammen beschreiben sie die Daten vollständig, nur aus einem besseren Blickwinkel.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Jetzt nehmen wir Bilder handgeschriebener Ziffern: 8 mal 8 Pixel, also 64 Spalten.",
+  "heard": "Jetzt nehmen wir Bilder handgeschriebener Ziffern, 8 x 8 Pixel, also 64 Spalten.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Die ersten paar Komponenten tragen den Großteil der Information.",
+  "heard": "Die ersten paar Komponenten tragen den Großteil der Information.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Hier behalten 10 Komponenten 74 % davon.",
+  "heard": "Hier behalten zehn Komponenten 74 % davon.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Drück alles auf zwei Komponenten zusammen, dann siehst du es endlich und erkennst Gruppen.",
+  "heard": "Drück alles auf zwei Komponenten zusammen, dann siehst du es endlich und erkennst Gruppen.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Wie K-Means reagiert PCA empfindlich auf Einheiten. Euro erdrücken Prozente.",
+  "heard": "Wie Carmines reagiert PCA empfindlich auf Einheiten. Euro erdrücken Prozente.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Standardisiere zuerst deine Merkmale.",
+  "heard": "Standardisiere zuerst deine Merkmale.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Der Haken: Jede Komponente ist eine Mischung der ursprünglichen Spalten und daher schwerer zu erklären.",
+  "heard": "Der Haken: Jede Komponente ist eine Mischung der ursprünglichen Spalten und daher schwerer zu erklären.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Und PCA findet nur geradlinige Muster.",
+  "heard": "Und PCA findet nur geradlinige Muster.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Kurz gesagt: Finde die Richtungen der größten Streuung, behalte die ersten paar, und skaliere zuerst.",
+  "heard": "Kurz gesagt, finde die Richtungen der größten Streuung, behalte die ersten paar und skaliere zuerst.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

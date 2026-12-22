@@ -1,0 +1,123 @@
+1
+00:00:00,267 --> 00:00:05,633
+Un modèle obtient 99 % en test,
+puis échoue dans le monde réel.
+
+2
+00:00:05,633 --> 00:00:07,500
+Qu'est-ce qui n'a pas marché ?
+
+3
+00:00:08,067 --> 00:00:11,500
+Un modèle doit être jugé sur des
+données qu'il n'a jamais vues.
+
+4
+00:00:11,500 --> 00:00:16,333
+Alors, avant l'entraînement, mettez de
+côté un jeu de test, et n'y touchez pas.
+
+5
+00:00:16,900 --> 00:00:19,867
+Un modèle peut coller parfaitement
+à ses données d'entraînement,
+
+6
+00:00:19,867 --> 00:00:22,200
+et pourtant échouer sur
+de nouvelles données.
+
+7
+00:00:22,200 --> 00:00:24,667
+C'est le jeu de test qui vous le révèle.
+
+8
+00:00:25,433 --> 00:00:29,167
+Il y a fuite de données quand une
+information du jeu de test, ou du futur,
+
+9
+00:00:29,167 --> 00:00:30,900
+se glisse dans l'entraînement.
+
+10
+00:00:30,900 --> 00:00:34,267
+Le modèle semble brillant,
+parce qu'il a vu les réponses.
+
+11
+00:00:34,833 --> 00:00:38,067
+Une fuite courante : mettre à
+l'échelle, ou combler les trous,
+
+12
+00:00:38,067 --> 00:00:41,867
+avec des statistiques calculées sur
+toutes les données, test compris.
+
+13
+00:00:41,867 --> 00:00:44,933
+Ajustez ces étapes sur les
+données d'entraînement seulement,
+
+14
+00:00:44,933 --> 00:00:47,500
+puis appliquez-les aux données de test.
+
+15
+00:00:48,267 --> 00:00:49,933
+Avec des séries temporelles,
+
+16
+00:00:49,933 --> 00:00:53,667
+un découpage aléatoire laisse
+le modèle apprendre du futur.
+
+17
+00:00:53,667 --> 00:00:59,033
+Découpez plutôt par date : entraînez
+sur le passé, testez sur ce qui a suivi.
+
+18
+00:00:59,800 --> 00:01:02,633
+Parfois, une variable n'existe
+qu'à cause du résultat,
+
+19
+00:01:02,633 --> 00:01:06,700
+comme la date de clôture d'un compte,
+quand on prédit qui va partir.
+
+20
+00:01:06,700 --> 00:01:08,500
+Demandez-vous pour chaque variable :
+
+21
+00:01:08,500 --> 00:01:11,867
+la connaîtrais-je vraiment
+au moment de la prédiction ?
+
+22
+00:01:12,633 --> 00:01:15,467
+Réglez votre modèle sur un
+jeu de validation à part,
+
+23
+00:01:15,467 --> 00:01:18,867
+et ne touchez au jeu de
+test qu'une fois, à la fin.
+
+24
+00:01:19,833 --> 00:01:24,733
+En résumé : découpez d'abord, ajustez le
+prétraitement sur l'entraînement seulement,
+
+25
+00:01:24,733 --> 00:01:28,700
+découpez le temps par date, et
+questionnez chaque variable.
+
+26
+00:01:28,700 --> 00:01:31,933
+Abonnez-vous pour plus de
+machine learning, visualisé.

@@ -146,7 +146,7 @@ Address form: "du". PCA keeps the English abbreviation, as is usual in German ("
   _EN:_ Keep the top few components
 - **s9.i4**: Standardisiere zuerst deine Merkmale  
   _EN:_ Standardise your features first
-- **s1.c1**: Echte Datensätze können Hunderte Spalten haben, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.  
+- **s1.c1**: Echte Datensätze haben Hunderte Spalten, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.  
   _EN:_ Real datasets can have hundreds of columns, and many say almost the same thing, like a person's height and arm span.
 - **s1.c2**: Können wir die Geschichte behalten und die Wiederholung weglassen?  
   _EN:_ Can we keep the story, and drop the repetition?
@@ -154,7 +154,7 @@ Address form: "du". PCA keeps the English abbreviation, as is usual in German ("
   _EN:_ Look for the direction where the data spreads out the most.
 - **s2.c4**: Das ist die erste Hauptkomponente.  
   _EN:_ That's the first principal component.
-- **s3.c5**: Projizier jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.  
+- **s3.c5**: Projiziere jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.  
   _EN:_ Project every point onto that line, and one number replaces two.
 - **s3.c6**: Hier behält sie {pc1} der Streuung.  
   _EN:_ Here, it keeps {pc1} of the variation.

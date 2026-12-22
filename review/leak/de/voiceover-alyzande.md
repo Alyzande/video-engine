@@ -48,7 +48,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸
 
-**4.** Leg also vor dem Training ein Testset beiseite, und rühr es nicht an.  <sub>`s2.c4`</sub>
+**4.** Leg also vor dem Training ein Testset beiseite, und rühre es nicht an.  <sub>`s2.c4`</sub>
 
 ⏸⏸
 

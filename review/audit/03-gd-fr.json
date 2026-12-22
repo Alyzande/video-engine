@@ -1,0 +1,7 @@
+{
+ "transcript": "La régression linéaire a une formule pour la meilleure droite. La plupart des modèles n'en ont pas. Alors comment apprennent-ils ? Tracez l'erreur pour chaque pente possible, et vous obtenez une vallée. La meilleure pente est tout en bas. Partez de n'importe où. Vous ne voyez pas toute la vallée, mais vous sentez de quel côté ça descend. Cette inclinaison, c'est le gradient. Faites un pas vers le bas, proportionnel au gradient. Puis mesurez à nouveau. Près du fond, le terrain s'aplatit, donc les pas raccourcissent d'eux-mêmes. La taille du pas est fixée par le taux d'apprentissage. Trop petit, et c'est interminable. Trop grand, et ça dépasse le fond, voire s'envole. Avec deux paramètres, la vallée devient un bol, et le chemin file vers le point le plus bas. Après 32 pas, sa pente est à 0,01 euro par mètre carré près de la réponse exacte de la formule. Si une variable se mesure en unités bien plus grandes que l'autre, le bol s'étire et le chemin zigzague. Mettez vos variables à l'échelle, et il descend tout droit. Avec des millions de lignes, les modèles estiment le gradient sur un petit lot aléatoire. Chaque pas est un peu bruité, mais bien moins coûteux. En résumé : mesurez le gradient, descendez d'un pas, recommencez. Choisissez le taux d'apprentissage avec soin, et mettez vos variables à l'échelle. Abonnez-vous pour plus de machine learning, visualisé.",
+ "differences": [],
+ "video": 3,
+ "lesson": "gd",
+ "file": "deliverables/3/fr/gradient-descent-fr.mp4"
+}

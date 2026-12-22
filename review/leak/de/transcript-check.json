@@ -1,0 +1,109 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Ein Modell erreicht im Test 99 Prozent und scheitert dann in der echten Welt.",
+  "heard": "Ein Modell erreicht im Test 99 % und scheitert dann in der echten Welt.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Was ist schiefgelaufen?",
+  "heard": "Was ist schiefgelaufen?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Ein Modell muss an Daten gemessen werden, die es nie gesehen hat.",
+  "heard": "Ein Modell muss an Daten gemessen werden, die es nie gesehen hat.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Leg also vor dem Training ein Testset beiseite, und rühre es nicht an.",
+  "heard": "Leg also vor dem Training ein Test-Set beiseite und rühre es nicht an.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern.",
+  "heard": "Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Das Testset zeigt dir, ob das passiert.",
+  "heard": "Das Testset zeigt dir, ob das passiert.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training.",
+  "heard": "Data Leakage heißt, Informationen aus dem Testset oder aus der Zukunft schleichen sich ins Training.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Das Modell wirkt brillant, weil es die Antworten schon gesehen hat.",
+  "heard": "Das Modell wirkt brillant, weil es die Antworten schon gesehen hat. Ein h",
+  "issues": [
+   "added \"h\""
+  ]
+ },
+ {
+  "id": "s5.c9",
+  "script": "Ein häufiges Leck: Skalieren oder Lücken füllen mit Statistiken aus allen Daten, das Testset eingeschlossen.",
+  "heard": "Häufiges Leck: Skalieren oder Lücken füllen mit Statistiken aus allen Daten, das Testset eingeschlossen.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Pass diese Schritte nur auf den Trainingsdaten an. Dann wende sie auf die Testdaten an.",
+  "heard": "Passe diese Schritte nur auf den Trainingsdaten an. Dann wende sie auf die Testdaten an.",
+  "issues": [
+   "dropped \"pas\"",
+   "added \"passe\""
+  ]
+ },
+ {
+  "id": "s6.c11",
+  "script": "Bei Zeitreihen lässt ein zufälliger Split das Modell aus der Zukunft lernen.",
+  "heard": "Bei Zeitreihen lässt ein zufälliger Split das Modell aus der Zukunft lernen,",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Teil lieber nach Datum: Trainier auf der Vergangenheit, teste auf dem, was danach kam.",
+  "heard": "Teil lieber nach Datum. Trainiere auf der Vergangenheit, teste auf dem, was danach kam.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Manchmal gibt es ein Merkmal nur wegen des Ergebnisses, etwa das Kündigungsdatum, wenn du vorhersagen willst, wer kündigt.",
+  "heard": "Manchmal gibt es ein Merkmal nur wegen des Ergebnisses, etwa das Kündigungsdatum, wenn du vorhersagen willst, wer kündigt,",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Frag bei jedem Merkmal: Wüsste ich das wirklich im Moment der Vorhersage?",
+  "heard": "Frag bei jedem Merkmal: Wüsste ich das wirklich im Moment der Vorhersage?",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Tune dein Modell auf einem eigenen Validierungsset, und fass das Testset nur einmal an, ganz am Ende.",
+  "heard": "Tune dein Modell auf einem eigenen Validierungsset und fass das Testset nur einmal an, ganz am Ende.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Kurz gesagt: zuerst teilen, Vorverarbeitung nur auf Trainingsdaten anpassen, Zeitreihen nach Datum teilen, und jedes Merkmal hinterfragen.",
+  "heard": "Kurz gesagt, zuerst teilen, Vorverarbeitung nur auf Trainingsdaten anpassen, Zeitreihen nach Datum teilen und jedes Merkmal hinterfragen.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert",
+  "issues": []
+ }
+]

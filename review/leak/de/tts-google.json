@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "de-de-tutor-8",
+ "mode": "block",
+ "style": "[warme, klare Stimme, Hochdeutsch, ruhige Lehrerin]",
+ "warnings": [
+  "s5.c10: transcript still differs from the script (dropped \"pas\", added \"passt\") \u2014 listen to this line"
+ ],
+ "gainDb": 5.3,
+ "totalSpeechSec": 76.91
+}

@@ -44,3 +44,8 @@ def test_french_plural_heard_as_singular_is_fine():
     from check_transcript import problems
     assert problems("Fraude détectée, vrai positif. Paiement légitime signalé, faux positif.",
                     "Fraude détectée : vrais positifs. Paiements légitimes signalés : faux positifs.") == []
+
+
+def test_russian_yo_written_as_ye_is_fine():
+    from check_transcript import problems
+    assert problems("когда вы предсказываете, кто уйдет.", "когда вы предсказываете, кто уйдёт.") == []

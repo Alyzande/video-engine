@@ -1,0 +1,7 @@
+{
+ "transcript": "Les vrais jeux de données peuvent avoir des centaines de colonnes, et beaucoup disent presque la même chose, comme la taille et l'envergure d'une personne. Peut-on garder l'histoire, et supprimer la répétition ? Cherchez la direction dans laquelle les données s'étalent le plus. C'est la première composante principale. Projetez chaque point sur cette droite, et un nombre remplace deux. Ici, elle conserve 96 % de la variation. La deuxième composante est à angle droit de la première, et capte ce qui reste. Ensemble, elles décrivent entièrement les données, simplement sous un meilleur angle. Prenons maintenant des images de chiffres manuscrits : 8 pixels sur 8, soit 64 colonnes. Les premières composantes portent l'essentiel de l'information. Ici, 10 composantes en conservent 74 %. Réduisez à deux composantes, et vous pouvez enfin les voir, et repérer des groupes. Comme le K-means, l'ACP est sensible aux unités. Les euros écrasent les pourcentages. Standardisez d'abord vos variables. Le revers : chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer. Et l'ACP ne trouve que des tendances en ligne droite. En résumé : trouvez les directions de plus grande dispersion, gardez les premières, et mettez d'abord à l'échelle. Abonnez-vous pour plus de machine learning, visualisé.",
+ "differences": [],
+ "video": 7,
+ "lesson": "pca",
+ "file": "deliverables/7/fr/principal-component-analysis-fr.mp4"
+}

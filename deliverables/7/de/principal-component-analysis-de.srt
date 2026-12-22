@@ -1,0 +1,104 @@
+1
+00:00:00,267 --> 00:00:05,100
+Echte Datensätze haben Hunderte
+Spalten, und viele sagen fast dasselbe,
+
+2
+00:00:05,100 --> 00:00:07,633
+wie Körpergröße und Armspannweite.
+
+3
+00:00:07,633 --> 00:00:11,167
+Können wir die Geschichte behalten
+und die Wiederholung weglassen?
+
+4
+00:00:11,733 --> 00:00:15,100
+Such die Richtung, in der die
+Daten am stärksten streuen.
+
+5
+00:00:15,100 --> 00:00:18,033
+Das ist die erste Hauptkomponente.
+
+6
+00:00:18,800 --> 00:00:22,867
+Projiziere jeden Punkt auf diese
+Gerade, und eine Zahl ersetzt zwei.
+
+7
+00:00:22,867 --> 00:00:25,933
+Hier behält sie 96 % der Streuung.
+
+8
+00:00:26,500 --> 00:00:31,300
+Die zweite Komponente steht im rechten
+Winkel zur ersten und erfasst den Rest.
+
+9
+00:00:31,300 --> 00:00:36,400
+Zusammen beschreiben sie die Daten vollständig,
+nur aus einem besseren Blickwinkel.
+
+10
+00:00:36,967 --> 00:00:42,767
+Jetzt nehmen wir Bilder handgeschriebener
+Ziffern: 8 mal 8 Pixel, also 64 Spalten.
+
+11
+00:00:42,767 --> 00:00:46,533
+Die ersten paar Komponenten tragen
+den Großteil der Information.
+
+12
+00:00:46,533 --> 00:00:50,533
+Hier behalten 10 Komponenten 74 % davon.
+
+13
+00:00:51,300 --> 00:00:53,467
+Drück alles auf zwei Komponenten zusammen,
+
+14
+00:00:53,467 --> 00:00:56,500
+dann siehst du es endlich
+und erkennst Gruppen.
+
+15
+00:00:58,067 --> 00:01:03,833
+Wie K-Means reagiert PCA empfindlich
+auf Einheiten. Euro erdrücken Prozente.
+
+16
+00:01:03,833 --> 00:01:06,533
+Standardisiere zuerst deine Merkmale.
+
+17
+00:01:07,300 --> 00:01:07,900
+Der Haken:
+
+18
+00:01:07,900 --> 00:01:12,733
+Jede Komponente ist eine Mischung der
+ursprünglichen Spalten und daher schwerer zu
+
+19
+00:01:12,733 --> 00:01:13,767
+erklären.
+
+20
+00:01:13,767 --> 00:01:16,900
+Und PCA findet nur geradlinige Muster.
+
+21
+00:01:17,667 --> 00:01:22,533
+Kurz gesagt: Finde die Richtungen der
+größten Streuung, behalte die ersten paar,
+
+22
+00:01:22,533 --> 00:01:24,267
+und skaliere zuerst.
+
+23
+00:01:24,267 --> 00:01:28,100
+Folge mir für mehr Machine
+Learning, visualisiert.

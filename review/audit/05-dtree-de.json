@@ -1,0 +1,20 @@
+{
+ "transcript": "Hier sind 120 Paketlieferung. Manche kamen pünktlich, manche verspätet. Finden wir einfache Regeln, die sie unterscheiden? Ein Entscheidungsbaum stellt immer nur eine Ja-oder-Nein-Frage. Er probiert jede mögliche Teilung und behält die, die die Gruppen am besten trennt. „Am besten“ heißt: Die Gruppen auf beiden Seiten sind so rein wie möglich. Ein gängiges Maß ist die Gini-Unreinheit: Null heißt nur eine Farbe. Dann wiederholt er das auf jeder Seite mit einer neuen Frage. Jede Antwort fügt einen Ast hinzu, und das Diagramm wird zu lauter Rechtecken. Für eine Vorhersage folgst du den Fragen von oben. Mehr als 30,3 Kilometer und mehr als 35 Stopps? Wahrscheinlich verspätet. Teilst du immer weiter, kann der Baum für jede einzelne Lieferung ein eigenes Kästchen schneiden. Auf seinen Trainingsdaten erreicht er 100 Prozent, auf neuen Lieferungen nur 78 %. Das ist Overfitting: Er hat das Rauschen auswendig gelernt. Begrenz die Tiefe, oder verlang eine Mindestzahl an Lieferungen pro Blatt. Hier funktioniert eine Tiefe von 2 auf neuen Daten am besten. Bäume sind leicht zu erklären und brauchen keine Skalierung der Merkmale. Aber ein einzelner Baum ist instabil: Kleine Änderungen an den Daten können ihn stark verändern. Random Forests lösen das. Kurz gesagt: Stell die Frage, die die Gruppen am besten trennt, wiederhol das, und hör auf, bevor er auswendig lernt. Folge mir für mehr Maschinenlearning, visualisiert.",
+ "differences": [
+  {
+   "type": "changed",
+   "script": "Paketlieferungen",
+   "heard": "Paketlieferung",
+   "where": "Hier sind 120 Paketlieferung."
+  },
+  {
+   "type": "changed",
+   "script": "Machine Learning",
+   "heard": "Maschinenlearning",
+   "where": "Folge mir für mehr Maschinenlearning, visualisiert."
+  }
+ ],
+ "video": 5,
+ "lesson": "dtree",
+ "file": "deliverables/5/de/decision-trees-de.mp4"
+}

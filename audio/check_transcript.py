@@ -140,7 +140,8 @@ NUMBER_WORDS = set("zero one two three four five six seven eight nine ten eleven
 def _words(s: str) -> list[str]:
     # British and American spellings count as the same word (-ise/-ize, -our/-or, -tre/-ter).
     out = []
-    for w in re.findall(r"[a-z0-9äöüßàâæçéèêëîïôœùûÿа-яё]+", s.lower()):
+    # Russian ё is often written е (уйдёт/уйдет): the same word.
+    for w in re.findall(r"[a-z0-9äöüßàâæçéèêëîïôœùûÿа-яё]+", s.lower().replace("ё", "е")):
         w = re.sub(r"iz(e|ed|es|ing|ation)$", r"is\1", w)
         w = re.sub(r"our(s?)$", r"or\1", w)
         w = re.sub(r"tre(s?)$", r"ter\1", w)

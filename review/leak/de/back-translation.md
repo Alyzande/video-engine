@@ -169,7 +169,7 @@ Address form: "du". "Data Leakage", "Overfitting", "Split" and "Accuracy" stay i
   _EN:_ What went wrong?
 - **s2.c3**: Ein Modell muss an Daten gemessen werden, die es nie gesehen hat.  
   _EN:_ A model must be judged on data it has never seen.
-- **s2.c4**: Leg also vor dem Training ein Testset beiseite, und rühr es nicht an.  
+- **s2.c4**: Leg also vor dem Training ein Testset beiseite, und rühre es nicht an.  
   _EN:_ So before training, set aside a test set, and don't touch it.
 - **s3.c5**: Ein Modell kann seine Trainingsdaten perfekt treffen und bei neuen Daten trotzdem scheitern.  
   _EN:_ A model can fit its training data perfectly, and still fail on new data.

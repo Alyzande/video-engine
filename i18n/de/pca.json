@@ -76,7 +76,7 @@
  "s9.i3": "Behalte die ersten paar Komponenten",
  "s9.i4": "Standardisiere zuerst deine Merkmale",
  "s1.c1": {
-  "say": "Echte Datensätze können Hunderte Spalten haben, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.",
+  "say": "Echte Datensätze haben Hunderte Spalten, und viele sagen fast dasselbe, wie Körpergröße und Armspannweite.",
   "emphasis": [
    "fast dasselbe"
   ]
@@ -100,7 +100,7 @@
   ]
  },
  "s3.c5": {
-  "say": "Projizier jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.",
+  "say": "Projiziere jeden Punkt auf diese Gerade, und eine Zahl ersetzt zwei.",
   "emphasis": [
    "eine Zahl ersetzt zwei"
   ]
