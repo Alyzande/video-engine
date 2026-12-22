@@ -1,0 +1,113 @@
+1
+00:00:00,267 --> 00:00:04,333
+La régression linéaire a une
+formule pour la meilleure droite.
+
+2
+00:00:04,333 --> 00:00:08,533
+La plupart des modèles n'en ont
+pas. Alors comment apprennent-ils ?
+
+3
+00:00:09,100 --> 00:00:13,200
+Tracez l'erreur pour chaque pente
+possible, et vous obtenez une vallée.
+
+4
+00:00:13,200 --> 00:00:15,100
+La meilleure pente est tout en bas.
+
+5
+00:00:15,667 --> 00:00:16,933
+Partez de n'importe où.
+
+6
+00:00:16,933 --> 00:00:21,333
+Vous ne voyez pas toute la vallée, mais
+vous sentez de quel côté ça descend.
+
+7
+00:00:21,333 --> 00:00:23,667
+Cette inclinaison, c'est le gradient.
+
+8
+00:00:24,233 --> 00:00:29,200
+Faites un pas vers le bas, proportionnel
+au gradient. Puis mesurez à nouveau.
+
+9
+00:00:29,200 --> 00:00:34,367
+Près du fond, le terrain s'aplatit,
+donc les pas raccourcissent d'eux-mêmes.
+
+10
+00:00:35,933 --> 00:00:39,200
+La taille du pas est fixée
+par le taux d'apprentissage.
+
+11
+00:00:39,200 --> 00:00:41,400
+Trop petit, et c'est interminable.
+
+12
+00:00:41,400 --> 00:00:45,200
+Trop grand, et ça dépasse
+le fond, voire s'envole.
+
+13
+00:00:45,967 --> 00:00:48,633
+Avec deux paramètres, la
+vallée devient un bol,
+
+14
+00:00:48,633 --> 00:00:51,367
+et le chemin file vers
+le point le plus bas.
+
+15
+00:00:51,367 --> 00:00:58,700
+Après 32 pas, sa pente est à 0,01 € par m²
+près de la réponse exacte de la formule.
+
+16
+00:00:59,267 --> 00:01:03,233
+Si une variable se mesure en unités
+bien plus grandes que l'autre,
+
+17
+00:01:03,233 --> 00:01:05,967
+le bol s'étire et le chemin zigzague.
+
+18
+00:01:05,967 --> 00:01:09,600
+Mettez vos variables à l'échelle,
+et il descend tout droit.
+
+19
+00:01:10,367 --> 00:01:11,933
+Avec des millions de lignes,
+
+20
+00:01:11,933 --> 00:01:15,500
+les modèles estiment le gradient
+sur un petit lot aléatoire.
+
+21
+00:01:15,500 --> 00:01:18,967
+Chaque pas est un peu bruité,
+mais bien moins coûteux.
+
+22
+00:01:19,533 --> 00:01:25,067
+En résumé : mesurez le gradient,
+descendez d'un pas, recommencez.
+
+23
+00:01:25,067 --> 00:01:29,567
+Choisissez le taux d'apprentissage avec
+soin, et mettez vos variables à l'échelle.
+
+24
+00:01:29,567 --> 00:01:33,100
+Abonnez-vous pour plus de
+machine learning, visualisé.

@@ -42,6 +42,10 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 
 - Action timings inside a cue are fixed offsets in seconds, set for English. Short cues (as in the early videos) are fine; for long cues in later videos, check that the visuals still land on the right words in German.
 - Spoken numbers are left as digits for the voice to read. The transcript check ignores German, French and Russian number words.
-- Gemini TTS allows 100 requests a day on this account (it resets at midnight Pacific time, 08:00 UK). Each video is recorded as one whole take and cut into lines: normally 1 request per language, at most 2 takes, then the cut points are estimated from the line lengths rather than recording line by line. The listen-back re-voices a wrong line on its own (1–2 requests); if more than 5 lines are wrong, nothing is saved and it stops to ask. `render` prints the requests it used.
+- Gemini TTS allows 100 requests a day on this account (it resets at midnight Pacific time, 08:00 UK). Each video is recorded as one whole take (1 request) and then edited, not re-recorded:
+  - If the take is much longer than the script should be (over 1.3× the speaking rate of the videos already voiced in that language), the voice has usually read the script and then started part of it again. The take is cut off at the pause just after the last line (found by listening).
+  - The take is cut into lines a few ways (favouring long pauses, then line lengths), and every line is listened back (transcription only, no TTS requests).
+  - Where two neighbouring lines are both wrong, a word spilled across the cut: the cut is moved to another pause, or to the quietest moment between words when the voice ran the lines together, until both match.
+  - Only then are any remaining wrong lines re-voiced on their own (1–2 requests each). A second take is recorded only if no cutting matches (more than 5 lines wrong); after 2 takes it stops and saves nothing. Each take is cached, so a rerun is free. `render` prints the requests it used.
 - In French, "K" is read "ka", so the transcript check may hear "cas"; that's a false flag.
 - The transcript check ignores Russian number words (by stem, as they decline) and the spoken "ка"/"кей-минс", so a dropped K is not caught automatically: listen to lines with K, or transcribe them one by one.

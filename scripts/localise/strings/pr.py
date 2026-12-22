@@ -98,7 +98,7 @@ DE = {
  "s6.c13": {"say": "Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt.", "emphasis": ["Zielkonflikt"]},
  "s7.c14": {"say": "Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen.", "emphasis": ["hohe Precision"]},
  "s7.c15": {"say": "Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall: Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt.", "emphasis": ["hohen Recall"]},
- "s8.c16": {"say": "Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beiden.", "emphasis": ["F1-Score"]},
+ "s8.c16": {"say": "Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beidem.", "emphasis": ["F1-Score"]},
  "s8.c17": {"say": "Hier liegt der F1-Score bei {f1}.", "emphasis": ["{f1}"]},
  "s9.c18": {"say": "Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist.", "emphasis": ["selten"]},
  "s9.c19": {"say": "Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers.", "emphasis": ["Kosten jedes Fehlers"]},

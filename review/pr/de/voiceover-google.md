@@ -25,7 +25,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 13 | `s6.c13` | Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt. |
 | 14 | `s7.c14` | Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen. |
 | 15 | `s7.c15` | Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall: Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt. |
-| 16 | `s8.c16` | Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beiden. |
+| 16 | `s8.c16` | Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beidem. |
 | 17 | `s8.c17` | Hier liegt der F1-Score bei 0,67. |
 | 18 | `s9.c18` | Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist. |
 | 19 | `s9.c19` | Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers. |

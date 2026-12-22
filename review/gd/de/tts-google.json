@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "de-de-tutor-8",
+ "mode": "block",
+ "style": "[warme, klare Stimme, Hochdeutsch, ruhige Lehrerin]",
+ "warnings": [
+  "s8.c15: transcript still differs from the script (dropped \"mini batch\", added \"minibatch\") \u2014 listen to this line"
+ ],
+ "gainDb": 3.5,
+ "totalSpeechSec": 74.96
+}

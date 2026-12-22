@@ -70,10 +70,11 @@ def problems(heard: str, script: str) -> list[str]:
     # The transcriber may write a spoken "squared" as "²" ("R²"); read it back as the word in the script's language.
     sq = "квадрат" if re.search(r"[а-яё]", script.lower()) else "carré" if " carré" in script else "squared"
     heard = heard.replace("²", f" {sq}")
+    heard = re.sub(r"\bpour ?cent\b", " % ", heard, flags=re.I)  # French "pour cent" is the script's "%"
     if not SUSPECT.search(script):
         out += [f'said "{w}"' for w in SUSPECT.findall(heard)]
     # Compare words with numbers, units and "and" removed: the transcriber writes numbers as digits.
-    sw, hw = _plain(script), _plain(heard)
+    sw, hw = _joined(_plain(script), _plain(heard)), _plain(heard)
     ops = difflib.SequenceMatcher(a=sw, b=hw, autojunk=False).get_opcodes()
     for tag, i1, i2, j1, j2 in ops:
         if tag == "equal":
@@ -88,8 +89,25 @@ def problems(heard: str, script: str) -> list[str]:
     return out
 
 
+def _joined(sw: list[str], hw: list[str]) -> list[str]:
+    """Script words with neighbours joined where the transcript writes them as one word ("Mini-Batch"
+    heard as "Minibatch", "data set" as "dataset"): a spelling difference, not a wrong line."""
+    heard, out, i = set(hw), [], 0
+    while i < len(sw):
+        if i + 1 < len(sw) and sw[i] + sw[i + 1] in heard and sw[i] not in heard:
+            out.append(sw[i] + sw[i + 1])
+            i += 2
+        else:
+            out.append(sw[i])
+            i += 1
+    return out
+
+
 def _plain(s: str) -> list[str]:
-    return [w for w in _words(s) if not re.fullmatch(r"\d+k?", w) and w not in NUMBER_WORDS and w not in UNIT_WORDS
+    # Plural endings are dropped: in French "vrais positifs" sounds like "vrai positif", so the
+    # transcriber picks either (and German "beiden"/"beidem" style endings are not touched).
+    # French -er/-ez/-é verb endings sound alike too ("classer"/"classez").
+    return [re.sub(r"(?<=\w{3})(ez|er|ée|é)$", "é", re.sub(r"(?<=\w{3})[sx]$", "", w)) for w in _words(s) if not re.fullmatch(r"\d+k?", w) and w not in NUMBER_WORDS and w not in UNIT_WORDS
             and not DE_NUMBER.fullmatch(w) and w not in FR_NUMBER_WORDS and not RU_NUMBER.fullmatch(w)
             and w not in RU_LETTER_WORDS]
 

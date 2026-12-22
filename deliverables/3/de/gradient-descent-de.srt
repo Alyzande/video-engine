@@ -1,0 +1,117 @@
+1
+00:00:00,267 --> 00:00:04,400
+Für die lineare Regression gibt es
+eine Formel für die beste Gerade.
+
+2
+00:00:04,400 --> 00:00:08,600
+Für die meisten Modelle
+nicht. Wie lernen sie also?
+
+3
+00:00:09,167 --> 00:00:13,267
+Trag den Fehler für jede mögliche
+Steigung auf, und du bekommst ein Tal.
+
+4
+00:00:13,267 --> 00:00:15,667
+Die beste Steigung liegt ganz unten.
+
+5
+00:00:16,233 --> 00:00:21,400
+Fang irgendwo an. Du siehst nicht das ganze
+Tal, aber du spürst, wo es bergab geht.
+
+6
+00:00:21,400 --> 00:00:24,167
+Diese Steilheit ist der Gradient.
+
+7
+00:00:24,733 --> 00:00:29,733
+Mach einen Schritt bergab, proportional
+zum Gradienten. Dann miss erneut.
+
+8
+00:00:29,733 --> 00:00:31,767
+Nahe dem Grund wird das Gelände flacher,
+
+9
+00:00:31,767 --> 00:00:34,633
+also werden die Schritte
+von selbst kleiner.
+
+10
+00:00:36,200 --> 00:00:38,667
+Die Schrittweite bestimmt die Lernrate.
+
+11
+00:00:38,667 --> 00:00:40,500
+Zu klein, und es dauert ewig.
+
+12
+00:00:40,500 --> 00:00:45,167
+Zu groß, und es schießt übers
+Ziel hinaus und kann davonfliegen.
+
+13
+00:00:45,933 --> 00:00:48,733
+Mit zwei Parametern wird
+aus dem Tal eine Schüssel,
+
+14
+00:00:48,733 --> 00:00:51,567
+und der Pfad steuert auf
+den tiefsten Punkt zu.
+
+15
+00:00:51,567 --> 00:00:57,800
+Nach 32 Schritten liegt seine Steigung bis
+auf 0,01 € pro m² an der exakten Antwort
+
+16
+00:00:57,800 --> 00:00:59,233
+der Formel.
+
+17
+00:00:59,800 --> 00:01:03,500
+Wird ein Merkmal in viel größeren
+Einheiten gemessen als das andere,
+
+18
+00:01:03,500 --> 00:01:07,267
+wird die Schüssel gestreckt,
+und der Pfad läuft im Zickzack.
+
+19
+00:01:07,267 --> 00:01:10,800
+Skaliere deine Merkmale, und
+er geht direkt nach unten.
+
+20
+00:01:11,567 --> 00:01:15,767
+Bei Millionen von Zeilen schätzen
+Modelle den Gradienten aus einem kleinen
+
+21
+00:01:15,767 --> 00:01:17,833
+Zufallsstapel, einem Mini-Batch.
+
+22
+00:01:17,833 --> 00:01:21,300
+Jeder Schritt ist etwas
+verrauscht, aber viel günstiger.
+
+23
+00:01:21,867 --> 00:01:27,333
+Zusammengefasst: Gradienten
+messen, bergab gehen, wiederholen.
+
+24
+00:01:27,333 --> 00:01:31,500
+Wähle die Lernrate mit Bedacht,
+und skaliere deine Merkmale.
+
+25
+00:01:31,500 --> 00:01:35,033
+Folge mir für mehr Machine
+Learning, visualisiert.

@@ -1,0 +1,9 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "fr-fr-tutor-5",
+ "mode": "block",
+ "style": "[voix claire et chaleureuse, accent fran\u00e7ais standard, ton de professeure calme]",
+ "warnings": [],
+ "gainDb": 2.1,
+ "totalSpeechSec": 72.99
+}

@@ -19,7 +19,7 @@ def test_clean_clip_passes():
 def test_edges_flagged():
     assert problems("So that raises £3,799.", "That raises three thousand seven hundred and ninety-nine pounds.") == ['added "so"']
     script = "It has a neat meaning. Random guessing scores zero point five."
-    assert problems("Here it's 0.85. It has a neat meaning.", script) == ['added "here it"', 'dropped "random guessing scores"']
+    assert problems("Here it's 0.85. It has a neat meaning.", script) == ['added "here it"', 'dropped "random guessing score"']
 
 
 def test_markup_flagged():
@@ -32,3 +32,15 @@ def test_russian_numbers_letters_and_squared():
     assert problems("Сначала выберите k, число кластеров.", "Сначала выберите ка — число кластеров.") == []
     assert problems("Проверьте r².", "Проверьте эр квадрат.") == []
     assert problems("Вот те же данные.", "Вот те же данные, от одного до шести кластеров.") != []
+
+
+def test_hyphenated_word_heard_as_one_word_is_fine():
+    from check_transcript import problems
+    assert problems("Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Minibatch.",
+                    "Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Mini-Batch.") == []
+
+
+def test_french_plural_heard_as_singular_is_fine():
+    from check_transcript import problems
+    assert problems("Fraude détectée, vrai positif. Paiement légitime signalé, faux positif.",
+                    "Fraude détectée : vrais positifs. Paiements légitimes signalés : faux positifs.") == []

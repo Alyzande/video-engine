@@ -1,0 +1,116 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "La régression linéaire a une formule pour la meilleure droite.",
+  "heard": "La régression linéaire a une formule pour la meilleure droite.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "La plupart des modèles n'en ont pas. Alors comment apprennent-ils ?",
+  "heard": "la plupart des modèles n'en ont pas. Alors comment apprennent-ils ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Tracez l'erreur pour chaque pente possible, et vous obtenez une vallée.",
+  "heard": "Tracez l'erreur pour chaque pente possible, et vous obtenez une vallée",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "La meilleure pente est tout en bas.",
+  "heard": "La meilleure pente est tout en bas.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Partez de n'importe où. Vous ne voyez pas toute la vallée, mais vous sentez de quel côté ça descend.",
+  "heard": "Partez de n'importe où. Vous ne voyez pas toute la vallée, mais vous sentez de quel côté ça descend.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Cette inclinaison, c'est le gradient.",
+  "heard": "Cette inclinaison, c'est le gradient",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Faites un pas vers le bas, proportionnel au gradient. Puis mesurez à nouveau.",
+  "heard": "Faites un pas vers le bas, proportionnel au gradient, puis mesurez à nouveau.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Près du fond, le terrain s'aplatit, donc les pas raccourcissent d'eux-mêmes.",
+  "heard": "Près du fond, le terrain s'aplatit. Donc, les pas raccourcissent d'eux-mêmes.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "La taille du pas est fixée par le taux d'apprentissage.",
+  "heard": "La taille du pas est fixée par le taux d'apprentissage",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Trop petit, et c'est interminable. Trop grand, et ça dépasse le fond, voire s'envole.",
+  "heard": "Trop petit et c'est interminable. Trop grand et ça dépasse le fond, voire s'envole.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Avec deux paramètres, la vallée devient un bol, et le chemin file vers le point le plus bas.",
+  "heard": "Avec deux paramètres, la vallée devient un bol, et le chemin file vers le point le plus bas.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Après 32 pas, sa pente est à 0,01 euro par mètre carré près de la réponse exacte de la formule.",
+  "heard": "Après 32 pas, sa pente est à 0,01 euro par mètre carré près de la réponse exacte de la formule.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Si une variable se mesure en unités bien plus grandes que l'autre, le bol s'étire et le chemin zigzague.",
+  "heard": "Si une variable se mesure en unité bien plus grande que l'autre, le bol s'étire et le chemin zigzague.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Mettez vos variables à l'échelle, et il descend tout droit.",
+  "heard": "Mettez vos variables à l'échelle et il descend tout droit.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Avec des millions de lignes, les modèles estiment le gradient sur un petit lot aléatoire.",
+  "heard": "Avec des millions de lignes, les modèles estiment le gradient sur un petit lot aléatoire",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Chaque pas est un peu bruité, mais bien moins coûteux.",
+  "heard": "Chaque pas est un peu bruité, mais bien moins coûteux.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "En résumé : mesurez le gradient, descendez d'un pas, recommencez.",
+  "heard": "En résumé, mesurez le gradient, descendez d'un pas, recommencez.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Choisissez le taux d'apprentissage avec soin, et mettez vos variables à l'échelle.",
+  "heard": "Choisissez le taux d'apprentissage avec soin et mettez vos variables à l'échelle.",
+  "issues": []
+ },
+ {
+  "id": "s9.c19",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé.",
+  "issues": []
+ }
+]

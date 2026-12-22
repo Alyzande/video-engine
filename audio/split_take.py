@@ -214,7 +214,7 @@ class Segment:
         return (self.end - self.start) / self.expected
 
 
-def split(x: np.ndarray, cues: list[dict], overrides: dict | None = None, min_gap: float = 0.7, pre_pad: float = 0.10, post_pad: float = 0.20):
+def split(x: np.ndarray, cues: list[dict], overrides: dict | None = None, min_gap: float = 0.7, pre_pad: float = 0.10, post_pad: float = 0.20, gap_weight: float = 0.35, snap: float = 0.5):
     overrides = overrides or {}
     x, _ = apply_cuts(x, overrides.get("cut", []))
     db = frame_db(x)
@@ -226,13 +226,13 @@ def split(x: np.ndarray, cues: list[dict], overrides: dict | None = None, min_ga
         b = sorted(overrides["boundaries"])
         if len(b) != n - 1:
             raise ValueError(f"overrides.boundaries needs {n - 1} times, got {len(b)}")
-        # each forced boundary becomes a zero-width gap snapped to the nearest real pause if within 0.5 s
+        # each forced boundary becomes a zero-width gap snapped to the nearest real pause if within `snap` s
         chosen_gaps = []
         for t in b:
             near = min(gaps, key=lambda gp: abs((gp.start + gp.end) / 2 - t), default=None)
-            chosen_gaps.append(near if near and abs((near.start + near.end) / 2 - t) < 0.5 else Gap(t, t))
+            chosen_gaps.append(near if near and abs((near.start + near.end) / 2 - t) < snap else Gap(t, t))
     else:
-        chosen_gaps = [gaps[i] for i in choose_boundaries(gaps, s0, s1, weights)]
+        chosen_gaps = [gaps[i] for i in choose_boundaries(gaps, s0, s1, weights, gap_weight)]
 
     bounds = [s0] + [v for gp in chosen_gaps for v in (gp.start, gp.end)] + [s1]
     scale = sum(bounds[2 * i + 1] - bounds[2 * i] for i in range(n)) / weights.sum()

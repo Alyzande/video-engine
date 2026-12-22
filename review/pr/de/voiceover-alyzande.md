@@ -108,7 +108,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 8 · Der F1-Score
 
-**16.** Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beiden.  <sub>`s8.c16`</sub>
+**16.** Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beidem.  <sub>`s8.c16`</sub>
 
 ⏸
 

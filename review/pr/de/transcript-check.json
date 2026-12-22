@@ -1,0 +1,122 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Stell dir 1.000 Kartenzahlungen vor, und 10 davon sind Betrug.",
+  "heard": "Stell dir eintausend Kartenzahlungen vor und zehn davon sind Betrug.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Ein Modell, das „nie Betrug“ sagt, ist zu 99 % genau, und völlig nutzlos.",
+  "heard": "Ein Modell, das nie Betrug sagt, ist zu 99 Prozent genau und völlig nutzlos.",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Teile die Vorhersagen also in vier Gruppen.",
+  "heard": "Teile die Vorhersagen also in vier Gruppen",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Erkannter Betrug: richtig positiv. Markierte echte Zahlungen: falsch positiv.",
+  "heard": "Erkannter Betrug: richtig positiv. Markierte echte Zahlungen: falsch positiv.",
+  "issues": []
+ },
+ {
+  "id": "s2.c5",
+  "script": "Übersehener Betrug: falsch negativ. Und unbehelligte echte Zahlungen: richtig negativ.",
+  "heard": "Übersehener Betrug, falsch negativ, und unbehelligte echte Zahlungen, richtig negativ.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Die Precision fragt: Von den markierten Zahlungen, wie viele waren wirklich Betrug?",
+  "heard": "Die Precision fragt, von den markierten Zahlungen, wie viele waren wirklich Betrug?",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Hier 8 von 14: 57 %.",
+  "heard": "Hier acht von vierzehn.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Der Recall fragt: Wie viel vom gesamten Betrug haben wir erwischt?",
+  "heard": "57 %. Der Recall fragt, wie viel vom gesamten Betrug haben wir erwischt?",
+  "issues": []
+ },
+ {
+  "id": "s4.c9",
+  "script": "Hier 8 von 10: 80 %.",
+  "heard": "Hier acht von zehn.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Das Modell gibt jeder Zahlung einen Risikoscore, und wir wählen die Schwelle.",
+  "heard": "80 Prozent. Das Modell gibt jeder Zahlung einen Risikoscore und wir wählen die Schwelle.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Senkst du sie, erwischst du mehr Betrug, markierst aber mehr gute Kunden.",
+  "heard": "Senkst du sie, erwischt du mehr Betrug, markierst aber mehr gute Kunden.",
+  "issues": []
+ },
+ {
+  "id": "s5.c12",
+  "script": "Hebst du sie, markierst du weniger gute Kunden, übersiehst aber mehr Betrug.",
+  "heard": "Hebst du sie, markierst du weniger gute Kunden, übersiehst aber mehr Betrug.",
+  "issues": []
+ },
+ {
+  "id": "s6.c13",
+  "script": "Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt.",
+  "heard": "Beides zu maximieren geht meist nicht. Diese Kurve zeigt den Zielkonflikt.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen.",
+  "heard": "Ein Spamfilter braucht eine hohe Precision, damit keine echten E-Mails im Papierkorb landen.",
+  "issues": []
+ },
+ {
+  "id": "s7.c15",
+  "script": "Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall: Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt.",
+  "heard": "Ein Screening auf eine häufige Krankheit wie Diabetes braucht einen hohen Recall. Ein Fehlalarm bedeutet einen zweiten Test, ein übersehener Fall bleibt unbehandelt.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beidem.",
+  "heard": "Um beides in einer Zahl zusammenzufassen, nimm den F1-Score, eine Balance aus beidem.",
+  "issues": []
+ },
+ {
+  "id": "s8.c17",
+  "script": "Hier liegt der F1-Score bei 0,67.",
+  "heard": "Hier liegt der F1-Score bei 0,67.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist.",
+  "heard": "Zusammengefasst, die Genauigkeit kann täuschen, wenn eine Klasse selten ist.",
+  "issues": []
+ },
+ {
+  "id": "s9.c19",
+  "script": "Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers.",
+  "heard": "Prüfe Precision und Recall und wähle die Schwelle nach den Kosten jedes Fehlers.",
+  "issues": []
+ },
+ {
+  "id": "s9.c20",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert",
+  "issues": []
+ }
+]

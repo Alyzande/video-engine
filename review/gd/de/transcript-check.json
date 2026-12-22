@@ -1,0 +1,116 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Für die lineare Regression gibt es eine Formel für die beste Gerade.",
+  "heard": "Für die lineare Regression gibt es eine Formel für die beste Gerade.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Für die meisten Modelle nicht. Wie lernen sie also?",
+  "heard": "für die meisten Modelle nicht. Wie lernen sie also",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Trag den Fehler für jede mögliche Steigung auf, und du bekommst ein Tal.",
+  "heard": "Trag den Fehler für jede mögliche Steigung auf, und du bekommst ein Tal.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Die beste Steigung liegt ganz unten.",
+  "heard": "Die beste Steigung liegt ganz unten.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Fang irgendwo an. Du siehst nicht das ganze Tal, aber du spürst, wo es bergab geht.",
+  "heard": "Fang irgendwo an. Du siehst nicht das ganze Tal, aber du spürst, wo es bergab geht.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Diese Steilheit ist der Gradient.",
+  "heard": "Diese Steilheit ist der Gradient.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Mach einen Schritt bergab, proportional zum Gradienten. Dann miss erneut.",
+  "heard": "Mach einen Schritt bergab, proportional zum Gradienten. Dann miss erneut.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Nahe dem Grund wird das Gelände flacher, also werden die Schritte von selbst kleiner.",
+  "heard": "Nahe dem Grund wird das Gelände flacher, also werden die Schritte von selbst kleiner.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Die Schrittweite bestimmt die Lernrate.",
+  "heard": "Die Schrittweite bestimmt die Lernrate.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Zu klein, und es dauert ewig. Zu groß, und es schießt übers Ziel hinaus und kann davonfliegen.",
+  "heard": "Zu klein und es dauert ewig. Zu groß und es schießt übers Ziel hinaus und kann davonfliegen.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Mit zwei Parametern wird aus dem Tal eine Schüssel, und der Pfad steuert auf den tiefsten Punkt zu.",
+  "heard": "Mit zwei Parametern wird aus dem Tal eine Schüssel, und der Pfad steuert auf den tiefsten Punkt zu.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Nach 32 Schritten liegt seine Steigung bis auf 0,01 Euro pro Quadratmeter an der exakten Antwort der Formel.",
+  "heard": "Nach 32 Schritten liegt seine Steigung bis auf 0,01 Euro pro Quadratmeter an der exakten Antwort der Formel.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Wird ein Merkmal in viel größeren Einheiten gemessen als das andere, wird die Schüssel gestreckt, und der Pfad läuft im Zickzack.",
+  "heard": "Wird ein Merkmal in viel größeren Einheiten gemessen als das andere, wird die Schüssel gestreckt und der Pfad läuft im Zickzack.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Skaliere deine Merkmale, und er geht direkt nach unten.",
+  "heard": "Skaliere deine Merkmale und er geht direkt nach unten.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Mini-Batch.",
+  "heard": "Bei Millionen von Zeilen schätzen Modelle den Gradienten aus einem kleinen Zufallsstapel, einem Minibatch.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Jeder Schritt ist etwas verrauscht, aber viel günstiger.",
+  "heard": "Jeder Schritt ist etwas verrauscht, aber viel günstiger.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Zusammengefasst: Gradienten messen, bergab gehen, wiederholen.",
+  "heard": "Zusammengefasst: Gradienten messen, bergab gehen, wiederholen.",
+  "issues": []
+ },
+ {
+  "id": "s9.c18",
+  "script": "Wähle die Lernrate mit Bedacht, und skaliere deine Merkmale.",
+  "heard": "Wähle die Lernrate mit Bedacht. Und skaliere deine Merkmale.",
+  "issues": []
+ },
+ {
+  "id": "s9.c19",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]
