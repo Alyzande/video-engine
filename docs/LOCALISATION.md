@@ -42,8 +42,14 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 
 - Action timings inside a cue are fixed offsets in seconds, set for English. Short cues (as in the early videos) are fine; for long cues in later videos, check that the visuals still land on the right words in German.
 - Spoken numbers are left as digits for the voice to read. The transcript check ignores German, French and Russian number words.
+- Requests follow Google's Gemini 3.8 TTS format (migration guide and prompting guide in the Gemini platform docs). The model reads the text as a verbatim transcript, so:
+  - the delivery direction goes in the request's own `speechMetadata.style` field, kept short ("calm, warm teacher"), never in the text. Written into the text, as earlier models expected, it was sometimes read aloud;
+  - accent comes from the chosen voice, and the language is set with `languageCode` (en-GB, fr-FR, de-DE, ru-RU);
+  - lines are joined with a `<long pause>` tag. Angle brackets are the 3.8 models' tag syntax; the old square-bracket `[long pause]` was read aloud.
+
+  Tested on 7r (December 2026): one clean take, nothing extra spoken, and all 18 lines matched in the first cutting. With the old format, both Russian takes began by reading the style aloud and ran to about 180 s.
 - Gemini TTS allows 100 requests a day on this account (it resets at midnight Pacific time, 08:00 UK). Each video is recorded as one whole take (1 request) and then edited, not re-recorded:
-  - If the voice reads the style instruction aloud before the script (the Russian voice sometimes does), that opening is found by listening and cut off.
+  - If the voice still reads a style instruction aloud before the script (it did in the old format), that opening is found by listening and cut off.
   - If the take is much longer than the script should be (over 1.3× the speaking rate of the videos already voiced in that language), the voice has usually read the script and then started part of it again. The take is cut off at the pause just after the last line (found by listening).
   - The take is cut into lines a few ways (favouring long pauses, then line lengths), and every line is listened back (transcription only, no TTS requests).
   - Where two neighbouring lines are both wrong (and at most 6 lines in that cutting are wrong; more means the cutting is off, so the next one is tried), a word spilled across the cut: the cut is moved to another pause, or to the quietest moment between words when the voice ran the lines together, until both match.

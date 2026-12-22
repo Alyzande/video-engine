@@ -56,12 +56,16 @@ MAX_REDO_LINES = 5  # more listen-back failures than this means a bad split: sto
 # built-in accent) or the user's own custom voices designed in AI Studio ("voice_xxxxxxxx").
 # Shortlist: British English female voices whose library persona fits calm teaching.
 SHORTLIST = ["en-gb-tutor-4", "en-gb-tutor-13", "en-gb-training-2", "en-gb-tutor-21", "en-gb-tutor-11", "en-gb-storyteller-2"]
+# Gemini 3.8 TTS reads the text as a verbatim transcript: delivery directions go in the request's own
+# speechMetadata.style field, kept short (accent comes from the chosen voice, not the style). Written
+# into the text, as earlier models expected, they were sometimes read aloud.
 STYLE = {
-    "en": "[clear, warm, calm teacher]",
-    "fr": "[voix claire et chaleureuse, accent français standard, ton de professeure calme]",
-    "de": "[warme, klare Stimme, Hochdeutsch, ruhige Lehrerin]",
-    "ru": "[тёплый, чёткий голос, литературное произношение, спокойная учительница]",
+    "en": "calm, warm teacher",
+    "fr": "calm, warm teacher",
+    "de": "calm, warm teacher",
+    "ru": "calm, warm teacher",
 }
+LANGUAGE_CODE = {"en": "en-GB", "fr": "fr-FR", "de": "de-DE", "ru": "ru-RU"}
 
 
 def _hint(code: int) -> str:
@@ -69,9 +73,12 @@ def _hint(code: int) -> str:
 
 
 def synthesize(text: str, voice: str, lang: str, model: str = MODEL, refresh: bool = False, raw_prompt: bool = False, take: int = 0) -> np.ndarray:
+    # raw_prompt: no style at all (a fallback when a line keeps coming out wrong).
+    part = {"text": text} if raw_prompt else {"text": text, "speechMetadata": {"style": STYLE[lang]}}
     body = {
-        "contents": [{"parts": [{"text": text if raw_prompt else f"{STYLE[lang]} {text}"}]}],
-        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}},
+        "contents": [{"role": "user", "parts": [part]}],
+        "generationConfig": {"responseModalities": ["AUDIO"],
+                             "speechConfig": {"languageCode": LANGUAGE_CODE[lang], "voiceConfig": {"voice": voice}}},
     }
     key = hashlib.sha256((model + json.dumps(body, sort_keys=True)).encode()).hexdigest()[:24]
     cached = CACHE / (f"{key}.wav" if take == 0 else f"{key}-take{take + 1}.wav")  # each take kept: a rerun costs nothing
@@ -129,9 +136,10 @@ def loudness(x: np.ndarray) -> float:
 
 
 def block_prompt(cues: list[dict], lang: str) -> str:
-    # Lines are separated by blank lines only. A bracketed "[long pause]" cue was read out loud by
-    # the model, so no markup goes between lines; the splitter finds the natural gaps instead.
-    return f"{STYLE[lang]}\n\n" + "\n\n".join(c["text"] for c in cues)
+    # The whole script as one transcript, with a <long pause> tag between lines (angle-bracket tags
+    # are the 3.8 models' syntax; the older "[long pause]" was read aloud). The style is not in the
+    # text: synthesize sends it in speechMetadata.
+    return " <long pause> ".join(c["text"] for c in cues)
 
 
 def expected_speech(lang: str, cues: list[dict], exclude: str = "") -> float | None:
@@ -315,7 +323,7 @@ def render(lesson: str, lang: str, voice: str, mode: str = "block", target: floa
         # and listened back (transcription only, no TTS requests); a fresh take is recorded only if
         # no cutting matches, e.g. when the voice repeated or skipped a passage.
         for take in range(MAX_TAKES):
-            x = synthesize(block_prompt(cues, lang), voice, lang, raw_prompt=True, take=take)
+            x = synthesize(block_prompt(cues, lang), voice, lang, take=take)
             best = None
             for k, (xs, times) in enumerate(cuttings(x, cues, expected=expected_speech(lang, cues, exclude=lesson))):
                 heard = listen(clips_at(xs, cues, times), cues)
@@ -404,7 +412,7 @@ def repair(lesson: str, lang: str, voice: str, ids: list[str], pre: float = 0.10
         c = cues[cid]
         old = trim(st.read_raw(out / f"{cid}.wav"))
         for attempt in range(4):
-            # Two tries with the style tag, then without it: some lines make the model read the tag aloud.
+            # Two tries with the style, then without it, in case the style itself throws a line off.
             y = trim(synthesize(c["text"], voice, lang, refresh=attempt in (1, 3), raw_prompt=attempt >= 2))
             heard = ct.transcribe_wav(_wav_bytes(y))
             issues = ct.problems(heard, c["text"])
