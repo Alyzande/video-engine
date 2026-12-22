@@ -1,0 +1,186 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Forêts aléatoires",
+ "lesson.titleHighlight": "aléatoires",
+ "category": "Apprentissage supervisé",
+ "thumb.title": "Pourquoi plusieurs arbres valent mieux qu'un",
+ "thumb.highlight": "plusieurs arbres",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer pourquoi un arbre de décision seul a une variance élevée.",
+ "obj.2": "Décrire les deux sources de hasard d'une forêt aléatoire : des lignes tirées par bootstrap et des variables au hasard à chaque coupure.",
+ "obj.3": "Lire le vote d'une forêt, et utiliser le score out-of-bag comme contrôle gratuit.",
+ "stage.hook": "La question",
+ "stage.definition": "Un arbre",
+ "stage.principle": "Bootstrap",
+ "stage.mechanism": "Variables au hasard",
+ "stage.configuration": "La forêt",
+ "stage.limitations": "Le compromis",
+ "stage.summary": "Récapitulatif",
+ "unit.wind": "km/h",
+ "board.time": "DÉPART",
+ "board.wind": "VENT",
+ "board.busy": "VOLS/H",
+ "board.status": "STATUT",
+ "cls.ontime": "À l'heure",
+ "cls.delayed": "Retardé",
+ "tree.yes": "oui",
+ "tree.no": "non",
+ "feat.hour": "Heure",
+ "feat.wind": "Vent",
+ "feat.busy": "Départs",
+ "hud.sample": "BOOTSTRAP",
+ "hud.tree": "UN ARBRE",
+ "hud.forest": "FORÊT",
+ "hud.oob": "OUT-OF-BAG",
+ "hud.test": "TEST",
+ "bags.all": "VOLS",
+ "bags.bag": "SAC",
+ "bags.out": "HORS SAC",
+ "bags.test": "→ LIGNES DE TEST",
+ "eq.bag": "12 tirages, avec remise",
+ "eq.picks": "Chaque coupure ne peut essayer que 2 des 3 variables",
+ "eq.average": "Prédire un nombre ? Moyenne des arbres",
+ "picks.split": "COUPURE",
+ "vote.flight": "NOUVEAU VOL · 20:00 · VENT 16 km/h · 36 DÉPARTS/H",
+ "line.tree": "Un arbre",
+ "line.forest": "Forêt",
+ "axis.trees": "Nombre d'arbres",
+ "axis.acc": "Exactitude sur de nouveaux vols",
+ "card.tree.title": "Un arbre",
+ "card.tree.tag": "LISIBLE",
+ "card.tree.body": "On suit les questions\nà la main\nRapide à exécuter",
+ "card.forest.title": "Une forêt",
+ "card.forest.tag": "PRÉCISE",
+ "card.forest.body": "100 arbres à expliquer\nPlus lente à exécuter\nPlus de mémoire",
+ "s2.label": "Un arbre",
+ "s2.title": "Autres données, autre arbre",
+ "s2.highlight": "autre arbre",
+ "s3.label": "Bootstrap",
+ "s3.title": "Beaucoup de jeux un peu différents",
+ "s3.highlight": "différents",
+ "s4.label": "Variables au hasard",
+ "s4.title": "Une deuxième dose de hasard",
+ "s4.highlight": "hasard",
+ "s5.label": "Le vote",
+ "s5.title": "Chaque arbre vote",
+ "s5.highlight": "vote",
+ "s6.label": "Pourquoi ça marche",
+ "s6.title": "Les erreurs se compensent",
+ "s6.highlight": "se compensent",
+ "s7.label": "Contrôle gratuit",
+ "s7.title": "Tester sur les lignes laissées de côté",
+ "s7.highlight": "laissées de côté",
+ "s8.label": "Le compromis",
+ "s8.title": "Précision ou explication",
+ "s8.highlight": "explication",
+ "s9.label": "Récapitulatif",
+ "s9.title": "Les forêts aléatoires en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Un arbre profond est fragile : variance élevée",
+ "s9.i2": "Chaque arbre reçoit un échantillon bootstrap des lignes",
+ "s9.i3": "Chaque coupure essaie quelques variables au hasard",
+ "s9.i4": "Les arbres votent ; le score out-of-bag les contrôle",
+ "s1.c1": {
+  "say": "Voici {n} vols, avec leur heure de départ, la vitesse du vent et l'affluence à l'aéroport, et pour chacun, s'il a été retardé.",
+  "emphasis": [
+   "retardé"
+  ]
+ },
+ "s1.c2": {
+  "say": "Peut-on prédire quels vols seront en retard ?",
+  "emphasis": [
+   "en retard"
+  ]
+ },
+ "s2.c3": {
+  "say": "Un arbre de décision est un bon début, mais il est fragile. Changez un peu les données, et vous pouvez obtenir un arbre très différent.",
+  "emphasis": [
+   "un arbre très différent"
+  ]
+ },
+ "s2.c4": {
+  "say": "C'est une variance élevée : l'arbre fait du surapprentissage.",
+  "emphasis": [
+   "variance élevée"
+  ]
+ },
+ "s3.c5": {
+  "say": "Une forêt aléatoire fait pousser de nombreux arbres, chacun sur un échantillon aléatoire différent des lignes, tiré avec remise.",
+  "emphasis": [
+   "tiré avec remise"
+  ]
+ },
+ "s3.c6": {
+  "say": "C'est ce qu'on appelle le bootstrap. Chaque échantillon laisse de côté environ un tiers des lignes.",
+  "emphasis": [
+   "bootstrap"
+  ]
+ },
+ "s4.c7": {
+  "say": "Il y a une deuxième dose de hasard. À chaque coupure, un arbre ne peut choisir que parmi quelques variables tirées au hasard.",
+  "emphasis": [
+   "quelques variables tirées au hasard"
+  ]
+ },
+ "s4.c8": {
+  "say": "Ainsi, les arbres ne s'appuient pas tous sur la même variable forte, et ils divergent de façon utile.",
+  "emphasis": [
+   "divergent de façon utile"
+  ]
+ },
+ "s5.c9": {
+  "say": "Pour prédire, chaque arbre vote. {votesDelayed} arbres sur {nTrees} disent que ce vol sera retardé : la forêt dit donc retardé.",
+  "emphasis": [
+   "chaque arbre vote"
+  ]
+ },
+ "s5.c10": {
+  "say": "Pour des nombres, elle fait plutôt la moyenne des arbres.",
+  "emphasis": [
+   "la moyenne"
+  ]
+ },
+ "s6.c11": {
+  "say": "Chaque arbre fait ses propres erreurs, et la moyenne en compense beaucoup. Un arbre seul a raison sur {accTree} des nouveaux vols. La forêt, sur {accForest}.",
+  "emphasis": [
+   "La forêt, sur {accForest}"
+  ]
+ },
+ "s6.c12": {
+  "say": "Ajouter des arbres ne cause pas de surapprentissage. L'exactitude se stabilise, simplement.",
+  "emphasis": [
+   "se stabilise"
+  ]
+ },
+ "s7.c13": {
+  "say": "Les lignes qu'un arbre n'a jamais vues donnent un score de test gratuit, appelé l'estimation out-of-bag. Ici, {oobAcc}, proche du vrai score de test.",
+  "emphasis": [
+   "out-of-bag"
+  ]
+ },
+ "s8.c14": {
+  "say": "Le prix : on perd l'arbre unique et lisible. Une forêt est plus difficile à expliquer, et plus lente à exécuter.",
+  "emphasis": [
+   "plus difficile à expliquer"
+  ]
+ },
+ "s9.c15": {
+  "say": "En bref : des lignes au hasard, des variables au hasard, beaucoup d'arbres, un seul vote.",
+  "emphasis": [
+   "un seul vote"
+  ]
+ },
+ "s9.c16": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Pourquoi plusieurs arbres valent mieux qu'un.\n\nUn arbre de décision seul est fragile : rééchantillonnez un peu les mêmes vols, et vous pouvez obtenir un arbre complètement différent. Dans la vidéo, trois échantillons bootstrap des mêmes 300 vols donnent trois arbres qui posent chacun une première question différente (le vent, l'heure, l'affluence à l'aéroport). C'est une variance élevée.\n\nUne forêt aléatoire transforme cette faiblesse en force :\n• chaque arbre pousse sur un échantillon bootstrap des lignes (tiré avec remise, donc environ un tiers est laissé de côté) ;\n• à chaque coupure, un arbre ne peut essayer que quelques variables tirées au hasard ;\n• chaque arbre vote, et la majorité l'emporte (ou l'on fait la moyenne des arbres pour des nombres).\n\nSur 3 000 nouveaux vols, un arbre poussé jusqu'au bout a raison dans 76 % des cas ; une forêt de 100 arbres, dans 82 %. Ajouter des arbres ne cause pas de surapprentissage : l'exactitude se stabilise. Et les lignes qu'un arbre n'a jamais vues donnent un contrôle gratuit, le score out-of-bag : 80 % ici.\n\nLe prix : plus d'arbre unique et lisible, et des prédictions plus lentes.\n\nLes vols sont simulés à des fins pédagogiques ; chaque chiffre est calculé avec scikit-learn.\n\n#MachineLearning #DataScience #RandomForest #ApprentissageSupervisé #IntelligenceArtificielle"
+}

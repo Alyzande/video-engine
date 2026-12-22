@@ -1,0 +1,186 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Validation croisée",
+ "lesson.titleHighlight": "croisée",
+ "category": "Évaluation des modèles",
+ "thumb.title": "Ne vous fiez pas à un découpage chanceux",
+ "thumb.highlight": "découpage chanceux",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer pourquoi un seul découpage entraînement/test au hasard donne un score bruité.",
+ "obj.2": "Mener une validation croisée en k blocs et lire sa moyenne et sa dispersion ; s'en servir pour régler un paramètre.",
+ "obj.3": "Garder un jeu de test final ; utiliser des blocs stratifiés pour les classes rares et des blocs dans le temps pour les séries temporelles.",
+ "stage.hook": "La question",
+ "stage.definition": "Un découpage",
+ "stage.principle": "k blocs",
+ "stage.mechanism": "Le résultat",
+ "stage.configuration": "Réglage",
+ "stage.application": "Cas particuliers",
+ "stage.limitations": "Le coût",
+ "stage.summary": "Récapitulatif",
+ "axis.visits": "Visites par mois",
+ "axis.months": "Mois d'adhésion",
+ "axis.k": "k (voisins)",
+ "axis.cvAcc": "Exactitude en validation croisée",
+ "hud.renewed": "RENOUVELÉ",
+ "hud.cancelled": "RÉSILIÉ",
+ "hud.lowest": "MIN",
+ "hud.highest": "MAX",
+ "hud.mean": "MOYENNE",
+ "hud.sd": "DISPERSION (σ)",
+ "hud.bestK": "MEILLEUR k",
+ "hud.cvAcc": "EXACTITUDE VC",
+ "hud.final": "TEST FINAL",
+ "hud.models": "MODÈLES ENTRAÎNÉS",
+ "row.split": "ESSAI",
+ "row.round": "TOUR",
+ "row.fold": "BLOC",
+ "legend.train": "ENTRAÎNEMENT",
+ "legend.test": "TEST",
+ "legend.locked": "TEST FINAL",
+ "legend.fold": "BLOC DE TEST",
+ "legend.cancelled": "RÉSILIÉ",
+ "legend.renewed": "RENOUVELÉ",
+ "legend.past": "PASSÉ : ENTRAÎNEMENT",
+ "legend.next": "SUITE : TEST",
+ "lock.label": "VERROUILLÉ",
+ "dp.folds": "5 BLOCS",
+ "dp.splits": "5 DÉCOUPAGES SIMPLES",
+ "dp.axis": "EXACTITUDE (%)",
+ "dp.mean": "MOYENNE",
+ "dp.lo": "−σ",
+ "dp.hi": "+σ",
+ "line.best": "meilleur",
+ "grid.strat": "BLOCS STRATIFIÉS",
+ "grid.time": "DANS LE TEMPS",
+ "s2.label": "Un découpage",
+ "s2.title": "Un découpage, c'est de la chance",
+ "s2.highlight": "chance",
+ "s3.label": "k blocs",
+ "s3.title": "Chaque bloc passe à son tour",
+ "s3.highlight": "à son tour",
+ "s4.label": "Le résultat",
+ "s4.title": "Cinq scores, pas un",
+ "s4.highlight": "pas un",
+ "s5.label": "Réglage",
+ "s5.title": "Réglez sur les blocs",
+ "s5.highlight": "sur les blocs",
+ "s6.label": "Test final",
+ "s6.title": "Mettez le test sous clé",
+ "s6.highlight": "sous clé",
+ "s7.label": "Cas particuliers",
+ "s7.title": "Classes rares et temps",
+ "s7.highlight": "temps",
+ "s8.label": "Le coût",
+ "s8.title": "Cinq blocs, cinq modèles",
+ "s8.highlight": "cinq modèles",
+ "s9.label": "Récapitulatif",
+ "s9.title": "La validation croisée en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Le score d'un seul découpage dépend de la chance",
+ "s9.i2": "k blocs : chacun sert de test à son tour",
+ "s9.i3": "Faites la moyenne ; la dispersion dit quelle confiance lui accorder",
+ "s9.i4": "Réglez sur les blocs ; gardez un test final sous clé",
+ "s1.c1": {
+  "say": "Une salle de sport veut prédire lesquels de ses {n} adhérents vont renouveler leur abonnement.",
+  "emphasis": [
+   "renouveler"
+  ]
+ },
+ "s1.c2": {
+  "say": "On garde de côté des adhérents pour tester le modèle. Mais lesquels ?",
+  "emphasis": [
+   "lesquels"
+  ]
+ },
+ "s2.c3": {
+  "say": "Découpez les données au hasard, et le score dépend des adhérents tombés dans le jeu de test.",
+  "emphasis": [
+   "des adhérents tombés"
+  ]
+ },
+ "s2.c4": {
+  "say": "Cinq découpages différents donnent entre {accMin} et {accMax}. Un découpage peut être chanceux, ou malchanceux.",
+  "emphasis": [
+   "chanceux, ou malchanceux"
+  ]
+ },
+ "s3.c5": {
+  "say": "La validation croisée règle ce problème. Divisez les données en {folds} parts égales, appelées blocs.",
+  "emphasis": [
+   "blocs"
+  ]
+ },
+ "s3.c6": {
+  "say": "Entraînez sur quatre, testez sur le cinquième. Puis faites tourner, jusqu'à ce que chaque bloc ait servi de test une fois.",
+  "emphasis": [
+   "faites tourner"
+  ]
+ },
+ "s4.c7": {
+  "say": "Vous obtenez {folds} scores au lieu d'un. Leur moyenne, {cvMean}, est une estimation plus stable.",
+  "emphasis": [
+   "plus stable"
+  ]
+ },
+ "s4.c8": {
+  "say": "Et leur dispersion, plus ou moins {cvSd}, vous dit jusqu'où vous y fier.",
+  "emphasis": [
+   "jusqu'où vous y fier"
+  ]
+ },
+ "s5.c9": {
+  "say": "C'est aussi comme ça qu'on choisit les réglages, comme le k des k plus proches voisins.",
+  "emphasis": [
+   "choisit les réglages"
+  ]
+ },
+ "s5.c10": {
+  "say": "Essayez chaque valeur, validez chacune par validation croisée, et gardez la meilleure. Ici, k égal {kBest}.",
+  "emphasis": [
+   "gardez la meilleure"
+  ]
+ },
+ "s6.c11": {
+  "say": "Avant tout cela, mettez de côté un jeu de test final, sous clé. Ne l'utilisez qu'une fois, tout à la fin.",
+  "emphasis": [
+   "qu'une fois"
+  ]
+ },
+ "s7.c12": {
+  "say": "Si une classe est rare, utilisez des blocs stratifiés, pour que chaque bloc garde le même mélange.",
+  "emphasis": [
+   "le même mélange"
+  ]
+ },
+ "s7.c13": {
+  "say": "Pour des données dans le temps, ne mélangez jamais. Entraînez sur le passé et testez sur l'avenir, sinon il y a fuite.",
+  "emphasis": [
+   "ne mélangez jamais"
+  ]
+ },
+ "s8.c14": {
+  "say": "Le coût, c'est le temps : {folds} blocs, c'est {folds} modèles à entraîner.",
+  "emphasis": [
+   "{folds} modèles"
+  ]
+ },
+ "s9.c15": {
+  "say": "En bref : faites tourner le jeu de test, faites la moyenne des scores, réglez sur les blocs, et gardez un test final sous clé.",
+  "emphasis": [
+   "sous clé"
+  ]
+ },
+ "s9.c16": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Ne vous fiez pas à un découpage chanceux.\n\nUne salle de sport veut prédire quels adhérents vont renouveler. Gardez un cinquième d'entre eux au hasard pour tester le modèle et vous obtenez un score, mais le cinquième que vous gardez compte plus qu'on ne le croit. Dans la vidéo, cinq découpages au hasard des mêmes 200 adhérents donnent entre 73 % et 93 %.\n\nLa validation croisée en k blocs règle ce problème :\n• divisez les données en 5 blocs ;\n• entraînez sur quatre, testez sur le cinquième, et faites tourner jusqu'à ce que chaque bloc ait servi de test une fois ;\n• donnez la moyenne (85 % ici) et la dispersion (± 3 %).\n\nC'est aussi comme ça qu'on choisit les réglages : validez chaque k des k plus proches voisins et gardez le meilleur (k = 25 ici).\n\nTrois règles pratiques :\n• mettez un jeu de test final sous clé avant tout cela, et utilisez-le une seule fois, tout à la fin ;\n• si une classe est rare, utilisez des blocs stratifiés pour que chaque bloc garde le même mélange ;\n• pour des données dans le temps, ne mélangez jamais : entraînez sur le passé, testez sur l'avenir.\n\nLe coût : 5 blocs, c'est 5 modèles à entraîner.\n\nLes adhérents sont simulés à des fins pédagogiques ; chaque chiffre est calculé et vérifié avec scikit-learn.\n\n#MachineLearning #DataScience #ÉvaluationDesModèles #ValidationCroisée #IntelligenceArtificielle"
+}

@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Hier sind 40 Songs aus einer Streaming-App, nach Tempo und Energie, jeder in einer Workout- oder einer Chill-Playlist.",
+  "heard": "Hier sind 40 Songs aus einer Streaming App nach Tempo und Energie. Jeder in einer Workout oder einer Chill Playlist",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Ein neuer Song kommt dazu. In welche Playlist gehört er?",
+  "heard": "Ein neuer Song kommt dazu. In welche Playlist gehört er?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "k-nächste Nachbarn hat eine einfache Antwort: Finde die 5 Songs, die ihm am nächsten sind, und lass sie abstimmen.",
+  "heard": "K nächste Nachbarn hat eine einfache Antwort. Finde die fünf Songs, die ihm am nächsten sind, und lass sie abstimmen.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "4 der 5 sind Workout-Songs. Also kommt der neue Song in die Workout-Playlist.",
+  "heard": "Vier der fünf sind Workout-Songs. Also kommt der neue Song in die Workout-Playlist.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Es gibt keinen Trainingsschritt. Das Modell merkt sich einfach jedes Beispiel und erledigt die ganze Arbeit erst, wenn eine Frage kommt.",
+  "heard": "Es gibt keinen Trainingsschritt. Das Modell merkt sich einfach jedes Beispiel und erledigt die ganze Arbeit erst, wenn eine Frage kommt.",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "Nähe wird als Abstand gemessen, also skaliere zuerst deine Merkmale.",
+  "heard": "Nähe wird als Abstand gemessen. Also skaliere zuerst deine Merkmale.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "In rohen Einheiten übertönt das Tempo die Energie, und die Nachbarn sind die falschen Songs.",
+  "heard": "In rohen Einheiten übertönt das Tempo die Energie, und die Nachbarn sind die falschen Songs.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Die Wahl von k ist wichtig. Mit k gleich eins zählt jeder Song, auch Ausreißer, und die Grenze ist zackig. Das ist Overfitting.",
+  "heard": "Die Wahl von k ist wichtig. Mit k gleich 1 zählt jeder Song, auch Ausreißer, und die Grenze ist zackig. Das ist Overfitting.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Mit einem sehr großen k ist die Grenze zu glatt und übersieht echte Details. Das ist Underfitting.",
+  "heard": "Mit einem sehr großen K ist die Grenze zu glatt und übersieht echte Details. Das ist Underfitting.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Nimm bei zwei Klassen ein ungerades k, um Gleichstände zu vermeiden, und wähle seinen Wert per Kreuzvalidierung.",
+  "heard": "Nimm bei zwei Klassen ein ungerades K, um Gleichstände zu vermeiden, und wähle seinen Wert per Kreuzvalidierung.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Es kann auch Zahlen vorhersagen. Mittle die Bewertungen der Nachbarn, und der neue Song bekommt vorhergesagt 3,8 Sterne.",
+  "heard": "Es kann auch Zahlen vorhersagen. Mittle die Bewertungen der Nachbarn und der neue Song bekommt vorhergesagt 3,8 Sterne.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Der Haken: Jede Vorhersage misst den Abstand zu jedem gespeicherten Beispiel. Bei Millionen Songs ist das ohne clevere Indizierung langsam.",
+  "heard": "Der Haken: Jede Vorhersage misst den Abstand zu jedem gespeicherten Beispiel. Bei Millionen Songs ist das ohne clevere Indizierung langsam.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Die Idee steckt hinter „Mehr davon“-Empfehlungen, und hinter dem Auffüllen fehlender Werte aus ähnlichen Zeilen.",
+  "heard": "Die Idee steckt hinter mehr davon Empfehlungen und hinter dem Auffüllen fehlender Werte aus ähnlichen Zeilen.",
+  "issues": []
+ },
+ {
+  "id": "s9.c14",
+  "script": "Kurz gesagt: Merk dir die Beispiele, skaliere die Merkmale, finde die k nächsten und lass sie abstimmen.",
+  "heard": "Kurz gesagt: Merk dir die Beispiele, skaliere die Merkmale, finde die k Nächsten und lass sie abstimmen.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

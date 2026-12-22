@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "fr-fr-tutor-5",
+ "mode": "block",
+ "style": "calm, warm teacher",
+ "warnings": [
+  "s2.c4: transcript still differs from the script (added \"quat\u00e9\") \u2014 listen to this line"
+ ],
+ "gainDb": 3.1,
+ "totalSpeechSec": 88.32
+}

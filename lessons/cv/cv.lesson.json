@@ -399,7 +399,7 @@
               },
               {
                 "value": "$data:cv.cvLoPct",
-                "label": "−SD",
+                "label": "$t:dp.lo",
                 "colour": "lime",
                 "dashed": true,
                 "side": "left",
@@ -407,7 +407,7 @@
               },
               {
                 "value": "$data:cv.cvHiPct",
-                "label": "+SD",
+                "label": "$t:dp.hi",
                 "colour": "lime",
                 "dashed": true,
                 "level": 1

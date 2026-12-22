@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.supervised.forest",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 300 Flüge, mit Abflugzeit, Windgeschwindigkeit und Betrieb am Flughafen, und ob jeder davon verspätet war."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Können wir vorhersagen, welche Flüge sich verspäten?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Ein Entscheidungsbaum ist ein guter Anfang, aber er ist fragil. Ändere die Daten ein wenig, und du bekommst womöglich einen ganz anderen Baum."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Das ist hohe Varianz: Der Baum overfittet."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Ein Random Forest lässt viele Bäume wachsen, jeden auf einer anderen Zufallsstichprobe der Zeilen, gezogen mit Zurücklegen."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Das nennt man Bootstrapping. Jede Stichprobe lässt etwa ein Drittel der Zeilen aus."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Es gibt eine zweite Dosis Zufall. Bei jedem Split darf ein Baum nur aus ein paar zufälligen Merkmalen wählen."
+  },
+  {
+   "id": "s4.c8",
+   "text": "So verlässt sich nicht jeder Baum auf dasselbe starke Merkmal, und die Bäume sind sich auf nützliche Weise uneinig."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Zur Vorhersage stimmt jeder Baum ab. 78 von 100 Bäumen sagen, dieser Flug wird verspätet sein, also sagt der Forest: verspätet."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Bei Zahlen mittelt er stattdessen die Bäume."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Jeder Baum macht seine eigenen Fehler, und das Mitteln hebt viele davon auf. Ein Baum liegt bei 76 % der neuen Flüge richtig. Der Forest bei 82 %."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Mehr Bäume führen nicht zu Overfitting. Die Genauigkeit pendelt sich einfach ein."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Die Zeilen, die ein Baum nie gesehen hat, liefern einen kostenlosen Testwert, die Out-of-Bag-Schätzung. Hier sind es 80 %, nah am echten Testwert."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Der Preis: Du verlierst den einzelnen, lesbaren Baum. Ein Forest ist schwerer zu erklären und langsamer."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Kurz gesagt: zufällige Zeilen, zufällige Merkmale, viele Bäume, eine Abstimmung."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

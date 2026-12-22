@@ -32,6 +32,15 @@ import logregEn from "../i18n/en/logreg.json";
 import logregFr from "../i18n/fr/logreg.json";
 import logregDe from "../i18n/de/logreg.json";
 import logregRu from "../i18n/ru/logreg.json";
+import knnFr from "../i18n/fr/knn.json";
+import knnDe from "../i18n/de/knn.json";
+import knnRu from "../i18n/ru/knn.json";
+import forestFr from "../i18n/fr/forest.json";
+import forestDe from "../i18n/de/forest.json";
+import forestRu from "../i18n/ru/forest.json";
+import cvFr from "../i18n/fr/cv.json";
+import cvDe from "../i18n/de/cv.json";
+import cvRu from "../i18n/ru/cv.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
 import cmData from "../data/generated/cm.json";
 import cmEn from "../i18n/en/cm.json";
@@ -287,17 +296,17 @@ const raw: Record<string, Omit<LessonBundle, "lesson"> & { lesson: unknown }> = 
   "ml.supervised.knn": {
     lesson: knnLesson,
     data: { knn: knnData },
-    strings: { en: knnEn as Strings },
+    strings: { en: knnEn as Strings, fr: knnFr as Strings, de: knnDe as Strings, ru: knnRu as Strings },
   },
   "ml.supervised.forest": {
     lesson: forestLesson,
     data: { forest: forestData },
-    strings: { en: forestEn as Strings },
+    strings: { en: forestEn as Strings, fr: forestFr as Strings, de: forestDe as Strings, ru: forestRu as Strings },
   },
   "ml.evaluation.cv": {
     lesson: cvLesson,
     data: { cv: cvData },
-    strings: { en: cvEn as Strings },
+    strings: { en: cvEn as Strings, fr: cvFr as Strings, de: cvDe as Strings, ru: cvRu as Strings },
   },
   "ml.evaluation.cm": {
     lesson: cmLesson,

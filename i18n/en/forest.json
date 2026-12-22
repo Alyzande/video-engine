@@ -21,6 +21,7 @@
  "stage.configuration": "The forest",
  "stage.limitations": "The trade-off",
  "stage.summary": "Recap",
+ "unit.wind": "km/h",
  "board.time": "DEPARTS",
  "board.wind": "WIND",
  "board.busy": "FLIGHTS/HR",

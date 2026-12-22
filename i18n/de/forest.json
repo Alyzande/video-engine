@@ -1,0 +1,186 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Random Forests",
+ "lesson.titleHighlight": "Forests",
+ "category": "Überwachtes Lernen",
+ "thumb.title": "Warum viele Bäume einen schlagen",
+ "thumb.highlight": "viele Bäume",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, warum ein einzelner Entscheidungsbaum eine hohe Varianz hat.",
+ "obj.2": "Die zwei Zufallsquellen eines Random Forest beschreiben: per Bootstrapping gezogene Zeilen und zufällige Merkmale bei jedem Split.",
+ "obj.3": "Die Abstimmung eines Forest lesen und den Out-of-Bag-Score als kostenlose Prüfung nutzen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Ein Baum",
+ "stage.principle": "Bootstrapping",
+ "stage.mechanism": "Zufällige Merkmale",
+ "stage.configuration": "Der Forest",
+ "stage.limitations": "Der Kompromiss",
+ "stage.summary": "Zusammenfassung",
+ "unit.wind": "km/h",
+ "board.time": "ABFLUG",
+ "board.wind": "WIND",
+ "board.busy": "FLÜGE/STD.",
+ "board.status": "STATUS",
+ "cls.ontime": "Pünktlich",
+ "cls.delayed": "Verspätet",
+ "tree.yes": "ja",
+ "tree.no": "nein",
+ "feat.hour": "Uhrzeit",
+ "feat.wind": "Wind",
+ "feat.busy": "Abflüge",
+ "hud.sample": "BOOTSTRAP-STICHPROBE",
+ "hud.tree": "EIN BAUM",
+ "hud.forest": "FOREST",
+ "hud.oob": "OUT-OF-BAG",
+ "hud.test": "TEST",
+ "bags.all": "FLÜGE",
+ "bags.bag": "BEUTEL",
+ "bags.out": "AUSGELASSEN",
+ "bags.test": "→ TESTZEILEN",
+ "eq.bag": "12 Ziehungen, mit Zurücklegen",
+ "eq.picks": "Jeder Split darf nur 2 der 3 Merkmale probieren",
+ "eq.average": "Eine Zahl vorhersagen? Bäume mitteln",
+ "picks.split": "SPLIT",
+ "vote.flight": "NEUER FLUG · 20:00 · WIND 16 km/h · 36 ABFLÜGE/STD.",
+ "line.tree": "Ein Baum",
+ "line.forest": "Forest",
+ "axis.trees": "Anzahl der Bäume",
+ "axis.acc": "Genauigkeit bei neuen Flügen",
+ "card.tree.title": "Ein Baum",
+ "card.tree.tag": "LESBAR",
+ "card.tree.body": "Fragen von Hand\nnachverfolgen\nSchnell in der Ausführung",
+ "card.forest.title": "Ein Forest",
+ "card.forest.tag": "GENAU",
+ "card.forest.body": "100 Bäume zu erklären\nLangsamer\nMehr Speicher",
+ "s2.label": "Ein Baum",
+ "s2.title": "Andere Daten, anderer Baum",
+ "s2.highlight": "anderer Baum",
+ "s3.label": "Bootstrapping",
+ "s3.title": "Viele leicht verschiedene Datensätze",
+ "s3.highlight": "verschiedene",
+ "s4.label": "Zufällige Merkmale",
+ "s4.title": "Eine zweite Dosis Zufall",
+ "s4.highlight": "Zufall",
+ "s5.label": "Die Abstimmung",
+ "s5.title": "Jeder Baum stimmt ab",
+ "s5.highlight": "stimmt ab",
+ "s6.label": "Warum es klappt",
+ "s6.title": "Fehler heben sich auf",
+ "s6.highlight": "heben sich auf",
+ "s7.label": "Gratis-Prüfung",
+ "s7.title": "Teste an den ausgelassenen Zeilen",
+ "s7.highlight": "ausgelassenen",
+ "s8.label": "Der Kompromiss",
+ "s8.title": "Genauigkeit oder Erklärbarkeit",
+ "s8.highlight": "Erklärbarkeit",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Random Forests kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Ein tiefer Baum ist fragil: hohe Varianz",
+ "s9.i2": "Jeder Baum bekommt eine Bootstrap-Stichprobe der Zeilen",
+ "s9.i3": "Jeder Split probiert ein paar zufällige Merkmale",
+ "s9.i4": "Viele Bäume stimmen ab; der Out-of-Bag-Score prüft sie",
+ "s1.c1": {
+  "say": "Hier sind {n} Flüge, mit Abflugzeit, Windgeschwindigkeit und Betrieb am Flughafen, und ob jeder davon verspätet war.",
+  "emphasis": [
+   "verspätet"
+  ]
+ },
+ "s1.c2": {
+  "say": "Können wir vorhersagen, welche Flüge sich verspäten?",
+  "emphasis": [
+   "verspäten"
+  ]
+ },
+ "s2.c3": {
+  "say": "Ein Entscheidungsbaum ist ein guter Anfang, aber er ist fragil. Ändere die Daten ein wenig, und du bekommst womöglich einen ganz anderen Baum.",
+  "emphasis": [
+   "ganz anderen Baum"
+  ]
+ },
+ "s2.c4": {
+  "say": "Das ist hohe Varianz: Der Baum overfittet.",
+  "emphasis": [
+   "hohe Varianz"
+  ]
+ },
+ "s3.c5": {
+  "say": "Ein Random Forest lässt viele Bäume wachsen, jeden auf einer anderen Zufallsstichprobe der Zeilen, gezogen mit Zurücklegen.",
+  "emphasis": [
+   "gezogen mit Zurücklegen"
+  ]
+ },
+ "s3.c6": {
+  "say": "Das nennt man Bootstrapping. Jede Stichprobe lässt etwa ein Drittel der Zeilen aus.",
+  "emphasis": [
+   "Bootstrapping"
+  ]
+ },
+ "s4.c7": {
+  "say": "Es gibt eine zweite Dosis Zufall. Bei jedem Split darf ein Baum nur aus ein paar zufälligen Merkmalen wählen.",
+  "emphasis": [
+   "ein paar zufälligen Merkmalen"
+  ]
+ },
+ "s4.c8": {
+  "say": "So verlässt sich nicht jeder Baum auf dasselbe starke Merkmal, und die Bäume sind sich auf nützliche Weise uneinig.",
+  "emphasis": [
+   "auf nützliche Weise uneinig"
+  ]
+ },
+ "s5.c9": {
+  "say": "Zur Vorhersage stimmt jeder Baum ab. {votesDelayed} von {nTrees} Bäumen sagen, dieser Flug wird verspätet sein, also sagt der Forest: verspätet.",
+  "emphasis": [
+   "stimmt jeder Baum ab"
+  ]
+ },
+ "s5.c10": {
+  "say": "Bei Zahlen mittelt er stattdessen die Bäume.",
+  "emphasis": [
+   "mittelt"
+  ]
+ },
+ "s6.c11": {
+  "say": "Jeder Baum macht seine eigenen Fehler, und das Mitteln hebt viele davon auf. Ein Baum liegt bei {accTree} der neuen Flüge richtig. Der Forest bei {accForest}.",
+  "emphasis": [
+   "Der Forest bei {accForest}"
+  ]
+ },
+ "s6.c12": {
+  "say": "Mehr Bäume führen nicht zu Overfitting. Die Genauigkeit pendelt sich einfach ein.",
+  "emphasis": [
+   "pendelt sich einfach ein"
+  ]
+ },
+ "s7.c13": {
+  "say": "Die Zeilen, die ein Baum nie gesehen hat, liefern einen kostenlosen Testwert, die Out-of-Bag-Schätzung. Hier sind es {oobAcc}, nah am echten Testwert.",
+  "emphasis": [
+   "Out-of-Bag"
+  ]
+ },
+ "s8.c14": {
+  "say": "Der Preis: Du verlierst den einzelnen, lesbaren Baum. Ein Forest ist schwerer zu erklären und langsamer.",
+  "emphasis": [
+   "schwerer zu erklären"
+  ]
+ },
+ "s9.c15": {
+  "say": "Kurz gesagt: zufällige Zeilen, zufällige Merkmale, viele Bäume, eine Abstimmung.",
+  "emphasis": [
+   "eine Abstimmung"
+  ]
+ },
+ "s9.c16": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Warum viele Bäume einen schlagen.\n\nEin einzelner Entscheidungsbaum ist fragil: Zieh dieselben Flüge leicht neu, und du bekommst womöglich einen völlig anderen Baum. Im Video ergeben drei Bootstrap-Stichproben derselben 300 Flüge drei Bäume, die jeweils eine andere erste Frage stellen (Wind, Uhrzeit, Betrieb am Flughafen). Das ist hohe Varianz.\n\nEin Random Forest macht aus dieser Schwäche eine Stärke:\n• jeder Baum wächst auf einer Bootstrap-Stichprobe der Zeilen (gezogen mit Zurücklegen, also bleibt etwa ein Drittel außen vor);\n• bei jedem Split darf ein Baum nur ein paar zufällige Merkmale probieren;\n• jeder Baum stimmt ab, und die Mehrheit gewinnt (bei Zahlen werden die Antworten der Bäume gemittelt).\n\nBei 3.000 neuen Flügen liegt ein voll ausgewachsener Baum zu 76 % richtig, ein Forest aus 100 Bäumen zu 82 %. Mehr Bäume führen nicht zu Overfitting: Die Genauigkeit pendelt sich ein. Und die Zeilen, die ein Baum nie gesehen hat, liefern eine kostenlose Prüfung, den Out-of-Bag-Score: hier 80 %.\n\nDer Preis: kein einzelner lesbarer Baum mehr, und langsamere Vorhersagen.\n\nDie Flüge sind für den Unterricht simuliert; jede Zahl ist mit scikit-learn berechnet.\n\n#MachineLearning #DataScience #RandomForest #ÜberwachtesLernen #KünstlicheIntelligenz"
+}

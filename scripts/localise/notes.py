@@ -88,3 +88,25 @@ NOTES.update({
  "overfit": {"de": {"axis.sales": '"Ice cream sales (portions)".', "axis.error": '"Error (portions)".'},
              "ru": {"axis.sales": '"Portions of ice cream sold."', "s5.c9": 'Caption keeps "U"; spoken "у".'}},
 })
+
+NOREF4 = "Pointers to other videos in the series are dropped in the translation (no references to other videos)."
+HEAD.update({
+ "knn": {"fr": ['Address form: "vous". k-nearest neighbours is "k plus proches voisins"; the playlists are "sport" and "détente". No money or units to change (bpm).', NOREF4 + ' s4.c7 drops "We covered this in feature scaling"; s5.c10 drops "coming up in this series".'],
+         "de": ['Address form: "du". "Workout" and "Chill" stay as playlist names (usual in German streaming apps); "Overfitting" and "Underfitting" stay in English.', NOREF4 + ' s4.c7 drops "We covered this in feature scaling"; s5.c10 drops "coming up in this series".'],
+         "ru": ['Address form: "вы". The playlists are "тренировка" (workout) and "отдых" (chill); tempo is in "уд/мин" (beats per minute). "k" is spoken "ка"; captions keep "k".', NOREF4 + ' s4.c7 drops "We covered this in feature scaling"; s5.c10 drops "coming up in this series".']},
+ "forest": {"fr": ['Address form: "vous". Bootstrapping is "bootstrap"; the out-of-bag score keeps its English name, as is usual in French ML. A split is "coupure".', NOREF4 + ' s2.c4 says "That\'s high variance: the tree overfits" in place of "the same problem we saw in overfitting".'],
+            "de": ['Address form: "du". "Random Forest", "Bootstrapping", "Split" and "Out-of-Bag" stay in English (usual in German ML).', NOREF4 + ' s2.c4 says "That\'s high variance: the tree overfits" in place of "the same problem we saw in overfitting".'],
+            "ru": ['Address form: "вы". Random forest is "случайный лес", bootstrapping "бутстрэп", variance "дисперсия". Out-of-bag stays in Latin on screen and is spoken "аут-оф-бэг". Accuracy on the chart is "доля верных ответов", as in the precision and recall video.', NOREF4 + ' s2.c4 says "That\'s high variance: the tree overfits" in place of "the same problem we saw in overfitting".']},
+ "cv": {"fr": ['Address form: "vous". Cross-validation is "validation croisée", a fold is "bloc", accuracy "exactitude". The SD marks on the dot plot are shown as σ.', NOREF4 + ' s7.c13 drops "as we saw in data leakage" (says "or there is leakage").'],
+        "de": ['Address form: "du". Cross-validation is "Kreuzvalidierung"; "Fold" and "Split" stay in English (usual in German ML). The SD marks on the dot plot are shown as σ.', NOREF4 + ' s7.c13 drops "as we saw in data leakage" (says "or information seeps through").'],
+        "ru": ['Address form: "вы". Cross-validation is "кросс-валидация", a fold is "фолд", accuracy "доля верных ответов". The SD marks on the dot plot are shown as σ. "k" is spoken "ка"; captions keep "k".', NOREF4 + ' s7.c13 drops "as we saw in data leakage" (says "or there will be leakage").']},
+})
+NOTES.update({
+ "knn": {"fr": {"s4.c7": '"In raw units, tempo crushes energy, and the neighbours are not the right songs."'},
+         "de": {"s4.c7": '"In raw units, tempo drowns out energy, and the neighbours are the wrong songs."'},
+         "ru": {"s4.c7": '"In raw units, tempo drowns out energy, and the wrong songs turn out to be neighbours."'}},
+ "forest": {"fr": {"s2.c4": '"That\'s high variance: the tree overfits."'}, "de": {"s2.c4": '"That\'s high variance: the tree overfits."'}, "ru": {"s2.c4": '"That\'s high variance: the tree overfits."'}},
+ "cv": {"fr": {"s7.c13": '"For data over time, never shuffle. Train on the past and test on the future, or there is leakage."', "dp.lo": "σ (standard deviation) in place of SD."},
+        "de": {"s7.c13": '"For data over time: never shuffle. Train on the past and test on the future, or information seeps through."', "dp.lo": "σ (standard deviation) in place of SD."},
+        "ru": {"s7.c13": '"For data over time, never shuffle. Train on the past and test on the future, or there will be leakage."', "dp.lo": "σ (standard deviation) in place of SD."}},
+})

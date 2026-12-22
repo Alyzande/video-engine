@@ -77,7 +77,8 @@
               "wind": "$t:board.wind",
               "busy": "$t:board.busy",
               "status": "$t:board.status"
-            }
+            },
+            "windUnit": "$t:unit.wind"
           }
         }
       },
@@ -141,7 +142,7 @@
               },
               {
                 "name": "$t:feat.wind",
-                "unit": "km/h",
+                "unit": "$t:unit.wind",
                 "whole": true
               },
               {
@@ -176,7 +177,7 @@
               },
               {
                 "name": "$t:feat.wind",
-                "unit": "km/h",
+                "unit": "$t:unit.wind",
                 "whole": true
               },
               {
@@ -211,7 +212,7 @@
               },
               {
                 "name": "$t:feat.wind",
-                "unit": "km/h",
+                "unit": "$t:unit.wind",
                 "whole": true
               },
               {

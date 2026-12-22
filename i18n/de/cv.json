@@ -1,0 +1,186 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Kreuzvalidierung",
+ "lesson.titleHighlight": "Kreuz",
+ "category": "Modellbewertung",
+ "thumb.title": "Trau keinem glücklichen Split",
+ "thumb.highlight": "glücklichen Split",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, warum ein einzelner zufälliger Train/Test-Split einen verrauschten Wert liefert.",
+ "obj.2": "Eine k-fache Kreuzvalidierung durchführen, Mittelwert und Streuung lesen und damit eine Einstellung abstimmen.",
+ "obj.3": "Ein finales Testset zurückhalten; stratifizierte Folds für seltene Klassen und zeitlich geordnete Folds für Zeitreihen nutzen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Ein Split",
+ "stage.principle": "k-fach",
+ "stage.mechanism": "Das Ergebnis",
+ "stage.configuration": "Abstimmen",
+ "stage.application": "Sonderfälle",
+ "stage.limitations": "Die Kosten",
+ "stage.summary": "Zusammenfassung",
+ "axis.visits": "Besuche pro Monat",
+ "axis.months": "Monate als Mitglied",
+ "axis.k": "k (Nachbarn)",
+ "axis.cvAcc": "Kreuzvalidierte Genauigkeit",
+ "hud.renewed": "VERLÄNGERT",
+ "hud.cancelled": "GEKÜNDIGT",
+ "hud.lowest": "NIEDRIGSTER",
+ "hud.highest": "HÖCHSTER",
+ "hud.mean": "MITTELWERT",
+ "hud.sd": "STREUUNG (σ)",
+ "hud.bestK": "BESTES k",
+ "hud.cvAcc": "CV-GENAUIGKEIT",
+ "hud.final": "FINALER TEST",
+ "hud.models": "TRAINIERTE MODELLE",
+ "row.split": "SPLIT",
+ "row.round": "RUNDE",
+ "row.fold": "FOLD",
+ "legend.train": "TRAINING",
+ "legend.test": "TEST",
+ "legend.locked": "FINALER TEST",
+ "legend.fold": "TEST-FOLD",
+ "legend.cancelled": "GEKÜNDIGT",
+ "legend.renewed": "VERLÄNGERT",
+ "legend.past": "BISHER: TRAINING",
+ "legend.next": "DANACH: TEST",
+ "lock.label": "GESPERRT",
+ "dp.folds": "5 FOLDS",
+ "dp.splits": "5 EINZELNE SPLITS",
+ "dp.axis": "GENAUIGKEIT (%)",
+ "dp.mean": "MITTEL",
+ "dp.lo": "−σ",
+ "dp.hi": "+σ",
+ "line.best": "bestes",
+ "grid.strat": "STRATIFIZIERTE FOLDS",
+ "grid.time": "ÜBER DIE ZEIT",
+ "s2.label": "Ein Split",
+ "s2.title": "Ein Split ist Glückssache",
+ "s2.highlight": "Glückssache",
+ "s3.label": "k-fach",
+ "s3.title": "Jeder Fold ist mal dran",
+ "s3.highlight": "mal dran",
+ "s4.label": "Das Ergebnis",
+ "s4.title": "Fünf Werte statt einem",
+ "s4.highlight": "statt einem",
+ "s5.label": "Abstimmen",
+ "s5.title": "Einstellungen auf Folds wählen",
+ "s5.highlight": "auf Folds",
+ "s6.label": "Finaler Test",
+ "s6.title": "Schließ das Testset weg",
+ "s6.highlight": "Schließ",
+ "s7.label": "Sonderfälle",
+ "s7.title": "Seltene Klassen und Zeit",
+ "s7.highlight": "Zeit",
+ "s8.label": "Die Kosten",
+ "s8.title": "Fünf Folds, fünf Modelle",
+ "s8.highlight": "fünf Modelle",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Kreuzvalidierung kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Der Wert eines einzelnen Splits hängt vom Glück ab",
+ "s9.i2": "k Folds: Jeder ist einmal das Testset",
+ "s9.i3": "Werte mitteln; die Streuung zeigt, wie sehr du ihnen trauen kannst",
+ "s9.i4": "Auf Folds abstimmen; ein finales Testset wegschließen",
+ "s1.c1": {
+  "say": "Ein Fitnessstudio will vorhersagen, welche seiner {n} Mitglieder ihre Mitgliedschaft verlängern.",
+  "emphasis": [
+   "verlängern"
+  ]
+ },
+ "s1.c2": {
+  "say": "Wir halten einige Mitglieder zurück, um das Modell zu testen. Aber welche?",
+  "emphasis": [
+   "welche"
+  ]
+ },
+ "s2.c3": {
+  "say": "Teile die Daten zufällig auf, und der Wert hängt davon ab, welche Mitglieder im Testset gelandet sind.",
+  "emphasis": [
+   "welche Mitglieder"
+  ]
+ },
+ "s2.c4": {
+  "say": "Fünf verschiedene Splits ergeben irgendetwas zwischen {accMin} und {accMax}. Ein Split kann Glück haben, oder Pech.",
+  "emphasis": [
+   "Glück haben, oder Pech"
+  ]
+ },
+ "s3.c5": {
+  "say": "Kreuzvalidierung löst das. Teile die Daten in {folds} gleich große Teile, sogenannte Folds.",
+  "emphasis": [
+   "Folds"
+  ]
+ },
+ "s3.c6": {
+  "say": "Trainiere auf vier, teste auf dem fünften. Dann rotiere, bis jeder Fold einmal das Testset war.",
+  "emphasis": [
+   "rotiere"
+  ]
+ },
+ "s4.c7": {
+  "say": "Du bekommst {folds} Werte statt einem. Ihr Mittelwert, {cvMean}, ist eine stabilere Schätzung.",
+  "emphasis": [
+   "stabilere"
+  ]
+ },
+ "s4.c8": {
+  "say": "Und ihre Streuung, plus minus {cvSd}, zeigt dir, wie weit du ihr trauen kannst.",
+  "emphasis": [
+   "wie weit du ihr trauen kannst"
+  ]
+ },
+ "s5.c9": {
+  "say": "So wählt man auch Einstellungen, etwa das k bei k-nächste Nachbarn.",
+  "emphasis": [
+   "Einstellungen"
+  ]
+ },
+ "s5.c10": {
+  "say": "Probiere jeden Wert, validiere jeden kreuzweise und behalte den besten. Hier ist k gleich {kBest}.",
+  "emphasis": [
+   "behalte den besten"
+  ]
+ },
+ "s6.c11": {
+  "say": "Schließ vor all dem ein finales Testset weg. Nutze es nur einmal, ganz am Ende.",
+  "emphasis": [
+   "nur einmal"
+  ]
+ },
+ "s7.c12": {
+  "say": "Wenn eine Klasse selten ist, nutze stratifizierte Folds, damit jeder Fold dieselbe Mischung behält.",
+  "emphasis": [
+   "dieselbe Mischung"
+  ]
+ },
+ "s7.c13": {
+  "say": "Bei Daten über die Zeit: niemals mischen. Trainiere auf der Vergangenheit und teste auf der Zukunft, sonst sickern Informationen durch.",
+  "emphasis": [
+   "niemals mischen"
+  ]
+ },
+ "s8.c14": {
+  "say": "Der Preis ist Zeit: {folds} Folds heißt {folds} Modelle trainieren.",
+  "emphasis": [
+   "{folds} Modelle"
+  ]
+ },
+ "s9.c15": {
+  "say": "Kurz gesagt: Testset rotieren, Werte mitteln, auf Folds abstimmen und ein finales Testset wegschließen.",
+  "emphasis": [
+   "wegschließen"
+  ]
+ },
+ "s9.c16": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Trau keinem glücklichen Split.\n\nEin Fitnessstudio will vorhersagen, welche Mitglieder verlängern. Halte ein zufälliges Fünftel zum Testen zurück, und du bekommst einen Wert, aber welches Fünftel du zurückhältst, zählt mehr, als man denkt. Im Video ergeben fünf zufällige Splits derselben 200 Mitglieder Werte zwischen 73 % und 93 %.\n\nk-fache Kreuzvalidierung löst das:\n• teile die Daten in 5 Folds;\n• trainiere auf vier, teste auf dem fünften, und rotiere, bis jeder Fold einmal das Testset war;\n• berichte den Mittelwert (hier 85 %) und die Streuung (± 3 %).\n\nSo wählst du auch Einstellungen: Validiere jedes k für k-nächste Nachbarn kreuzweise und behalte das beste (hier k = 25).\n\nDrei Faustregeln:\n• schließ vor all dem ein finales Testset weg und nutze es nur einmal, ganz am Ende;\n• ist eine Klasse selten, nutze stratifizierte Folds, damit jeder Fold dieselbe Mischung behält;\n• bei Daten über die Zeit niemals mischen: auf der Vergangenheit trainieren, auf der Zukunft testen.\n\nDer Preis: 5 Folds heißt 5 Modelle trainieren.\n\nDie Mitglieder sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n#MachineLearning #DataScience #Modellbewertung #Kreuzvalidierung #KünstlicheIntelligenz"
+}

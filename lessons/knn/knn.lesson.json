@@ -436,7 +436,7 @@
                 "text": "$t:eq.dist"
               },
               {
-                "text": "5² = 25",
+                "text": "$t:eq.sq",
                 "colour": "#FFC08A"
               },
               {
@@ -446,7 +446,7 @@
                 "text": "$t:eq.distE"
               },
               {
-                "text": "0.4² = 0.16",
+                "text": "$t:eq.sqE",
                 "colour": "#5FF0E8"
               }
             ]

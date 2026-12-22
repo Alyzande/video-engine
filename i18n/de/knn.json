@@ -1,0 +1,169 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "k-nächste Nachbarn",
+ "lesson.titleHighlight": "Nachbarn",
+ "category": "Überwachtes Lernen",
+ "thumb.title": "Sag mir, wer deine Nachbarn sind",
+ "thumb.highlight": "Nachbarn",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Ein neues Beispiel per Abstimmung seiner k nächsten Beispiele klassifizieren.",
+ "obj.2": "Erklären, warum Merkmale skaliert werden müssen und wie k zwischen Overfitting und Underfitting abwägt.",
+ "obj.3": "Die Kosten kennen: Jede Vorhersage vergleicht mit jedem gespeicherten Beispiel.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Abstimmung",
+ "stage.principle": "Kein Training",
+ "stage.mechanism": "Skalierung",
+ "stage.configuration": "k wählen",
+ "stage.limitations": "Der Haken",
+ "stage.application": "In der Praxis",
+ "stage.summary": "Zusammenfassung",
+ "view.x": "Tempo (BPM)",
+ "view.y": "Energie",
+ "view.workout": "WORKOUT",
+ "view.chill": "CHILL",
+ "view.newSong": "NEUER SONG",
+ "view.memory": "SPEICHER: JEDER SONG",
+ "view.rawBand": "ROHE EINHEITEN",
+ "view.average": "SCHNITT",
+ "hud.workout": "WORKOUT-STIMMEN",
+ "hud.chill": "CHILL-STIMMEN",
+ "hud.k": "k",
+ "hud.rating": "PROGNOSE",
+ "hud.distances": "ABSTÄNDE",
+ "eq.noFit": "Training = Daten speichern",
+ "eq.dist": "Tempo: ",
+ "eq.distE": "Energie: ",
+ "eq.sq": "5² = 25",
+ "eq.sqE": "0,4² = 0,16",
+ "card.recs.title": "Mehr davon",
+ "card.recs.tag": "EMPFEHLUNGEN",
+ "card.recs.body": "Songs, Filme, Produkte, ähnlich wie die, die dir gefielen",
+ "card.fill.title": "Lücken füllen",
+ "card.fill.tag": "FEHLENDE WERTE",
+ "card.fill.body": "Einen fehlenden Wert von den ähnlichsten Zeilen leihen",
+ "s2.label": "Die Abstimmung",
+ "s2.title": "Lass die Nachbarn abstimmen",
+ "s2.highlight": "abstimmen",
+ "s3.label": "Kein Training",
+ "s3.title": "Es merkt sich einfach alles",
+ "s3.highlight": "merkt sich",
+ "s4.label": "Skalierung",
+ "s4.title": "Tempo übertönt Energie",
+ "s4.highlight": "übertönt",
+ "s5.label": "k wählen",
+ "s5.title": "Zackig oder glatt?",
+ "s5.highlight": "Zackig",
+ "s6.label": "Auch Zahlen",
+ "s6.title": "Mittle die Nachbarn",
+ "s6.highlight": "Mittle",
+ "s7.label": "Der Haken",
+ "s7.title": "Jede Vorhersage prüft alles",
+ "s7.highlight": "alles",
+ "s8.label": "In der Praxis",
+ "s8.title": "Wo du es triffst",
+ "s8.highlight": "triffst",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "k-nächste Nachbarn kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "Jedes Beispiel merken; kein Trainingsschritt",
+ "s9.i2": "Merkmale skalieren, bevor du Abstände misst",
+ "s9.i3": "Die k nächsten finden und abstimmen lassen (oder mitteln)",
+ "s9.i4": "Kleines k overfittet, großes k underfittet",
+ "s1.c1": {
+  "say": "Hier sind {n} Songs aus einer Streaming-App, nach Tempo und Energie, jeder in einer Workout- oder einer Chill-Playlist.",
+  "emphasis": [
+   "Tempo und Energie"
+  ]
+ },
+ "s1.c2": {
+  "say": "Ein neuer Song kommt dazu. In welche Playlist gehört er?",
+  "emphasis": [
+   "welche Playlist"
+  ]
+ },
+ "s2.c3": {
+  "say": "k-nächste Nachbarn hat eine einfache Antwort: Finde die {k} Songs, die ihm am nächsten sind, und lass sie abstimmen.",
+  "emphasis": [
+   "lass sie abstimmen"
+  ]
+ },
+ "s2.c4": {
+  "say": "{votes} der {k} sind Workout-Songs. Also kommt der neue Song in die Workout-Playlist.",
+  "emphasis": [
+   "Workout-Playlist"
+  ]
+ },
+ "s3.c5": {
+  "say": "Es gibt keinen Trainingsschritt. Das Modell merkt sich einfach jedes Beispiel und erledigt die ganze Arbeit erst, wenn eine Frage kommt.",
+  "emphasis": [
+   "merkt sich einfach jedes Beispiel"
+  ]
+ },
+ "s4.c6": {
+  "say": "Nähe wird als Abstand gemessen, also skaliere zuerst deine Merkmale.",
+  "emphasis": [
+   "skaliere zuerst deine Merkmale"
+  ]
+ },
+ "s4.c7": {
+  "say": "In rohen Einheiten übertönt das Tempo die Energie, und die Nachbarn sind die falschen Songs.",
+  "emphasis": [
+   "die falschen Songs"
+  ]
+ },
+ "s5.c8": {
+  "say": "Die Wahl von k ist wichtig. Mit k gleich eins zählt jeder Song, auch Ausreißer, und die Grenze ist zackig. Das ist Overfitting.",
+  "emphasis": [
+   "Overfitting"
+  ]
+ },
+ "s5.c9": {
+  "say": "Mit einem sehr großen k ist die Grenze zu glatt und übersieht echte Details. Das ist Underfitting.",
+  "emphasis": [
+   "Underfitting"
+  ]
+ },
+ "s5.c10": {
+  "say": "Nimm bei zwei Klassen ein ungerades k, um Gleichstände zu vermeiden, und wähle seinen Wert per Kreuzvalidierung.",
+  "emphasis": [
+   "Kreuzvalidierung"
+  ]
+ },
+ "s6.c11": {
+  "say": "Es kann auch Zahlen vorhersagen. Mittle die Bewertungen der Nachbarn, und der neue Song bekommt vorhergesagt {ratingPred} Sterne.",
+  "emphasis": [
+   "{ratingPred} Sterne"
+  ]
+ },
+ "s7.c12": {
+  "say": "Der Haken: Jede Vorhersage misst den Abstand zu jedem gespeicherten Beispiel. Bei Millionen Songs ist das ohne clevere Indizierung langsam.",
+  "emphasis": [
+   "jedem gespeicherten Beispiel"
+  ]
+ },
+ "s8.c13": {
+  "say": "Die Idee steckt hinter „Mehr davon“-Empfehlungen, und hinter dem Auffüllen fehlender Werte aus ähnlichen Zeilen.",
+  "emphasis": [
+   "„Mehr davon“"
+  ]
+ },
+ "s9.c14": {
+  "say": "Kurz gesagt: Merk dir die Beispiele, skaliere die Merkmale, finde die k nächsten und lass sie abstimmen.",
+  "emphasis": [
+   "lass sie abstimmen"
+  ]
+ },
+ "s9.c15": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Sag mir, wer deine Nachbarn sind, und ich sage dir, in welche Playlist du gehörst.\n\nk-nächste Nachbarn ist der einfachste Klassifikator überhaupt. Um einen neuen Song in eine „Workout“- oder „Chill“-Playlist einzuordnen, finde die 5 Songs, die ihm nach Tempo und Energie am ähnlichsten sind, und lass sie abstimmen. Im Video sind 4 der 5 Workout-Songs. Es gibt keinen Trainingsschritt: Das Modell merkt sich einfach jedes Beispiel.\n\nDrei Dinge, auf die es ankommt:\n• Merkmale skalieren. In rohen Einheiten übertönt das Tempo (60 bis 180 BPM) die Energie (0 bis 1), die Nachbarn sind die falschen Songs, und die Abstimmung kippt zu „Chill“.\n• k wählen. Mit k = 1 ist die Grenze zackig und umschließt einzelne Ausreißer (Overfitting); mit einem sehr großen k ist sie zu glatt (Underfitting). Wähle k per Kreuzvalidierung.\n• Die Kosten im Blick behalten. Jede Vorhersage misst den Abstand zu jedem gespeicherten Beispiel.\n\nEs sagt auch Zahlen vorher: Mittle die Sterne-Bewertungen der Nachbarn.\n\nDie Songs sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n#MachineLearning #DataScience #KNN #ÜberwachtesLernen #KünstlicheIntelligenz"
+}

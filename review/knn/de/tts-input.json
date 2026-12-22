@@ -1,0 +1,67 @@
+{
+ "lesson": "ml.supervised.knn",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 40 Songs aus einer Streaming-App, nach Tempo und Energie, jeder in einer Workout- oder einer Chill-Playlist."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Ein neuer Song kommt dazu. In welche Playlist gehört er?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "k-nächste Nachbarn hat eine einfache Antwort: Finde die 5 Songs, die ihm am nächsten sind, und lass sie abstimmen."
+  },
+  {
+   "id": "s2.c4",
+   "text": "4 der 5 sind Workout-Songs. Also kommt der neue Song in die Workout-Playlist."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Es gibt keinen Trainingsschritt. Das Modell merkt sich einfach jedes Beispiel und erledigt die ganze Arbeit erst, wenn eine Frage kommt."
+  },
+  {
+   "id": "s4.c6",
+   "text": "Nähe wird als Abstand gemessen, also skaliere zuerst deine Merkmale."
+  },
+  {
+   "id": "s4.c7",
+   "text": "In rohen Einheiten übertönt das Tempo die Energie, und die Nachbarn sind die falschen Songs."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Die Wahl von k ist wichtig. Mit k gleich eins zählt jeder Song, auch Ausreißer, und die Grenze ist zackig. Das ist Overfitting."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Mit einem sehr großen k ist die Grenze zu glatt und übersieht echte Details. Das ist Underfitting."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Nimm bei zwei Klassen ein ungerades k, um Gleichstände zu vermeiden, und wähle seinen Wert per Kreuzvalidierung."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Es kann auch Zahlen vorhersagen. Mittle die Bewertungen der Nachbarn, und der neue Song bekommt vorhergesagt 3,8 Sterne."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Der Haken: Jede Vorhersage misst den Abstand zu jedem gespeicherten Beispiel. Bei Millionen Songs ist das ohne clevere Indizierung langsam."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Die Idee steckt hinter „Mehr davon“-Empfehlungen, und hinter dem Auffüllen fehlender Werte aus ähnlichen Zeilen."
+  },
+  {
+   "id": "s9.c14",
+   "text": "Kurz gesagt: Merk dir die Beispiele, skaliere die Merkmale, finde die k nächsten und lass sie abstimmen."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

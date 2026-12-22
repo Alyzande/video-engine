@@ -37,6 +37,8 @@
  "eq.noFit": "Training = storing the data",
  "eq.dist": "Tempo gap 5 bpm: ",
  "eq.distE": "Energy gap 0.4: ",
+ "eq.sq": "5² = 25",
+ "eq.sqE": "0.4² = 0.16",
  "card.recs.title": "More like this",
  "card.recs.tag": "RECOMMENDATIONS",
  "card.recs.body": "Songs, films, products\nclose to ones you liked",

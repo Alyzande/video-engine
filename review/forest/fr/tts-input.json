@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.supervised.forest",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici 300 vols, avec leur heure de départ, la vitesse du vent et l'affluence à l'aéroport, et pour chacun, s'il a été retardé."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Peut-on prédire quels vols seront en retard ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Un arbre de décision est un bon début, mais il est fragile. Changez un peu les données, et vous pouvez obtenir un arbre très différent."
+  },
+  {
+   "id": "s2.c4",
+   "text": "C'est une variance élevée : l'arbre fait du surapprentissage."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Une forêt aléatoire fait pousser de nombreux arbres, chacun sur un échantillon aléatoire différent des lignes, tiré avec remise."
+  },
+  {
+   "id": "s3.c6",
+   "text": "C'est ce qu'on appelle le bootstrap. Chaque échantillon laisse de côté environ un tiers des lignes."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Il y a une deuxième dose de hasard. À chaque coupure, un arbre ne peut choisir que parmi quelques variables tirées au hasard."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Ainsi, les arbres ne s'appuient pas tous sur la même variable forte, et ils divergent de façon utile."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Pour prédire, chaque arbre vote. 78 arbres sur 100 disent que ce vol sera retardé : la forêt dit donc retardé."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Pour des nombres, elle fait plutôt la moyenne des arbres."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Chaque arbre fait ses propres erreurs, et la moyenne en compense beaucoup. Un arbre seul a raison sur 76 % des nouveaux vols. La forêt, sur 82 %."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Ajouter des arbres ne cause pas de surapprentissage. L'exactitude se stabilise, simplement."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Les lignes qu'un arbre n'a jamais vues donnent un score de test gratuit, appelé l'estimation out-of-bag. Ici, 80 %, proche du vrai score de test."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Le prix : on perd l'arbre unique et lisible. Une forêt est plus difficile à expliquer, et plus lente à exécuter."
+  },
+  {
+   "id": "s9.c15",
+   "text": "En bref : des lignes au hasard, des variables au hasard, beaucoup d'arbres, un seul vote."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

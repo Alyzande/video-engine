@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.cv",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Une salle de sport veut prédire lesquels de ses 250 adhérents vont renouveler leur abonnement."
+  },
+  {
+   "id": "s1.c2",
+   "text": "On garde de côté des adhérents pour tester le modèle. Mais lesquels ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Découpez les données au hasard, et le score dépend des adhérents tombés dans le jeu de test."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Cinq découpages différents donnent entre 73 % et 93 %. Un découpage peut être chanceux, ou malchanceux."
+  },
+  {
+   "id": "s3.c5",
+   "text": "La validation croisée règle ce problème. Divisez les données en 5 parts égales, appelées blocs."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Entraînez sur quatre, testez sur le cinquième. Puis faites tourner, jusqu'à ce que chaque bloc ait servi de test une fois."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Vous obtenez 5 scores au lieu d'un. Leur moyenne, 85 %, est une estimation plus stable."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Et leur dispersion, plus ou moins 3 %, vous dit jusqu'où vous y fier."
+  },
+  {
+   "id": "s5.c9",
+   "text": "C'est aussi comme ça qu'on choisit les réglages, comme le k des k plus proches voisins."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Essayez chaque valeur, validez chacune par validation croisée, et gardez la meilleure. Ici, k égal 25."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Avant tout cela, mettez de côté un jeu de test final, sous clé. Ne l'utilisez qu'une fois, tout à la fin."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Si une classe est rare, utilisez des blocs stratifiés, pour que chaque bloc garde le même mélange."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Pour des données dans le temps, ne mélangez jamais. Entraînez sur le passé et testez sur l'avenir, sinon il y a fuite."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Le coût, c'est le temps : 5 blocs, c'est 5 modèles à entraîner."
+  },
+  {
+   "id": "s9.c15",
+   "text": "En bref : faites tourner le jeu de test, faites la moyenne des scores, réglez sur les blocs, et gardez un test final sous clé."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

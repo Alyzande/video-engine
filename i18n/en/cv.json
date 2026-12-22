@@ -52,6 +52,8 @@
  "dp.splits": "5 SINGLE SPLITS",
  "dp.axis": "ACCURACY (%)",
  "dp.mean": "MEAN",
+ "dp.lo": "−SD",
+ "dp.hi": "+SD",
  "line.best": "best",
  "grid.strat": "STRATIFIED FOLDS",
  "grid.time": "OVER TIME",

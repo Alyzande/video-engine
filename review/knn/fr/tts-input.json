@@ -1,0 +1,67 @@
+{
+ "lesson": "ml.supervised.knn",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici 40 titres d'une appli de streaming, selon leur tempo et leur énergie, chacun dans une playlist sport ou détente."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Un nouveau titre arrive. Dans quelle playlist le mettre ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Les k plus proches voisins donnent une réponse simple : trouvez les 5 titres les plus proches, et faites-les voter."
+  },
+  {
+   "id": "s2.c4",
+   "text": "4 des 5 sont des titres de sport. Le nouveau titre rejoint donc la playlist sport."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Il n'y a pas d'étape d'entraînement. Le modèle retient simplement chaque exemple, et fait tout le travail quand une question arrive."
+  },
+  {
+   "id": "s4.c6",
+   "text": "La proximité se mesure par une distance : mettez donc d'abord vos variables à l'échelle."
+  },
+  {
+   "id": "s4.c7",
+   "text": "En unités brutes, le tempo écrase l'énergie, et les voisins ne sont pas les bons titres."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Le choix de k compte. Avec k égal à un, chaque titre compte, même les plus atypiques, et la frontière est dentelée. C'est du surapprentissage."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Avec un k très grand, la frontière est trop lisse et manque de vrais détails. C'est du sous-apprentissage."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Avec deux classes, prenez un k impair pour éviter les égalités, et choisissez sa valeur par validation croisée."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Il prédit aussi des nombres. Faites la moyenne des notes des voisins : le nouveau titre obtient 3,8 étoiles."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Le revers : chaque prédiction mesure la distance à chaque exemple stocké. Avec des millions de titres, c'est lent sans indexation astucieuse."
+  },
+  {
+   "id": "s8.c13",
+   "text": "On retrouve cette idée derrière les recommandations « dans le même style », et pour combler des valeurs manquantes à partir de lignes semblables."
+  },
+  {
+   "id": "s9.c14",
+   "text": "En bref : retenez les exemples, mettez les variables à l'échelle, trouvez les k plus proches, et faites-les voter."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

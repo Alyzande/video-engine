@@ -1,0 +1,94 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici 40 titres d'une appli de streaming, selon leur tempo et leur énergie, chacun dans une playlist sport ou détente.",
+  "heard": "Voici quarante titres d'une appli de streaming selon leur tempo et leur énergie, chacun dans une playlist sport ou détente.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Un nouveau titre arrive. Dans quelle playlist le mettre ?",
+  "heard": "Un nouveau titre arrive. Dans quelle playlist le mettre ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Les k plus proches voisins donnent une réponse simple : trouvez les 5 titres les plus proches, et faites-les voter.",
+  "heard": "Les k plus proches voisins donnent une réponse simple : trouvez les cinq titres les plus proches et faites-les voter.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "4 des 5 sont des titres de sport. Le nouveau titre rejoint donc la playlist sport.",
+  "heard": "Quatre des cinq sont des titres de sport. Le nouveau titre rejoint donc la playlist sport.",
+  "issues": [
+   "added \"quaté\""
+  ]
+ },
+ {
+  "id": "s3.c5",
+  "script": "Il n'y a pas d'étape d'entraînement. Le modèle retient simplement chaque exemple, et fait tout le travail quand une question arrive.",
+  "heard": "Il n'y a pas d'étape d'entraînement. Le modèle retient simplement chaque exemple, et fait tout le travail quand une question arrive.",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "La proximité se mesure par une distance : mettez donc d'abord vos variables à l'échelle.",
+  "heard": "La proximité se mesure par une distance. Mettez donc d'abord vos variables à l'échelle.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "En unités brutes, le tempo écrase l'énergie, et les voisins ne sont pas les bons titres.",
+  "heard": "En unité brute, le tempo écrase l'énergie, et les voisins ne sont pas les bons titres.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Le choix de k compte. Avec k égal à un, chaque titre compte, même les plus atypiques, et la frontière est dentelée. C'est du surapprentissage.",
+  "heard": "Le choix de K compte. Avec K = 1, chaque titre compte, même les plus atypiques, et la frontière est dentelée. C'est du surapprentissage.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Avec un k très grand, la frontière est trop lisse et manque de vrais détails. C'est du sous-apprentissage.",
+  "heard": "Avec un k très grand, la frontière est trop lisse et manque de vrais détails. C'est du sous-apprentissage.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Avec deux classes, prenez un k impair pour éviter les égalités, et choisissez sa valeur par validation croisée.",
+  "heard": "Avec deux classes, prenez un k impair pour éviter les égalités et choisissez sa valeur par validation croisée.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Il prédit aussi des nombres. Faites la moyenne des notes des voisins : le nouveau titre obtient 3,8 étoiles.",
+  "heard": "Il prédit aussi des nombres. Faites la moyenne des notes des voisins, le nouveau titre obtient 3,8 étoiles.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Le revers : chaque prédiction mesure la distance à chaque exemple stocké. Avec des millions de titres, c'est lent sans indexation astucieuse.",
+  "heard": "Le revers, chaque prédiction mesure la distance à chaque exemple stocké. Avec des millions de titres, c'est lent sans indexation astucieuse.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "On retrouve cette idée derrière les recommandations « dans le même style », et pour combler des valeurs manquantes à partir de lignes semblables.",
+  "heard": "On retrouve cette idée derrière les recommandations dans le même style et pour combler des valeurs manquantes à partir de lignes semblables.",
+  "issues": []
+ },
+ {
+  "id": "s9.c14",
+  "script": "En bref : retenez les exemples, mettez les variables à l'échelle, trouvez les k plus proches, et faites-les voter.",
+  "heard": "En bref, retenez les exemples, mettez les variables à l'échelle, trouvez les K plus proches et faites-les voter.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé.",
+  "issues": []
+ }
+]

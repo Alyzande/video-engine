@@ -1,0 +1,169 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "k plus proches voisins",
+ "lesson.titleHighlight": "plus proches voisins",
+ "category": "Apprentissage supervisé",
+ "thumb.title": "Dis-moi qui sont tes voisins",
+ "thumb.highlight": "tes voisins",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Classer un nouvel exemple par le vote de ses k plus proches exemples.",
+ "obj.2": "Expliquer pourquoi il faut mettre les variables à l'échelle, et comment k arbitre entre surapprentissage et sous-apprentissage.",
+ "obj.3": "Connaître le coût : chaque prédiction se compare à chaque exemple stocké.",
+ "stage.hook": "La question",
+ "stage.definition": "Le vote",
+ "stage.principle": "Pas d'entraînement",
+ "stage.mechanism": "Mise à l'échelle",
+ "stage.configuration": "Choisir k",
+ "stage.limitations": "Le revers",
+ "stage.application": "En pratique",
+ "stage.summary": "Récapitulatif",
+ "view.x": "Tempo (bpm)",
+ "view.y": "Énergie",
+ "view.workout": "SPORT",
+ "view.chill": "DÉTENTE",
+ "view.newSong": "NOUVEAU TITRE",
+ "view.memory": "MÉMOIRE : TOUS LES TITRES",
+ "view.rawBand": "UNITÉS BRUTES",
+ "view.average": "MOYENNE",
+ "hud.workout": "VOTES SPORT",
+ "hud.chill": "VOTES DÉTENTE",
+ "hud.k": "k",
+ "hud.rating": "NOTE PRÉDITE",
+ "hud.distances": "DISTANCES",
+ "eq.noFit": "Entraînement = stocker les données",
+ "eq.dist": "Tempo : ",
+ "eq.distE": "Énergie : ",
+ "eq.sq": "5² = 25",
+ "eq.sqE": "0,4² = 0,16",
+ "card.recs.title": "Dans le même style",
+ "card.recs.tag": "RECOMMANDATIONS",
+ "card.recs.body": "Titres, films et produits proches de ceux qui vous plaisent",
+ "card.fill.title": "Combler les trous",
+ "card.fill.tag": "VALEURS MANQUANTES",
+ "card.fill.body": "Emprunter une valeur manquante aux lignes les plus proches",
+ "s2.label": "Le vote",
+ "s2.title": "Les voisins votent",
+ "s2.highlight": "votent",
+ "s3.label": "Pas d'entraînement",
+ "s3.title": "Il se contente de retenir",
+ "s3.highlight": "retenir",
+ "s4.label": "Mise à l'échelle",
+ "s4.title": "Le tempo écrase l'énergie",
+ "s4.highlight": "écrase",
+ "s5.label": "Choisir k",
+ "s5.title": "Dentelée ou lisse ?",
+ "s5.highlight": "Dentelée",
+ "s6.label": "Des nombres aussi",
+ "s6.title": "La moyenne des voisins",
+ "s6.highlight": "moyenne",
+ "s7.label": "Le revers",
+ "s7.title": "Chaque prédiction vérifie tout",
+ "s7.highlight": "tout",
+ "s8.label": "En pratique",
+ "s8.title": "Où le croiser",
+ "s8.highlight": "croiser",
+ "s9.label": "Récapitulatif",
+ "s9.title": "Les k plus proches voisins en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Retenir chaque exemple ; pas d'étape d'entraînement",
+ "s9.i2": "Mettre les variables à l'échelle avant de mesurer les distances",
+ "s9.i3": "Trouver les k plus proches et les faire voter (ou faire la moyenne)",
+ "s9.i4": "Un petit k surapprend, un grand k sous-apprend",
+ "s1.c1": {
+  "say": "Voici {n} titres d'une appli de streaming, selon leur tempo et leur énergie, chacun dans une playlist sport ou détente.",
+  "emphasis": [
+   "leur tempo et leur énergie"
+  ]
+ },
+ "s1.c2": {
+  "say": "Un nouveau titre arrive. Dans quelle playlist le mettre ?",
+  "emphasis": [
+   "quelle playlist"
+  ]
+ },
+ "s2.c3": {
+  "say": "Les k plus proches voisins donnent une réponse simple : trouvez les {k} titres les plus proches, et faites-les voter.",
+  "emphasis": [
+   "faites-les voter"
+  ]
+ },
+ "s2.c4": {
+  "say": "{votes} des {k} sont des titres de sport. Le nouveau titre rejoint donc la playlist sport.",
+  "emphasis": [
+   "la playlist sport"
+  ]
+ },
+ "s3.c5": {
+  "say": "Il n'y a pas d'étape d'entraînement. Le modèle retient simplement chaque exemple, et fait tout le travail quand une question arrive.",
+  "emphasis": [
+   "retient simplement chaque exemple"
+  ]
+ },
+ "s4.c6": {
+  "say": "La proximité se mesure par une distance : mettez donc d'abord vos variables à l'échelle.",
+  "emphasis": [
+   "mettez donc d'abord vos variables à l'échelle"
+  ]
+ },
+ "s4.c7": {
+  "say": "En unités brutes, le tempo écrase l'énergie, et les voisins ne sont pas les bons titres.",
+  "emphasis": [
+   "pas les bons titres"
+  ]
+ },
+ "s5.c8": {
+  "say": "Le choix de k compte. Avec k égal à un, chaque titre compte, même les plus atypiques, et la frontière est dentelée. C'est du surapprentissage.",
+  "emphasis": [
+   "surapprentissage"
+  ]
+ },
+ "s5.c9": {
+  "say": "Avec un k très grand, la frontière est trop lisse et manque de vrais détails. C'est du sous-apprentissage.",
+  "emphasis": [
+   "sous-apprentissage"
+  ]
+ },
+ "s5.c10": {
+  "say": "Avec deux classes, prenez un k impair pour éviter les égalités, et choisissez sa valeur par validation croisée.",
+  "emphasis": [
+   "validation croisée"
+  ]
+ },
+ "s6.c11": {
+  "say": "Il prédit aussi des nombres. Faites la moyenne des notes des voisins : le nouveau titre obtient {ratingPred} étoiles.",
+  "emphasis": [
+   "{ratingPred} étoiles"
+  ]
+ },
+ "s7.c12": {
+  "say": "Le revers : chaque prédiction mesure la distance à chaque exemple stocké. Avec des millions de titres, c'est lent sans indexation astucieuse.",
+  "emphasis": [
+   "chaque exemple stocké"
+  ]
+ },
+ "s8.c13": {
+  "say": "On retrouve cette idée derrière les recommandations « dans le même style », et pour combler des valeurs manquantes à partir de lignes semblables.",
+  "emphasis": [
+   "« dans le même style »"
+  ]
+ },
+ "s9.c14": {
+  "say": "En bref : retenez les exemples, mettez les variables à l'échelle, trouvez les k plus proches, et faites-les voter.",
+  "emphasis": [
+   "faites-les voter"
+  ]
+ },
+ "s9.c15": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Dis-moi qui sont tes voisins, je te dirai dans quelle playlist tu vas.\n\nLes k plus proches voisins, c'est le classifieur le plus simple qui soit. Pour ranger un nouveau titre dans une playlist « sport » ou « détente », trouvez les 5 titres qui lui ressemblent le plus, par tempo et par énergie, et faites-les voter. Dans la vidéo, 4 des 5 sont des titres de sport. Pas d'étape d'entraînement : le modèle retient simplement chaque exemple.\n\nTrois points à soigner :\n• Mettre les variables à l'échelle. En unités brutes, le tempo (de 60 à 180 bpm) écrase l'énergie (de 0 à 1), les voisins ne sont plus les bons titres, et le vote bascule vers « détente ».\n• Choisir k. Avec k = 1, la frontière est dentelée et contourne chaque titre atypique (surapprentissage) ; avec un k très grand, elle est trop lisse (sous-apprentissage). Choisissez-le par validation croisée.\n• Surveiller le coût. Chaque prédiction mesure la distance à chaque exemple stocké.\n\nIl prédit aussi des nombres : faites la moyenne des notes en étoiles des voisins.\n\nLes titres sont simulés à des fins pédagogiques ; chaque chiffre est calculé et vérifié avec scikit-learn.\n\n#MachineLearning #DataScience #KNN #ApprentissageSupervisé #IntelligenceArtificielle"
+}
