@@ -1,0 +1,109 @@
+1
+00:00:00,267 --> 00:00:04,533
+Ein Café notiert jeden Tag seinen
+Eisverkauf und die Temperatur.
+
+2
+00:00:04,533 --> 00:00:07,133
+Wie komplex sollte ein Modell dafür sein?
+
+3
+00:00:07,700 --> 00:00:09,167
+Eine Gerade ist zu einfach.
+
+4
+00:00:09,167 --> 00:00:13,567
+Sie verfehlt die Krümmung, an den
+Trainingstagen genauso wie an neuen Tagen.
+
+5
+00:00:13,567 --> 00:00:17,333
+Das ist Underfitting,
+auch hoher Bias genannt.
+
+6
+00:00:17,900 --> 00:00:23,967
+Eine sehr flexible Kurve kommt jedem
+Trainingspunkt nah. Sie jagt dem Rauschen nach.
+
+7
+00:00:23,967 --> 00:00:26,433
+An neuen Tagen schneidet
+sie schlechter ab.
+
+8
+00:00:26,433 --> 00:00:29,733
+Das ist Overfitting, auch
+hohe Varianz genannt.
+
+9
+00:00:30,300 --> 00:00:35,033
+Dazwischen erfasst ein Modell das
+Muster und ignoriert das Rauschen.
+
+10
+00:00:36,200 --> 00:00:40,500
+Je komplexer ein Modell wird, desto
+weiter sinkt sein Trainingsfehler.
+
+11
+00:00:40,500 --> 00:00:44,400
+Aber der Fehler an neuen Tagen
+sinkt erst und steigt dann wieder.
+
+12
+00:00:44,400 --> 00:00:47,267
+Das beste Modell liegt am Boden des U.
+
+13
+00:00:48,233 --> 00:00:52,100
+Varianz heißt: Das Modell ändert
+sich stark mit der Stichprobe.
+
+14
+00:00:52,100 --> 00:00:57,033
+Pass die flexible Kurve an neuen Tagen
+neu an, und sie schwankt hin und her.
+
+15
+00:00:57,033 --> 00:01:01,733
+Die Gerade bewegt sich kaum, liegt aber
+jedes Mal auf die gleiche Weise falsch.
+
+16
+00:01:01,733 --> 00:01:03,100
+Das ist Bias.
+
+17
+00:01:04,067 --> 00:01:09,300
+Gegen Overfitting: mehr Daten, ein
+einfacheres Modell oder Regularisierung,
+
+18
+00:01:09,300 --> 00:01:11,767
+die extreme Kurven bestraft.
+
+19
+00:01:11,767 --> 00:01:16,533
+Gegen Underfitting: ein flexibleres
+Modell oder bessere Merkmale.
+
+20
+00:01:17,300 --> 00:01:22,733
+Mit 150 Tagen statt 15 beruhigt
+sich sogar die flexible Kurve.
+
+21
+00:01:23,900 --> 00:01:28,200
+Kurz gesagt: Zu einfach heißt
+Bias, zu flexibel heißt Varianz,
+
+22
+00:01:28,200 --> 00:01:33,100
+und der Fehler auf neuen Daten
+zeigt dir, wo die Balance liegt.
+
+23
+00:01:33,100 --> 00:01:36,633
+Folge mir für mehr Machine
+Learning, visualisiert.

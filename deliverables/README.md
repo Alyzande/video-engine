@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–7 made (1f/g/r to 7f/g/r, awaiting review); videos 8–10 translated and visuals checked, narration next. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–10 made (1f/g/r to 10f/g/r, awaiting review); next: videos 11–13. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -21,9 +21,9 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 5 | Decision trees | 🟡 [5/en](5/en) (awaiting review) | 🟡 [5/fr](5/fr) (awaiting review) | 🟡 [5/de](5/de) (awaiting review) | 🟡 [5/ru](5/ru) (awaiting review) |
 | 6 | Train/test splits and data leakage | 🟡 [6/en](6/en) (awaiting review) | 🟡 [6/fr](6/fr) (awaiting review) | 🟡 [6/de](6/de) (awaiting review) | 🟡 [6/ru](6/ru) (awaiting review) |
 | 7 | Principal component analysis | 🟡 [7/en](7/en) (awaiting review) | 🟡 [7/fr](7/fr) (awaiting review) | 🟡 [7/de](7/de) (awaiting review) | 🟡 [7/ru](7/ru) (awaiting review) |
-| 8 | Logistic regression | 🟡 [8/en](8/en) (awaiting review) | | | |
-| 9 | Feature scaling | 🟡 [9/en](9/en) (awaiting review) | | | |
-| 10 | Overfitting and the bias–variance trade-off | 🟡 [10/en](10/en) (awaiting review) | | | |
+| 8 | Logistic regression | 🟡 [8/en](8/en) (awaiting review) | 🟡 [8/fr](8/fr) (awaiting review) | 🟡 [8/de](8/de) (awaiting review) | 🟡 [8/ru](8/ru) (awaiting review) |
+| 9 | Feature scaling | 🟡 [9/en](9/en) (awaiting review) | 🟡 [9/fr](9/fr) (awaiting review) | 🟡 [9/de](9/de) (awaiting review) | 🟡 [9/ru](9/ru) (awaiting review) |
+| 10 | Overfitting and the bias–variance trade-off | 🟡 [10/en](10/en) (awaiting review) | 🟡 [10/fr](10/fr) (awaiting review) | 🟡 [10/de](10/de) (awaiting review) | 🟡 [10/ru](10/ru) (awaiting review) |
 | 11 | k-nearest neighbours | 🟡 [11/en](11/en) (awaiting review) | | | |
 | 12 | Random forests | 🟡 [12/en](12/en) (awaiting review) | | | |
 | 13 | Cross-validation | 🟡 [13/en](13/en) (awaiting review) | | | |

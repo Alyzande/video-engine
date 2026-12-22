@@ -85,7 +85,7 @@ DE = {
  "s1.c2": {"say": "Wie komplex sollte ein Modell dafür sein?", "emphasis": ["Wie komplex"]},
  "s2.c3": {"say": "Eine Gerade ist zu einfach. Sie verfehlt die Krümmung, an den Trainingstagen genauso wie an neuen Tagen.", "emphasis": ["verfehlt die Krümmung"]},
  "s2.c4": {"say": "Das ist Underfitting, auch hoher Bias genannt.", "emphasis": ["Underfitting"]},
- "s3.c5": {"say": "Eine sehr flexible Kurve kommt jedem Trainingspunkt nahe. Sie jagt dem Rauschen nach.", "emphasis": ["jagt dem Rauschen nach"]},
+ "s3.c5": {"say": "Eine sehr flexible Kurve kommt jedem Trainingspunkt nah. Sie jagt dem Rauschen nach.", "emphasis": ["jagt dem Rauschen nach"]},
  "s3.c6": {"say": "An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt.", "emphasis": ["Overfitting"]},
  "s4.c7": {"say": "Dazwischen erfasst ein Modell das Muster und ignoriert das Rauschen.", "emphasis": ["erfasst ein Modell das Muster"]},
  "s5.c8": {"say": "Je komplexer ein Modell wird, desto weiter sinkt sein Trainingsfehler.", "emphasis": ["sinkt"]},

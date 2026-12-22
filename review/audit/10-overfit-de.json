@@ -1,0 +1,7 @@
+{
+ "transcript": "Ein Café notiert jeden Tag seinen Eisverkauf und die Temperatur. Wie komplex sollte ein Modell dafür sein? Eine Gerade ist zu einfach. Sie verfehlt die Krümmung, an den Trainingstagen genauso wie an neuen Tagen. Das ist Underfitting, auch hoher Bias genannt. Eine sehr flexible Kurve kommt jedem Trainingspunkt nah. Sie jagt dem Rauschen nach. An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt. Dazwischen erfasst ein Modell das Muster und ignoriert das Rauschen. Je komplexer ein Modell wird, desto weiter sinkt sein Trainingsfehler. Aber der Fehler an neuen Tagen sinkt erst und steigt dann wieder. Das beste Modell liegt am Boden des U. Varianz heißt: Das Modell ändert sich stark mit der Stichprobe. Pass die flexible Kurve an neuen Tagen neu an, und sie schwankt hin und her. Die Gerade bewegt sich kaum, liegt aber jedes Mal auf die gleiche Weise falsch. Das ist Bias. Gegen Overfitting: mehr Daten, ein einfacheres Modell oder Regularisierung, die extreme Kurven bestraft. Gegen Underfitting: ein flexibleres Modell oder bessere Merkmale. Mit 150 Tagen statt 15 beruhigt sich sogar die flexible Kurve. Kurz gesagt: Zu einfach heißt Bias, zu flexibel heißt Varianz, und der Fehler auf neuen Daten zeigt dir, wo die Balance liegt. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 10,
+ "lesson": "overfit",
+ "file": "deliverables/10/de/overfitting-and-the-bias-variance-trade-off-de.mp4"
+}

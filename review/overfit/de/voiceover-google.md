@@ -14,7 +14,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 2 | `s1.c2` | Wie komplex sollte ein Modell dafür sein? |
 | 3 | `s2.c3` | Eine Gerade ist zu einfach. Sie verfehlt die Krümmung, an den Trainingstagen genauso wie an neuen Tagen. |
 | 4 | `s2.c4` | Das ist Underfitting, auch hoher Bias genannt. |
-| 5 | `s3.c5` | Eine sehr flexible Kurve kommt jedem Trainingspunkt nahe. Sie jagt dem Rauschen nach. |
+| 5 | `s3.c5` | Eine sehr flexible Kurve kommt jedem Trainingspunkt nah. Sie jagt dem Rauschen nach. |
 | 6 | `s3.c6` | An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt. |
 | 7 | `s4.c7` | Dazwischen erfasst ein Modell das Muster und ignoriert das Rauschen. |
 | 8 | `s5.c8` | Je komplexer ein Modell wird, desto weiter sinkt sein Trainingsfehler. |

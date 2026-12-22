@@ -155,7 +155,7 @@ Better features
   _EN:_ A straight line is too simple. It misses the bend, on the training days and on new days alike.
 - **s2.c4**: Das ist Underfitting, auch hoher Bias genannt.  
   _EN:_ That's underfitting, also called high bias.
-- **s3.c5**: Eine sehr flexible Kurve kommt jedem Trainingspunkt nahe. Sie jagt dem Rauschen nach.  
+- **s3.c5**: Eine sehr flexible Kurve kommt jedem Trainingspunkt nah. Sie jagt dem Rauschen nach.  
   _EN:_ A very flexible curve gets close to every training point. It's chasing the noise.
 - **s3.c6**: An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt.  
   _EN:_ On new days it does worse. That's overfitting, also called high variance.

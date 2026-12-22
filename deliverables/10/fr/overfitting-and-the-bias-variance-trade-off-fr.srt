@@ -1,0 +1,115 @@
+1
+00:00:00,267 --> 00:00:04,033
+Un café note chaque jour ses
+ventes de glaces et la température.
+
+2
+00:00:04,033 --> 00:00:07,533
+Quelle complexité donner à
+un modèle de ces données ?
+
+3
+00:00:08,100 --> 00:00:09,633
+Une droite est trop simple.
+
+4
+00:00:09,633 --> 00:00:14,400
+Elle rate la courbure, sur les jours
+d'entraînement comme sur les nouveaux jours.
+
+5
+00:00:14,400 --> 00:00:18,367
+C'est le sous-apprentissage,
+qu'on appelle aussi biais élevé.
+
+6
+00:00:18,933 --> 00:00:22,567
+Une courbe très flexible passe tout
+près de chaque point d'entraînement.
+
+7
+00:00:22,567 --> 00:00:23,767
+Elle suit le bruit.
+
+8
+00:00:23,767 --> 00:00:26,167
+Sur de nouveaux jours,
+elle fait moins bien.
+
+9
+00:00:26,167 --> 00:00:30,200
+C'est le surapprentissage, qu'on
+appelle aussi variance élevée.
+
+10
+00:00:30,767 --> 00:00:35,100
+Entre les deux, un modèle capte
+la tendance et ignore le bruit.
+
+11
+00:00:36,267 --> 00:00:40,100
+Plus un modèle est complexe, plus
+son erreur d'entraînement baisse.
+
+12
+00:00:40,100 --> 00:00:43,267
+Mais l'erreur sur les nouveaux
+jours baisse, puis remonte.
+
+13
+00:00:43,267 --> 00:00:46,133
+Le meilleur modèle se trouve au fond du U.
+
+14
+00:00:47,100 --> 00:00:51,000
+La variance, c'est quand le modèle change
+beaucoup d'un échantillon à l'autre.
+
+15
+00:00:51,000 --> 00:00:55,467
+Réajustez la courbe flexible sur de nouveaux
+jours, et elle part dans tous les sens.
+
+16
+00:00:55,467 --> 00:00:59,267
+La droite bouge à peine, mais elle se
+trompe de la même façon à chaque fois.
+
+17
+00:00:59,267 --> 00:01:00,633
+C'est le biais.
+
+18
+00:01:01,600 --> 00:01:05,500
+Contre le surapprentissage : plus
+de données, un modèle plus simple,
+
+19
+00:01:05,500 --> 00:01:09,233
+ou la régularisation, qui
+pénalise les courbes extrêmes.
+
+20
+00:01:09,233 --> 00:01:14,100
+Contre le sous-apprentissage : un modèle
+plus flexible, ou de meilleures variables.
+
+21
+00:01:14,867 --> 00:01:19,433
+Avec 150 jours au lieu de 15,
+même la courbe flexible se calme.
+
+22
+00:01:20,600 --> 00:01:25,000
+En résumé : trop simple, c'est du biais ;
+trop flexible, c'est de la variance ;
+
+23
+00:01:25,000 --> 00:01:29,033
+et l'erreur sur de nouvelles
+données montre où est l'équilibre.
+
+24
+00:01:29,033 --> 00:01:32,500
+Abonnez-vous pour plus de
+machine learning, visualisé.

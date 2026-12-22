@@ -54,7 +54,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 3 · Zu schlau: Overfitting
 
-**5.** Eine sehr flexible Kurve kommt jedem Trainingspunkt nahe. Sie jagt dem Rauschen nach.  <sub>`s3.c5`</sub>
+**5.** Eine sehr flexible Kurve kommt jedem Trainingspunkt nah. Sie jagt dem Rauschen nach.  <sub>`s3.c5`</sub>
 
 ⏸
 
