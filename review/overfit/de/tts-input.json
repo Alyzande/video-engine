@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.overfit",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Ein Café notiert jeden Tag seinen Eisverkauf und die Temperatur."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Wie komplex sollte ein Modell dafür sein?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Eine Gerade ist zu einfach. Sie verfehlt die Krümmung, an den Trainingstagen genauso wie an neuen Tagen."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Das ist Underfitting, auch hoher Bias genannt."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Eine sehr flexible Kurve kommt jedem Trainingspunkt nahe. Sie jagt dem Rauschen nach."
+  },
+  {
+   "id": "s3.c6",
+   "text": "An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Dazwischen erfasst ein Modell das Muster und ignoriert das Rauschen."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Je komplexer ein Modell wird, desto weiter sinkt sein Trainingsfehler."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Aber der Fehler an neuen Tagen sinkt erst und steigt dann wieder. Das beste Modell liegt am Boden des U."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Varianz heißt: Das Modell ändert sich stark mit der Stichprobe. Pass die flexible Kurve an neuen Tagen neu an, und sie schwankt hin und her."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Die Gerade bewegt sich kaum, liegt aber jedes Mal auf die gleiche Weise falsch. Das ist Bias."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Gegen Overfitting: mehr Daten, ein einfacheres Modell oder Regularisierung, die extreme Kurven bestraft."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Gegen Underfitting: ein flexibleres Modell oder bessere Merkmale."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Mit 150 Tagen statt 15 beruhigt sich sogar die flexible Kurve."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Kurz gesagt: Zu einfach heißt Bias, zu flexibel heißt Varianz, und der Fehler auf neuen Daten zeigt dir, wo die Balance liegt."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

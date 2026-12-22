@@ -34,6 +34,8 @@
  "hud.logloss": "LOG LOSS",
  "hud.odds": "ODDS × PER METRE",
  "eq.distance": "distance",
+ "eq.slope": "-0.19",
+ "eq.intercept": " + 2.15",
  "card.xg.title": "Football",
  "card.xg.tag": "EXPECTED GOALS",
  "card.xg.body": "The chance each shot scores, from where it was taken.",

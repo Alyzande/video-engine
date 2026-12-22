@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.data.scaling",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici 40 voitures d'occasion, selon leur kilométrage et leur âge."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Quelle voiture ressemble le plus à celle-ci : A, ou B ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Beaucoup de modèles mesurent la ressemblance par une distance."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Mais en unités brutes, mille kilomètres comptent mille fois plus qu'une année d'âge."
+  },
+  {
+   "id": "s2.c5",
+   "text": "Le kilométrage décide donc de tout, et l'âge est ignoré."
+  },
+  {
+   "id": "s3.c6",
+   "text": "La standardisation corrige cela : retirez la moyenne de chaque colonne, puis divisez par son écart-type."
+  },
+  {
+   "id": "s3.c7",
+   "text": "Désormais, une unité veut dire un écart-type, dans chaque colonne."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Et la voiture la plus proche change, parce que l'âge compte enfin."
+  },
+  {
+   "id": "s5.c9",
+   "text": "La mise à l'échelle aide aussi l'entraînement. Sans elle, la descente de gradient zigzague au fond d'une vallée étroite."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Avec elle, la vallée est bien plus ronde, et le minimum est atteint en 5 pas au lieu de 224."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Autre option, la normalisation min-max ramène chaque colonne entre zéro et un."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Mais une seule valeur extrême, comme un taxi à 500 000 kilomètres, écrase tout le reste."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Les modèles fondés sur des distances ou des gradients en ont besoin : K-means, plus proches voisins, ACP et réseaux de neurones."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Les modèles à base d'arbres, non. Une coupure fonctionne pareil dans n'importe quelle unité."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Et ajustez le scaler sur les données d'entraînement seulement, sinon le jeu de test fuit dans le modèle."
+  },
+  {
+   "id": "s9.c16",
+   "text": "En résumé : standardisez pour les modèles à distances et à gradient, méfiez-vous des valeurs extrêmes, et ajustez sur l'entraînement seulement."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

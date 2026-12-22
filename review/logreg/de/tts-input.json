@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.supervised.logreg",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 100 Torschüsse, und ob jeder davon reinging."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Können wir die Chance vorhersagen, dass ein Schuss ein Tor wird, je nachdem, aus welcher Entfernung er kam?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Eine Gerade funktioniert nicht. Aus großer Entfernung sagt sie eine Chance unter null vorher, und das ist unmöglich."
+  },
+  {
+   "id": "s3.c4",
+   "text": "Die logistische Regression biegt die Gerade zu einer S-förmigen Kurve, die immer zwischen null und eins bleibt."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Diese Kurve heißt Sigmoidfunktion."
+  },
+  {
+   "id": "s4.c6",
+   "text": "Lies sie so: Ein Schuss aus 8 Metern wird in etwa 65 % der Fälle ein Tor."
+  },
+  {
+   "id": "s5.c7",
+   "text": "Beim Training wird die Kurve so angepasst, dass Treffer hohe Chancen bekommen und Fehlschüsse niedrige."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Selbstsichere falsche Antworten werden am härtesten bestraft. Diese Strafe heißt Log Loss."
+  },
+  {
+   "id": "s6.c9",
+   "text": "Innen ist es immer noch eine Gerade, eine gewichtete Summe der Merkmale. Die Sigmoidfunktion macht daraus eine Wahrscheinlichkeit."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Jeder zusätzliche Meter multipliziert die Odds für ein Tor mit 0,83."
+  },
+  {
+   "id": "s7.c11",
+   "text": "Für eine Ja-Nein-Entscheidung wählst du einen Schwellenwert. Bei fünfzig Prozent gelten Schüsse aus weniger als 11,2 Metern als Tore."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Wähle den Schwellenwert nach den Kosten jedes Fehlers."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Mit zwei Merkmalen, etwa Entfernung und Winkel, wird die Grenze zwischen Toren und Fehlschüssen eine Gerade."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Darum nennt man die logistische Regression einen linearen Klassifikator."
+  },
+  {
+   "id": "s9.c15",
+   "text": "Das ist die Idee hinter Expected Goals im Fußball, und Banken bewerten damit Kreditanträge, weil die Gewichte leicht zu erklären sind."
+  },
+  {
+   "id": "s10.c16",
+   "text": "Kurz gesagt: innen eine Gerade, außen eine Sigmoidfunktion, trainiert mit Log Loss, und ein Schwellenwert für die Entscheidung."
+  },
+  {
+   "id": "s10.c17",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

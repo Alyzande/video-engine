@@ -3,7 +3,7 @@
 A programmatic engine for short, faceless, mathematically accurate technical explainer videos
 (portrait 1080×1920, 30 fps), built with Remotion (React + SVG), with calculations done in Python and NumPy.
 
-Status: **in production.** English: all 60 explainer videos made (3 posted, 6 approved, 51 awaiting review). French, German and Russian: videos 1–7 made in each (awaiting review). Progress per video: [deliverables/README.md](deliverables/README.md); plan: [docs/CURRICULUM.md](docs/CURRICULUM.md); localisation: [docs/LOCALISATION.md](docs/LOCALISATION.md).
+Status: **in production.** English: all 60 explainer videos made (3 posted, 6 approved, 51 awaiting review). French, German and Russian: videos 1–7 made in each (awaiting review); videos 8–10 translated, narration next. Progress per video: [deliverables/README.md](deliverables/README.md); plan: [docs/CURRICULUM.md](docs/CURRICULUM.md); localisation: [docs/LOCALISATION.md](docs/LOCALISATION.md).
 
 ## Requirements
 

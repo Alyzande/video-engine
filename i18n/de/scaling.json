@@ -1,0 +1,202 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Feature Scaling",
+ "lesson.titleHighlight": "Scaling",
+ "category": "Daten vorbereiten",
+ "thumb.title": "Warum Kilometer die Jahre übertönen",
+ "thumb.highlight": "übertönen",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, warum Merkmale in verschiedenen Einheiten Abstände verzerren.",
+ "obj.2": "Merkmale standardisieren und mit Min-Max-Skalierung vergleichen.",
+ "obj.3": "Wissen, welche Modelle Skalierung brauchen, und den Scaler nur auf Trainingsdaten anpassen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Rohe Einheiten",
+ "stage.principle": "Standardisieren",
+ "stage.mechanism": "Ein neuer Nachbar",
+ "stage.configuration": "Training",
+ "stage.limitations": "Min-Max",
+ "stage.application": "In der Praxis",
+ "stage.summary": "Zusammenfassung",
+ "view.x": "Kilometerstand (Tsd. km)",
+ "view.y": "Alter (Jahre)",
+ "view.yShort": "Alter",
+ "view.zx": "Kilometerstand (standardisiert)",
+ "view.zy": "Alter (standardisiert)",
+ "view.a": "A",
+ "view.b": "B",
+ "view.nearest": "AM NÄCHSTEN",
+ "view.trueScale": "ECHTER MASSSTAB: 1 KM = 1 JAHR",
+ "view.thousand": "",
+ "hud.distA": "ABSTAND ZU A",
+ "hud.distB": "ZU B",
+ "hud.sdMiles": "STANDARDABW. KM",
+ "hud.sdAge": "STANDARDABW. ALTER",
+ "hud.stepsU": "UNSKAL. · SCHRITTE",
+ "hud.stepsS": "SKAL. · SCHRITTE",
+ "hud.minmax": "KM-STAND, MIN-MAX",
+ "eq.value": "Wert",
+ "eq.mean": "Mittelwert",
+ "eq.sd": "Standardabweichung",
+ "eq.fitOn": "Mittelwert und Standardabw.: nur aus dem Trainingsstapel",
+ "eq.carA": "A: 68.200 km, 11 Jahre",
+ "eq.carB": "B: 72.700 km, 5,2 Jahre",
+ "gd.unscaled": "Unskaliert",
+ "gd.scaled": "Standardisiert",
+ "axis.wMiles": "Gewicht: Kilometerstand",
+ "axis.wAge": "Gewicht: Alter",
+ "mm.without": "40 Autos",
+ "mm.with": "Dieselben 40 Autos …",
+ "mm.taxi": "… plus ein Taxi",
+ "card.needs.title": "Braucht Skalierung",
+ "card.needs.tag": "ABSTÄNDE",
+ "card.needs.body": "K-Means / Nächste Nachbarn / PCA / Neuronale Netze",
+ "card.not.title": "Braucht keine",
+ "card.not.tag": "SPLITS",
+ "card.not.body": "Entscheidungsbäume / Random Forests",
+ "col.signup": "SEIT",
+ "col.plan": "TARIF",
+ "col.spend": "UMSATZ",
+ "col.closed": "GEKÜNDIGT",
+ "col.left": "WEG?",
+ "pile.train": "TRAINING",
+ "pile.test": "TEST",
+ "cur.prefix": "",
+ "cur.suffix": " €",
+ "s2.label": "Rohe Einheiten",
+ "s2.title": "Kilometer übertönen Jahre",
+ "s2.highlight": "übertönen",
+ "s3.label": "Standardisieren",
+ "s3.title": "Alle Spalten auf eine Skala",
+ "s3.highlight": "eine Skala",
+ "s4.label": "Ein neuer Nachbar",
+ "s4.title": "Jetzt zählt das Alter",
+ "s4.highlight": "zählt das Alter",
+ "s5.label": "Training",
+ "s5.title": "Ein runderes Tal",
+ "s5.highlight": "runderes",
+ "s6.label": "Min-Max",
+ "s6.title": "Ein einziger Extremwert",
+ "s6.highlight": "Extremwert",
+ "s7.label": "Wer braucht es",
+ "s7.title": "Welche Modelle brauchen Skalierung?",
+ "s7.highlight": "brauchen Skalierung",
+ "s8.label": "Kein Leck",
+ "s8.title": "Scaler nur auf Trainingsdaten",
+ "s8.highlight": "Trainingsdaten",
+ "s9.label": "Zusammenfassung",
+ "s9.title": "Feature Scaling kurz gefasst",
+ "s9.highlight": "kurz gefasst",
+ "s9.i1": "In rohen Einheiten dominieren große Zahlen",
+ "s9.i2": "Standardisieren: Mittelwert abziehen, durch Standardabw. teilen",
+ "s9.i3": "Abstands- und Gradientenmodelle brauchen es, Bäume nicht",
+ "s9.i4": "Scaler nur auf Trainingsdaten anpassen",
+ "s1.c1": {
+  "say": "Hier sind {n} Gebrauchtwagen, nach Kilometerstand und Alter.",
+  "emphasis": [
+   "Kilometerstand und Alter"
+  ]
+ },
+ "s1.c2": {
+  "say": "Welches Auto ist diesem am ähnlichsten: A oder B?",
+  "emphasis": [
+   "am ähnlichsten"
+  ]
+ },
+ "s2.c3": {
+  "say": "Viele Modelle messen Ähnlichkeit als Abstand.",
+  "emphasis": [
+   "Abstand"
+  ]
+ },
+ "s2.c4": {
+  "say": "Aber in rohen Einheiten zählen tausend Kilometer tausendmal so viel wie ein Jahr Alter.",
+  "emphasis": [
+   "tausendmal so viel"
+  ]
+ },
+ "s2.c5": {
+  "say": "Also entscheidet der Kilometerstand alles, und das Alter wird ignoriert.",
+  "emphasis": [
+   "das Alter wird ignoriert"
+  ]
+ },
+ "s3.c6": {
+  "say": "Standardisieren behebt das: Zieh von jeder Spalte ihren Mittelwert ab und teile durch ihre Standardabweichung.",
+  "emphasis": [
+   "Standardisieren"
+  ]
+ },
+ "s3.c7": {
+  "say": "Jetzt bedeutet eine Einheit eine Standardabweichung, in jeder Spalte.",
+  "emphasis": [
+   "in jeder Spalte"
+  ]
+ },
+ "s4.c8": {
+  "say": "Und das nächste Auto ändert sich, weil das Alter endlich zählt.",
+  "emphasis": [
+   "das Alter endlich zählt"
+  ]
+ },
+ "s5.c9": {
+  "say": "Skalierung hilft auch beim Training. Unskaliert läuft der Gradientenabstieg im Zickzack durch ein enges Tal.",
+  "emphasis": [
+   "Zickzack"
+  ]
+ },
+ "s5.c10": {
+  "say": "Skaliert ist das Tal viel runder, und er ist in {scaledSteps} Schritten am Ziel statt in {unscaledSteps}.",
+  "emphasis": [
+   "{scaledSteps} Schritten"
+  ]
+ },
+ "s6.c11": {
+  "say": "Eine andere Möglichkeit, die Min-Max-Skalierung, drückt jede Spalte zwischen null und eins.",
+  "emphasis": [
+   "zwischen null und eins"
+  ]
+ },
+ "s6.c12": {
+  "say": "Aber ein einziger Extremwert, etwa ein Taxi mit {taxi} Kilometern, quetscht alles andere zusammen.",
+  "emphasis": [
+   "quetscht alles andere zusammen"
+  ]
+ },
+ "s7.c13": {
+  "say": "Modelle, die auf Abständen oder Gradienten beruhen, brauchen Skalierung: K-Means, nächste Nachbarn, PCA und neuronale Netze.",
+  "emphasis": [
+   "Abständen oder Gradienten"
+  ]
+ },
+ "s7.c14": {
+  "say": "Baumbasierte Modelle nicht. Ein Split funktioniert in jeder Einheit gleich.",
+  "emphasis": [
+   "jeder Einheit"
+  ]
+ },
+ "s8.c15": {
+  "say": "Und pass den Scaler nur auf den Trainingsdaten an, sonst sickert das Testset durch.",
+  "emphasis": [
+   "nur auf den Trainingsdaten"
+  ]
+ },
+ "s9.c16": {
+  "say": "Kurz gesagt: Standardisiere für Abstands- und Gradientenmodelle, achte auf Extremwerte und passe nur auf Trainingsdaten an.",
+  "emphasis": [
+   "nur auf Trainingsdaten"
+  ]
+ },
+ "s9.c17": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Warum Kilometer die Jahre übertönen.\n\nFrag, welcher Gebrauchtwagen einem anderen am ähnlichsten ist, nach Kilometerstand und Alter, und in rohen Einheiten gewinnt jedes Mal der Kilometerstand: Tausend Kilometer Unterschied zählen tausendmal so viel wie ein Jahr. Im Video hat das „nächste“ Auto fast denselben Kilometerstand, ist aber sechs Jahre älter.\n\nStandardisiere jede Spalte (Mittelwert abziehen, durch die Standardabweichung teilen), und das Alter zählt endlich: Das nächste Auto ändert sich. Auch das Training profitiert: Auf denselben Daten braucht der Gradientenabstieg 5 Schritte statt 224.\n\nDie Min-Max-Skalierung ist die andere gängige Option, aber ein einziger Extremwert, etwa ein Taxi mit 500.000 km, quetscht alles andere zusammen.\n\nK-Means, nächste Nachbarn, PCA und neuronale Netze brauchen Skalierung; Entscheidungsbäume und Random Forests nicht. Und pass den Scaler nur auf den Trainingsdaten an.\n\nDie Autos sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n#MachineLearning #DataScience #FeatureEngineering #Datenvorbereitung #KünstlicheIntelligenz"
+}

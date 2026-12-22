@@ -29,7 +29,15 @@ CONFIG = {
     "price": {"base": 17500.0, "perThousand": -70.0, "perYear": -650.0, "noise": 900.0},
     "gd": {"tolerance": 0.01, "showSteps": 14, "levels": 6, "maxSteps": 100000},
     "taxi": 310000,
+    "xTicks": [0, 25000, 50000, 75000, 100000],
 }
+
+# French, German and Russian cars are measured in kilometres: the same cars, with every distance
+# multiplied by 1.609344 (the same random draws, rounded the same way), so nearest neighbours,
+# standardised values and the taxi's effect match the English video.
+KM = 1.609344
+_km = {**CONFIG, "distance": KM, "taxi": 500000, "xTicks": [0, 40000, 80000, 120000, 160000]}
+VARIANTS = {lang: {"config": _km} for lang in ("fr", "de", "ru")}
 
 
 def zscore(X):
@@ -54,14 +62,16 @@ def steps_to(cov, start, centre, eta, tol, cap):
 
 
 def build(config: dict = CONFIG) -> dict:
+    k = config.get("distance", 1.0)  # 1 for miles; 1.609344 for kilometres
     rng = np.random.default_rng(config["seed"])
     m = config["n"] - 3
     miles = rng.uniform(*config["miles"], m)
     age = miles / config["milesPerYear"] + rng.normal(0, config["milesNoise"] / config["milesPerYear"], m)
     # Keep every car plausible: at most about 25,000 miles a year, and 1 to 13.5 years old.
     age = np.clip(np.maximum(age, miles / config["maxMilesPerYear"]), 1.0, 13.5)
-    others = np.column_stack([np.round(miles, -2), np.round(age, 1)])
-    X = np.vstack([config["target"], config["candA"], config["candB"], others])
+    others = np.column_stack([np.round(miles * k, -2), np.round(age, 1)])
+    planted = [[float(np.round(c[0] * k, -2)), c[1]] for c in (config["target"], config["candA"], config["candB"])]
+    X = np.vstack([planted, others])
     T, A, B = 0, 1, 2
 
     raw_nn, raw_d = nearest(X, T)
@@ -69,9 +79,9 @@ def build(config: dict = CONFIG) -> dict:
     std_nn, std_d = nearest(Z, T)
 
     pr = config["price"]
-    price = np.round(pr["base"] + pr["perThousand"] * X[:, 0] / 1000 + pr["perYear"] * X[:, 1] + rng.normal(0, pr["noise"], len(X)), -1)
+    price = np.round(pr["base"] + pr["perThousand"] / k * X[:, 0] / 1000 + pr["perYear"] * X[:, 1] + rng.normal(0, pr["noise"], len(X)), -1)
 
-    # Gradient descent, unscaled (thousand miles, years) vs standardised; both start from zero weights.
+    # Gradient descent, unscaled (thousands of miles or km, years) vs standardised; both start from zero weights.
     g = config["gd"]
     yc = price - price.mean()
 
@@ -108,7 +118,7 @@ def build(config: dict = CONFIG) -> dict:
         "rawDist": {"A": float(raw_d[A]), "B": float(raw_d[B])},
         "stdDist": {"A": float(std_d[A]), "B": float(std_d[B])},
         "mean": mu, "sd": sd, "z": Z,
-        "domain": {"x": [0.0, 100000.0], "y": [0.0, 14.0]},
+        "domain": {"x": [0.0, float(config["xTicks"][-1])], "y": [0.0, 14.0]}, "xTicks": config["xTicks"],
         "zDomain": {"x": [-2.6, 2.6], "y": [-2.6, 2.6]},
         "gd": {"unscaled": unscaled, "scaled": scaled},
         "minmax": {"without": mm, "with": mm2[:-1], "taxi": float(mm2[-1]), "maxWithout": float(X[:, 0].max()),

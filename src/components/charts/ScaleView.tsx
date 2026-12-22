@@ -32,9 +32,11 @@ export const ScaleView: React.FC<{
   linkBT?: number;
   ringT?: number;
   nearestT?: number;
-  labels: { x: string; y: string; zx: string; zy: string; a: string; b: string; nearest: string; trueScale: string };
+  labels: { x: string; y: string; zx: string; zy: string; a: string; b: string; nearest: string; trueScale: string; thousand?: string; yShort?: string };
+  /** Mileage ticks (miles in English, km in other languages); the domain's top should be the last tick. */
+  ticks?: number[];
   lang?: string;
-}> = ({ width, height, points, z, domain, zDomain, target, candA, candB, reveal = 1, markT = 0, flatT = 0, stdT = 0, linkAT = 0, linkBT = 0, ringT = 0, nearestT = 0, labels, lang = "en" }) => {
+}> = ({ width, height, points, z, domain, zDomain, target, candA, candB, reveal = 1, markT = 0, flatT = 0, stdT = 0, linkAT = 0, linkBT = 0, ringT = 0, nearestT = 0, labels, ticks = [0, 25000, 50000, 75000, 100000], lang = "en" }) => {
   const pad = { top: 112, right: 48, bottom: 100, left: 104 };
   const s0 = makeScale(width, height, pad, domain);
   const sz = makeScale(width, height, pad, zDomain, true);
@@ -64,7 +66,7 @@ export const ScaleView: React.FC<{
   const ringR = nearestStd.d * sz.kx;
   const chartAxes = (1 - st) * (1 - ft);
   const flatAxes = (1 - st) * ft;
-  const fmtK = (v: number) => (v === 0 ? "0" : `${formatNumber(v / 1000, "int", lang)}k`);
+  const fmtK = (v: number) => (v === 0 ? "0" : `${formatNumber(v / 1000, "int", lang)}${labels.thousand ?? "k"}`);
   const link = (i: number, t: number, c: string) => {
     if (t <= 0) return null;
     const [x, y] = P[i];
@@ -81,7 +83,7 @@ export const ScaleView: React.FC<{
       <g fontFamily={fonts.mono} fontSize={fs} fill={colours.text.muted} opacity={clamp01(reveal * 3)}>
         {chartAxes + flatAxes > 0 && (
           <g opacity={chartAxes + flatAxes}>
-            {[0, 25000, 50000, 75000, 100000].map((v) => (
+            {ticks.map((v) => (
               <text key={v} x={s0.x(v)} y={rect.y + rect.h + 34} textAnchor="middle">{fmtK(v)}</text>
             ))}
             <text x={rect.x + rect.w / 2} y={rect.y + rect.h + 76} textAnchor="middle" fill={colours.text.warm}>{labels.x}</text>
@@ -98,7 +100,7 @@ export const ScaleView: React.FC<{
         {flatAxes > 0 && (
           <g opacity={flatAxes}>
             <text x={rect.x + rect.w / 2} y={yMid - 60} textAnchor="middle" fontWeight={700} fill={colours.text.warm}>{labels.trueScale}</text>
-            <text x={rect.x - 12} y={yMid + 9} textAnchor="end">{labels.y.split(" ")[0]}</text>
+            <text x={rect.x - 12} y={yMid + 9} textAnchor="end">{labels.yShort ?? labels.y.split(" ")[0]}</text>
           </g>
         )}
         {st > 0 && (

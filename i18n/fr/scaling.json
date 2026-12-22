@@ -1,0 +1,202 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Mise à l'échelle des variables",
+ "lesson.titleHighlight": "Mise à l'échelle",
+ "category": "Préparer les données",
+ "thumb.title": "Pourquoi les kilomètres écrasent les années",
+ "thumb.highlight": "écrasent",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Expliquer pourquoi des variables dans des unités différentes faussent les distances.",
+ "obj.2": "Standardiser les variables, et comparer avec la normalisation min-max.",
+ "obj.3": "Savoir quels modèles ont besoin de mise à l'échelle, et ajuster le scaler sur l'entraînement seulement.",
+ "stage.hook": "La question",
+ "stage.definition": "Unités brutes",
+ "stage.principle": "Standardiser",
+ "stage.mechanism": "Un nouveau voisin",
+ "stage.configuration": "Entraînement",
+ "stage.limitations": "Min-max",
+ "stage.application": "En pratique",
+ "stage.summary": "Récapitulatif",
+ "view.x": "Kilométrage (milliers de km)",
+ "view.y": "Âge (années)",
+ "view.yShort": "Âge",
+ "view.zx": "Kilométrage (standardisé)",
+ "view.zy": "Âge (standardisé)",
+ "view.a": "A",
+ "view.b": "B",
+ "view.nearest": "LA PLUS PROCHE",
+ "view.trueScale": "ÉCHELLE RÉELLE : 1 KM = 1 AN",
+ "view.thousand": "",
+ "hud.distA": "DISTANCE À A",
+ "hud.distB": "À B",
+ "hud.sdMiles": "ÉCART-TYPE KM",
+ "hud.sdAge": "ÉCART-TYPE ÂGE",
+ "hud.stepsU": "BRUT · PAS",
+ "hud.stepsS": "STANDARDISÉ · PAS",
+ "hud.minmax": "KILOMÉTRAGE MIN-MAX",
+ "eq.value": "valeur",
+ "eq.mean": "moyenne",
+ "eq.sd": "écart-type",
+ "eq.fitOn": "Moyenne et écart-type : du tas d'entraînement seulement",
+ "eq.carA": "A : 68 200 km, 11 ans",
+ "eq.carB": "B : 72 700 km, 5,2 ans",
+ "gd.unscaled": "Brut",
+ "gd.scaled": "Standardisé",
+ "axis.wMiles": "Poids : kilométrage",
+ "axis.wAge": "Poids : âge",
+ "mm.without": "40 voitures",
+ "mm.with": "Les mêmes 40 voitures…",
+ "mm.taxi": "…plus un taxi",
+ "card.needs.title": "En ont besoin",
+ "card.needs.tag": "DISTANCES",
+ "card.needs.body": "K-means / Plus proches voisins / ACP / Réseaux de neurones",
+ "card.not.title": "N'en ont pas besoin",
+ "card.not.tag": "COUPURES",
+ "card.not.body": "Arbres de décision / Forêts aléatoires",
+ "col.signup": "INSCRIT",
+ "col.plan": "OFFRE",
+ "col.spend": "DÉPENSE",
+ "col.closed": "CLÔTURÉ LE",
+ "col.left": "PARTI ?",
+ "pile.train": "ENTRAÎN.",
+ "pile.test": "TEST",
+ "cur.prefix": "",
+ "cur.suffix": " €",
+ "s2.label": "Unités brutes",
+ "s2.title": "Les kilomètres écrasent les années",
+ "s2.highlight": "écrasent",
+ "s3.label": "Standardiser",
+ "s3.title": "Toutes les colonnes à la même échelle",
+ "s3.highlight": "même échelle",
+ "s4.label": "Un nouveau voisin",
+ "s4.title": "Maintenant, l'âge compte",
+ "s4.highlight": "l'âge compte",
+ "s5.label": "Entraînement",
+ "s5.title": "Une vallée plus ronde",
+ "s5.highlight": "plus ronde",
+ "s6.label": "Min-max",
+ "s6.title": "Une seule valeur extrême",
+ "s6.highlight": "extrême",
+ "s7.label": "Qui en a besoin",
+ "s7.title": "Quels modèles en ont besoin ?",
+ "s7.highlight": "en ont besoin",
+ "s8.label": "Pas de fuite",
+ "s8.title": "Ajustez le scaler sur l'entraînement",
+ "s8.highlight": "l'entraînement",
+ "s9.label": "Récapitulatif",
+ "s9.title": "La mise à l'échelle en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "En unités brutes, les grands nombres dominent",
+ "s9.i2": "Standardisez : retirez la moyenne, divisez par l'écart-type",
+ "s9.i3": "Modèles à distances et à gradient : oui ; arbres : non",
+ "s9.i4": "Ajustez le scaler sur l'entraînement seulement",
+ "s1.c1": {
+  "say": "Voici {n} voitures d'occasion, selon leur kilométrage et leur âge.",
+  "emphasis": [
+   "kilométrage et leur âge"
+  ]
+ },
+ "s1.c2": {
+  "say": "Quelle voiture ressemble le plus à celle-ci : A, ou B ?",
+  "emphasis": [
+   "ressemble le plus"
+  ]
+ },
+ "s2.c3": {
+  "say": "Beaucoup de modèles mesurent la ressemblance par une distance.",
+  "emphasis": [
+   "une distance"
+  ]
+ },
+ "s2.c4": {
+  "say": "Mais en unités brutes, mille kilomètres comptent mille fois plus qu'une année d'âge.",
+  "emphasis": [
+   "mille fois plus"
+  ]
+ },
+ "s2.c5": {
+  "say": "Le kilométrage décide donc de tout, et l'âge est ignoré.",
+  "emphasis": [
+   "l'âge est ignoré"
+  ]
+ },
+ "s3.c6": {
+  "say": "La standardisation corrige cela : retirez la moyenne de chaque colonne, puis divisez par son écart-type.",
+  "emphasis": [
+   "La standardisation"
+  ]
+ },
+ "s3.c7": {
+  "say": "Désormais, une unité veut dire un écart-type, dans chaque colonne.",
+  "emphasis": [
+   "dans chaque colonne"
+  ]
+ },
+ "s4.c8": {
+  "say": "Et la voiture la plus proche change, parce que l'âge compte enfin.",
+  "emphasis": [
+   "l'âge compte enfin"
+  ]
+ },
+ "s5.c9": {
+  "say": "La mise à l'échelle aide aussi l'entraînement. Sans elle, la descente de gradient zigzague au fond d'une vallée étroite.",
+  "emphasis": [
+   "zigzague"
+  ]
+ },
+ "s5.c10": {
+  "say": "Avec elle, la vallée est bien plus ronde, et le minimum est atteint en {scaledSteps} pas au lieu de {unscaledSteps}.",
+  "emphasis": [
+   "{scaledSteps} pas"
+  ]
+ },
+ "s6.c11": {
+  "say": "Autre option, la normalisation min-max ramène chaque colonne entre zéro et un.",
+  "emphasis": [
+   "entre zéro et un"
+  ]
+ },
+ "s6.c12": {
+  "say": "Mais une seule valeur extrême, comme un taxi à {taxi} kilomètres, écrase tout le reste.",
+  "emphasis": [
+   "écrase tout le reste"
+  ]
+ },
+ "s7.c13": {
+  "say": "Les modèles fondés sur des distances ou des gradients en ont besoin : K-means, plus proches voisins, ACP et réseaux de neurones.",
+  "emphasis": [
+   "distances ou des gradients"
+  ]
+ },
+ "s7.c14": {
+  "say": "Les modèles à base d'arbres, non. Une coupure fonctionne pareil dans n'importe quelle unité.",
+  "emphasis": [
+   "n'importe quelle unité"
+  ]
+ },
+ "s8.c15": {
+  "say": "Et ajustez le scaler sur les données d'entraînement seulement, sinon le jeu de test fuit dans le modèle.",
+  "emphasis": [
+   "d'entraînement seulement"
+  ]
+ },
+ "s9.c16": {
+  "say": "En résumé : standardisez pour les modèles à distances et à gradient, méfiez-vous des valeurs extrêmes, et ajustez sur l'entraînement seulement.",
+  "emphasis": [
+   "l'entraînement seulement"
+  ]
+ },
+ "s9.c17": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Pourquoi les kilomètres écrasent les années.\n\nDemandez quelle voiture d'occasion ressemble le plus à une autre, selon le kilométrage et l'âge : en unités brutes, le kilométrage gagne à tous les coups, car un écart de mille kilomètres compte mille fois plus qu'une année. Dans la vidéo, la voiture « la plus proche » a presque le même kilométrage, mais six ans de plus.\n\nStandardisez chaque colonne (retirez sa moyenne, divisez par son écart-type) et l'âge compte enfin : la voiture la plus proche change. L'entraînement en profite aussi : sur les mêmes données, la descente de gradient a besoin de 5 pas au lieu de 224.\n\nLa normalisation min-max est l'autre option courante, mais une seule valeur extrême, comme un taxi à 500 000 km, écrase tout le reste.\n\nK-means, les plus proches voisins, l'ACP et les réseaux de neurones ont besoin de mise à l'échelle ; les arbres de décision et les forêts aléatoires, non. Et ajustez le scaler sur les données d'entraînement seulement.\n\nLes voitures sont simulées à des fins pédagogiques ; chaque chiffre est calculé et vérifié avec scikit-learn.\n\n#MachineLearning #DataScience #FeatureEngineering #PréparationDesDonnées #IntelligenceArtificielle"
+}

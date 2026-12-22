@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.overfit",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Un café note chaque jour ses ventes de glaces et la température."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Quelle complexité donner à un modèle de ces données ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Une droite est trop simple. Elle rate la courbure, sur les jours d'entraînement comme sur les nouveaux jours."
+  },
+  {
+   "id": "s2.c4",
+   "text": "C'est le sous-apprentissage, qu'on appelle aussi biais élevé."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Une courbe très flexible passe tout près de chaque point d'entraînement. Elle suit le bruit."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Sur de nouveaux jours, elle fait moins bien. C'est le surapprentissage, qu'on appelle aussi variance élevée."
+  },
+  {
+   "id": "s4.c7",
+   "text": "Entre les deux, un modèle capte la tendance et ignore le bruit."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Plus un modèle est complexe, plus son erreur d'entraînement baisse."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Mais l'erreur sur les nouveaux jours baisse, puis remonte. Le meilleur modèle se trouve au fond du U."
+  },
+  {
+   "id": "s6.c10",
+   "text": "La variance, c'est quand le modèle change beaucoup d'un échantillon à l'autre. Réajustez la courbe flexible sur de nouveaux jours, et elle part dans tous les sens."
+  },
+  {
+   "id": "s6.c11",
+   "text": "La droite bouge à peine, mais elle se trompe de la même façon à chaque fois. C'est le biais."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Contre le surapprentissage : plus de données, un modèle plus simple, ou la régularisation, qui pénalise les courbes extrêmes."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Contre le sous-apprentissage : un modèle plus flexible, ou de meilleures variables."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Avec 150 jours au lieu de 15, même la courbe flexible se calme."
+  },
+  {
+   "id": "s9.c15",
+   "text": "En résumé : trop simple, c'est du biais ; trop flexible, c'est de la variance ; et l'erreur sur de nouvelles données montre où est l'équilibre."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

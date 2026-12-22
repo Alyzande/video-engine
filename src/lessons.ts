@@ -29,6 +29,9 @@ import pcaRu from "../i18n/ru/pca.json";
 import pcaLesson from "../lessons/pca/pca.lesson.json";
 import logregData from "../data/generated/logreg.json";
 import logregEn from "../i18n/en/logreg.json";
+import logregFr from "../i18n/fr/logreg.json";
+import logregDe from "../i18n/de/logreg.json";
+import logregRu from "../i18n/ru/logreg.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
 import cmData from "../data/generated/cm.json";
 import cmEn from "../i18n/en/cm.json";
@@ -181,10 +184,19 @@ import knnData from "../data/generated/knn.json";
 import knnEn from "../i18n/en/knn.json";
 import knnLesson from "../lessons/knn/knn.lesson.json";
 import scalingData from "../data/generated/scaling.json";
+import scalingDataFr from "../data/generated/scaling.fr.json";
+import scalingDataDe from "../data/generated/scaling.de.json";
+import scalingDataRu from "../data/generated/scaling.ru.json";
 import scalingEn from "../i18n/en/scaling.json";
+import scalingFr from "../i18n/fr/scaling.json";
+import scalingDe from "../i18n/de/scaling.json";
+import scalingRu from "../i18n/ru/scaling.json";
 import scalingLesson from "../lessons/scaling/scaling.lesson.json";
 import overfitData from "../data/generated/overfit.json";
 import overfitEn from "../i18n/en/overfit.json";
+import overfitFr from "../i18n/fr/overfit.json";
+import overfitDe from "../i18n/de/overfit.json";
+import overfitRu from "../i18n/ru/overfit.json";
 import overfitLesson from "../lessons/overfit/overfit.lesson.json";
 import gdData from "../data/generated/gd.json";
 import gdEn from "../i18n/en/gd.json";
@@ -258,17 +270,19 @@ const raw: Record<string, Omit<LessonBundle, "lesson"> & { lesson: unknown }> = 
   "ml.supervised.logreg": {
     lesson: logregLesson,
     data: { logreg: logregData },
-    strings: { en: logregEn as Strings },
+    strings: { en: logregEn as Strings, fr: logregFr as Strings, de: logregDe as Strings, ru: logregRu as Strings },
   },
   "ml.data.scaling": {
     lesson: scalingLesson,
     data: { scaling: scalingData, leak: leakData },
-    strings: { en: scalingEn as Strings },
+    // Cars in kilometres outside English; the borrowed churn table in roubles for Russian.
+    dataByLang: { fr: { scaling: scalingDataFr }, de: { scaling: scalingDataDe }, ru: { scaling: scalingDataRu, leak: leakDataRu } },
+    strings: { en: scalingEn as Strings, fr: scalingFr as Strings, de: scalingDe as Strings, ru: scalingRu as Strings },
   },
   "ml.evaluation.overfit": {
     lesson: overfitLesson,
     data: { overfit: overfitData },
-    strings: { en: overfitEn as Strings },
+    strings: { en: overfitEn as Strings, fr: overfitFr as Strings, de: overfitDe as Strings, ru: overfitRu as Strings },
   },
   "ml.supervised.knn": {
     lesson: knnLesson,

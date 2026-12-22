@@ -69,6 +69,7 @@
             "points": "$data:scaling.cars",
             "z": "$data:scaling.z",
             "domain": "$data:scaling.domain",
+            "ticks": "$data:scaling.xTicks",
             "zDomain": "$data:scaling.zDomain",
             "target": "$data:scaling.target",
             "candA": "$data:scaling.candA",
@@ -81,7 +82,9 @@
               "a": "$t:view.a",
               "b": "$t:view.b",
               "nearest": "$t:view.nearest",
-              "trueScale": "$t:view.trueScale"
+              "trueScale": "$t:view.trueScale",
+              "thousand": "$t:view.thousand",
+              "yShort": "$t:view.yShort"
             },
             "reveal": 0
           }
@@ -94,14 +97,14 @@
             "size": 38,
             "parts": [
               {
-                "text": "A: 42,400 mi, 11 yrs",
+                "text": "$t:eq.carA",
                 "colour": "#FFC08A"
               },
               {
                 "text": "     "
               },
               {
-                "text": "B: 45,200 mi, 5.2 yrs",
+                "text": "$t:eq.carB",
                 "colour": "#D7F27A"
               }
             ]
@@ -166,6 +169,7 @@
             "points": "$data:scaling.cars",
             "z": "$data:scaling.z",
             "domain": "$data:scaling.domain",
+            "ticks": "$data:scaling.xTicks",
             "zDomain": "$data:scaling.zDomain",
             "target": "$data:scaling.target",
             "candA": "$data:scaling.candA",
@@ -178,7 +182,9 @@
               "a": "$t:view.a",
               "b": "$t:view.b",
               "nearest": "$t:view.nearest",
-              "trueScale": "$t:view.trueScale"
+              "trueScale": "$t:view.trueScale",
+              "thousand": "$t:view.thousand",
+              "yShort": "$t:view.yShort"
             },
             "markT": 1
           }
@@ -191,14 +197,14 @@
             "size": 38,
             "parts": [
               {
-                "text": "A: 42,400 mi, 11 yrs",
+                "text": "$t:eq.carA",
                 "colour": "#FFC08A"
               },
               {
                 "text": "     "
               },
               {
-                "text": "B: 45,200 mi, 5.2 yrs",
+                "text": "$t:eq.carB",
                 "colour": "#D7F27A"
               }
             ]
@@ -299,6 +305,7 @@
             "points": "$data:scaling.cars",
             "z": "$data:scaling.z",
             "domain": "$data:scaling.domain",
+            "ticks": "$data:scaling.xTicks",
             "zDomain": "$data:scaling.zDomain",
             "target": "$data:scaling.target",
             "candA": "$data:scaling.candA",
@@ -311,7 +318,9 @@
               "a": "$t:view.a",
               "b": "$t:view.b",
               "nearest": "$t:view.nearest",
-              "trueScale": "$t:view.trueScale"
+              "trueScale": "$t:view.trueScale",
+              "thousand": "$t:view.thousand",
+              "yShort": "$t:view.yShort"
             },
             "markT": 1,
             "flatT": 1
@@ -437,6 +446,7 @@
             "points": "$data:scaling.cars",
             "z": "$data:scaling.z",
             "domain": "$data:scaling.domain",
+            "ticks": "$data:scaling.xTicks",
             "zDomain": "$data:scaling.zDomain",
             "target": "$data:scaling.target",
             "candA": "$data:scaling.candA",
@@ -449,7 +459,9 @@
               "a": "$t:view.a",
               "b": "$t:view.b",
               "nearest": "$t:view.nearest",
-              "trueScale": "$t:view.trueScale"
+              "trueScale": "$t:view.trueScale",
+              "thousand": "$t:view.thousand",
+              "yShort": "$t:view.yShort"
             },
             "markT": 1,
             "stdT": 1
@@ -951,7 +963,10 @@
               "$t:pile.train",
               "",
               "$t:pile.test"
-            ]
+            ],
+            "prefix": "$t:cur.prefix",
+            "suffix": "$t:cur.suffix",
+            "spendMax": "$data:leak.scaling.spendMax"
           }
         },
         "eq": {

@@ -6,7 +6,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "compute"))
 
-from edu.topics import gd, leak, linreg  # noqa: E402
+from edu.topics import gd, leak, linreg, scaling  # noqa: E402
 
 
 def test_linreg_ru_is_english_times_100():
@@ -31,3 +31,15 @@ def test_leak_ru_is_english_times_100():
     assert np.allclose(ru["scaling"]["train"], 100 * np.asarray(en["scaling"]["train"]))
     assert np.isclose(ru["scaling"]["meanAll"], 100 * en["scaling"]["meanAll"])
     assert ru["rows"]["left"].tolist() == en["rows"]["left"].tolist()
+
+
+def test_scaling_km_is_the_same_cars_in_kilometres():
+    en = scaling.build()
+    for lang in ("fr", "de", "ru"):
+        km = scaling.build(**scaling.VARIANTS[lang])
+        X, Y = np.asarray(en["cars"]), np.asarray(km["cars"])
+        assert np.array_equal(Y[:, 1], X[:, 1])  # ages unchanged
+        assert np.allclose(Y[:, 0], X[:, 0] * scaling.KM, rtol=0, atol=131)  # km; both sides rounded to 100 (50 mi × 1.609 + 50 km)
+        assert (km["rawNearest"], km["stdNearest"]) == (en["rawNearest"], en["stdNearest"]) == (km["candA"], km["candB"])
+        assert np.allclose(km["z"], en["z"], atol=0.01)  # standardising removes the unit
+        assert km["gd"]["scaled"]["steps"] == en["gd"]["scaled"]["steps"]

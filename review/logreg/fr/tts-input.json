@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.supervised.logreg",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici 100 tirs au but, et pour chacun, s'il est entré."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Peut-on prédire la chance qu'un tir soit marqué, d'après la distance d'où il part ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Une droite ne fonctionne pas. De loin, elle prédit une chance inférieure à zéro, ce qui est impossible."
+  },
+  {
+   "id": "s3.c4",
+   "text": "La régression logistique courbe la droite en forme de S, et la courbe reste toujours entre zéro et un."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Cette courbe s'appelle la sigmoïde."
+  },
+  {
+   "id": "s4.c6",
+   "text": "Lisez-la ainsi : un tir à 8 mètres est marqué environ 65 % du temps."
+  },
+  {
+   "id": "s5.c7",
+   "text": "L'entraînement ajuste la courbe pour donner de fortes chances aux tirs marqués, et de faibles chances aux tirs ratés."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Les mauvaises réponses données avec assurance sont les plus punies. Cette pénalité s'appelle la log loss."
+  },
+  {
+   "id": "s6.c9",
+   "text": "À l'intérieur, c'est toujours une droite, une somme pondérée des variables. La sigmoïde la transforme en probabilité."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Chaque mètre de plus multiplie la cote de marquer par 0,83."
+  },
+  {
+   "id": "s7.c11",
+   "text": "Pour répondre par oui ou non, choisissez un seuil. À cinquante pour cent, les tirs à moins de 11,2 mètres sont prédits comme buts."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Choisissez le seuil selon le coût de chaque erreur."
+  },
+  {
+   "id": "s8.c13",
+   "text": "Avec deux variables, comme la distance et l'angle, la frontière entre buts et tirs ratés devient une droite."
+  },
+  {
+   "id": "s8.c14",
+   "text": "C'est pourquoi on dit que la régression logistique est un classifieur linéaire."
+  },
+  {
+   "id": "s9.c15",
+   "text": "C'est l'idée derrière les buts attendus au football, et on l'utilise pour noter les demandes de prêt, car ses poids s'expliquent facilement."
+  },
+  {
+   "id": "s10.c16",
+   "text": "En résumé : une droite à l'intérieur, une sigmoïde à l'extérieur, un entraînement avec la log loss, et un seuil pour décider."
+  },
+  {
+   "id": "s10.c17",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

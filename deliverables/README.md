@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–7 made (1f/g/r to 7f/g/r, awaiting review); next: videos 8–10. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–7 made (1f/g/r to 7f/g/r, awaiting review); videos 8–10 translated and visuals checked, narration next. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|

@@ -464,7 +464,7 @@
                 "text": "z = "
               },
               {
-                "text": "-0.19",
+                "text": "$t:eq.slope",
                 "colour": "#FFC08A"
               },
               {
@@ -474,7 +474,7 @@
                 "text": "$t:eq.distance"
               },
               {
-                "text": " + 2.15"
+                "text": "$t:eq.intercept"
               }
             ]
           }

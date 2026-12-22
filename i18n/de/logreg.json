@@ -1,0 +1,181 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Logistische Regression",
+ "lesson.titleHighlight": "Logistische",
+ "category": "Überwachtes Lernen",
+ "thumb.title": "Von einer Geraden zu einer Wahrscheinlichkeit",
+ "thumb.highlight": "Wahrscheinlichkeit",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Erklären, warum eine Gerade keine Wahrscheinlichkeit modellieren kann und wie die Sigmoidfunktion das löst.",
+ "obj.2": "Eine Wahrscheinlichkeit an einer angepassten Kurve ablesen und ein Odds Ratio interpretieren.",
+ "obj.3": "Log Loss, Schwellenwert und lineare Entscheidungsgrenze beschreiben.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Idee",
+ "stage.principle": "Ablesen",
+ "stage.mechanism": "Wie es lernt",
+ "stage.configuration": "Entscheiden",
+ "stage.application": "In der Praxis",
+ "stage.summary": "Zusammenfassung",
+ "axis.distance": "Entfernung zum Tor (m)",
+ "axis.chance": "Torchance",
+ "axis.chanceShort": "Chance",
+ "axis.angle": "Winkel zur Mitte (°)",
+ "lbl.goal": "TOR",
+ "lbl.miss": "DANEBEN",
+ "lbl.impossible": "UNMÖGLICH: UNTER 0 %",
+ "lbl.predictGoal": "TOR VORHERGESAGT",
+ "lbl.goalHud": "● TOR",
+ "lbl.missHud": "● DANEBEN",
+ "hud.logloss": "LOG LOSS",
+ "hud.odds": "ODDS × PRO METER",
+ "eq.distance": "Entfernung",
+ "eq.slope": "−0,19",
+ "eq.intercept": " + 2,15",
+ "card.xg.title": "Fußball",
+ "card.xg.tag": "EXPECTED GOALS",
+ "card.xg.body": "Die Chance, dass ein Schuss ein Tor wird, je nachdem, wo er abgegeben wurde.",
+ "card.credit.title": "Banken",
+ "card.credit.tag": "KREDIT-SCORING",
+ "card.credit.body": "Die Chance, dass ein Kredit zurückgezahlt wird. Jedes Gewicht ist leicht zu erklären.",
+ "s2.label": "Gerade",
+ "s2.title": "Eine Gerade versagt",
+ "s2.highlight": "versagt",
+ "s3.label": "Die Sigmoidfunktion",
+ "s3.title": "Bieg sie zu einem S",
+ "s3.highlight": "S",
+ "s4.label": "Ablesen",
+ "s4.title": "Lies eine Wahrscheinlichkeit ab",
+ "s4.highlight": "Wahrscheinlichkeit",
+ "s5.label": "Log Loss",
+ "s5.title": "Bestrafe selbstsichere Fehler",
+ "s5.highlight": "selbstsichere Fehler",
+ "s6.label": "Im Inneren",
+ "s6.title": "Innen eine Gerade",
+ "s6.highlight": "Innen",
+ "s7.label": "Schwellenwert",
+ "s7.title": "Von der Chance zur Entscheidung",
+ "s7.highlight": "Entscheidung",
+ "s8.label": "Zwei Merkmale",
+ "s8.title": "Eine gerade Grenze",
+ "s8.highlight": "gerade",
+ "s9.label": "In der Praxis",
+ "s9.title": "Wo man sie einsetzt",
+ "s9.highlight": "einsetzt",
+ "s10.label": "Zusammenfassung",
+ "s10.title": "Logistische Regression kurz gefasst",
+ "s10.highlight": "kurz gefasst",
+ "s10.i1": "Innen eine Gerade",
+ "s10.i2": "Eine Sigmoidfunktion macht daraus eine Wahrscheinlichkeit",
+ "s10.i3": "Trainiert durch Minimieren des Log Loss",
+ "s10.i4": "Ein Schwellenwert macht aus Chancen Entscheidungen",
+ "s1.c1": {
+  "say": "Hier sind {n} Torschüsse, und ob jeder davon reinging.",
+  "emphasis": [
+   "reinging"
+  ]
+ },
+ "s1.c2": {
+  "say": "Können wir die Chance vorhersagen, dass ein Schuss ein Tor wird, je nachdem, aus welcher Entfernung er kam?",
+  "emphasis": [
+   "die Chance"
+  ]
+ },
+ "s2.c3": {
+  "say": "Eine Gerade funktioniert nicht. Aus großer Entfernung sagt sie eine Chance unter null vorher, und das ist unmöglich.",
+  "emphasis": [
+   "unter null"
+  ]
+ },
+ "s3.c4": {
+  "say": "Die logistische Regression biegt die Gerade zu einer S-förmigen Kurve, die immer zwischen null und eins bleibt.",
+  "emphasis": [
+   "S-förmigen Kurve"
+  ]
+ },
+ "s3.c5": {
+  "say": "Diese Kurve heißt Sigmoidfunktion.",
+  "emphasis": [
+   "Sigmoidfunktion"
+  ]
+ },
+ "s4.c6": {
+  "say": "Lies sie so: Ein Schuss aus {d} Metern wird in etwa {p} der Fälle ein Tor.",
+  "emphasis": [
+   "{p}"
+  ]
+ },
+ "s5.c7": {
+  "say": "Beim Training wird die Kurve so angepasst, dass Treffer hohe Chancen bekommen und Fehlschüsse niedrige.",
+  "emphasis": [
+   "hohe Chancen",
+   "niedrige"
+  ]
+ },
+ "s5.c8": {
+  "say": "Selbstsichere falsche Antworten werden am härtesten bestraft. Diese Strafe heißt Log Loss.",
+  "emphasis": [
+   "Log Loss"
+  ]
+ },
+ "s6.c9": {
+  "say": "Innen ist es immer noch eine Gerade, eine gewichtete Summe der Merkmale. Die Sigmoidfunktion macht daraus eine Wahrscheinlichkeit.",
+  "emphasis": [
+   "eine Gerade"
+  ]
+ },
+ "s6.c10": {
+  "say": "Jeder zusätzliche Meter multipliziert die Odds für ein Tor mit {oddsRatio}.",
+  "emphasis": [
+   "{oddsRatio}"
+  ]
+ },
+ "s7.c11": {
+  "say": "Für eine Ja-Nein-Entscheidung wählst du einen Schwellenwert. Bei fünfzig Prozent gelten Schüsse aus weniger als {boundary} Metern als Tore.",
+  "emphasis": [
+   "Schwellenwert"
+  ]
+ },
+ "s7.c12": {
+  "say": "Wähle den Schwellenwert nach den Kosten jedes Fehlers.",
+  "emphasis": [
+   "Kosten jedes Fehlers"
+  ]
+ },
+ "s8.c13": {
+  "say": "Mit zwei Merkmalen, etwa Entfernung und Winkel, wird die Grenze zwischen Toren und Fehlschüssen eine Gerade.",
+  "emphasis": [
+   "eine Gerade"
+  ]
+ },
+ "s8.c14": {
+  "say": "Darum nennt man die logistische Regression einen linearen Klassifikator.",
+  "emphasis": [
+   "linearen Klassifikator"
+  ]
+ },
+ "s9.c15": {
+  "say": "Das ist die Idee hinter Expected Goals im Fußball, und Banken bewerten damit Kreditanträge, weil die Gewichte leicht zu erklären sind.",
+  "emphasis": [
+   "leicht zu erklären"
+  ]
+ },
+ "s10.c16": {
+  "say": "Kurz gesagt: innen eine Gerade, außen eine Sigmoidfunktion, trainiert mit Log Loss, und ein Schwellenwert für die Entscheidung.",
+  "emphasis": [
+   "Schwellenwert für die Entscheidung"
+  ]
+ },
+ "s10.c17": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Von einer Geraden zu einer Wahrscheinlichkeit.\n\nEin Ja-Nein-Ergebnis, zum Beispiel ob ein Torschuss reingeht, mit einer Geraden vorherzusagen, klappt nicht: Aus großer Entfernung sagt sie eine Chance unter null vorher.\n\nDie logistische Regression behält die Gerade im Inneren (eine gewichtete Summe der Merkmale) und schickt sie durch eine S-förmige Kurve, die Sigmoidfunktion. So wird jede Vorhersage eine Wahrscheinlichkeit zwischen 0 und 1. Trainiert wird sie durch Minimieren des Log Loss, der selbstsichere falsche Antworten am härtesten bestraft.\n\nIn der Stichprobe von 100 Schüssen im Video multipliziert jeder zusätzliche Meter die Odds für ein Tor mit 0,83, und bei einem Schwellenwert von 50 % gelten Schüsse aus weniger als 11,2 Metern als Tore. Dieselbe Idee steckt hinter Expected Goals (xG) im Fußball und hinter dem Kredit-Scoring der Banken.\n\nDie Schüsse sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n#MachineLearning #DataScience #LogistischeRegression #Klassifikation #KünstlicheIntelligenz"
+}

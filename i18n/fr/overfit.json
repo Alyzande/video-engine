@@ -1,0 +1,174 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Surapprentissage et compromis biais–variance",
+ "lesson.titleHighlight": "Surapprentissage",
+ "category": "Évaluation des modèles",
+ "thumb.title": "Trop simple, trop malin, juste bien",
+ "thumb.highlight": "trop malin",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Reconnaître le sous-apprentissage (biais élevé) et le surapprentissage (variance élevée).",
+ "obj.2": "Utiliser l'erreur de validation selon la complexité pour choisir un modèle.",
+ "obj.3": "Connaître les remèdes habituels de chacun, dont plus de données.",
+ "stage.hook": "La question",
+ "stage.definition": "Trop simple",
+ "stage.principle": "Trop malin",
+ "stage.mechanism": "Juste bien",
+ "stage.configuration": "La courbe en U",
+ "stage.limitations": "Biais et variance",
+ "stage.application": "Remèdes",
+ "stage.summary": "Récapitulatif",
+ "axis.temp": "Température (°C)",
+ "axis.tempShort": "°C",
+ "axis.sales": "Glaces vendues",
+ "axis.salesShort": "Vendues",
+ "axis.degree": "Complexité du modèle (degré du polynôme)",
+ "axis.error": "Erreur (glaces)",
+ "lbl.train": "Jours d'entraînement",
+ "lbl.new": "Nouveaux jours",
+ "lbl.big": "150 jours d'entraînement",
+ "line.train": "Entraînement",
+ "line.new": "Nouveaux jours",
+ "hud.train": "ERREUR ENTRAÎN.",
+ "hud.new": "ERREUR NOUV. JOURS",
+ "hud.best": "MEILLEUR DEGRÉ",
+ "hud.simple": "DROITE ×5",
+ "hud.flex": "FLEXIBLE ×5",
+ "hud.degree": "DEGRÉ",
+ "card.over.title": "Surapprentissage",
+ "card.over.tag": "VARIANCE ÉLEVÉE",
+ "card.over.body": "Plus de données / Un modèle plus simple / La régularisation",
+ "card.under.title": "Sous-apprentissage",
+ "card.under.tag": "BIAIS ÉLEVÉ",
+ "card.under.body": "Un modèle plus flexible / De meilleures variables",
+ "s2.label": "Trop simple",
+ "s2.title": "Trop simple : sous-apprentissage",
+ "s2.highlight": "sous-apprentissage",
+ "s3.label": "Trop malin",
+ "s3.title": "Trop malin : surapprentissage",
+ "s3.highlight": "surapprentissage",
+ "s4.label": "Juste bien",
+ "s4.title": "Juste bien",
+ "s4.highlight": "bien",
+ "s5.label": "La courbe en U",
+ "s5.title": "Trouvez le fond du U",
+ "s5.highlight": "fond du U",
+ "s6.label": "Biais et variance",
+ "s6.title": "Instable ou faux ?",
+ "s6.highlight": "Instable",
+ "s7.label": "Remèdes",
+ "s7.title": "Comment corriger chacun",
+ "s7.highlight": "corriger",
+ "s8.label": "Plus de données",
+ "s8.title": "Plus de données le calment",
+ "s8.highlight": "Plus de données",
+ "s9.label": "Récapitulatif",
+ "s9.title": "Le compromis en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Trop simple : biais élevé, rate la tendance",
+ "s9.i2": "Trop flexible : variance élevée, suit le bruit",
+ "s9.i3": "Choisissez la complexité par l'erreur de validation",
+ "s9.i4": "Plus de données calment les modèles flexibles",
+ "s1.c1": {
+  "say": "Un café note chaque jour ses ventes de glaces et la température.",
+  "emphasis": [
+   "ventes de glaces"
+  ]
+ },
+ "s1.c2": {
+  "say": "Quelle complexité donner à un modèle de ces données ?",
+  "emphasis": [
+   "Quelle complexité"
+  ]
+ },
+ "s2.c3": {
+  "say": "Une droite est trop simple. Elle rate la courbure, sur les jours d'entraînement comme sur les nouveaux jours.",
+  "emphasis": [
+   "rate la courbure"
+  ]
+ },
+ "s2.c4": {
+  "say": "C'est le sous-apprentissage, qu'on appelle aussi biais élevé.",
+  "emphasis": [
+   "sous-apprentissage"
+  ]
+ },
+ "s3.c5": {
+  "say": "Une courbe très flexible passe tout près de chaque point d'entraînement. Elle suit le bruit.",
+  "emphasis": [
+   "suit le bruit"
+  ]
+ },
+ "s3.c6": {
+  "say": "Sur de nouveaux jours, elle fait moins bien. C'est le surapprentissage, qu'on appelle aussi variance élevée.",
+  "emphasis": [
+   "surapprentissage"
+  ]
+ },
+ "s4.c7": {
+  "say": "Entre les deux, un modèle capte la tendance et ignore le bruit.",
+  "emphasis": [
+   "capte la tendance"
+  ]
+ },
+ "s5.c8": {
+  "say": "Plus un modèle est complexe, plus son erreur d'entraînement baisse.",
+  "emphasis": [
+   "baisse"
+  ]
+ },
+ "s5.c9": {
+  "say": "Mais l'erreur sur les nouveaux jours baisse, puis remonte. Le meilleur modèle se trouve au fond du U.",
+  "emphasis": [
+   "au fond du U"
+  ]
+ },
+ "s6.c10": {
+  "say": "La variance, c'est quand le modèle change beaucoup d'un échantillon à l'autre. Réajustez la courbe flexible sur de nouveaux jours, et elle part dans tous les sens.",
+  "emphasis": [
+   "part dans tous les sens"
+  ]
+ },
+ "s6.c11": {
+  "say": "La droite bouge à peine, mais elle se trompe de la même façon à chaque fois. C'est le biais.",
+  "emphasis": [
+   "C'est le biais"
+  ]
+ },
+ "s7.c12": {
+  "say": "Contre le surapprentissage : plus de données, un modèle plus simple, ou la régularisation, qui pénalise les courbes extrêmes.",
+  "emphasis": [
+   "plus de données"
+  ]
+ },
+ "s7.c13": {
+  "say": "Contre le sous-apprentissage : un modèle plus flexible, ou de meilleures variables.",
+  "emphasis": [
+   "meilleures variables"
+  ]
+ },
+ "s8.c14": {
+  "say": "Avec {nBig} jours au lieu de {nSmall}, même la courbe flexible se calme.",
+  "emphasis": [
+   "se calme"
+  ]
+ },
+ "s9.c15": {
+  "say": "En résumé : trop simple, c'est du biais ; trop flexible, c'est de la variance ; et l'erreur sur de nouvelles données montre où est l'équilibre.",
+  "emphasis": [
+   "où est l'équilibre"
+  ]
+ },
+ "s9.c16": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Trop simple, trop malin, juste bien.\n\nLes ventes de glaces d'un café augmentent avec la température, et plus vite quand il fait chaud. Ajustez une droite et elle rate la courbure : l'erreur reste élevée sur les jours d'entraînement comme sur les nouveaux jours (sous-apprentissage, biais élevé). Ajustez une courbe très flexible et elle colle aux 15 jours d'entraînement, puis fait moins bien sur de nouveaux jours (surapprentissage, variance élevée).\n\nTracez l'erreur en fonction de la complexité du modèle : l'erreur d'entraînement ne fait que baisser, tandis que l'erreur sur les nouveaux jours baisse, puis remonte. Le meilleur modèle se trouve au fond de ce U. Ici, c'est une courbe douce (degré 2) qui gagne.\n\nRemèdes : contre le surapprentissage, plus de données, un modèle plus simple ou la régularisation ; contre le sous-apprentissage, un modèle plus flexible ou de meilleures variables. Avec 150 jours au lieu de 15, même la courbe flexible se calme.\n\nLes données du café sont simulées à des fins pédagogiques ; chaque erreur est calculée et vérifiée avec scikit-learn.\n\n#MachineLearning #DataScience #Surapprentissage #BiaisVariance #IntelligenceArtificielle"
+}

@@ -1,0 +1,75 @@
+{
+ "lesson": "ml.data.scaling",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Hier sind 40 Gebrauchtwagen, nach Kilometerstand und Alter."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Welches Auto ist diesem am ähnlichsten: A oder B?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Viele Modelle messen Ähnlichkeit als Abstand."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Aber in rohen Einheiten zählen tausend Kilometer tausendmal so viel wie ein Jahr Alter."
+  },
+  {
+   "id": "s2.c5",
+   "text": "Also entscheidet der Kilometerstand alles, und das Alter wird ignoriert."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Standardisieren behebt das: Zieh von jeder Spalte ihren Mittelwert ab und teile durch ihre Standardabweichung."
+  },
+  {
+   "id": "s3.c7",
+   "text": "Jetzt bedeutet eine Einheit eine Standardabweichung, in jeder Spalte."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Und das nächste Auto ändert sich, weil das Alter endlich zählt."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Skalierung hilft auch beim Training. Unskaliert läuft der Gradientenabstieg im Zickzack durch ein enges Tal."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Skaliert ist das Tal viel runder, und er ist in 5 Schritten am Ziel statt in 224."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Eine andere Möglichkeit, die Min-Max-Skalierung, drückt jede Spalte zwischen null und eins."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Aber ein einziger Extremwert, etwa ein Taxi mit 500.000 Kilometern, quetscht alles andere zusammen."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Modelle, die auf Abständen oder Gradienten beruhen, brauchen Skalierung: K-Means, nächste Nachbarn, PCA und neuronale Netze."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Baumbasierte Modelle nicht. Ein Split funktioniert in jeder Einheit gleich."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Und pass den Scaler nur auf den Trainingsdaten an, sonst sickert das Testset durch."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Kurz gesagt: Standardisiere für Abstands- und Gradientenmodelle, achte auf Extremwerte und passe nur auf Trainingsdaten an."
+  },
+  {
+   "id": "s9.c17",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

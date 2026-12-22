@@ -113,8 +113,8 @@ def _plain(s: str) -> list[str]:
 
 
 UNIT_WORDS = {"and", "pound", "pounds", "pence", "percent", "s", "k", "euro", "cent", "prozent"}
-# Russian letter names: K is said "ка" (k-means "кей-минс"), R "эр", F "эф"; the transcriber may write them in Latin.
-RU_LETTER_WORDS = {"ка", "кей", "минс", "means", "эр", "р", "r", "эф", "f", "f1"}
+# Russian letter names: A is "а", B "бэ"; K is said "ка" (k-means "кей-минс"), R "эр", F "эф"; the transcriber may write them in Latin.
+RU_LETTER_WORDS = {"ка", "кей", "минс", "means", "эр", "р", "r", "эф", "f", "f1", "а", "a", "бэ", "б", "b"}  # A, B: car labels
 
 # French number words (compounds such as "quatre-vingt" are split on the hyphen by _words).
 FR_NUMBER_WORDS = set("zéro un une deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize "

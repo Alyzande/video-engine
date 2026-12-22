@@ -61,3 +61,30 @@ NOTES.update({
   "ru": {"s7.title": '"Roubles drown out percentages."', "s7.c13": 'Caption: "Like K-means, PCA is sensitive to units. Roubles drown out percentages." (spoken: "Like K-means, the principal component method…")'},
  },
 })
+
+NOPR = 'The English line "Choose the cut-off the way we did for precision and recall: by the cost of each mistake" is translated as "Choose the cut-off by the cost of each mistake" (no references to other videos).'
+KM = ("Setting: kilometres. The French, German and Russian videos use their own copy of the car data with every distance "
+      "×1.609344 (same cars and ages, rounded to 100 km). The nearest car is still A in raw units and B after standardising; "
+      "unscaled gradient descent takes 224 steps instead of 88 (5 when standardised, as in English), and the taxi has 500,000 km. "
+      "The mileage axis title says \"thousands of km\", so its ticks show the number only.")
+HEAD.update({
+ "logreg": {"fr": ['Address form: "vous". Log loss stays "log loss" (usual in French ML); the cut-off is "seuil"; expected goals "buts attendus (xG)". No money or units to change (metres).', NOPR],
+            "de": ['Address form: "du". "Log Loss", "Odds" and "Expected Goals" stay in English (usual in German ML and football); the sigmoid is "Sigmoidfunktion", the cut-off "Schwellenwert".', NOPR],
+            "ru": ['Address form: "вы". The sigmoid is "сигмоида", the cut-off "порог". Log loss is "LOG LOSS" on screen and in captions, spoken as "логарифмическая функция потерь"; the S-shaped curve is spoken "в форме буквы эс". Expected goals are "ожидаемые голы (xG)".', NOPR]},
+ "scaling": {"fr": [KM, 'Address form: "vous". Feature scaling is "mise à l\'échelle des variables"; the scaler stays "scaler". The table in the last scene shows spend in euros, as in the data-leakage video.'],
+             "de": [KM, 'Address form: "du". "Feature Scaling" and "Scaler" stay in English (usual in German ML). The table in the last scene shows spend in euros, as in the data-leakage video.'],
+             "ru": [KM, 'Address form: "вы". The scaler is "скейлер". Cars A and B are spoken "А" and "Бэ" (Russian letter names); on screen they stay A and B. K-means and PCA stay in Latin on screen and are spoken "кей-минс" and "метод главных компонент". The table in the last scene shows spend in roubles (×100 data), as in the data-leakage video.']},
+ "overfit": {"fr": ['Address form: "vous". Overfitting is "surapprentissage", underfitting "sous-apprentissage". No money or units to change (°C, ice creams sold).'],
+             "de": ['Address form: "du". "Overfitting", "Underfitting" and "Bias" stay in English (usual in German ML); variance is "Varianz".'],
+             "ru": ['Address form: "вы". Overfitting is "переобучение", underfitting "недообучение", bias "смещение", variance "дисперсия". The letter U is spoken "у".']},
+})
+NOTES.update({
+ "logreg": {"fr": {"s7.c12": '"Choose the cut-off by the cost of each mistake."', "s5.title": '"Punish self-assured mistakes."'},
+            "de": {"s7.c12": '"Choose the cut-off by the cost of each mistake."', "s6.c10": '"Each extra metre multiplies the odds of a goal by 0.83."'},
+            "ru": {"s7.c12": '"Choose the cut-off by the cost of each mistake."', "s7.c11": '"…shots from less than 11.2 metres count as goals."'}},
+ "scaling": {"fr": {"s2.c4": '"…a thousand kilometres count a thousand times more than one year of age."', "linkedin.post": "Figures in kilometres: 5 steps instead of 224; a 500,000 km taxi."},
+             "de": {"s2.c4": '"…a thousand kilometres count a thousand times as much as one year of age."', "linkedin.post": "Figures in kilometres: 5 steps instead of 224; a 500,000 km taxi."},
+             "ru": {"s2.c4": '"…a thousand kilometres weigh a thousand times more than one year of age."', "s1.c2": 'Spoken "А или Бэ" (Russian letter names); the caption keeps "A или B" as on screen.', "linkedin.post": "Figures in kilometres: 5 steps instead of 224; a 500,000 km taxi."}},
+ "overfit": {"de": {"axis.sales": '"Ice cream sales (portions)".', "axis.error": '"Error (portions)".'},
+             "ru": {"axis.sales": '"Portions of ice cream sold."', "s5.c9": 'Caption keeps "U"; spoken "у".'}},
+})
