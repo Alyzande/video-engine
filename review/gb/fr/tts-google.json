@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "fr-fr-tutor-5",
+ "mode": "block",
+ "style": "calm, warm teacher",
+ "warnings": [
+  "s5.c10: transcript still differs from the script (dropped \"kilowattheure\", added \"kwh\") \u2014 listen to this line"
+ ],
+ "gainDb": 3.3,
+ "totalSpeechSec": 90.4
+}

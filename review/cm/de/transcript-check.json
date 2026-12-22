@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Die Wildkameras eines Naturschutzvereins machen jede Nacht Tausende Fotos. Ein Modell beschriftet jedes davon: Fuchs, Dachs, Igel oder leer.",
+  "heard": "Die Wildkameras eines Naturschutzvereins machen jede Nacht tausende Fotos. Ein Modell beschriftet jedes davon: Fuchs, Dachs, Igel oder leer.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Es ist zu 95 % genau. Klingt gut. Aber welche Fehler macht es?",
+  "heard": "Es ist zu 95 % genau. Klingt gut. Aber welche Fehler macht es?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Eine Konfusionsmatrix sortiert jede Vorhersage in ein Raster. Jede Zeile ist die wahre Antwort, jede Spalte die Vorhersage des Modells.",
+  "heard": "Eine Konfusionsmatrix sortiert jede Vorhersage in ein Raster. Jede Zeile ist die wahre Antwort, jede Spalte die Vorhersage des Modells.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Richtige Antworten landen auf der Diagonale. Alles außerhalb der Diagonale ist ein Fehler.",
+  "heard": "Richtige Antworten landen auf der Diagonale. Alles außerhalb der Diagonale ist ein Fehler.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Jetzt siehst du genau, welche Verwechslungen passieren. 11 Dachse wurden für Igel gehalten: Beide sind nachts klein, flach und grau.",
+  "heard": "Jetzt siehst du genau, welche Verwechslungen passieren. Elf Dachse wurden für Igel gehalten. Beide sind nachts klein, flach und grau.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Lies entlang einer Zeile für den Recall: Von allen echten Dachsen wurden nur 60 % gefunden.",
+  "heard": "Lies entlang einer Zeile für den Recall. Von allen echten Dachsen wurden nur 60 Prozent gefunden.",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Lies entlang einer Spalte für die Precision: Von allem, was als Igel erkannt wurde, waren 45 % wirklich welche.",
+  "heard": "Lies entlang einer Spalte für die Precision. Von allem, was als Igel erkannt wurde, waren 45 % wirklich welche.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Hier ist die Falle. 90 % der Fotos sind leer.",
+  "heard": "Hier ist die Falle. 90 % der Fotos sind leer.",
+  "issues": []
+ },
+ {
+  "id": "s4.c9",
+  "script": "Ein nutzloses Modell, das immer „leer“ sagt, ist zu 90 % genau und findet nie ein einziges Tier.",
+  "heard": "Ein nutzloses Modell, das immer leer sagt, ist zu 90 % genau und findet nie ein einziges Tier.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Seine Konfusionsmatrix verrät es: eine volle Spalte, und null Recall für jedes Tier.",
+  "heard": "Seine Konfusionsmatrix verrät es. Eine volle Spalte und null Recall für jedes Tier.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Wenn also eine Klasse dominiert, schau dir die Matrix an, nicht nur die Genauigkeit.",
+  "heard": "Wenn also eine Klasse dominiert, schau dir die Matrix an, nicht nur die Genauigkeit.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Zeig bei seltenen Klassen jede Zeile in Prozent. Dann sind die Fehler bei einem seltenen Tier so leicht zu sehen wie bei einem häufigen.",
+  "heard": "zeigt bei seltenen Klassen jede Zeile in Prozent, dann sind die Fehler bei einem seltenen Tier so leicht zu sehen wie bei einem häufigen.",
+  "issues": [
+   "dropped \"zeig\"",
+   "added \"zeigt\""
+  ]
+ },
+ {
+  "id": "s7.c13",
+  "script": "Die Matrix zeigt dir, wo du verbessern kannst: hier mit mehr Nachtfotos von Dachsen und Igeln.",
+  "heard": "Die Matrix zeigt dir, wo du verbessern kannst. Hier mit mehr Nachtfotos von Dachsen und Igeln.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Und sie lässt dich Fehler nach ihren Kosten gewichten.",
+  "heard": "Und sie lässt sich Fehler nach ihren Kosten gewichten.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Kurz gesagt: Zeilen sind die Wahrheit, Spalten die Vorhersagen, die Diagonale ist richtig, und Genauigkeit kann ein nutzloses Modell verbergen.",
+  "heard": "Kurz gesagt, Zeilen sind die Wahrheit, Spalten die Vorhersagen, die Diagonale ist richtig und Genauigkeit kann ein nutzloses Modell verbergen.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert",
+  "issues": []
+ }
+]

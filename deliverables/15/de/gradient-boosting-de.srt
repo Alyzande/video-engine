@@ -1,0 +1,138 @@
+1
+00:00:00,267 --> 00:00:04,633
+Hier ist der tägliche Stromverbrauch
+eines Haushalts über 80 Tage,
+
+2
+00:00:04,633 --> 00:00:07,400
+aufgetragen gegen die Außentemperatur.
+
+3
+00:00:07,400 --> 00:00:12,433
+Können wir den Verbrauch von morgen
+aus der Wettervorhersage vorhersagen?
+
+4
+00:00:13,000 --> 00:00:18,333
+Gradient Boosting beginnt mit der
+einfachsten Schätzung: dem Mittelwert,
+
+5
+00:00:18,333 --> 00:00:20,933
+11,0 Kilowattstunden, jeden Tag.
+
+6
+00:00:20,933 --> 00:00:23,200
+Dann schaut es sich die Fehler an:
+
+7
+00:00:23,200 --> 00:00:27,367
+wie weit jeder Tag von dieser
+Schätzung entfernt ist.
+
+8
+00:00:28,133 --> 00:00:32,567
+Das nächste Modell ist ein kleiner
+Entscheidungsbaum, trainiert darauf,
+
+9
+00:00:32,567 --> 00:00:34,500
+diese Fehler vorherzusagen.
+
+10
+00:00:34,500 --> 00:00:35,700
+Er lernt zum Beispiel,
+
+11
+00:00:35,700 --> 00:00:39,700
+dass an kalten Tagen mehr als
+der Durchschnitt verbraucht wird.
+
+12
+00:00:40,467 --> 00:00:45,767
+Wir addieren einen kleinen Teil der
+Antwort dieses Baums zur Vorhersage.
+
+13
+00:00:45,767 --> 00:00:47,000
+Hier sind es 0,1.
+
+14
+00:00:47,000 --> 00:00:49,367
+Dieser Anteil heißt Lernrate.
+
+15
+00:00:49,367 --> 00:00:54,067
+Kleine Schritte sind sicherer: Kein
+einzelner Baum kann dominieren.
+
+16
+00:00:54,833 --> 00:00:56,100
+Dann wiederholen.
+
+17
+00:00:56,100 --> 00:01:02,300
+Jeder neue Baum lernt die verbleibenden
+Fehler, und die Kurve passt immer besser.
+
+18
+00:01:02,300 --> 00:01:09,467
+Nach 28 Bäumen sinkt der mittlere
+Fehler von 2,2 auf 0,7 Kilowattstunden.
+
+19
+00:01:10,433 --> 00:01:15,867
+Machst du zu lange weiter, passt es sich
+an das Rauschen an. Das ist Overfitting.
+
+20
+00:01:16,100 --> 00:01:20,000
+Also beobachten wir den Fehler auf
+Validierungsdaten und hören auf,
+
+21
+00:01:20,000 --> 00:01:22,033
+wenn er sich nicht mehr verbessert.
+
+22
+00:01:22,033 --> 00:01:24,300
+Das nennt man Early Stopping.
+
+23
+00:01:25,467 --> 00:01:30,067
+Ein Random Forest lässt seine Bäume
+unabhängig wachsen und mittelt sie.
+
+24
+00:01:30,067 --> 00:01:32,667
+Boosting lässt sie nacheinander wachsen,
+
+25
+00:01:32,667 --> 00:01:36,100
+und jeder korrigiert
+die Fehler des letzten.
+
+26
+00:01:37,067 --> 00:01:40,900
+Bibliotheken wie XGBoost und
+LightGBM machen es schnell,
+
+27
+00:01:40,900 --> 00:01:45,133
+und bei Tabellendaten ist
+es oft das stärkste Modell.
+
+28
+00:01:46,100 --> 00:01:51,767
+Kurz gesagt: Fang mit dem Mittelwert an,
+pass einen kleinen Baum an die Fehler an,
+
+29
+00:01:51,767 --> 00:01:57,367
+addiere ein bisschen davon, wiederhole,
+und hör auf, bevor es overfittet.
+
+30
+00:01:57,367 --> 00:02:00,900
+Folge mir für mehr Machine
+Learning, visualisiert.

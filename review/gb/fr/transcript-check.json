@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici la consommation d'électricité quotidienne d'un foyer sur 80 jours, en fonction de la température extérieure.",
+  "heard": "Voici la consommation d'électricité quotidienne d'un foyer sur 80 jours en fonction de la température extérieure.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Peut-on prédire la consommation de demain à partir de la météo ?",
+  "heard": "Peut-on prédire la consommation de demain à partir de la météo ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Le gradient boosting commence par la supposition la plus simple : la moyenne, 11,0 kilowattheures, chaque jour.",
+  "heard": "Le gradient boosting commence par la supposition la plus simple, la moyenne : 11,0 kilowattheures chaque jour.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Puis il regarde les erreurs : l'écart entre chaque jour et cette supposition.",
+  "heard": "Puis il regarde les erreurs, l'écart entre chaque jour et cette supposition.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Le modèle suivant est un petit arbre de décision, entraîné à prédire ces erreurs.",
+  "heard": "Le modèle suivant est un petit arbre de décision entraîné à prédire ces erreurs",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Il apprend, par exemple, que les jours froids consomment plus que la moyenne.",
+  "heard": "Il apprend par exemple que les jours froids consomment plus que la moyenne",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "On ajoute une petite part de la réponse de cet arbre à la prédiction. Ici, 0,1. Cette fraction s'appelle le taux d'apprentissage.",
+  "heard": "On ajoute une petite part de la réponse de cet arbre à la prédiction. Ici, 0,1. Cette fraction s'appelle le taux d'apprentissage.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Les petits pas sont plus sûrs : aucun arbre ne domine à lui seul.",
+  "heard": "Les petits pas sont plus sûrs. Aucun arbre ne domine à lui seul.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Puis on répète. Chaque nouvel arbre apprend les erreurs qui restent, et la courbe colle de mieux en mieux.",
+  "heard": "Puis on répète. Chaque nouvel arbre apprend les erreurs qui restent, et la courbe colle de mieux en mieux.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Après 28 arbres, l'erreur moyenne passe de 2,2 à 0,7 kilowattheure.",
+  "heard": "Après 28 arbres, l'erreur moyenne passe de 2,2 à 0,7 kWh.",
+  "issues": [
+   "dropped \"kilowattheure\"",
+   "added \"kwh\""
+  ]
+ },
+ {
+  "id": "s6.c11",
+  "script": "Si l'on continue trop longtemps, il se met à apprendre le bruit. C'est du surapprentissage.",
+  "heard": "Si l'on continue trop longtemps, il se met à apprendre le bruit. C'est du surapprentissage.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "On surveille donc l'erreur sur des données de validation, et on s'arrête quand elle ne s'améliore plus. C'est l'arrêt précoce.",
+  "heard": "On surveille donc l'erreur sur des données de validation et on s'arrête quand elle ne s'améliore plus. C'est l'arrêt précoce.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Une forêt aléatoire fait pousser ses arbres indépendamment et en fait la moyenne. Le boosting les fait pousser l'un après l'autre, chacun corrigeant les erreurs du précédent.",
+  "heard": "Une forêt aléatoire fait pousser ses arbres indépendamment et en fait la moyenne. Le boosting les fait pousser l'un après l'autre, chacun corrigeant les erreurs du précédent.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Des bibliothèques comme XGBoost et LightGBM le rendent rapide, et c'est souvent le modèle le plus performant sur des données tabulaires.",
+  "heard": "Des bibliothèques comme XGBoost et LightGBM le rendent rapide, et c'est souvent le modèle le plus performant sur des données tabulaires.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "En bref : commencez par la moyenne, ajustez un petit arbre aux erreurs, ajoutez-en un peu, répétez, et arrêtez-vous avant le surapprentissage.",
+  "heard": "En bref, commencez par la moyenne, ajustez un petit arbre aux erreurs, ajoutez-en un peu, répétez, et arrêtez-vous avant le surapprentissage.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

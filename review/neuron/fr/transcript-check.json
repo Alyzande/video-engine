@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Une horticultrice ouvre les aérations de la serre quand il fait trop chaud ou trop humide. Voici 120 heures de ses décisions.",
+  "heard": "Une horticultrice ouvre les aérations de la serre quand il fait trop chaud ou trop humide. Voici 120 h de ses décisions.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Un seul neurone artificiel peut-il apprendre quand ouvrir les aérations ?",
+  "heard": "Un seul neurone artificiel peut-il apprendre quand ouvrir les aérations ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Un neurone prend ses entrées, multiplie chacune par un poids, les additionne, puis ajoute un biais.",
+  "heard": "Un neurone prend ses entrées, multiplie chacune par un poids, les additionne, puis ajoute un biais.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Les poids disent combien chaque entrée compte. Le biais déplace le point où il s'active.",
+  "heard": "Les poids disent combien chaque entrée compte. Le biais déplace le point où il s'active.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "La somme passe ensuite par une fonction d'activation. La plus simple est une marche : en dessous de zéro, on garde les aérations fermées ; au-dessus de zéro, on les ouvre.",
+  "heard": "La somme passe ensuite par une fonction d'activation. La plus simple est une marche. En dessous de zéro, on garde les aérations fermées, au-dessus de zéro, on les ouvre.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "C'est un perceptron, l'une des premières idées de réseau de neurones, des années 1950.",
+  "heard": "C'est un perceptron, l'une des premières idées de réseaux de neurones des années 1950.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Sur un graphique, un neurone seul trace une droite. Ouvert d'un côté, fermé de l'autre.",
+  "heard": "Sur un graphique, un neurone seul trace une droite, ouvert d'un côté, fermé de l'autre.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Il apprend de ses erreurs. Chaque fois qu'il se trompe sur une heure, il ajuste un peu les poids, et la droite bouge.",
+  "heard": "Il apprend de ses erreurs. Chaque fois qu'il se trompe sur une heure, il ajuste un peu les poids, et la droite bouge.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Après 10 passes sur les données, il a raison pour 97 % des heures.",
+  "heard": "Après 10 passes sur les données, il a raison pour 97 % des heures.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Les réseaux modernes utilisent des fonctions d'activation plus douces. La sigmoïde donne une probabilité ; un neurone sigmoïde, c'est exactement la régression logistique.",
+  "heard": "Les réseaux modernes utilisent des fonctions d'activation plus douces. La sigmoïde donne une probabilité. Un neurone sigmoïde, c'est exactement la régression logistique.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "ReLU, qui garde les valeurs positives et met le reste à zéro, est la plus courante dans les réseaux d'aujourd'hui.",
+  "heard": "ReLU, qui garde les valeurs positives et met le reste à zéro, est la plus courante dans les réseaux d'aujourd'hui.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Mais un neurone ne peut tracer qu'une seule droite. Certains motifs demandent plus.",
+  "heard": "Mais un neurone ne peut tracer qu'une seule droite. Certains motifs demandent plus.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Reliez des neurones en couches, et les droites se combinent en courbes et en régions. C'est un réseau de neurones.",
+  "heard": "Reliez des neurones en couches, et les droites se combinent en courbes et en régions. C'est un réseau de neurones.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "En bref : pondérez les entrées, ajoutez un biais, passez le tout dans une fonction d'activation. Empilez des neurones en couches pour les problèmes plus durs.",
+  "heard": "En bref, pondérer les entrées, ajouter un biais, passer le tout dans une fonction d'activation, empiler des neurones en couches pour les problèmes plus durs.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé.",
+  "issues": []
+ }
+]

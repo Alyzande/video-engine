@@ -4,7 +4,7 @@ Each line: the Russian text, then the English it was translated from. Notes mark
 
 Address form: "вы". Gradient boosting is "градиентный бустинг", learning rate "скорость обучения", early stopping "ранняя остановка". kWh is written "кВт·ч".
 
-No references to other videos in this lesson. XGBoost and LightGBM are spoken "экс-джи-буст" and "лайт-джи-би-эм"; captions keep the Latin names.
+No references to other videos in this lesson. XGBoost and LightGBM are spoken "икс-джи-буст" and "лайт-джи-би-эм"; captions keep the Latin names.
 
 - **lesson.title**: Градиентный бустинг  
   _EN:_ Gradient boosting
@@ -185,7 +185,7 @@ demand, churn
 - **s8.highlight**: на практике  
   _EN:_ in practice
 - **s8.c14**: Библиотеки вроде XGBoost и LightGBM делают его быстрым, и на табличных данных это часто самая сильная модель.  
-  _Spoken:_ Библиотеки вроде экс-джи-буст и лайт-джи-би-эм делают его быстрым, и на табличных данных это часто самая сильная модель.  
+  _Spoken:_ Библиотеки вроде икс-джи-буст и лайт-джи-би-эм делают его быстрым, и на табличных данных это часто самая сильная модель.  
   _EN:_ Libraries like XGBoost and LightGBM make it fast, and it's often the strongest model for tables of data.
 - **s9.label**: Итоги  
   _EN:_ Recap

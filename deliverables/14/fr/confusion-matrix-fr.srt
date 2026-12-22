@@ -1,0 +1,138 @@
+1
+00:00:00,267 --> 00:00:06,167
+Les pièges photographiques d'une association
+de protection de la faune prennent des
+
+2
+00:00:06,167 --> 00:00:08,167
+milliers de photos par nuit.
+
+3
+00:00:08,167 --> 00:00:13,067
+Un modèle étiquette chacune :
+renard, blaireau, hérisson, ou vide.
+
+4
+00:00:13,067 --> 00:00:19,333
+Il est exact à 95 %. Ça semble très
+bien. Mais quelles erreurs fait-il ?
+
+5
+00:00:19,900 --> 00:00:24,333
+Une matrice de confusion range
+chaque prédiction dans une grille.
+
+6
+00:00:24,333 --> 00:00:29,600
+Chaque ligne est la vraie réponse,
+chaque colonne la prédiction du modèle.
+
+7
+00:00:29,600 --> 00:00:32,167
+Les bonnes réponses
+tombent sur la diagonale.
+
+8
+00:00:32,167 --> 00:00:35,700
+Tout ce qui est hors de la
+diagonale est une erreur.
+
+9
+00:00:36,467 --> 00:00:39,833
+On voit maintenant exactement
+quelles confusions ont lieu.
+
+10
+00:00:39,833 --> 00:00:43,767
+11 blaireaux ont été pris pour des
+hérissons : les deux sont petits,
+
+11
+00:00:43,767 --> 00:00:45,533
+bas et gris la nuit.
+
+12
+00:00:46,567 --> 00:00:52,033
+Lisez le long d'une ligne pour le
+rappel : de tous les vrais blaireaux,
+
+13
+00:00:52,033 --> 00:00:54,333
+seuls 60 % ont été trouvés.
+
+14
+00:00:54,333 --> 00:00:57,700
+Lisez le long d'une
+colonne pour la précision :
+
+15
+00:00:57,700 --> 00:01:02,800
+de tout ce qui a été appelé
+hérisson, 45 % en étaient vraiment.
+
+16
+00:01:03,767 --> 00:01:07,300
+Voici le piège. 90 %
+des photos sont vides.
+
+17
+00:01:07,300 --> 00:01:11,400
+Un modèle inutile qui dit toujours
+« vide » est exact à 90 %,
+
+18
+00:01:11,400 --> 00:01:14,367
+et ne trouve jamais un seul animal.
+
+19
+00:01:15,133 --> 00:01:18,700
+Sa matrice de confusion le
+trahit : une seule colonne pleine,
+
+20
+00:01:18,700 --> 00:01:21,033
+et un rappel nul pour chaque animal.
+
+21
+00:01:21,033 --> 00:01:26,633
+Donc, quand une classe domine, regardez
+la matrice, pas seulement l'exactitude.
+
+22
+00:01:27,600 --> 00:01:31,167
+Avec des classes rares, affichez
+chaque ligne en pourcentages.
+
+23
+00:01:31,167 --> 00:01:36,600
+Les erreurs sur un animal rare se voient
+alors aussi bien que sur un animal courant.
+
+24
+00:01:37,767 --> 00:01:40,367
+La matrice vous dit où progresser : ici,
+
+25
+00:01:40,367 --> 00:01:43,967
+plus de photos de nuit de
+blaireaux et de hérissons.
+
+26
+00:01:43,967 --> 00:01:47,933
+Et elle vous permet de peser
+les erreurs selon leur coût.
+
+27
+00:01:48,900 --> 00:01:53,433
+En bref : les lignes sont la vérité,
+les colonnes les prédictions,
+
+28
+00:01:53,433 --> 00:01:58,767
+la diagonale est juste, et l'exactitude
+peut cacher un modèle inutile.
+
+29
+00:01:58,767 --> 00:02:02,633
+Abonnez-vous pour plus de
+machine learning, visualisé.

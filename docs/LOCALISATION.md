@@ -13,7 +13,8 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
   - batch L2 = videos 5–7: made, awaiting review (22 December 2026; 34 voice requests for videos 3–7, before the request-format change);
   - batch L3 = videos 8–10 (logistic regression, feature scaling, overfitting and the bias–variance trade-off): made (9 videos, awaiting review); 16 voice requests.
   - batch L4 = videos 11–13 (k-nearest neighbours, random forests, cross-validation): made (9 videos, awaiting review); 20 voice requests.
-  - batch L5 = videos 14–16 (confusion matrix, gradient boosting, the neuron and activation functions): translated and visuals checked; narration in progress.
+  - batch L5 = videos 14–16 (confusion matrix, gradient boosting, the neuron and activation functions): made (9 videos, awaiting review); 18 voice requests.
+  - batch L6 = videos 17–19 (support vector machines, missing data, backpropagation): next.
 - **No references to other videos.** Where an English line points to another video ("…in another video"), the translation leaves that out.
 - **German address form: "du".** It fits LinkedIn.
 - **German voice:** Gemini TTS `de-de-tutor-8` (female, medium pitch, warm; the closest match to the English `en-gb-tutor-13`). Alternatives auditioned: `de-de-tutor-2`, `de-de-tutor-10`, `de-de-tutor-9`, `de-de-storyteller-1` (`out/audition/de-voices.mp3`).

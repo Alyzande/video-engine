@@ -1,0 +1,131 @@
+1
+00:00:00,267 --> 00:00:05,267
+Die Wildkameras eines Naturschutzvereins
+machen jede Nacht Tausende Fotos.
+
+2
+00:00:05,267 --> 00:00:09,867
+Ein Modell beschriftet jedes davon:
+Fuchs, Dachs, Igel oder leer.
+
+3
+00:00:09,867 --> 00:00:15,867
+Es ist zu 95 % genau. Klingt
+gut. Aber welche Fehler macht es?
+
+4
+00:00:16,433 --> 00:00:20,700
+Eine Konfusionsmatrix sortiert
+jede Vorhersage in ein Raster.
+
+5
+00:00:20,700 --> 00:00:26,067
+Jede Zeile ist die wahre Antwort, jede
+Spalte die Vorhersage des Modells.
+
+6
+00:00:26,067 --> 00:00:28,700
+Richtige Antworten
+landen auf der Diagonale.
+
+7
+00:00:28,700 --> 00:00:32,000
+Alles außerhalb der
+Diagonale ist ein Fehler.
+
+8
+00:00:32,767 --> 00:00:36,300
+Jetzt siehst du genau, welche
+Verwechslungen passieren.
+
+9
+00:00:36,300 --> 00:00:41,767
+11 Dachse wurden für Igel gehalten:
+Beide sind nachts klein, flach und grau.
+
+10
+00:00:42,800 --> 00:00:45,400
+Lies entlang einer Zeile für den Recall:
+
+11
+00:00:45,400 --> 00:00:48,900
+Von allen echten Dachsen
+wurden nur 60 % gefunden.
+
+12
+00:00:48,900 --> 00:00:54,400
+Lies entlang einer Spalte für die Precision:
+Von allem, was als Igel erkannt wurde,
+
+13
+00:00:54,400 --> 00:00:56,800
+waren 45 % wirklich welche.
+
+14
+00:00:57,767 --> 00:01:01,267
+Hier ist die Falle. 90 %
+der Fotos sind leer.
+
+15
+00:01:01,267 --> 00:01:04,133
+Ein nutzloses Modell,
+das immer „leer“ sagt,
+
+16
+00:01:04,133 --> 00:01:08,033
+ist zu 90 % genau und findet
+nie ein einziges Tier.
+
+17
+00:01:08,800 --> 00:01:14,700
+Seine Konfusionsmatrix verrät es: eine volle
+Spalte, und null Recall für jedes Tier.
+
+18
+00:01:14,700 --> 00:01:20,533
+Wenn also eine Klasse dominiert, schau dir
+die Matrix an, nicht nur die Genauigkeit.
+
+19
+00:01:21,500 --> 00:01:24,000
+Zeig bei seltenen Klassen
+jede Zeile in Prozent.
+
+20
+00:01:24,000 --> 00:01:28,000
+Dann sind die Fehler bei einem seltenen
+Tier so leicht zu sehen wie bei einem
+
+21
+00:01:28,000 --> 00:01:29,033
+häufigen.
+
+22
+00:01:30,200 --> 00:01:32,967
+Die Matrix zeigt dir,
+wo du verbessern kannst:
+
+23
+00:01:32,967 --> 00:01:36,000
+hier mit mehr Nachtfotos
+von Dachsen und Igeln.
+
+24
+00:01:36,000 --> 00:01:39,567
+Und sie lässt dich Fehler
+nach ihren Kosten gewichten.
+
+25
+00:01:40,533 --> 00:01:44,533
+Kurz gesagt: Zeilen sind die
+Wahrheit, Spalten die Vorhersagen,
+
+26
+00:01:44,533 --> 00:01:50,067
+die Diagonale ist richtig, und Genauigkeit
+kann ein nutzloses Modell verbergen.
+
+27
+00:01:50,067 --> 00:01:53,333
+Folge mir für mehr Machine
+Learning, visualisiert.

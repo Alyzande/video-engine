@@ -1,0 +1,98 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Les pièges photographiques d'une association de protection de la faune prennent des milliers de photos par nuit. Un modèle étiquette chacune : renard, blaireau, hérisson, ou vide.",
+  "heard": "Les pièges photographiques d'une association de protection de la faune prennent des milliers de photos par nuit. Un modèle étiquette chacune : renard, blaireau, hérisson ou vide.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Il est exact à 95 %. Ça semble très bien. Mais quelles erreurs fait-il ?",
+  "heard": "Il est exact à 95 %, ça semble très bien. Mais quelles erreurs fait-il ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Une matrice de confusion range chaque prédiction dans une grille. Chaque ligne est la vraie réponse, chaque colonne la prédiction du modèle.",
+  "heard": "Une matrice de confusion range chaque prédiction dans une grille. Chaque ligne est la vraie réponse. Chaque colonne, la prédiction du modèle.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Les bonnes réponses tombent sur la diagonale. Tout ce qui est hors de la diagonale est une erreur.",
+  "heard": "Les bonnes réponses tombent sur la diagonale. Tout ce qui est hors de la diagonale est une erreur.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "On voit maintenant exactement quelles confusions ont lieu. 11 blaireaux ont été pris pour des hérissons : les deux sont petits, bas et gris la nuit.",
+  "heard": "On voit maintenant exactement quelles confusions ont lieu. 11 blaireaux ont été pris pour des hérissons. Les deux sont petits, bas, et gris la nuit.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Lisez le long d'une ligne pour le rappel : de tous les vrais blaireaux, seuls 60 % ont été trouvés.",
+  "heard": "Lisez le long d'une ligne pour le rappel. De tous les vrais blaireaux, seuls 60 % ont été trouvés.",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Lisez le long d'une colonne pour la précision : de tout ce qui a été appelé hérisson, 45 % en étaient vraiment.",
+  "heard": "Lisez le long d'une colonne, pour la précision, de tout ce qui a été appelé hérisson, 45 % en étaient vraiment.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Voici le piège. 90 % des photos sont vides.",
+  "heard": "Voici le piège. Quatre-vingt-dix pour cent des photos sont vides.",
+  "issues": []
+ },
+ {
+  "id": "s4.c9",
+  "script": "Un modèle inutile qui dit toujours « vide » est exact à 90 %, et ne trouve jamais un seul animal.",
+  "heard": "Un modèle inutile qui dit toujours vide est exact à 90 % et ne trouve jamais un seul animal.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Sa matrice de confusion le trahit : une seule colonne pleine, et un rappel nul pour chaque animal.",
+  "heard": "Sa matrice de confusion le trahit : une seule colonne pleine et un rappel nul pour chaque animal.",
+  "issues": []
+ },
+ {
+  "id": "s5.c11",
+  "script": "Donc, quand une classe domine, regardez la matrice, pas seulement l'exactitude.",
+  "heard": "Donc quand une classe domine, regardez la matrice, pas seulement l'exactitude.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Avec des classes rares, affichez chaque ligne en pourcentages. Les erreurs sur un animal rare se voient alors aussi bien que sur un animal courant.",
+  "heard": "Avec des classes rares, affichez chaque ligne en pourcentage. Les erreurs sur un animal rare se voient alors aussi bien que sur un animal courant.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "La matrice vous dit où progresser : ici, plus de photos de nuit de blaireaux et de hérissons.",
+  "heard": "La matrice vous dit où progresser. Ici, plus de photos de nuit de blaireaux et de hérissons.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Et elle vous permet de peser les erreurs selon leur coût.",
+  "heard": "Et elle vous permet de peser les erreurs selon leur coût.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "En bref : les lignes sont la vérité, les colonnes les prédictions, la diagonale est juste, et l'exactitude peut cacher un modèle inutile.",
+  "heard": "En bref, les lignes sont la vérité, les colonnes, les prédictions, la diagonale est juste, et l'exactitude peut cacher un modèle inutile.",
+  "issues": []
+ },
+ {
+  "id": "s8.c16",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé.",
+  "issues": []
+ }
+]

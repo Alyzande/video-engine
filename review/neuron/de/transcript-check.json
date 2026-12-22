@@ -1,0 +1,92 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Eine Gärtnerin öffnet die Lüftung des Gewächshauses, wenn es zu warm oder zu feucht wird. Hier sind 120 Stunden ihrer Entscheidungen.",
+  "heard": "Eine Gärtnerin öffnet die Lüftung des Gewächshauses, wenn es zu warm oder zu feucht wird. Hier sind 120 Stunden ihrer Entscheidungen.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Kann ein einziges künstliches Neuron lernen, wann die Lüftung aufgeht?",
+  "heard": "Kann ein einziges künstliches Neuron lernen, wann die Lüftung aufgeht?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Ein Neuron nimmt seine Eingaben, multipliziert jede mit einem Gewicht, addiert sie und addiert einen Bias.",
+  "heard": "Ein Neuron nimmt seine Eingaben, multipliziert jede mit einem Gewicht, addiert sie und addiert einen Bias.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Die Gewichte sagen, wie wichtig jede Eingabe ist. Der Bias verschiebt den Punkt, an dem es anspringt.",
+  "heard": "Die Gewichte sagen, wie wichtig jede Eingabe ist. Der Bias verschiebt den Punkt, an dem es anspringt.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Die Summe geht dann durch eine Aktivierungsfunktion. Die einfachste ist eine Stufe: unter null bleibt die Lüftung zu, über null geht sie auf.",
+  "heard": "Die Summe geht dann durch eine Aktivierungsfunktion. Die einfachste ist eine Stufe. Unter null bleibt die Lüftung zu, über null geht sie auf.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Das ist ein Perzeptron, eine der ersten Ideen für neuronale Netze, aus den 1950er-Jahren.",
+  "heard": "Das ist ein Perzeptron, eine der ersten Ideen für neuronale Netze aus den 1950er Jahren.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "In einem Diagramm zieht ein einzelnes Neuron eine gerade Linie. Auf der einen Seite auf, auf der anderen zu.",
+  "heard": "In einem Diagramm zieht ein einzelnes Neuron eine gerade Linie. Auf der einen Seite auf, auf der anderen zu.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Es lernt aus Fehlern. Jedes Mal, wenn es eine Stunde falsch einschätzt, stupst es die Gewichte an, und die Linie verschiebt sich.",
+  "heard": "Es lernt aus Fehlern. Jedes Mal, wenn es eine Stunde falsch einschätzt, stupst es die Gewichte an und die Linie verschiebt sich.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Nach 10 Durchläufen durch die Daten liegt es bei 97 % der Stunden richtig.",
+  "heard": "Nach 10 Durchläufen durch die Daten liegt es bei 97 % der Stunden richtig.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Moderne Netze nutzen weichere Aktivierungsfunktionen. Die Sigmoidfunktion liefert eine Wahrscheinlichkeit; ein Sigmoid-Neuron ist genau die logistische Regression.",
+  "heard": "Moderne Netze nutzen weichere Aktivierungsfunktionen. Die Sigmoid-Funktion liefert eine Wahrscheinlichkeit. Ein Sigmoid-Neuron ist genau die logistische Regression.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "ReLU, die positive Werte behält und den Rest auf null setzt, ist in heutigen Netzen am häufigsten.",
+  "heard": "ReLU, die positive Werte behält und den Rest auf Null setzt, ist in heutigen Netzen am häufigsten.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Aber ein Neuron kann nur eine gerade Linie ziehen. Manche Muster brauchen mehr.",
+  "heard": "Aber ein Neuron kann nur eine gerade Linie ziehen. Manche Muster brauchen mehr.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Verbinde Neuronen in Schichten, und die Linien setzen sich zu Kurven und Bereichen zusammen. Das ist ein neuronales Netz.",
+  "heard": "Verbinde Neuronen in Schichten und die Linien setzen sich zu Kurven und Bereichen zusammen. Das ist ein neuronales Netz.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Kurz gesagt: Gewichte die Eingaben, addiere einen Bias und schick das Ganze durch eine Aktivierungsfunktion. Staple Neuronen in Schichten für schwierigere Probleme.",
+  "heard": "Kurz gesagt, gewichte die Eingaben, addiere einen Bias und schick das Ganze durch eine Aktivierungsfunktion. Staple Neuronen in Schichten für schwierigere Probleme.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

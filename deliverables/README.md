@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–13 made (1f/g/r to 13f/g/r, awaiting review); next: videos 14–16. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–16 made (1f/g/r to 16f/g/r, awaiting review); next: videos 17–19. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -27,9 +27,9 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 11 | k-nearest neighbours | 🟡 [11/en](11/en) (awaiting review) | 🟡 [11/fr](11/fr) (awaiting review) | 🟡 [11/de](11/de) (awaiting review) | 🟡 [11/ru](11/ru) (awaiting review) |
 | 12 | Random forests | 🟡 [12/en](12/en) (awaiting review) | 🟡 [12/fr](12/fr) (awaiting review) | 🟡 [12/de](12/de) (awaiting review) | 🟡 [12/ru](12/ru) (awaiting review) |
 | 13 | Cross-validation | 🟡 [13/en](13/en) (awaiting review) | 🟡 [13/fr](13/fr) (awaiting review) | 🟡 [13/de](13/de) (awaiting review) | 🟡 [13/ru](13/ru) (awaiting review) |
-| 14 | Confusion matrix | 🟡 [14/en](14/en) (awaiting review) | | | |
-| 15 | Gradient boosting | 🟡 [15/en](15/en) (awaiting review) | | | |
-| 16 | The neuron and activation functions | 🟡 [16/en](16/en) (awaiting review) | | | |
+| 14 | Confusion matrix | 🟡 [14/en](14/en) (awaiting review) | 🟡 [14/fr](14/fr) (awaiting review) | 🟡 [14/de](14/de) (awaiting review) | 🟡 [14/ru](14/ru) (awaiting review) |
+| 15 | Gradient boosting | 🟡 [15/en](15/en) (awaiting review) | 🟡 [15/fr](15/fr) (awaiting review) | 🟡 [15/de](15/de) (awaiting review) | 🟡 [15/ru](15/ru) (awaiting review) |
+| 16 | The neuron and activation functions | 🟡 [16/en](16/en) (awaiting review) | 🟡 [16/fr](16/fr) (awaiting review) | 🟡 [16/de](16/de) (awaiting review) | 🟡 [16/ru](16/ru) (awaiting review) |
 | 17 | Support vector machines | 🟡 [17/en](17/en) (awaiting review) | | | |
 | 18 | Missing data | 🟡 [18/en](18/en) (awaiting review) | | | |
 | 19 | Backpropagation | 🟡 [19/en](19/en) (awaiting review) | | | |

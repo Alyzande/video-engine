@@ -1,0 +1,149 @@
+1
+00:00:00,267 --> 00:00:03,600
+Eine Gärtnerin öffnet die
+Lüftung des Gewächshauses,
+
+2
+00:00:03,600 --> 00:00:05,900
+wenn es zu warm oder zu feucht wird.
+
+3
+00:00:05,900 --> 00:00:08,900
+Hier sind 120 Stunden
+ihrer Entscheidungen.
+
+4
+00:00:08,900 --> 00:00:14,333
+Kann ein einziges künstliches Neuron
+lernen, wann die Lüftung aufgeht?
+
+5
+00:00:14,900 --> 00:00:19,467
+Ein Neuron nimmt seine Eingaben,
+multipliziert jede mit einem Gewicht,
+
+6
+00:00:19,467 --> 00:00:21,967
+addiert sie und addiert einen Bias.
+
+7
+00:00:21,967 --> 00:00:25,300
+Die Gewichte sagen, wie
+wichtig jede Eingabe ist.
+
+8
+00:00:25,300 --> 00:00:29,400
+Der Bias verschiebt den
+Punkt, an dem es anspringt.
+
+9
+00:00:30,167 --> 00:00:33,433
+Die Summe geht dann durch
+eine Aktivierungsfunktion.
+
+10
+00:00:33,433 --> 00:00:37,467
+Die einfachste ist eine Stufe:
+unter null bleibt die Lüftung zu,
+
+11
+00:00:37,467 --> 00:00:39,533
+über null geht sie auf.
+
+12
+00:00:39,567 --> 00:00:44,467
+Das ist ein Perzeptron, eine der
+ersten Ideen für neuronale Netze,
+
+13
+00:00:44,467 --> 00:00:46,700
+aus den 1950er-Jahren.
+
+14
+00:00:47,467 --> 00:00:51,633
+In einem Diagramm zieht ein
+einzelnes Neuron eine gerade Linie.
+
+15
+00:00:51,633 --> 00:00:55,133
+Auf der einen Seite
+auf, auf der anderen zu.
+
+16
+00:00:56,100 --> 00:00:57,400
+Es lernt aus Fehlern.
+
+17
+00:00:57,400 --> 00:01:02,033
+Jedes Mal, wenn es eine Stunde falsch
+einschätzt, stupst es die Gewichte an,
+
+18
+00:01:02,033 --> 00:01:04,100
+und die Linie verschiebt sich.
+
+19
+00:01:04,100 --> 00:01:09,300
+Nach 10 Durchläufen durch die Daten
+liegt es bei 97 % der Stunden richtig.
+
+20
+00:01:10,667 --> 00:01:14,133
+Moderne Netze nutzen weichere
+Aktivierungsfunktionen.
+
+21
+00:01:14,133 --> 00:01:17,533
+Die Sigmoidfunktion liefert
+eine Wahrscheinlichkeit;
+
+22
+00:01:17,533 --> 00:01:21,433
+ein Sigmoid-Neuron ist genau
+die logistische Regression.
+
+23
+00:01:21,433 --> 00:01:24,933
+ReLU, die positive Werte behält
+und den Rest auf null setzt,
+
+24
+00:01:24,933 --> 00:01:27,700
+ist in heutigen Netzen am häufigsten.
+
+25
+00:01:28,667 --> 00:01:34,833
+Aber ein Neuron kann nur eine gerade
+Linie ziehen. Manche Muster brauchen mehr.
+
+26
+00:01:34,833 --> 00:01:36,600
+Verbinde Neuronen in Schichten,
+
+27
+00:01:36,600 --> 00:01:40,033
+und die Linien setzen sich zu
+Kurven und Bereichen zusammen.
+
+28
+00:01:40,033 --> 00:01:42,267
+Das ist ein neuronales Netz.
+
+29
+00:01:43,433 --> 00:01:45,700
+Kurz gesagt: Gewichte die Eingaben,
+
+30
+00:01:45,700 --> 00:01:50,367
+addiere einen Bias und schick das
+Ganze durch eine Aktivierungsfunktion.
+
+31
+00:01:50,367 --> 00:01:54,433
+Staple Neuronen in Schichten
+für schwierigere Probleme.
+
+32
+00:01:54,433 --> 00:01:58,000
+Folge mir für mehr Machine
+Learning, visualisiert.

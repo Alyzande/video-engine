@@ -1,0 +1,133 @@
+1
+00:00:00,267 --> 00:00:04,833
+Voici la consommation d'électricité
+quotidienne d'un foyer sur 80 jours,
+
+2
+00:00:04,833 --> 00:00:07,667
+en fonction de la température extérieure.
+
+3
+00:00:07,667 --> 00:00:11,800
+Peut-on prédire la consommation
+de demain à partir de la météo ?
+
+4
+00:00:12,367 --> 00:00:17,533
+Le gradient boosting commence par la
+supposition la plus simple : la moyenne,
+
+5
+00:00:17,533 --> 00:00:19,967
+11,0 kilowattheures, chaque jour.
+
+6
+00:00:19,967 --> 00:00:25,167
+Puis il regarde les erreurs : l'écart
+entre chaque jour et cette supposition.
+
+7
+00:00:25,933 --> 00:00:31,633
+Le modèle suivant est un petit arbre de
+décision, entraîné à prédire ces erreurs.
+
+8
+00:00:31,633 --> 00:00:35,567
+Il apprend, par exemple, que les jours
+froids consomment plus que la moyenne.
+
+9
+00:00:36,333 --> 00:00:41,633
+On ajoute une petite part de la réponse
+de cet arbre à la prédiction. Ici, 0,1.
+
+10
+00:00:41,633 --> 00:00:45,133
+Cette fraction s'appelle
+le taux d'apprentissage.
+
+11
+00:00:45,133 --> 00:00:49,767
+Les petits pas sont plus sûrs :
+aucun arbre ne domine à lui seul.
+
+12
+00:00:50,533 --> 00:00:51,367
+Puis on répète.
+
+13
+00:00:51,367 --> 00:00:54,300
+Chaque nouvel arbre apprend
+les erreurs qui restent,
+
+14
+00:00:54,300 --> 00:00:56,633
+et la courbe colle de mieux en mieux.
+
+15
+00:00:56,633 --> 00:01:03,667
+Après 28 arbres, l'erreur moyenne
+passe de 2,2 à 0,7 kilowattheure.
+
+16
+00:01:04,633 --> 00:01:08,167
+Si l'on continue trop longtemps,
+il se met à apprendre le bruit.
+
+17
+00:01:08,167 --> 00:01:10,200
+C'est du surapprentissage.
+
+18
+00:01:10,433 --> 00:01:13,367
+On surveille donc l'erreur
+sur des données de validation,
+
+19
+00:01:13,367 --> 00:01:15,667
+et on s'arrête quand
+elle ne s'améliore plus.
+
+20
+00:01:15,667 --> 00:01:17,400
+C'est l'arrêt précoce.
+
+21
+00:01:18,567 --> 00:01:22,667
+Une forêt aléatoire fait pousser ses arbres
+indépendamment et en fait la moyenne.
+
+22
+00:01:22,667 --> 00:01:25,100
+Le boosting les fait
+pousser l'un après l'autre,
+
+23
+00:01:25,100 --> 00:01:27,900
+chacun corrigeant les
+erreurs du précédent.
+
+24
+00:01:28,867 --> 00:01:32,467
+Des bibliothèques comme XGBoost
+et LightGBM le rendent rapide,
+
+25
+00:01:32,467 --> 00:01:37,300
+et c'est souvent le modèle le plus
+performant sur des données tabulaires.
+
+26
+00:01:38,267 --> 00:01:42,467
+En bref : commencez par la moyenne,
+ajustez un petit arbre aux erreurs,
+
+27
+00:01:42,467 --> 00:01:47,133
+ajoutez-en un peu, répétez, et
+arrêtez-vous avant le surapprentissage.
+
+28
+00:01:47,133 --> 00:01:50,367
+Abonnez-vous pour plus de
+machine learning, visualisé.
