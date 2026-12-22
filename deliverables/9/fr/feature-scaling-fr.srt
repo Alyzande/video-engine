@@ -1,0 +1,119 @@
+1
+00:00:00,267 --> 00:00:04,467
+Voici 40 voitures d'occasion,
+selon leur kilométrage et leur âge.
+
+2
+00:00:04,467 --> 00:00:08,833
+Quelle voiture ressemble le
+plus à celle-ci : A, ou B ?
+
+3
+00:00:09,400 --> 00:00:12,633
+Beaucoup de modèles mesurent la
+ressemblance par une distance.
+
+4
+00:00:12,633 --> 00:00:17,300
+Mais en unités brutes, mille kilomètres
+comptent mille fois plus qu'une année d'âge.
+
+5
+00:00:17,300 --> 00:00:22,733
+Le kilométrage décide donc
+de tout, et l'âge est ignoré.
+
+6
+00:00:23,300 --> 00:00:27,867
+La standardisation corrige cela :
+retirez la moyenne de chaque colonne,
+
+7
+00:00:27,867 --> 00:00:30,167
+puis divisez par son écart-type.
+
+8
+00:00:30,167 --> 00:00:34,867
+Désormais, une unité veut dire un
+écart-type, dans chaque colonne.
+
+9
+00:00:35,433 --> 00:00:39,833
+Et la voiture la plus proche change,
+parce que l'âge compte enfin.
+
+10
+00:00:41,000 --> 00:00:43,667
+La mise à l'échelle aide
+aussi l'entraînement.
+
+11
+00:00:43,667 --> 00:00:48,133
+Sans elle, la descente de gradient
+zigzague au fond d'une vallée étroite.
+
+12
+00:00:48,133 --> 00:00:50,700
+Avec elle, la vallée est bien plus ronde,
+
+13
+00:00:50,700 --> 00:00:54,433
+et le minimum est atteint
+en 5 pas au lieu de 224.
+
+14
+00:00:55,400 --> 00:01:00,500
+Autre option, la normalisation min-max
+ramène chaque colonne entre zéro et un.
+
+15
+00:01:00,500 --> 00:01:04,533
+Mais une seule valeur extrême,
+comme un taxi à 500 000 kilomètres,
+
+16
+00:01:04,533 --> 00:01:06,433
+écrase tout le reste.
+
+17
+00:01:07,400 --> 00:01:11,933
+Les modèles fondés sur des distances ou
+des gradients en ont besoin : K-means,
+
+18
+00:01:11,933 --> 00:01:15,333
+plus proches voisins, ACP
+et réseaux de neurones.
+
+19
+00:01:15,333 --> 00:01:17,033
+Les modèles à base d'arbres, non.
+
+20
+00:01:17,033 --> 00:01:20,600
+Une coupure fonctionne pareil
+dans n'importe quelle unité.
+
+21
+00:01:21,367 --> 00:01:24,867
+Et ajustez le scaler sur les
+données d'entraînement seulement,
+
+22
+00:01:24,867 --> 00:01:27,800
+sinon le jeu de test fuit dans le modèle.
+
+23
+00:01:28,967 --> 00:01:32,867
+En résumé : standardisez pour les
+modèles à distances et à gradient,
+
+24
+00:01:32,867 --> 00:01:37,633
+méfiez-vous des valeurs extrêmes, et
+ajustez sur l'entraînement seulement.
+
+25
+00:01:37,633 --> 00:01:41,100
+Abonnez-vous pour plus de
+machine learning, visualisé.

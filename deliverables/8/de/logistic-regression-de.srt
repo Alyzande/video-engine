@@ -1,0 +1,128 @@
+1
+00:00:00,267 --> 00:00:04,267
+Hier sind 100 Torschüsse,
+und ob jeder davon reinging.
+
+2
+00:00:04,267 --> 00:00:09,000
+Können wir die Chance vorhersagen, dass
+ein Schuss ein Tor wird, je nachdem,
+
+3
+00:00:09,000 --> 00:00:11,367
+aus welcher Entfernung er kam?
+
+4
+00:00:11,933 --> 00:00:13,933
+Eine Gerade funktioniert nicht.
+
+5
+00:00:13,933 --> 00:00:19,967
+Aus großer Entfernung sagt sie eine Chance
+unter null vorher, und das ist unmöglich.
+
+6
+00:00:20,933 --> 00:00:25,467
+Die logistische Regression biegt die
+Gerade zu einer S-förmigen Kurve,
+
+7
+00:00:25,467 --> 00:00:28,267
+die immer zwischen null und eins bleibt.
+
+8
+00:00:28,267 --> 00:00:31,700
+Diese Kurve heißt Sigmoidfunktion.
+
+9
+00:00:32,267 --> 00:00:38,533
+Lies sie so: Ein Schuss aus 8 Metern
+wird in etwa 65 % der Fälle ein Tor.
+
+10
+00:00:39,500 --> 00:00:42,167
+Beim Training wird die Kurve so angepasst,
+
+11
+00:00:42,167 --> 00:00:46,233
+dass Treffer hohe Chancen
+bekommen und Fehlschüsse niedrige.
+
+12
+00:00:46,233 --> 00:00:50,233
+Selbstsichere falsche Antworten
+werden am härtesten bestraft.
+
+13
+00:00:50,233 --> 00:00:52,667
+Diese Strafe heißt Log Loss.
+
+14
+00:00:53,633 --> 00:00:58,300
+Innen ist es immer noch eine Gerade,
+eine gewichtete Summe der Merkmale.
+
+15
+00:00:58,300 --> 00:01:02,233
+Die Sigmoidfunktion macht
+daraus eine Wahrscheinlichkeit.
+
+16
+00:01:02,233 --> 00:01:08,400
+Jeder zusätzliche Meter multipliziert
+die Odds für ein Tor mit 0,83.
+
+17
+00:01:09,167 --> 00:01:13,233
+Für eine Ja-Nein-Entscheidung
+wählst du einen Schwellenwert.
+
+18
+00:01:13,233 --> 00:01:18,333
+Bei fünfzig Prozent gelten Schüsse
+aus weniger als 11,2 Metern als Tore.
+
+19
+00:01:18,333 --> 00:01:22,367
+Wähle den Schwellenwert nach
+den Kosten jedes Fehlers.
+
+20
+00:01:22,933 --> 00:01:26,067
+Mit zwei Merkmalen, etwa
+Entfernung und Winkel,
+
+21
+00:01:26,067 --> 00:01:30,300
+wird die Grenze zwischen Toren
+und Fehlschüssen eine Gerade.
+
+22
+00:01:30,300 --> 00:01:35,467
+Darum nennt man die logistische
+Regression einen linearen Klassifikator.
+
+23
+00:01:36,233 --> 00:01:39,267
+Das ist die Idee hinter
+Expected Goals im Fußball,
+
+24
+00:01:39,267 --> 00:01:44,867
+und Banken bewerten damit Kreditanträge,
+weil die Gewichte leicht zu erklären sind.
+
+25
+00:01:46,033 --> 00:01:52,100
+Kurz gesagt: innen eine Gerade, außen eine
+Sigmoidfunktion, trainiert mit Log Loss,
+
+26
+00:01:52,100 --> 00:01:55,800
+und ein Schwellenwert
+für die Entscheidung.
+
+27
+00:01:55,800 --> 00:01:59,333
+Folge mir für mehr Machine
+Learning, visualisiert.

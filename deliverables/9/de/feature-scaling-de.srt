@@ -1,0 +1,113 @@
+1
+00:00:00,267 --> 00:00:05,067
+Hier sind 40 Gebrauchtwagen,
+nach Kilometerstand und Alter.
+
+2
+00:00:05,067 --> 00:00:10,567
+Welches Auto ist diesem
+am ähnlichsten: A oder B?
+
+3
+00:00:11,133 --> 00:00:15,233
+Viele Modelle messen
+Ähnlichkeit als Abstand.
+
+4
+00:00:15,233 --> 00:00:20,733
+Aber in rohen Einheiten zählen tausend
+Kilometer tausendmal so viel wie ein Jahr
+
+5
+00:00:20,733 --> 00:00:21,367
+Alter.
+
+6
+00:00:21,367 --> 00:00:26,333
+Also entscheidet der Kilometerstand
+alles, und das Alter wird ignoriert.
+
+7
+00:00:26,900 --> 00:00:28,667
+Standardisieren behebt das:
+
+8
+00:00:28,667 --> 00:00:34,267
+Zieh von jeder Spalte ihren Mittelwert ab
+und teile durch ihre Standardabweichung.
+
+9
+00:00:34,267 --> 00:00:39,600
+Jetzt bedeutet eine Einheit eine
+Standardabweichung, in jeder Spalte.
+
+10
+00:00:40,167 --> 00:00:45,000
+Und das nächste Auto ändert sich,
+weil das Alter endlich zählt.
+
+11
+00:00:46,167 --> 00:00:48,467
+Skalierung hilft auch beim Training.
+
+12
+00:00:48,467 --> 00:00:53,267
+Unskaliert läuft der Gradientenabstieg
+im Zickzack durch ein enges Tal.
+
+13
+00:00:53,267 --> 00:00:59,433
+Skaliert ist das Tal viel runder, und er
+ist in 5 Schritten am Ziel statt in 224.
+
+14
+00:01:00,400 --> 00:01:03,833
+Eine andere Möglichkeit,
+die Min-Max-Skalierung,
+
+15
+00:01:03,833 --> 00:01:07,067
+drückt jede Spalte zwischen null und eins.
+
+16
+00:01:07,067 --> 00:01:11,467
+Aber ein einziger Extremwert, etwa
+ein Taxi mit 500.000 Kilometern,
+
+17
+00:01:11,467 --> 00:01:14,100
+quetscht alles andere zusammen.
+
+18
+00:01:15,067 --> 00:01:21,267
+Modelle, die auf Abständen oder Gradienten
+beruhen, brauchen Skalierung: K-Means,
+
+19
+00:01:21,267 --> 00:01:25,000
+nächste Nachbarn, PCA und neuronale Netze.
+
+20
+00:01:25,000 --> 00:01:30,600
+Baumbasierte Modelle nicht. Ein Split
+funktioniert in jeder Einheit gleich.
+
+21
+00:01:31,367 --> 00:01:37,567
+Und pass den Scaler nur auf den Trainingsdaten
+an, sonst sickert das Testset durch.
+
+22
+00:01:38,733 --> 00:01:43,167
+Kurz gesagt: Standardisiere für
+Abstands- und Gradientenmodelle,
+
+23
+00:01:43,167 --> 00:01:47,700
+achte auf Extremwerte und passe
+nur auf Trainingsdaten an.
+
+24
+00:01:47,700 --> 00:01:51,100
+Folge mir für mehr Machine
+Learning, visualisiert.

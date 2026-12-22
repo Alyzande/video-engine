@@ -5,5 +5,8 @@
  "style": "calm, warm teacher",
  "warnings": [],
  "gainDb": 1.8,
- "totalSpeechSec": 90.3
+ "totalSpeechSec": 90.3,
+ "repaired": [
+  "s9.c16"
+ ]
 }
