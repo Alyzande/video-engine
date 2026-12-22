@@ -110,3 +110,17 @@ NOTES.update({
         "de": {"s7.c13": '"For data over time: never shuffle. Train on the past and test on the future, or information seeps through."', "dp.lo": "σ (standard deviation) in place of SD."},
         "ru": {"s7.c13": '"For data over time, never shuffle. Train on the past and test on the future, or there will be leakage."', "dp.lo": "σ (standard deviation) in place of SD."}},
 })
+HEAD.update({
+ "cm": {"fr": ['Address form: "vous". Recall is "rappel", precision "précision", accuracy "exactitude". The animals (fox, badger, hedgehog) all live in France, so the camera-trap story stays.', NOREF4 + ' s7.c14 drops "as we did in precision and recall".'],
+        "de": ['Address form: "du". "Recall" and "Precision" stay in English (usual in German ML); accuracy is "Genauigkeit". Camera traps are "Wildkameras".', NOREF4 + ' s7.c14 drops "as we did in precision and recall".'],
+        "ru": ['Address form: "вы". The confusion matrix is "матрица ошибок" (the usual Russian term). Recall is "полнота", precision "точность", accuracy "доля верных ответов". The truth axis reads "ИСТИНА".', NOREF4 + ' s7.c14 drops "as we did in precision and recall".']},
+ "gb": {"fr": ['Address form: "vous". "Gradient boosting" stays in English (usual in French ML); learning rate is "taux d\'apprentissage", early stopping "arrêt précoce". Already metric (kWh, °C): nothing to convert.', 'No references to other videos in this lesson. The learning rate in the equation is shown as 0,1.'],
+        "de": ['Address form: "du". "Gradient Boosting", "Overfitting" and "Early Stopping" stay in English (usual in German ML); learning rate is "Lernrate". Already metric (kWh, °C).', 'No references to other videos in this lesson. The learning rate in the equation is shown as 0,1.'],
+        "ru": ['Address form: "вы". Gradient boosting is "градиентный бустинг", learning rate "скорость обучения", early stopping "ранняя остановка". kWh is written "кВт·ч".', 'No references to other videos in this lesson. XGBoost and LightGBM are spoken "экс-джи-буст" and "лайт-джи-би-эм"; captions keep the Latin names.']},
+ "neuron": {"fr": ['Address form: "vous". The grower is a woman ("une horticultrice"), as French needs a gender; the English leaves it open. Step activation is "marche", bias "biais". The equation shows 0,35 and 51,5.', 'No references to other videos in this lesson.'],
+            "de": ['Address form: "du". The grower is "eine Gärtnerin" (German needs a gender). Perceptron is "Perzeptron", step "Stufe"; "Bias" and "ReLU" stay in English. The equation shows 0,35 and 51,5.', 'No references to other videos in this lesson.'],
+            "ru": ['Address form: "вы". The grower is "тепличница" (Russian needs a gender); the vents are "форточки". Bias is "смещение", perceptron "перцептрон". ReLU is spoken "рэлу"; captions keep "ReLU".', 'No references to other videos in this lesson.']},
+})
+NOTES.update({
+ "cm": {"fr": {"s7.c14": '"And it lets you weigh mistakes by their cost."'}, "de": {"s7.c14": '"And it lets you weigh mistakes by their cost."'}, "ru": {"s7.c14": '"And it lets you weigh mistakes by their cost."'}},
+})

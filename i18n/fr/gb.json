@@ -1,0 +1,187 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Gradient boosting",
+ "lesson.titleHighlight": "boosting",
+ "category": "Apprentissage supervisé",
+ "thumb.title": "Chaque arbre corrige les erreurs du précédent",
+ "thumb.highlight": "erreurs",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Décrire le boosting comme une suite de petits arbres, chacun ajusté aux erreurs laissées par les précédents.",
+ "obj.2": "Expliquer le taux d'apprentissage et pourquoi de petits pas aident.",
+ "obj.3": "Utiliser l'erreur de validation et l'arrêt précoce pour choisir le nombre d'arbres.",
+ "stage.hook": "La question",
+ "stage.definition": "Commencer simple",
+ "stage.principle": "Un arbre pour les erreurs",
+ "stage.mechanism": "Ajouter un peu",
+ "stage.limitations": "Quand s'arrêter",
+ "stage.application": "Boosting ou forêt",
+ "stage.configuration": "En pratique",
+ "stage.summary": "Récapitulatif",
+ "axis.temp": "TEMPÉRATURE EXTÉRIEURE (°C)",
+ "axis.kwh": "kWh / JOUR",
+ "axis.errors": "ERREURS",
+ "axis.tree": "ARBRE SUIVANT",
+ "axis.ghost": "ARBRE ENTIER AJOUTÉ",
+ "axis.trees": "NOMBRE D'ARBRES",
+ "axis.err": "ERREUR MOYENNE (kWh)",
+ "hud.days": "JOURS",
+ "hud.average": "MOYENNE kWh",
+ "hud.trainErr": "ERREUR MOY. kWh",
+ "hud.lr": "TAUX D'APPR.",
+ "hud.trees": "ARBRES",
+ "hud.best": "ARBRES OPTIMAUX",
+ "eq.new": "nouvelle prédiction",
+ "eq.old": "ancienne",
+ "eq.tree": "arbre",
+ "eq.lr": "0,1",
+ "line.train": "Jours d'entraînement",
+ "line.val": "Nouveaux jours (validation)",
+ "line.best": "Arrêter ici",
+ "ens.forest": "FORÊT ALÉATOIRE",
+ "ens.forestNote": "Arbres indépendants, côte à côte",
+ "ens.boost": "GRADIENT BOOSTING",
+ "ens.boostNote": "Petits arbres en chaîne",
+ "ens.average": "MOYENNE",
+ "ens.plus": "corrige",
+ "card.tools.title": "Bibliothèques connues",
+ "card.tools.tag": "OUTILS",
+ "card.tools.body": "XGBoost\nLightGBM\nCatBoost",
+ "card.use.title": "Là où il brille",
+ "card.use.tag": "DONNÉES TABULAIRES",
+ "card.use.body": "Prix, risque,\ndemande, attrition",
+ "s1.label": "La question",
+ "s1.title": "Gradient boosting",
+ "s1.highlight": "boosting",
+ "s1.c1": {
+  "say": "Voici la consommation d'électricité quotidienne d'un foyer sur {n} jours, en fonction de la température extérieure.",
+  "emphasis": [
+   "électricité"
+  ]
+ },
+ "s1.c2": {
+  "say": "Peut-on prédire la consommation de demain à partir de la météo ?",
+  "emphasis": [
+   "prédire"
+  ]
+ },
+ "s2.label": "Commencer simple",
+ "s2.title": "Commencer par la moyenne",
+ "s2.highlight": "moyenne",
+ "s2.c3": {
+  "say": "Le gradient boosting commence par la supposition la plus simple : la moyenne, {mean} kilowattheures, chaque jour.",
+  "emphasis": [
+   "la moyenne"
+  ]
+ },
+ "s2.c4": {
+  "say": "Puis il regarde les erreurs : l'écart entre chaque jour et cette supposition.",
+  "emphasis": [
+   "erreurs"
+  ]
+ },
+ "s3.label": "Un arbre pour les erreurs",
+ "s3.title": "Ajuster un arbre aux erreurs",
+ "s3.highlight": "erreurs",
+ "s3.c5": {
+  "say": "Le modèle suivant est un petit arbre de décision, entraîné à prédire ces erreurs.",
+  "emphasis": [
+   "erreurs"
+  ]
+ },
+ "s3.c6": {
+  "say": "Il apprend, par exemple, que les jours froids consomment plus que la moyenne.",
+  "emphasis": [
+   "froids"
+  ]
+ },
+ "s4.label": "Ajouter un peu",
+ "s4.title": "En ajouter un peu",
+ "s4.highlight": "un peu",
+ "s4.c7": {
+  "say": "On ajoute une petite part de la réponse de cet arbre à la prédiction. Ici, {learningRate}. Cette fraction s'appelle le taux d'apprentissage.",
+  "emphasis": [
+   "taux d'apprentissage"
+  ]
+ },
+ "s4.c8": {
+  "say": "Les petits pas sont plus sûrs : aucun arbre ne domine à lui seul.",
+  "emphasis": [
+   "plus sûrs"
+  ]
+ },
+ "s5.label": "Répéter",
+ "s5.title": "Puis répéter",
+ "s5.highlight": "répéter",
+ "s5.c9": {
+  "say": "Puis on répète. Chaque nouvel arbre apprend les erreurs qui restent, et la courbe colle de mieux en mieux.",
+  "emphasis": [
+   "les erreurs qui restent"
+  ]
+ },
+ "s5.c10": {
+  "say": "Après {nTrees} arbres, l'erreur moyenne passe de {errStart} à {errEnd} kilowattheure.",
+  "emphasis": [
+   "{errEnd}"
+  ]
+ },
+ "s6.label": "Quand s'arrêter",
+ "s6.title": "Savoir s'arrêter",
+ "s6.highlight": "s'arrêter",
+ "s6.c11": {
+  "say": "Si l'on continue trop longtemps, il se met à apprendre le bruit. C'est du surapprentissage.",
+  "emphasis": [
+   "surapprentissage"
+  ]
+ },
+ "s6.c12": {
+  "say": "On surveille donc l'erreur sur des données de validation, et on s'arrête quand elle ne s'améliore plus. C'est l'arrêt précoce.",
+  "emphasis": [
+   "l'arrêt précoce"
+  ]
+ },
+ "s7.label": "Boosting ou forêt",
+ "s7.title": "Côte à côte, ou en chaîne",
+ "s7.highlight": "en chaîne",
+ "s7.c13": {
+  "say": "Une forêt aléatoire fait pousser ses arbres indépendamment et en fait la moyenne. Le boosting les fait pousser l'un après l'autre, chacun corrigeant les erreurs du précédent.",
+  "emphasis": [
+   "l'un après l'autre"
+  ]
+ },
+ "s8.label": "En pratique",
+ "s8.title": "Le gradient boosting en pratique",
+ "s8.highlight": "en pratique",
+ "s8.c14": {
+  "say": "Des bibliothèques comme XGBoost et LightGBM le rendent rapide, et c'est souvent le modèle le plus performant sur des données tabulaires.",
+  "emphasis": [
+   "données tabulaires"
+  ]
+ },
+ "s9.label": "Récapitulatif",
+ "s9.title": "Le gradient boosting en bref",
+ "s9.highlight": "en bref",
+ "s9.i1": "Commencer par la moyenne",
+ "s9.i2": "Ajuster un petit arbre aux erreurs",
+ "s9.i3": "En ajouter un peu (taux d'apprentissage)",
+ "s9.i4": "Répéter",
+ "s9.i5": "S'arrêter avant le surapprentissage",
+ "s9.c15": {
+  "say": "En bref : commencez par la moyenne, ajustez un petit arbre aux erreurs, ajoutez-en un peu, répétez, et arrêtez-vous avant le surapprentissage.",
+  "emphasis": [
+   "arrêtez-vous"
+  ]
+ },
+ "s9.c16": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Chaque arbre corrige les erreurs du précédent.\n\nC'est le gradient boosting en une phrase. Ici, il prédit la consommation d'électricité quotidienne d'un foyer à partir de la température extérieure :\n\n→ Commencer par la moyenne, 11,0 kWh, chaque jour\n→ Ajuster un petit arbre de décision aux erreurs, pas à la consommation\n→ Ajouter une petite part de la réponse de cet arbre (le taux d'apprentissage, ici 0,1)\n→ Répéter : chaque nouvel arbre apprend les erreurs qui restent\n→ Surveiller l'erreur sur des données de validation et s'arrêter quand elle ne s'améliore plus (arrêt précoce)\n\nAprès 28 arbres, l'erreur moyenne d'entraînement passe de 2,2 à 0,7 kWh. En continuant jusqu'à 300, l'erreur d'entraînement continue de baisser, mais l'erreur sur de nouveaux jours remonte. C'est du surapprentissage.\n\nUne forêt aléatoire fait pousser ses arbres côte à côte et en fait la moyenne. Le boosting les fait pousser en chaîne, chacun corrigeant le précédent. Des bibliothèques comme XGBoost, LightGBM et CatBoost le rendent rapide, et c'est souvent le modèle le plus performant sur des données tabulaires.\n\nDonnées illustratives. Construit avec GradientBoostingRegressor de scikit-learn.\n\n#MachineLearning #DataScience #GradientBoosting #XGBoost #IntelligenceArtificielle"
+}

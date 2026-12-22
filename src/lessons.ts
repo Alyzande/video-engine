@@ -41,6 +41,15 @@ import forestRu from "../i18n/ru/forest.json";
 import cvFr from "../i18n/fr/cv.json";
 import cvDe from "../i18n/de/cv.json";
 import cvRu from "../i18n/ru/cv.json";
+import cmFr from "../i18n/fr/cm.json";
+import cmDe from "../i18n/de/cm.json";
+import cmRu from "../i18n/ru/cm.json";
+import gbFr from "../i18n/fr/gb.json";
+import gbDe from "../i18n/de/gb.json";
+import gbRu from "../i18n/ru/gb.json";
+import neuronFr from "../i18n/fr/neuron.json";
+import neuronDe from "../i18n/de/neuron.json";
+import neuronRu from "../i18n/ru/neuron.json";
 import logregLesson from "../lessons/logreg/logreg.lesson.json";
 import cmData from "../data/generated/cm.json";
 import cmEn from "../i18n/en/cm.json";
@@ -311,17 +320,17 @@ const raw: Record<string, Omit<LessonBundle, "lesson"> & { lesson: unknown }> = 
   "ml.evaluation.cm": {
     lesson: cmLesson,
     data: { cm: cmData },
-    strings: { en: cmEn as Strings },
+    strings: { en: cmEn as Strings, fr: cmFr as Strings, de: cmDe as Strings, ru: cmRu as Strings },
   },
   "ml.supervised.gb": {
     lesson: gbLesson,
     data: { gb: gbData },
-    strings: { en: gbEn as Strings },
+    strings: { en: gbEn as Strings, fr: gbFr as Strings, de: gbDe as Strings, ru: gbRu as Strings },
   },
   "ml.deep.neuron": {
     lesson: neuronLesson,
     data: { neuron: neuronData },
-    strings: { en: neuronEn as Strings },
+    strings: { en: neuronEn as Strings, fr: neuronFr as Strings, de: neuronDe as Strings, ru: neuronRu as Strings },
   },
   "ml.supervised.svm": {
     lesson: svmLesson,

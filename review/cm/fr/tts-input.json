@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.evaluation.cm",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Les pièges photographiques d'une association de protection de la faune prennent des milliers de photos par nuit. Un modèle étiquette chacune : renard, blaireau, hérisson, ou vide."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Il est exact à 95 %. Ça semble très bien. Mais quelles erreurs fait-il ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Une matrice de confusion range chaque prédiction dans une grille. Chaque ligne est la vraie réponse, chaque colonne la prédiction du modèle."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Les bonnes réponses tombent sur la diagonale. Tout ce qui est hors de la diagonale est une erreur."
+  },
+  {
+   "id": "s3.c5",
+   "text": "On voit maintenant exactement quelles confusions ont lieu. 11 blaireaux ont été pris pour des hérissons : les deux sont petits, bas et gris la nuit."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Lisez le long d'une ligne pour le rappel : de tous les vrais blaireaux, seuls 60 % ont été trouvés."
+  },
+  {
+   "id": "s3.c7",
+   "text": "Lisez le long d'une colonne pour la précision : de tout ce qui a été appelé hérisson, 45 % en étaient vraiment."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Voici le piège. 90 % des photos sont vides."
+  },
+  {
+   "id": "s4.c9",
+   "text": "Un modèle inutile qui dit toujours « vide » est exact à 90 %, et ne trouve jamais un seul animal."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Sa matrice de confusion le trahit : une seule colonne pleine, et un rappel nul pour chaque animal."
+  },
+  {
+   "id": "s5.c11",
+   "text": "Donc, quand une classe domine, regardez la matrice, pas seulement l'exactitude."
+  },
+  {
+   "id": "s6.c12",
+   "text": "Avec des classes rares, affichez chaque ligne en pourcentages. Les erreurs sur un animal rare se voient alors aussi bien que sur un animal courant."
+  },
+  {
+   "id": "s7.c13",
+   "text": "La matrice vous dit où progresser : ici, plus de photos de nuit de blaireaux et de hérissons."
+  },
+  {
+   "id": "s7.c14",
+   "text": "Et elle vous permet de peser les erreurs selon leur coût."
+  },
+  {
+   "id": "s8.c15",
+   "text": "En bref : les lignes sont la vérité, les colonnes les prédictions, la diagonale est juste, et l'exactitude peut cacher un modèle inutile."
+  },
+  {
+   "id": "s8.c16",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Matrice de confusion",
+ "lesson.titleHighlight": "confusion",
+ "category": "Évaluation des modèles",
+ "thumb.title": "Quelles erreurs fait votre modèle ?",
+ "thumb.highlight": "erreurs",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Lire une matrice de confusion multiclasse : les lignes sont la vérité, les colonnes les prédictions.",
+ "obj.2": "Trouver le rappel le long d'une ligne et la précision le long d'une colonne.",
+ "obj.3": "Repérer le piège de l'exactitude quand une classe domine, et normaliser les lignes pour les classes rares.",
+ "stage.hook": "La question",
+ "stage.definition": "La matrice",
+ "stage.principle": "La lire",
+ "stage.mechanism": "Le piège",
+ "stage.limitations": "Un modèle paresseux",
+ "stage.configuration": "Classes rares",
+ "stage.application": "En pratique",
+ "stage.summary": "Récapitulatif",
+ "cls.fox": "Renard",
+ "cls.badger": "Blaireau",
+ "cls.hedgehog": "Hérisson",
+ "cls.empty": "Vide",
+ "axis.truth": "RÉEL",
+ "axis.predicted": "PRÉDIT",
+ "axis.recall": "RAPPEL",
+ "axis.precision": "PRÉCISION",
+ "hud.photos": "PHOTOS",
+ "hud.accuracy": "EXACTITUDE",
+ "hud.empty": "IMAGES VIDES",
+ "hud.lazy": "MODÈLE PARESSEUX",
+ "hud.lazyModel": "TOUJOURS « VIDE »",
+ "hud.rowPct": "LIGNES EN %",
+ "eq.lazy": "90 % d'exactitude, 0 animal trouvé",
+ "card.improve.title": "Où progresser",
+ "card.improve.tag": "PLUS DE DONNÉES",
+ "card.improve.body": "Plus de photos de nuit de blaireaux et de hérissons",
+ "card.cost.title": "Les erreurs qui coûtent",
+ "card.cost.tag": "COÛTS",
+ "card.cost.body": "Un animal rare manqué ou une fausse alerte à vérifier à la main",
+ "s2.label": "La matrice",
+ "s2.title": "La vérité en lignes, les prédictions en colonnes",
+ "s2.highlight": "prédictions",
+ "s3.label": "La lire",
+ "s3.title": "Exactement quelles confusions",
+ "s3.highlight": "confusions",
+ "s4.label": "Le piège",
+ "s4.title": "La plupart des images sont vides",
+ "s4.highlight": "vides",
+ "s5.label": "Un modèle paresseux",
+ "s5.title": "Exact, et inutile",
+ "s5.highlight": "inutile",
+ "s6.label": "Classes rares",
+ "s6.title": "Les lignes en pourcentages",
+ "s6.highlight": "pourcentages",
+ "s7.label": "En pratique",
+ "s7.title": "Ce que dit la matrice",
+ "s7.highlight": "dit la matrice",
+ "s8.label": "Récapitulatif",
+ "s8.title": "La matrice de confusion en bref",
+ "s8.highlight": "en bref",
+ "s8.i1": "Les lignes sont la vérité, les colonnes les prédictions",
+ "s8.i2": "La diagonale est juste ; le reste, ce sont des confusions",
+ "s8.i3": "Le rappel le long d'une ligne, la précision le long d'une colonne",
+ "s8.i4": "L'exactitude peut cacher un modèle inutile",
+ "s1.c1": {
+  "say": "Les pièges photographiques d'une association de protection de la faune prennent des milliers de photos par nuit. Un modèle étiquette chacune : renard, blaireau, hérisson, ou vide.",
+  "emphasis": [
+   "renard, blaireau, hérisson, ou vide"
+  ]
+ },
+ "s1.c2": {
+  "say": "Il est exact à {accuracy}. Ça semble très bien. Mais quelles erreurs fait-il ?",
+  "emphasis": [
+   "quelles erreurs"
+  ]
+ },
+ "s2.c3": {
+  "say": "Une matrice de confusion range chaque prédiction dans une grille. Chaque ligne est la vraie réponse, chaque colonne la prédiction du modèle.",
+  "emphasis": [
+   "ligne",
+   "colonne"
+  ]
+ },
+ "s2.c4": {
+  "say": "Les bonnes réponses tombent sur la diagonale. Tout ce qui est hors de la diagonale est une erreur.",
+  "emphasis": [
+   "diagonale"
+  ]
+ },
+ "s3.c5": {
+  "say": "On voit maintenant exactement quelles confusions ont lieu. {badgerAsHedgehog} blaireaux ont été pris pour des hérissons : les deux sont petits, bas et gris la nuit.",
+  "emphasis": [
+   "pris pour des hérissons"
+  ]
+ },
+ "s3.c6": {
+  "say": "Lisez le long d'une ligne pour le rappel : de tous les vrais blaireaux, seuls {badgerRecall} ont été trouvés.",
+  "emphasis": [
+   "rappel"
+  ]
+ },
+ "s3.c7": {
+  "say": "Lisez le long d'une colonne pour la précision : de tout ce qui a été appelé hérisson, {hedgehogPrecision} en étaient vraiment.",
+  "emphasis": [
+   "précision"
+  ]
+ },
+ "s4.c8": {
+  "say": "Voici le piège. {emptyShare} des photos sont vides.",
+  "emphasis": [
+   "le piège"
+  ]
+ },
+ "s4.c9": {
+  "say": "Un modèle inutile qui dit toujours « vide » est exact à {lazyAccuracy}, et ne trouve jamais un seul animal.",
+  "emphasis": [
+   "ne trouve jamais un seul animal"
+  ]
+ },
+ "s5.c10": {
+  "say": "Sa matrice de confusion le trahit : une seule colonne pleine, et un rappel nul pour chaque animal.",
+  "emphasis": [
+   "un rappel nul"
+  ]
+ },
+ "s5.c11": {
+  "say": "Donc, quand une classe domine, regardez la matrice, pas seulement l'exactitude.",
+  "emphasis": [
+   "pas seulement l'exactitude"
+  ]
+ },
+ "s6.c12": {
+  "say": "Avec des classes rares, affichez chaque ligne en pourcentages. Les erreurs sur un animal rare se voient alors aussi bien que sur un animal courant.",
+  "emphasis": [
+   "en pourcentages"
+  ]
+ },
+ "s7.c13": {
+  "say": "La matrice vous dit où progresser : ici, plus de photos de nuit de blaireaux et de hérissons.",
+  "emphasis": [
+   "où progresser"
+  ]
+ },
+ "s7.c14": {
+  "say": "Et elle vous permet de peser les erreurs selon leur coût.",
+  "emphasis": [
+   "selon leur coût"
+  ]
+ },
+ "s8.c15": {
+  "say": "En bref : les lignes sont la vérité, les colonnes les prédictions, la diagonale est juste, et l'exactitude peut cacher un modèle inutile.",
+  "emphasis": [
+   "cacher un modèle inutile"
+  ]
+ },
+ "s8.c16": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "Quelles erreurs fait votre modèle ?\n\nUn modèle de piège photographique étiquette des photos de nuit : renard, blaireau, hérisson ou vide, et il est exact à 95 %. Ça semble très bien. La matrice de confusion raconte la vraie histoire.\n\nLes lignes sont l'animal réel, les colonnes la prédiction du modèle ; la diagonale est juste, tout le reste est une confusion. Dans la vidéo :\n• 11 blaireaux sur 30 ont été pris pour des hérissons (petits, bas et gris la nuit) ;\n• le long d'une ligne, le rappel : seuls 60 % des blaireaux ont été trouvés ;\n• le long d'une colonne, la précision : de tout ce qui a été appelé hérisson, seuls 45 % en étaient vraiment.\n\nEt le piège : 90 % des photos sont vides. Un modèle qui dit toujours « vide » est exact à 90 % et ne trouve jamais un seul animal. Sa matrice le trahit aussitôt : une seule colonne pleine, un rappel nul pour chaque animal.\n\nQuand une classe domine, regardez la matrice, pas seulement l'exactitude, et affichez chaque ligne en pourcentages pour lire facilement les classes rares.\n\nLes photos sont simulées à des fins pédagogiques ; chaque chiffre est calculé et vérifié avec scikit-learn.\n\n#MachineLearning #DataScience #ÉvaluationDesModèles #MatriceDeConfusion #IntelligenceArtificielle"
+}

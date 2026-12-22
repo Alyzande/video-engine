@@ -1,0 +1,175 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Das Neuron",
+ "lesson.titleHighlight": "Neuron",
+ "category": "Deep Learning",
+ "thumb.title": "Der Baustein neuronaler Netze",
+ "thumb.highlight": "neuronaler Netze",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Ein Neuron beschreiben: gewichtete Eingaben, ein Bias, eine Summe und eine Aktivierungsfunktion.",
+ "obj.2": "Erklären, dass ein einzelnes Neuron eine gerade Grenze zieht und lernt, indem es nach Fehlern seine Gewichte anpasst.",
+ "obj.3": "Stufen-, Sigmoid- und ReLU-Aktivierung vergleichen und verstehen, warum manche Muster mehr als ein Neuron brauchen.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Im Neuron",
+ "stage.principle": "Die Aktivierungsfunktion",
+ "stage.mechanism": "Lernen",
+ "stage.configuration": "Weichere Aktivierungen",
+ "stage.limitations": "Eine Linie reicht nicht",
+ "stage.summary": "Zusammenfassung",
+ "axis.temp": "TEMPERATUR (°C)",
+ "axis.hum": "LUFTFEUCHTE (%)",
+ "axis.sum": "SUMME",
+ "legend.open": "OFFEN",
+ "legend.closed": "GESCHLOSSEN",
+ "hud.hours": "STUNDEN",
+ "hud.opened": "LÜFTUNG AUF",
+ "hud.perceptron": "PERZEPTRON · 1958",
+ "hud.pass": "DURCHLAUF",
+ "hud.wrong": "FALSCHE STUNDEN",
+ "hud.right": "STUNDEN RICHTIG",
+ "hud.oneLine": "EINE LINIE",
+ "hud.network": "3 NEURONEN",
+ "dia.temp": "TEMP.",
+ "dia.hum": "FEUCHTE",
+ "dia.weight": "GEWICHT",
+ "dia.bias": "BIAS",
+ "dia.sum": "SUMME",
+ "dia.activation": "STUFE",
+ "dia.output": "AUSGABE",
+ "dia.open": "AUF",
+ "dia.closed": "ZU",
+ "eq.sum": "Summe",
+ "eq.temp": "Temp",
+ "eq.hum": "Feuchte",
+ "eq.w2": "0,35",
+ "eq.b": " − 51,5",
+ "fn.step": "Stufe",
+ "fn.sigmoid": "Sigmoid",
+ "fn.relu": "ReLU",
+ "s1.label": "Die Frage",
+ "s1.title": "Das Neuron",
+ "s1.highlight": "Neuron",
+ "s1.c1": {
+  "say": "Eine Gärtnerin öffnet die Lüftung des Gewächshauses, wenn es zu warm oder zu feucht wird. Hier sind {n} Stunden ihrer Entscheidungen.",
+  "emphasis": [
+   "Lüftung"
+  ]
+ },
+ "s1.c2": {
+  "say": "Kann ein einziges künstliches Neuron lernen, wann die Lüftung aufgeht?",
+  "emphasis": [
+   "ein einziges künstliches Neuron"
+  ]
+ },
+ "s2.label": "Im Neuron",
+ "s2.title": "Im Inneren eines Neurons",
+ "s2.highlight": "Neurons",
+ "s2.c3": {
+  "say": "Ein Neuron nimmt seine Eingaben, multipliziert jede mit einem Gewicht, addiert sie und addiert einen Bias.",
+  "emphasis": [
+   "Gewicht",
+   "Bias"
+  ]
+ },
+ "s2.c4": {
+  "say": "Die Gewichte sagen, wie wichtig jede Eingabe ist. Der Bias verschiebt den Punkt, an dem es anspringt.",
+  "emphasis": [
+   "Gewichte"
+  ]
+ },
+ "s3.label": "Die Aktivierungsfunktion",
+ "s3.title": "Dann eine Aktivierungsfunktion",
+ "s3.highlight": "Aktivierungsfunktion",
+ "s3.c5": {
+  "say": "Die Summe geht dann durch eine Aktivierungsfunktion. Die einfachste ist eine Stufe: unter null bleibt die Lüftung zu, über null geht sie auf.",
+  "emphasis": [
+   "Aktivierungsfunktion"
+  ]
+ },
+ "s3.c6": {
+  "say": "Das ist ein Perzeptron, eine der ersten Ideen für neuronale Netze, aus den 1950er-Jahren.",
+  "emphasis": [
+   "Perzeptron"
+  ]
+ },
+ "s4.label": "Was es zeichnet",
+ "s4.title": "Ein Neuron, eine gerade Linie",
+ "s4.highlight": "gerade Linie",
+ "s4.c7": {
+  "say": "In einem Diagramm zieht ein einzelnes Neuron eine gerade Linie. Auf der einen Seite auf, auf der anderen zu.",
+  "emphasis": [
+   "gerade Linie"
+  ]
+ },
+ "s5.label": "Lernen",
+ "s5.title": "Aus Fehlern lernen",
+ "s5.highlight": "Fehlern",
+ "s5.c8": {
+  "say": "Es lernt aus Fehlern. Jedes Mal, wenn es eine Stunde falsch einschätzt, stupst es die Gewichte an, und die Linie verschiebt sich.",
+  "emphasis": [
+   "Fehlern"
+  ]
+ },
+ "s5.c9": {
+  "say": "Nach {epochs} Durchläufen durch die Daten liegt es bei {accuracy} der Stunden richtig.",
+  "emphasis": [
+   "{accuracy}"
+  ]
+ },
+ "s6.label": "Weichere Aktivierungen",
+ "s6.title": "Weichere Aktivierungen",
+ "s6.highlight": "Weichere",
+ "s6.c10": {
+  "say": "Moderne Netze nutzen weichere Aktivierungsfunktionen. Die Sigmoidfunktion liefert eine Wahrscheinlichkeit; ein Sigmoid-Neuron ist genau die logistische Regression.",
+  "emphasis": [
+   "Sigmoidfunktion"
+  ]
+ },
+ "s6.c11": {
+  "say": "ReLU, die positive Werte behält und den Rest auf null setzt, ist in heutigen Netzen am häufigsten.",
+  "emphasis": [
+   "ReLU"
+  ]
+ },
+ "s7.label": "Eine Linie reicht nicht",
+ "s7.title": "Eine Linie reicht nicht",
+ "s7.highlight": "reicht nicht",
+ "s7.c12": {
+  "say": "Aber ein Neuron kann nur eine gerade Linie ziehen. Manche Muster brauchen mehr.",
+  "emphasis": [
+   "eine gerade Linie"
+  ]
+ },
+ "s7.c13": {
+  "say": "Verbinde Neuronen in Schichten, und die Linien setzen sich zu Kurven und Bereichen zusammen. Das ist ein neuronales Netz.",
+  "emphasis": [
+   "neuronales Netz"
+  ]
+ },
+ "s8.label": "Zusammenfassung",
+ "s8.title": "Das Neuron kurz gefasst",
+ "s8.highlight": "kurz gefasst",
+ "s8.i1": "Eingaben gewichten, Bias addieren",
+ "s8.i2": "Die Summe durch eine Aktivierungsfunktion schicken",
+ "s8.i3": "Ein Neuron zieht eine gerade Linie",
+ "s8.i4": "Neuronen für schwierigere Probleme in Schichten stapeln",
+ "s8.c14": {
+  "say": "Kurz gesagt: Gewichte die Eingaben, addiere einen Bias und schick das Ganze durch eine Aktivierungsfunktion. Staple Neuronen in Schichten für schwierigere Probleme.",
+  "emphasis": [
+   "Schichten"
+  ]
+ },
+ "s8.c15": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Der Baustein neuronaler Netze ist überraschend einfach.\n\nEin künstliches Neuron lernt aus 120 Stunden Temperatur und Luftfeuchte, wann eine Gärtnerin die Lüftung ihres Gewächshauses öffnet:\n\n→ Jede Eingabe mit einem Gewicht multiplizieren und aufaddieren\n→ Einen Bias addieren, der den Punkt verschiebt, an dem es anspringt\n→ Die Summe durch eine Aktivierungsfunktion schicken. Die einfachste ist eine Stufe: unter null zu, über null auf\n→ In einem Diagramm ist das eine gerade Linie: auf der einen Seite auf, auf der anderen zu\n→ Es lernt aus Fehlern: Jede falsche Stunde stupst die Gewichte an, und die Linie verschiebt sich\n\nNach 10 Durchläufen durch die Daten liegt es bei 97 % der Stunden richtig. Das ist das Perzeptron von 1958.\n\nModerne Netze nutzen weichere Aktivierungen: die Sigmoidfunktion (ein Sigmoid-Neuron ist genau die logistische Regression) und ReLU, die in heutigen Netzen am häufigsten ist.\n\nAber ein Neuron kann nur eine gerade Linie ziehen. Wenn die Lüftung aufgeht, sobald es warm oder feucht ist, aber nicht beides, liegt die beste einzelne Linie nur zu 75 % richtig. Drei Neuronen in zwei Schichten schaffen 99 %. Das ist ein neuronales Netz.\n\nIllustrative Daten. Gegengeprüft mit dem Perceptron von scikit-learn.\n\n#MachineLearning #DeepLearning #NeuronaleNetze #DataScience #KünstlicheIntelligenz"
+}

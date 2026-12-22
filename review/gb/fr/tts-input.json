@@ -1,0 +1,71 @@
+{
+ "lesson": "ml.supervised.gb",
+ "lang": "fr",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Voici la consommation d'électricité quotidienne d'un foyer sur 80 jours, en fonction de la température extérieure."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Peut-on prédire la consommation de demain à partir de la météo ?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Le gradient boosting commence par la supposition la plus simple : la moyenne, 11,0 kilowattheures, chaque jour."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Puis il regarde les erreurs : l'écart entre chaque jour et cette supposition."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Le modèle suivant est un petit arbre de décision, entraîné à prédire ces erreurs."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Il apprend, par exemple, que les jours froids consomment plus que la moyenne."
+  },
+  {
+   "id": "s4.c7",
+   "text": "On ajoute une petite part de la réponse de cet arbre à la prédiction. Ici, 0,1. Cette fraction s'appelle le taux d'apprentissage."
+  },
+  {
+   "id": "s4.c8",
+   "text": "Les petits pas sont plus sûrs : aucun arbre ne domine à lui seul."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Puis on répète. Chaque nouvel arbre apprend les erreurs qui restent, et la courbe colle de mieux en mieux."
+  },
+  {
+   "id": "s5.c10",
+   "text": "Après 28 arbres, l'erreur moyenne passe de 2,2 à 0,7 kilowattheure."
+  },
+  {
+   "id": "s6.c11",
+   "text": "Si l'on continue trop longtemps, il se met à apprendre le bruit. C'est du surapprentissage."
+  },
+  {
+   "id": "s6.c12",
+   "text": "On surveille donc l'erreur sur des données de validation, et on s'arrête quand elle ne s'améliore plus. C'est l'arrêt précoce."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Une forêt aléatoire fait pousser ses arbres indépendamment et en fait la moyenne. Le boosting les fait pousser l'un après l'autre, chacun corrigeant les erreurs du précédent."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Des bibliothèques comme XGBoost et LightGBM le rendent rapide, et c'est souvent le modèle le plus performant sur des données tabulaires."
+  },
+  {
+   "id": "s9.c15",
+   "text": "En bref : commencez par la moyenne, ajustez un petit arbre aux erreurs, ajoutez-en un peu, répétez, et arrêtez-vous avant le surapprentissage."
+  },
+  {
+   "id": "s9.c16",
+   "text": "Abonnez-vous pour plus de machine learning, visualisé."
+  }
+ ]
+}

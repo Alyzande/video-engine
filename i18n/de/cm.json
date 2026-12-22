@@ -1,0 +1,170 @@
+{
+ "_meta": {
+  "language": "de-DE",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Konfusionsmatrix",
+ "lesson.titleHighlight": "Konfusion",
+ "category": "Modellbewertung",
+ "thumb.title": "Welche Fehler macht dein Modell?",
+ "thumb.highlight": "Fehler",
+ "thumb.tagline": "Machine Learning, visualisiert",
+ "obj.1": "Eine Konfusionsmatrix mit mehreren Klassen lesen: Zeilen sind die Wahrheit, Spalten die Vorhersagen.",
+ "obj.2": "Recall entlang einer Zeile und Precision entlang einer Spalte finden.",
+ "obj.3": "Die Genauigkeitsfalle erkennen, wenn eine Klasse dominiert, und Zeilen für seltene Klassen normalisieren.",
+ "stage.hook": "Die Frage",
+ "stage.definition": "Die Matrix",
+ "stage.principle": "Ablesen",
+ "stage.mechanism": "Die Falle",
+ "stage.limitations": "Ein faules Modell",
+ "stage.configuration": "Seltene Klassen",
+ "stage.application": "In der Praxis",
+ "stage.summary": "Zusammenfassung",
+ "cls.fox": "Fuchs",
+ "cls.badger": "Dachs",
+ "cls.hedgehog": "Igel",
+ "cls.empty": "Leer",
+ "axis.truth": "WAHR",
+ "axis.predicted": "VORHERGESAGT",
+ "axis.recall": "RECALL",
+ "axis.precision": "PRECISION",
+ "hud.photos": "FOTOS",
+ "hud.accuracy": "GENAUIGKEIT",
+ "hud.empty": "LEERE BILDER",
+ "hud.lazy": "FAULES MODELL",
+ "hud.lazyModel": "IMMER „LEER“",
+ "hud.rowPct": "ZEILEN IN %",
+ "eq.lazy": "90 % genau, 0 Tiere gefunden",
+ "card.improve.title": "Wo verbessern",
+ "card.improve.tag": "MEHR DATEN",
+ "card.improve.body": "Mehr Nachtfotos von Dachsen und Igeln",
+ "card.cost.title": "Welche Fehler teuer sind",
+ "card.cost.tag": "KOSTEN",
+ "card.cost.body": "Ein verpasstes seltenes Tier oder ein Fehlalarm, den man von Hand prüft",
+ "s2.label": "Die Matrix",
+ "s2.title": "Wahrheit in Zeilen, Vorhersagen in Spalten",
+ "s2.highlight": "Vorhersagen",
+ "s3.label": "Ablesen",
+ "s3.title": "Genau welche Verwechslungen",
+ "s3.highlight": "Verwechslungen",
+ "s4.label": "Die Falle",
+ "s4.title": "Die meisten Bilder sind leer",
+ "s4.highlight": "leer",
+ "s5.label": "Ein faules Modell",
+ "s5.title": "Genau, und nutzlos",
+ "s5.highlight": "nutzlos",
+ "s6.label": "Seltene Klassen",
+ "s6.title": "Zeilen in Prozent zeigen",
+ "s6.highlight": "Prozent",
+ "s7.label": "In der Praxis",
+ "s7.title": "Was die Matrix dir sagt",
+ "s7.highlight": "dir sagt",
+ "s8.label": "Zusammenfassung",
+ "s8.title": "Konfusionsmatrix kurz gefasst",
+ "s8.highlight": "kurz gefasst",
+ "s8.i1": "Zeilen sind die Wahrheit, Spalten die Vorhersagen",
+ "s8.i2": "Die Diagonale ist richtig; der Rest sind Verwechslungen",
+ "s8.i3": "Recall entlang einer Zeile, Precision entlang einer Spalte",
+ "s8.i4": "Genauigkeit kann ein nutzloses Modell verbergen",
+ "s1.c1": {
+  "say": "Die Wildkameras eines Naturschutzvereins machen jede Nacht Tausende Fotos. Ein Modell beschriftet jedes davon: Fuchs, Dachs, Igel oder leer.",
+  "emphasis": [
+   "Fuchs, Dachs, Igel oder leer"
+  ]
+ },
+ "s1.c2": {
+  "say": "Es ist zu {accuracy} genau. Klingt gut. Aber welche Fehler macht es?",
+  "emphasis": [
+   "welche Fehler"
+  ]
+ },
+ "s2.c3": {
+  "say": "Eine Konfusionsmatrix sortiert jede Vorhersage in ein Raster. Jede Zeile ist die wahre Antwort, jede Spalte die Vorhersage des Modells.",
+  "emphasis": [
+   "Zeile",
+   "Spalte"
+  ]
+ },
+ "s2.c4": {
+  "say": "Richtige Antworten landen auf der Diagonale. Alles außerhalb der Diagonale ist ein Fehler.",
+  "emphasis": [
+   "Diagonale"
+  ]
+ },
+ "s3.c5": {
+  "say": "Jetzt siehst du genau, welche Verwechslungen passieren. {badgerAsHedgehog} Dachse wurden für Igel gehalten: Beide sind nachts klein, flach und grau.",
+  "emphasis": [
+   "für Igel gehalten"
+  ]
+ },
+ "s3.c6": {
+  "say": "Lies entlang einer Zeile für den Recall: Von allen echten Dachsen wurden nur {badgerRecall} gefunden.",
+  "emphasis": [
+   "Recall"
+  ]
+ },
+ "s3.c7": {
+  "say": "Lies entlang einer Spalte für die Precision: Von allem, was als Igel erkannt wurde, waren {hedgehogPrecision} wirklich welche.",
+  "emphasis": [
+   "Precision"
+  ]
+ },
+ "s4.c8": {
+  "say": "Hier ist die Falle. {emptyShare} der Fotos sind leer.",
+  "emphasis": [
+   "die Falle"
+  ]
+ },
+ "s4.c9": {
+  "say": "Ein nutzloses Modell, das immer „leer“ sagt, ist zu {lazyAccuracy} genau und findet nie ein einziges Tier.",
+  "emphasis": [
+   "findet nie ein einziges Tier"
+  ]
+ },
+ "s5.c10": {
+  "say": "Seine Konfusionsmatrix verrät es: eine volle Spalte, und null Recall für jedes Tier.",
+  "emphasis": [
+   "null Recall"
+  ]
+ },
+ "s5.c11": {
+  "say": "Wenn also eine Klasse dominiert, schau dir die Matrix an, nicht nur die Genauigkeit.",
+  "emphasis": [
+   "nicht nur die Genauigkeit"
+  ]
+ },
+ "s6.c12": {
+  "say": "Zeig bei seltenen Klassen jede Zeile in Prozent. Dann sind die Fehler bei einem seltenen Tier so leicht zu sehen wie bei einem häufigen.",
+  "emphasis": [
+   "in Prozent"
+  ]
+ },
+ "s7.c13": {
+  "say": "Die Matrix zeigt dir, wo du verbessern kannst: hier mit mehr Nachtfotos von Dachsen und Igeln.",
+  "emphasis": [
+   "wo du verbessern kannst"
+  ]
+ },
+ "s7.c14": {
+  "say": "Und sie lässt dich Fehler nach ihren Kosten gewichten.",
+  "emphasis": [
+   "nach ihren Kosten"
+  ]
+ },
+ "s8.c15": {
+  "say": "Kurz gesagt: Zeilen sind die Wahrheit, Spalten die Vorhersagen, die Diagonale ist richtig, und Genauigkeit kann ein nutzloses Modell verbergen.",
+  "emphasis": [
+   "ein nutzloses Modell verbergen"
+  ]
+ },
+ "s8.c16": {
+  "say": "Folge mir für mehr Machine Learning, visualisiert.",
+  "emphasis": [
+   "visualisiert"
+  ]
+ },
+ "linkedin.post": "Welche Fehler macht dein Modell?\n\nEin Wildkamera-Modell beschriftet Nachtfotos als Fuchs, Dachs, Igel oder leer, und es ist zu 95 % genau. Klingt gut. Die Konfusionsmatrix erzählt die wahre Geschichte.\n\nZeilen sind das echte Tier, Spalten die Vorhersage des Modells; die Diagonale ist richtig, alles andere ist eine Verwechslung. Im Video:\n• 11 von 30 Dachsen wurden für Igel gehalten (nachts klein, flach und grau);\n• entlang einer Zeile steht der Recall: Nur 60 % der Dachse wurden gefunden;\n• entlang einer Spalte die Precision: Von allem, was als Igel erkannt wurde, waren nur 45 % wirklich welche.\n\nUnd die Falle: 90 % der Fotos sind leer. Ein Modell, das immer „leer“ sagt, ist zu 90 % genau und findet nie ein einziges Tier. Seine Matrix verrät es sofort: eine volle Spalte, null Recall für jedes Tier.\n\nWenn eine Klasse dominiert, schau dir die Matrix an, nicht nur die Genauigkeit, und zeig jede Zeile in Prozent, damit seltene Klassen leicht zu lesen sind.\n\nDie Fotos sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n#MachineLearning #DataScience #Modellbewertung #Konfusionsmatrix #KünstlicheIntelligenz"
+}

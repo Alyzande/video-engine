@@ -1,0 +1,67 @@
+{
+ "lesson": "ml.deep.neuron",
+ "lang": "de",
+ "version": 1,
+ "cues": [
+  {
+   "id": "s1.c1",
+   "text": "Eine Gärtnerin öffnet die Lüftung des Gewächshauses, wenn es zu warm oder zu feucht wird. Hier sind 120 Stunden ihrer Entscheidungen."
+  },
+  {
+   "id": "s1.c2",
+   "text": "Kann ein einziges künstliches Neuron lernen, wann die Lüftung aufgeht?"
+  },
+  {
+   "id": "s2.c3",
+   "text": "Ein Neuron nimmt seine Eingaben, multipliziert jede mit einem Gewicht, addiert sie und addiert einen Bias."
+  },
+  {
+   "id": "s2.c4",
+   "text": "Die Gewichte sagen, wie wichtig jede Eingabe ist. Der Bias verschiebt den Punkt, an dem es anspringt."
+  },
+  {
+   "id": "s3.c5",
+   "text": "Die Summe geht dann durch eine Aktivierungsfunktion. Die einfachste ist eine Stufe: unter null bleibt die Lüftung zu, über null geht sie auf."
+  },
+  {
+   "id": "s3.c6",
+   "text": "Das ist ein Perzeptron, eine der ersten Ideen für neuronale Netze, aus den 1950er-Jahren."
+  },
+  {
+   "id": "s4.c7",
+   "text": "In einem Diagramm zieht ein einzelnes Neuron eine gerade Linie. Auf der einen Seite auf, auf der anderen zu."
+  },
+  {
+   "id": "s5.c8",
+   "text": "Es lernt aus Fehlern. Jedes Mal, wenn es eine Stunde falsch einschätzt, stupst es die Gewichte an, und die Linie verschiebt sich."
+  },
+  {
+   "id": "s5.c9",
+   "text": "Nach 10 Durchläufen durch die Daten liegt es bei 97 % der Stunden richtig."
+  },
+  {
+   "id": "s6.c10",
+   "text": "Moderne Netze nutzen weichere Aktivierungsfunktionen. Die Sigmoidfunktion liefert eine Wahrscheinlichkeit; ein Sigmoid-Neuron ist genau die logistische Regression."
+  },
+  {
+   "id": "s6.c11",
+   "text": "ReLU, die positive Werte behält und den Rest auf null setzt, ist in heutigen Netzen am häufigsten."
+  },
+  {
+   "id": "s7.c12",
+   "text": "Aber ein Neuron kann nur eine gerade Linie ziehen. Manche Muster brauchen mehr."
+  },
+  {
+   "id": "s7.c13",
+   "text": "Verbinde Neuronen in Schichten, und die Linien setzen sich zu Kurven und Bereichen zusammen. Das ist ein neuronales Netz."
+  },
+  {
+   "id": "s8.c14",
+   "text": "Kurz gesagt: Gewichte die Eingaben, addiere einen Bias und schick das Ganze durch eine Aktivierungsfunktion. Staple Neuronen in Schichten für schwierigere Probleme."
+  },
+  {
+   "id": "s8.c15",
+   "text": "Folge mir für mehr Machine Learning, visualisiert."
+  }
+ ]
+}

@@ -38,6 +38,7 @@
  "eq.new": "new prediction",
  "eq.old": "old",
  "eq.tree": "tree",
+ "eq.lr": "0.1",
  "line.train": "Training days",
  "line.val": "New days (validation)",
  "line.best": "Stop here",

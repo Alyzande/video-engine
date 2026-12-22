@@ -46,6 +46,8 @@
  "eq.sum": "sum",
  "eq.temp": "temp",
  "eq.hum": "humidity",
+ "eq.w2": "0.35",
+ "eq.b": " − 51.5",
  "fn.step": "Step",
  "fn.sigmoid": "Sigmoid",
  "fn.relu": "ReLU",

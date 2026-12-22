@@ -224,7 +224,7 @@
                 "text": " + "
               },
               {
-                "text": "0.35",
+                "text": "$t:eq.w2",
                 "colour": "#5FF0E8"
               },
               {
@@ -234,7 +234,7 @@
                 "text": "$t:eq.hum"
               },
               {
-                "text": " − 51.5",
+                "text": "$t:eq.b",
                 "colour": "#D7F27A"
               }
             ]

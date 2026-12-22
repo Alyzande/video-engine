@@ -1,0 +1,175 @@
+{
+ "_meta": {
+  "language": "fr-FR",
+  "status": "draft-for-review",
+  "reviewedBy": null,
+  "lessonVersion": 1,
+  "translatedFrom": "en-GB"
+ },
+ "lesson.title": "Le neurone",
+ "lesson.titleHighlight": "neurone",
+ "category": "Apprentissage profond",
+ "thumb.title": "La brique de base des réseaux de neurones",
+ "thumb.highlight": "réseaux de neurones",
+ "thumb.tagline": "Machine learning, visualisé",
+ "obj.1": "Décrire un neurone : des entrées pondérées, un biais, une somme et une fonction d'activation.",
+ "obj.2": "Expliquer qu'un neurone seul trace une frontière droite et apprend en ajustant ses poids après ses erreurs.",
+ "obj.3": "Comparer les activations marche, sigmoïde et ReLU, et voir pourquoi certains motifs demandent plus d'un neurone.",
+ "stage.hook": "La question",
+ "stage.definition": "Dans un neurone",
+ "stage.principle": "La fonction d'activation",
+ "stage.mechanism": "Apprendre",
+ "stage.configuration": "Des activations plus douces",
+ "stage.limitations": "Une droite ne suffit pas",
+ "stage.summary": "Récapitulatif",
+ "axis.temp": "TEMPÉRATURE (°C)",
+ "axis.hum": "HUMIDITÉ (%)",
+ "axis.sum": "SOMME",
+ "legend.open": "OUVERTE",
+ "legend.closed": "FERMÉE",
+ "hud.hours": "HEURES",
+ "hud.opened": "AÉRATION OUVERTE",
+ "hud.perceptron": "PERCEPTRON · 1958",
+ "hud.pass": "PASSE",
+ "hud.wrong": "HEURES FAUSSES",
+ "hud.right": "HEURES JUSTES",
+ "hud.oneLine": "UNE DROITE",
+ "hud.network": "3 NEURONES",
+ "dia.temp": "TEMP.",
+ "dia.hum": "HUMIDITÉ",
+ "dia.weight": "POIDS",
+ "dia.bias": "BIAIS",
+ "dia.sum": "SOMME",
+ "dia.activation": "MARCHE",
+ "dia.output": "SORTIE",
+ "dia.open": "OUVERT",
+ "dia.closed": "FERMÉ",
+ "eq.sum": "somme",
+ "eq.temp": "temp",
+ "eq.hum": "humidité",
+ "eq.w2": "0,35",
+ "eq.b": " − 51,5",
+ "fn.step": "Marche",
+ "fn.sigmoid": "Sigmoïde",
+ "fn.relu": "ReLU",
+ "s1.label": "La question",
+ "s1.title": "Le neurone",
+ "s1.highlight": "neurone",
+ "s1.c1": {
+  "say": "Une horticultrice ouvre les aérations de la serre quand il fait trop chaud ou trop humide. Voici {n} heures de ses décisions.",
+  "emphasis": [
+   "aérations"
+  ]
+ },
+ "s1.c2": {
+  "say": "Un seul neurone artificiel peut-il apprendre quand ouvrir les aérations ?",
+  "emphasis": [
+   "Un seul neurone artificiel"
+  ]
+ },
+ "s2.label": "Dans un neurone",
+ "s2.title": "Dans un neurone",
+ "s2.highlight": "neurone",
+ "s2.c3": {
+  "say": "Un neurone prend ses entrées, multiplie chacune par un poids, les additionne, puis ajoute un biais.",
+  "emphasis": [
+   "poids",
+   "biais"
+  ]
+ },
+ "s2.c4": {
+  "say": "Les poids disent combien chaque entrée compte. Le biais déplace le point où il s'active.",
+  "emphasis": [
+   "poids"
+  ]
+ },
+ "s3.label": "La fonction d'activation",
+ "s3.title": "Puis une fonction d'activation",
+ "s3.highlight": "activation",
+ "s3.c5": {
+  "say": "La somme passe ensuite par une fonction d'activation. La plus simple est une marche : en dessous de zéro, on garde les aérations fermées ; au-dessus de zéro, on les ouvre.",
+  "emphasis": [
+   "fonction d'activation"
+  ]
+ },
+ "s3.c6": {
+  "say": "C'est un perceptron, l'une des premières idées de réseau de neurones, des années 1950.",
+  "emphasis": [
+   "perceptron"
+  ]
+ },
+ "s4.label": "Ce qu'il trace",
+ "s4.title": "Un neurone, une droite",
+ "s4.highlight": "une droite",
+ "s4.c7": {
+  "say": "Sur un graphique, un neurone seul trace une droite. Ouvert d'un côté, fermé de l'autre.",
+  "emphasis": [
+   "une droite"
+  ]
+ },
+ "s5.label": "Apprendre",
+ "s5.title": "Apprendre de ses erreurs",
+ "s5.highlight": "erreurs",
+ "s5.c8": {
+  "say": "Il apprend de ses erreurs. Chaque fois qu'il se trompe sur une heure, il ajuste un peu les poids, et la droite bouge.",
+  "emphasis": [
+   "erreurs"
+  ]
+ },
+ "s5.c9": {
+  "say": "Après {epochs} passes sur les données, il a raison pour {accuracy} des heures.",
+  "emphasis": [
+   "{accuracy}"
+  ]
+ },
+ "s6.label": "Des activations plus douces",
+ "s6.title": "Des activations plus douces",
+ "s6.highlight": "plus douces",
+ "s6.c10": {
+  "say": "Les réseaux modernes utilisent des fonctions d'activation plus douces. La sigmoïde donne une probabilité ; un neurone sigmoïde, c'est exactement la régression logistique.",
+  "emphasis": [
+   "sigmoïde"
+  ]
+ },
+ "s6.c11": {
+  "say": "ReLU, qui garde les valeurs positives et met le reste à zéro, est la plus courante dans les réseaux d'aujourd'hui.",
+  "emphasis": [
+   "ReLU"
+  ]
+ },
+ "s7.label": "Une droite ne suffit pas",
+ "s7.title": "Une droite ne suffit pas",
+ "s7.highlight": "ne suffit pas",
+ "s7.c12": {
+  "say": "Mais un neurone ne peut tracer qu'une seule droite. Certains motifs demandent plus.",
+  "emphasis": [
+   "une seule droite"
+  ]
+ },
+ "s7.c13": {
+  "say": "Reliez des neurones en couches, et les droites se combinent en courbes et en régions. C'est un réseau de neurones.",
+  "emphasis": [
+   "réseau de neurones"
+  ]
+ },
+ "s8.label": "Récapitulatif",
+ "s8.title": "Le neurone en bref",
+ "s8.highlight": "en bref",
+ "s8.i1": "Pondérer les entrées, ajouter un biais",
+ "s8.i2": "Passer la somme dans une fonction d'activation",
+ "s8.i3": "Un neurone trace une droite",
+ "s8.i4": "Empiler des neurones en couches pour les problèmes plus durs",
+ "s8.c14": {
+  "say": "En bref : pondérez les entrées, ajoutez un biais, passez le tout dans une fonction d'activation. Empilez des neurones en couches pour les problèmes plus durs.",
+  "emphasis": [
+   "couches"
+  ]
+ },
+ "s8.c15": {
+  "say": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "emphasis": [
+   "visualisé"
+  ]
+ },
+ "linkedin.post": "La brique de base des réseaux de neurones est étonnamment simple.\n\nUn neurone artificiel apprend quand une horticultrice ouvre les aérations de sa serre, à partir de 120 heures de température et d'humidité :\n\n→ Multiplier chaque entrée par un poids et additionner\n→ Ajouter un biais, qui déplace le point où il s'active\n→ Passer la somme dans une fonction d'activation. La plus simple est une marche : en dessous de zéro, fermé ; au-dessus, ouvert\n→ Sur un graphique, c'est une droite : ouvert d'un côté, fermé de l'autre\n→ Il apprend de ses erreurs : chaque heure fausse ajuste les poids et la droite bouge\n\nAprès 10 passes sur les données, il a raison pour 97 % des heures. C'est le perceptron, de 1958.\n\nLes réseaux modernes utilisent des activations plus douces : la sigmoïde (un neurone sigmoïde, c'est exactement la régression logistique) et ReLU, la plus courante dans les réseaux d'aujourd'hui.\n\nMais un neurone ne peut tracer qu'une seule droite. Quand les aérations s'ouvrent s'il fait chaud ou humide, mais pas les deux, la meilleure droite n'a raison que dans 75 % des cas. Trois neurones sur deux couches atteignent 99 %. C'est un réseau de neurones.\n\nDonnées illustratives. Vérifié avec le Perceptron de scikit-learn.\n\n#MachineLearning #DeepLearning #RéseauxDeNeurones #DataScience #IntelligenceArtificielle"
+}
