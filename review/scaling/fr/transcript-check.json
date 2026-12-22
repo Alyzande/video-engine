@@ -1,0 +1,104 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici 40 voitures d'occasion, selon leur kilométrage et leur âge.",
+  "heard": "Voici quarante voitures d'occasion selon leur kilométrage et leur âge.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Quelle voiture ressemble le plus à celle-ci : A, ou B ?",
+  "heard": "Quelle voiture ressemble le plus à celle-ci ? A ou B ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Beaucoup de modèles mesurent la ressemblance par une distance.",
+  "heard": "Beaucoup de modèles mesurent la ressemblance par une distance",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Mais en unités brutes, mille kilomètres comptent mille fois plus qu'une année d'âge.",
+  "heard": "Mais en unité brute, mille kilomètres compte mille fois plus qu'une année d'âge.",
+  "issues": []
+ },
+ {
+  "id": "s2.c5",
+  "script": "Le kilométrage décide donc de tout, et l'âge est ignoré.",
+  "heard": "Le kilométrage décide donc de tout et l'âge est ignoré.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "La standardisation corrige cela : retirez la moyenne de chaque colonne, puis divisez par son écart-type.",
+  "heard": "La standardisation corrige cela. Retirez la moyenne de chaque colonne, puis divisez par son écart-type.",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Désormais, une unité veut dire un écart-type, dans chaque colonne.",
+  "heard": "Désormais, une unité veut dire un écart type dans chaque colonne.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Et la voiture la plus proche change, parce que l'âge compte enfin.",
+  "heard": "Et la voiture la plus proche change, parce que l'âge compte enfin.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "La mise à l'échelle aide aussi l'entraînement. Sans elle, la descente de gradient zigzague au fond d'une vallée étroite.",
+  "heard": "La mise à l'échelle aide aussi l'entraînement. Sans elle, la descente de gradient zigzague au fond d'une vallée étroite",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Avec elle, la vallée est bien plus ronde, et le minimum est atteint en 5 pas au lieu de 224.",
+  "heard": "Avec elle, la vallée est bien plus ronde et le minimum est atteint en 5 pas au lieu de 224.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Autre option, la normalisation min-max ramène chaque colonne entre zéro et un.",
+  "heard": "Autre option, la normalisation min-max ramène chaque colonne entre 0 et 1.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Mais une seule valeur extrême, comme un taxi à 500 000 kilomètres, écrase tout le reste.",
+  "heard": "Mais une seule valeur extrême, comme un taxi à 500 000 km, écrase tout le reste.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Les modèles fondés sur des distances ou des gradients en ont besoin : K-means, plus proches voisins, ACP et réseaux de neurones.",
+  "heard": "Les modèles fondés sur des distances ou des gradients en ont besoin : k-means, plus proches voisins, ACP et réseaux de neurones.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Les modèles à base d'arbres, non. Une coupure fonctionne pareil dans n'importe quelle unité.",
+  "heard": "Les modèles à base d'arbres ? Non. Une coupure fonctionne pareil dans n'importe quelle unité.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Et ajustez le scaler sur les données d'entraînement seulement, sinon le jeu de test fuit dans le modèle.",
+  "heard": "Et ajuster le scaler sur les données d'entraînement seulement, sinon le jeu de test fuit dans le modèle.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "En résumé : standardisez pour les modèles à distances et à gradient, méfiez-vous des valeurs extrêmes, et ajustez sur l'entraînement seulement.",
+  "heard": "En résumé, standardisez pour les modèles à distance et à gradient, méfiez-vous des valeurs extrêmes et ajustez sur l'entraînement seulement.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

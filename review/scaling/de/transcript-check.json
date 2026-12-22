@@ -1,0 +1,104 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Hier sind 40 Gebrauchtwagen, nach Kilometerstand und Alter.",
+  "heard": "Hier sind 40 Gebrauchtwagen nach Kilometerstand und Alter.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Welches Auto ist diesem am ähnlichsten: A oder B?",
+  "heard": "Welches Auto ist diesem am ähnlichsten? A oder B?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Viele Modelle messen Ähnlichkeit als Abstand.",
+  "heard": "Viele Modelle messen Ähnlichkeit als Abstand",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Aber in rohen Einheiten zählen tausend Kilometer tausendmal so viel wie ein Jahr Alter.",
+  "heard": "Aber in rohen Einheiten zählen 1000 km tausendmal so viel wie ein Jahr Alter.",
+  "issues": []
+ },
+ {
+  "id": "s2.c5",
+  "script": "Also entscheidet der Kilometerstand alles, und das Alter wird ignoriert.",
+  "heard": "Also entscheidet der Kilometerstand alles und das Alter wird ignoriert",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Standardisieren behebt das: Zieh von jeder Spalte ihren Mittelwert ab und teile durch ihre Standardabweichung.",
+  "heard": "Standardisieren behebt das. Zieh von jeder Spalte ihren Mittelwert ab und teile durch ihre Standardabweichung.",
+  "issues": []
+ },
+ {
+  "id": "s3.c7",
+  "script": "Jetzt bedeutet eine Einheit eine Standardabweichung, in jeder Spalte.",
+  "heard": "Jetzt bedeutet eine Einheit eine Standardabweichung in jeder Spalte.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Und das nächste Auto ändert sich, weil das Alter endlich zählt.",
+  "heard": "Und das nächste Auto ändert sich, weil das Alter endlich zählt.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Skalierung hilft auch beim Training. Unskaliert läuft der Gradientenabstieg im Zickzack durch ein enges Tal.",
+  "heard": "Skalierung hilft auch beim Training. Unskaliert läuft der Gradientenabstieg im Zickzack durch ein enges Tal.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Skaliert ist das Tal viel runder, und er ist in 5 Schritten am Ziel statt in 224.",
+  "heard": "Skaliert ist das Teil viel runder und er ist in fünf Schritten am Ziel statt in 224.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Eine andere Möglichkeit, die Min-Max-Skalierung, drückt jede Spalte zwischen null und eins.",
+  "heard": "Eine andere Möglichkeit, die Min-Max-Skalierung, drückt jede Spalte zwischen null und eins.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Aber ein einziger Extremwert, etwa ein Taxi mit 500.000 Kilometern, quetscht alles andere zusammen.",
+  "heard": "Aber ein einziger Extremwert, etwa ein Taxi mit 500.000 Kilometern, quetscht alles andere zusammen.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Modelle, die auf Abständen oder Gradienten beruhen, brauchen Skalierung: K-Means, nächste Nachbarn, PCA und neuronale Netze.",
+  "heard": "Modelle, die auf Abständen oder Gradienten beruhen, brauchen Skalierung: K-Means, nächste Nachbarn, PCA und neuronale Netze.",
+  "issues": []
+ },
+ {
+  "id": "s7.c14",
+  "script": "Baumbasierte Modelle nicht. Ein Split funktioniert in jeder Einheit gleich.",
+  "heard": "Baumbasierte Modelle nicht. Ein Split funktioniert in jeder Einheit gleich.",
+  "issues": []
+ },
+ {
+  "id": "s8.c15",
+  "script": "Und pass den Scaler nur auf den Trainingsdaten an, sonst sickert das Testset durch.",
+  "heard": "Und pass den Scaler nur auf den Trainingsdaten an, sonst sickert das Testset durch.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Kurz gesagt: Standardisiere für Abstands- und Gradientenmodelle, achte auf Extremwerte und passe nur auf Trainingsdaten an.",
+  "heard": "Kurz gesagt: Standardisiere für Abstands- und Gradientenmodelle, achte auf Extremwerte und passe nur auf Trainingsdaten an.",
+  "issues": []
+ },
+ {
+  "id": "s9.c17",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

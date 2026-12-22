@@ -1,0 +1,12 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "ru-ru-podcaster-1",
+ "mode": "block",
+ "style": "calm, warm teacher",
+ "warnings": [],
+ "gainDb": 2.7,
+ "totalSpeechSec": 93.29,
+ "repaired": [
+  "s7.c11"
+ ]
+}

@@ -1,6 +1,6 @@
 # Voiceover script — Логистическая регрессия (ru) — Alyzande
 
-Version 1 · 17 lines · 208 words · about 107 s of video.
+Version 1 · 17 lines · 211 words · about 108 s of video.
 
 ## Before you press record
 
@@ -86,7 +86,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 7 · От шанса к решению
 
-**11.** Чтобы ответить «да» или «нет», выберите порог. При пятидесяти процентах удары с расстояния меньше 11,2 метра считаются голами.  <sub>`s7.c11`</sub>
+**11.** Чтобы ответить «да» или «нет», выберите порог. При пятидесяти процентах удары с расстояния меньше одиннадцати целых двух десятых метра считаются голами.  <sub>`s7.c11`</sub>
 
 ⏸
 

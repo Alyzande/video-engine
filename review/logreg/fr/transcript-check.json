@@ -1,0 +1,104 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici 100 tirs au but, et pour chacun, s'il est entré.",
+  "heard": "Voici cent tirs au but. Et pour chacun, s'il est entré,",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Peut-on prédire la chance qu'un tir soit marqué, d'après la distance d'où il part ?",
+  "heard": "Peut-on prédire la chance qu'un tir soit marqué d'après la distance d'où il part ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Une droite ne fonctionne pas. De loin, elle prédit une chance inférieure à zéro, ce qui est impossible.",
+  "heard": "Une droite ne fonctionne pas. De un, elle prédit une chance inférieure à zéro, ce qui est impossible.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "La régression logistique courbe la droite en forme de S, et la courbe reste toujours entre zéro et un.",
+  "heard": "La régression logistique courbe la droite en forme de S et la courbe reste toujours entre 0 et 1.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Cette courbe s'appelle la sigmoïde.",
+  "heard": "Cette courbe s'appelle la sigmoïde",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "Lisez-la ainsi : un tir à 8 mètres est marqué environ 65 % du temps.",
+  "heard": "Lisez-la ainsi : un tir à huit mètres est marqué environ soixante-cinq pour cent du temps.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "L'entraînement ajuste la courbe pour donner de fortes chances aux tirs marqués, et de faibles chances aux tirs ratés.",
+  "heard": "L'entraînement ajuste la courbe pour donner de fortes chances aux tirs marqués et de faibles chances aux tirs ratés.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Les mauvaises réponses données avec assurance sont les plus punies. Cette pénalité s'appelle la log loss.",
+  "heard": "Les mauvaises réponses données avec assurance sont les plus punies. Cette pénalité s'appelle la log loss.",
+  "issues": []
+ },
+ {
+  "id": "s6.c9",
+  "script": "À l'intérieur, c'est toujours une droite, une somme pondérée des variables. La sigmoïde la transforme en probabilité.",
+  "heard": "À l'intérieur, c'est toujours une droite, une somme pondérée des variables. La sigmoïde la transforme en probabilité.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Chaque mètre de plus multiplie la cote de marquer par 0,83.",
+  "heard": "Chaque mètre de plus multiplie la cote de marquer par 0,83.",
+  "issues": []
+ },
+ {
+  "id": "s7.c11",
+  "script": "Pour répondre par oui ou non, choisissez un seuil. À cinquante pour cent, les tirs à moins de 11,2 mètres sont prédits comme buts.",
+  "heard": "Pour répondre par oui ou non, choisissez un seuil. À 50 %, les tirs à moins de 11,2 mètres sont prédits comme but.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Choisissez le seuil selon le coût de chaque erreur.",
+  "heard": "Choisissez le seuil selon le coût de chaque erreur.",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Avec deux variables, comme la distance et l'angle, la frontière entre buts et tirs ratés devient une droite.",
+  "heard": "Avec deux variables, comme la distance et l'angle, la frontière entre but et tir raté devient une droite.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "C'est pourquoi on dit que la régression logistique est un classifieur linéaire.",
+  "heard": "C'est pourquoi on dit que la régression logistique est un classifieur linéaire.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "C'est l'idée derrière les buts attendus au football, et on l'utilise pour noter les demandes de prêt, car ses poids s'expliquent facilement.",
+  "heard": "C'est l'idée derrière les buts attendus au football, et on l'utilise pour noter les demandes de prêt, car ses poids s'expliquent facilement.",
+  "issues": []
+ },
+ {
+  "id": "s10.c16",
+  "script": "En résumé : une droite à l'intérieur, une sigmoïde à l'extérieur, un entraînement avec la log loss, et un seuil pour décider.",
+  "heard": "En résumé, une droite à l'intérieur, une sigmoïde à l'extérieur, un entraînement avec la log loss, et un seuil pour décider.",
+  "issues": []
+ },
+ {
+  "id": "s10.c17",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé",
+  "issues": []
+ }
+]

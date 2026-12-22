@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "ru-ru-podcaster-1",
+ "mode": "block",
+ "style": "calm, warm teacher",
+ "warnings": [
+  "s8.c14: transcript still differs from the script (dropped \"\u0441\", added \"\u0441\u043e\") \u2014 listen to this line"
+ ],
+ "gainDb": 2.6,
+ "totalSpeechSec": 83.56
+}

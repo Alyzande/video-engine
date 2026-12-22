@@ -1,0 +1,98 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Ein Café notiert jeden Tag seinen Eisverkauf und die Temperatur.",
+  "heard": "Ein Café notiert jeden Tag seinen Eisverkauf und die Temperatur.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Wie komplex sollte ein Modell dafür sein?",
+  "heard": "Wie komplex sollte ein Modell dafür sein?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Eine Gerade ist zu einfach. Sie verfehlt die Krümmung, an den Trainingstagen genauso wie an neuen Tagen.",
+  "heard": "Eine Gerade ist zu einfach. Sie verfehlt die Krümmung an den Trainingstagen genauso wie an neuen Tagen.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Das ist Underfitting, auch hoher Bias genannt.",
+  "heard": "Das ist Underfitting, auch hoher Bias genannt.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Eine sehr flexible Kurve kommt jedem Trainingspunkt nahe. Sie jagt dem Rauschen nach.",
+  "heard": "Eine sehr flexible Kurve kommt jedem Trainingspunkt nah. Sie jagt dem Rauschen nach.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt.",
+  "heard": "An neuen Tagen schneidet sie schlechter ab. Das ist Overfitting, auch hohe Varianz genannt.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Dazwischen erfasst ein Modell das Muster und ignoriert das Rauschen.",
+  "heard": "Dazwischen erfasst ein Modell das Muster und ignoriert das Rauschen.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Je komplexer ein Modell wird, desto weiter sinkt sein Trainingsfehler.",
+  "heard": "Je komplexer ein Modell wird, desto weiter sinkt sein Trainingsfehler.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Aber der Fehler an neuen Tagen sinkt erst und steigt dann wieder. Das beste Modell liegt am Boden des U.",
+  "heard": "Aber der Fehler an neuen Daten sinkt erst und steigt dann wieder. Das beste Modell liegt am Boden des U.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Varianz heißt: Das Modell ändert sich stark mit der Stichprobe. Pass die flexible Kurve an neuen Tagen neu an, und sie schwankt hin und her.",
+  "heard": "Varianz heißt, das Modell ändert sich stark mit der Stichprobe. Pass die flexible Kurve an neuen Tagen neu an, und sie schwankt hin und her.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Die Gerade bewegt sich kaum, liegt aber jedes Mal auf die gleiche Weise falsch. Das ist Bias.",
+  "heard": "Die Gerade bewegt sich kaum, liegt aber jedes Mal auf die gleiche Weise falsch. Das ist Bias.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Gegen Overfitting: mehr Daten, ein einfacheres Modell oder Regularisierung, die extreme Kurven bestraft.",
+  "heard": "Gegen Overfitting, mehr Daten, ein einfacheres Modell oder Regularisierung, die extreme Kurven bestraft.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Gegen Underfitting: ein flexibleres Modell oder bessere Merkmale.",
+  "heard": "gegen Underfitting, ein flexibleres Modell oder bessere Merkmale",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Mit 150 Tagen statt 15 beruhigt sich sogar die flexible Kurve.",
+  "heard": "Mit 150 Tagen statt 15 beruhigt sich sogar die flexible Kurve.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Kurz gesagt: Zu einfach heißt Bias, zu flexibel heißt Varianz, und der Fehler auf neuen Daten zeigt dir, wo die Balance liegt.",
+  "heard": "Kurz gesagt, zu einfach heißt Bias, zu flexibel heißt Varianz. Und der Fehler auf neuen Daten zeigt dir, wo die Balance liegt.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr machine learning visualisiert.",
+  "issues": []
+ }
+]

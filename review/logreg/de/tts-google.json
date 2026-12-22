@@ -1,0 +1,9 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "de-de-tutor-8",
+ "mode": "block",
+ "style": "calm, warm teacher",
+ "warnings": [],
+ "gainDb": 5.4,
+ "totalSpeechSec": 98.76
+}

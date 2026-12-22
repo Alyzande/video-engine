@@ -1,0 +1,104 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Hier sind 100 Torschüsse, und ob jeder davon reinging.",
+  "heard": "Hier sind 100 Torschüsse und ob jeder davon reinging",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Können wir die Chance vorhersagen, dass ein Schuss ein Tor wird, je nachdem, aus welcher Entfernung er kam?",
+  "heard": "Können wir die Chance vorhersagen, dass ein Schuss ein Tor wird, je nachdem, aus welcher Entfernung er kam?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Eine Gerade funktioniert nicht. Aus großer Entfernung sagt sie eine Chance unter null vorher, und das ist unmöglich.",
+  "heard": "Eine Gerade funktioniert nicht. Aus großer Entfernung sagt sie eine Chance unter Null vorher, und das ist unmöglich.",
+  "issues": []
+ },
+ {
+  "id": "s3.c4",
+  "script": "Die logistische Regression biegt die Gerade zu einer S-förmigen Kurve, die immer zwischen null und eins bleibt.",
+  "heard": "Die logistische Regression biegt die Gerade zu einer S-förmigen Kurve, die immer zwischen 0 und 1 bleibt.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Diese Kurve heißt Sigmoidfunktion.",
+  "heard": "Diese Kurve heißt Sigmoidfunktion.",
+  "issues": []
+ },
+ {
+  "id": "s4.c6",
+  "script": "Lies sie so: Ein Schuss aus 8 Metern wird in etwa 65 % der Fälle ein Tor.",
+  "heard": "Lies sie so: Ein Schuss aus acht Metern wird in etwa 65 Prozent der Fälle ein Tor.",
+  "issues": []
+ },
+ {
+  "id": "s5.c7",
+  "script": "Beim Training wird die Kurve so angepasst, dass Treffer hohe Chancen bekommen und Fehlschüsse niedrige.",
+  "heard": "Beim Training wird die Kurve so angepasst, dass Treffer hohe Chancen bekommen und Fehlschüsse niedrige.",
+  "issues": []
+ },
+ {
+  "id": "s5.c8",
+  "script": "Selbstsichere falsche Antworten werden am härtesten bestraft. Diese Strafe heißt Log Loss.",
+  "heard": "Selbstsichere falsche Antworten werden am härtesten bestraft. Diese Strafe heißt Log Loss.",
+  "issues": []
+ },
+ {
+  "id": "s6.c9",
+  "script": "Innen ist es immer noch eine Gerade, eine gewichtete Summe der Merkmale. Die Sigmoidfunktion macht daraus eine Wahrscheinlichkeit.",
+  "heard": "Innen ist es immer noch eine Gerade, eine gewichtete Summe der Merkmale. Die Sigmoidfunktion macht daraus eine Wahrscheinlichkeit.",
+  "issues": []
+ },
+ {
+  "id": "s6.c10",
+  "script": "Jeder zusätzliche Meter multipliziert die Odds für ein Tor mit 0,83.",
+  "heard": "Jeder zusätzliche Meter multipliziert die Odds für ein Tor mit 0,83.",
+  "issues": []
+ },
+ {
+  "id": "s7.c11",
+  "script": "Für eine Ja-Nein-Entscheidung wählst du einen Schwellenwert. Bei fünfzig Prozent gelten Schüsse aus weniger als 11,2 Metern als Tore.",
+  "heard": "Für eine Ja-Nein-Entscheidung wählst du einen Schwellenwert. Bei 50 % gelten Schüsse aus weniger als 11,2 Metern als Tore.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Wähle den Schwellenwert nach den Kosten jedes Fehlers.",
+  "heard": "Wähle den Schwellenwert nach den Kosten jedes Fehlers",
+  "issues": []
+ },
+ {
+  "id": "s8.c13",
+  "script": "Mit zwei Merkmalen, etwa Entfernung und Winkel, wird die Grenze zwischen Toren und Fehlschüssen eine Gerade.",
+  "heard": "Mit zwei Merkmalen, etwa Entfernung und Winkel, wird die Grenze zwischen Toren und Fehlschüssen eine Gerade.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Darum nennt man die logistische Regression einen linearen Klassifikator.",
+  "heard": "Darum nennt man die logistische Regression einen linearen Klassifikator.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Das ist die Idee hinter Expected Goals im Fußball, und Banken bewerten damit Kreditanträge, weil die Gewichte leicht zu erklären sind.",
+  "heard": "Das ist die Idee hinter Expected Goals im Fußball. Und Banken bewerten damit Kreditanträge, weil die Gewichte leicht zu erklären sind.",
+  "issues": []
+ },
+ {
+  "id": "s10.c16",
+  "script": "Kurz gesagt: innen eine Gerade, außen eine Sigmoidfunktion, trainiert mit Log Loss, und ein Schwellenwert für die Entscheidung.",
+  "heard": "Kurz gesagt, innen eine Gerade, außen eine Sigmoidfunktion, trainiert mit Log-Loss und ein Schwellenwert für die Entscheidung.",
+  "issues": []
+ },
+ {
+  "id": "s10.c17",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

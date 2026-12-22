@@ -1,0 +1,128 @@
+1
+00:00:00,267 --> 00:00:04,467
+Voici 100 tirs au but, et
+pour chacun, s'il est entré.
+
+2
+00:00:04,467 --> 00:00:09,567
+Peut-on prédire la chance qu'un tir soit
+marqué, d'après la distance d'où il part ?
+
+3
+00:00:10,133 --> 00:00:11,700
+Une droite ne fonctionne pas.
+
+4
+00:00:11,700 --> 00:00:16,267
+De loin, elle prédit une chance
+inférieure à zéro, ce qui est impossible.
+
+5
+00:00:17,233 --> 00:00:20,600
+La régression logistique
+courbe la droite en forme de S,
+
+6
+00:00:20,600 --> 00:00:23,533
+et la courbe reste
+toujours entre zéro et un.
+
+7
+00:00:23,533 --> 00:00:26,433
+Cette courbe s'appelle la sigmoïde.
+
+8
+00:00:27,000 --> 00:00:32,400
+Lisez-la ainsi : un tir à 8 mètres
+est marqué environ 65 % du temps.
+
+9
+00:00:33,367 --> 00:00:37,767
+L'entraînement ajuste la courbe pour
+donner de fortes chances aux tirs marqués,
+
+10
+00:00:37,767 --> 00:00:40,067
+et de faibles chances aux tirs ratés.
+
+11
+00:00:40,067 --> 00:00:43,433
+Les mauvaises réponses données avec
+assurance sont les plus punies.
+
+12
+00:00:43,433 --> 00:00:45,867
+Cette pénalité s'appelle la log loss.
+
+13
+00:00:46,833 --> 00:00:51,033
+À l'intérieur, c'est toujours une
+droite, une somme pondérée des variables.
+
+14
+00:00:51,033 --> 00:00:53,567
+La sigmoïde la transforme en probabilité.
+
+15
+00:00:53,567 --> 00:00:58,067
+Chaque mètre de plus multiplie
+la cote de marquer par 0,83.
+
+16
+00:00:58,833 --> 00:01:01,867
+Pour répondre par oui ou
+non, choisissez un seuil.
+
+17
+00:01:01,867 --> 00:01:06,900
+À cinquante pour cent, les tirs à moins
+de 11,2 mètres sont prédits comme buts.
+
+18
+00:01:06,900 --> 00:01:09,800
+Choisissez le seuil selon
+le coût de chaque erreur.
+
+19
+00:01:10,367 --> 00:01:13,000
+Avec deux variables, comme
+la distance et l'angle,
+
+20
+00:01:13,000 --> 00:01:16,233
+la frontière entre buts et
+tirs ratés devient une droite.
+
+21
+00:01:16,233 --> 00:01:20,467
+C'est pourquoi on dit que la régression
+logistique est un classifieur linéaire.
+
+22
+00:01:21,233 --> 00:01:23,667
+C'est l'idée derrière les
+buts attendus au football,
+
+23
+00:01:23,667 --> 00:01:25,900
+et on l'utilise pour noter
+les demandes de prêt,
+
+24
+00:01:25,900 --> 00:01:28,267
+car ses poids s'expliquent facilement.
+
+25
+00:01:29,433 --> 00:01:33,433
+En résumé : une droite à l'intérieur,
+une sigmoïde à l'extérieur,
+
+26
+00:01:33,433 --> 00:01:37,600
+un entraînement avec la log
+loss, et un seuil pour décider.
+
+27
+00:01:37,600 --> 00:01:40,733
+Abonnez-vous pour plus de
+machine learning, visualisé.

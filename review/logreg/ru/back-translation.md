@@ -165,6 +165,7 @@ The English line "Choose the cut-off the way we did for precision and recall: by
 - **s6.c10**: Каждый лишний метр умножает шансы забить на {oddsRatio}.  
   _EN:_ Each extra metre multiplies the odds of scoring by {oddsRatio}.
 - **s7.c11**: Чтобы ответить «да» или «нет», выберите порог. При пятидесяти процентах удары с расстояния меньше {boundary} метра считаются голами.  
+  _Spoken:_ Чтобы ответить «да» или «нет», выберите порог. При пятидесяти процентах удары с расстояния меньше одиннадцати целых двух десятых метра считаются голами.  
   _EN:_ To make a yes-or-no call, pick a cut-off. At fifty percent, shots from inside {boundary} metres are predicted goals.
   
   **Note:** "…shots from less than 11.2 metres count as goals."
