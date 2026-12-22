@@ -3,16 +3,16 @@
 Status: ✅ approved or posted · 🟡 made, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
 ★ = mostly reuses components that already exist.
 
-**Progress (English):** 60 of 60 made · 3 posted · 6 approved · 51 awaiting review. **French, German, Russian:** 7 of 60 made in each (videos 1–7, awaiting review); process in [LOCALISATION.md](LOCALISATION.md).
+**Progress (English):** 60 of 60 made · 3 posted · 6 approved · 51 awaiting review. **French, German, Russian:** 7 of 60 made in each (videos 1–7, awaiting review); next: videos 8–10; process in [LOCALISATION.md](LOCALISATION.md).
 
 ## Pipeline
 Batches of three, mixed across areas so LinkedIn followers see variety. While Alyzande reviews the scripts for batch N+1, batch N is built:
 
 | Batch | Videos | Status |
 |---|---|---|
-| 1 | K-means | ✅ posted (1) |
-| 2 | Linear regression · Gradient descent · Precision and recall | 🟡 posted (2, 3) · awaiting review (4) · [batch-02-draft.md](scripts/batch-02-draft.md) |
-| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 awaiting review (5, 6, 7) · [batch-03-draft.md](scripts/batch-03-draft.md) |
+| 1 | K-means | ✅ posted (1) · fr/de/ru made, awaiting review |
+| 2 | Linear regression · Gradient descent · Precision and recall | 🟡 posted (2, 3) · awaiting review (4) · fr/de/ru made, awaiting review · [batch-02-draft.md](scripts/batch-02-draft.md) |
+| 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 awaiting review (5, 6, 7) · fr/de/ru made, awaiting review · [batch-03-draft.md](scripts/batch-03-draft.md) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 awaiting review (8, 9, 10) · [batch-04-draft.md](scripts/batch-04-draft.md) |
 | 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 awaiting review (11, 12, 13) · [batch-05-draft.md](scripts/batch-05-draft.md) |
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 awaiting review (14, 15, 16) · [batch-06-draft.md](scripts/batch-06-draft.md) |

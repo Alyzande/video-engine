@@ -7,7 +7,11 @@ Each English video gets a French, German and Russian version, named **1f, 1g, 1r
 - **Same topic and visuals.** The maths and data are shared; only text and narration change.
 - **Localised setting.** Use the local currency (€ for German and French) and local regulations and institutions (for German: DSGVO, BaFin, the AGG and so on) in place of UK ones. Videos built on UK law need their legal scenes rewritten for the local rules, not just translated.
 - **Money amounts.** French and German use euros with the same figures as the English pounds (realistic for rents and prices). Russian uses roubles with **rescaled** figures (agreed for the whole series): a Russian copy of the data, with every money amount multiplied (×100 for rents), so the maths is exactly the English fit rescaled. Russian shows whole roubles where English shows pence.
-- **Batches.** Localisation goes batch by batch: a few videos at a time, each in all three languages. Batch L1 = videos 2–4, batch L2 = videos 5–7.
+- **Batches.** Localisation goes batch by batch: a few videos at a time, each in all three languages. Progress:
+  - video 1 (1f/g/r): made, awaiting review;
+  - batch L1 = videos 2–4: made, awaiting review;
+  - batch L2 = videos 5–7: made, awaiting review (22 December 2026; 34 voice requests for videos 3–7, before the request-format change);
+  - batch L3 = videos 8–10 (logistic regression, feature scaling, overfitting and the bias–variance trade-off): next. Translation and visual check first, then one voicing session.
 - **No references to other videos.** Where an English line points to another video ("…in another video"), the translation leaves that out.
 - **German address form: "du".** It fits LinkedIn.
 - **German voice:** Gemini TTS `de-de-tutor-8` (female, medium pitch, warm; the closest match to the English `en-gb-tutor-13`). Alternatives auditioned: `de-de-tutor-2`, `de-de-tutor-10`, `de-de-tutor-9`, `de-de-storyteller-1` (`out/audition/de-voices.mp3`).
