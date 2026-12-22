@@ -1,0 +1,132 @@
+1
+00:00:00,267 --> 00:00:04,867
+Une salle de sport veut prédire lesquels
+de ses 250 adhérents vont renouveler leur
+
+2
+00:00:04,867 --> 00:00:05,733
+abonnement.
+
+3
+00:00:05,733 --> 00:00:10,633
+On garde de côté des adhérents pour
+tester le modèle. Mais lesquels ?
+
+4
+00:00:11,200 --> 00:00:12,967
+Découpez les données au hasard,
+
+5
+00:00:12,967 --> 00:00:16,633
+et le score dépend des adhérents
+tombés dans le jeu de test.
+
+6
+00:00:16,633 --> 00:00:21,200
+Cinq découpages différents
+donnent entre 73 % et 93 %.
+
+7
+00:00:21,200 --> 00:00:25,867
+Un découpage peut être
+chanceux, ou malchanceux.
+
+8
+00:00:26,833 --> 00:00:29,733
+La validation croisée règle ce problème.
+
+9
+00:00:29,733 --> 00:00:33,900
+Divisez les données en 5
+parts égales, appelées blocs.
+
+10
+00:00:33,900 --> 00:00:36,533
+Entraînez sur quatre,
+testez sur le cinquième.
+
+11
+00:00:36,533 --> 00:00:41,400
+Puis faites tourner, jusqu'à ce que
+chaque bloc ait servi de test une fois.
+
+12
+00:00:41,967 --> 00:00:44,667
+Vous obtenez 5 scores au lieu d'un.
+
+13
+00:00:44,667 --> 00:00:48,833
+Leur moyenne, 85 %, est
+une estimation plus stable.
+
+14
+00:00:48,833 --> 00:00:55,133
+Et leur dispersion, plus ou moins 3 %,
+vous dit quelle confiance lui accorder.
+
+15
+00:00:55,900 --> 00:00:58,733
+C'est aussi comme ça qu'on
+choisit les réglages,
+
+16
+00:00:58,733 --> 00:01:01,200
+comme le k des k plus proches voisins.
+
+17
+00:01:01,200 --> 00:01:06,100
+Essayez chaque valeur, validez
+chacune par validation croisée,
+
+18
+00:01:06,100 --> 00:01:09,767
+et gardez la meilleure. Ici, k égal 25.
+
+19
+00:01:10,733 --> 00:01:14,633
+Avant tout cela, mettez de côté
+un jeu de test final, sous clé.
+
+20
+00:01:14,633 --> 00:01:17,767
+Ne l'utilisez qu'une fois, tout à la fin.
+
+21
+00:01:19,733 --> 00:01:22,933
+Si une classe est rare,
+utilisez des blocs stratifiés,
+
+22
+00:01:22,933 --> 00:01:25,700
+pour que chaque bloc
+garde le même mélange.
+
+23
+00:01:25,700 --> 00:01:28,833
+Pour des données dans le
+temps, ne mélangez jamais.
+
+24
+00:01:28,833 --> 00:01:33,467
+Entraînez sur le passé et testez
+sur l'avenir, sinon il y a fuite.
+
+25
+00:01:34,433 --> 00:01:38,967
+Le coût, c'est le temps : 5 blocs,
+c'est 5 modèles à entraîner.
+
+26
+00:01:39,933 --> 00:01:44,167
+En bref : faites tourner le jeu de
+test, faites la moyenne des scores,
+
+27
+00:01:44,167 --> 00:01:48,033
+réglez sur les blocs, et
+gardez un test final sous clé.
+
+28
+00:01:48,033 --> 00:01:51,233
+Abonnez-vous pour plus de
+machine learning, visualisé.

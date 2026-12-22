@@ -1,0 +1,121 @@
+1
+00:00:00,267 --> 00:00:02,600
+Ein Fitnessstudio will vorhersagen,
+
+2
+00:00:02,600 --> 00:00:06,867
+welche seiner 250 Mitglieder
+ihre Mitgliedschaft verlängern.
+
+3
+00:00:06,867 --> 00:00:12,833
+Wir halten einige Mitglieder zurück,
+um das Modell zu testen. Aber welche?
+
+4
+00:00:13,400 --> 00:00:17,467
+Teile die Daten zufällig auf,
+und der Wert hängt davon ab,
+
+5
+00:00:17,467 --> 00:00:20,700
+welche Mitglieder im
+Testset gelandet sind.
+
+6
+00:00:20,700 --> 00:00:26,267
+Fünf verschiedene Splits ergeben
+irgendetwas zwischen 73 % und 93 %.
+
+7
+00:00:26,267 --> 00:00:29,967
+Ein Split kann Glück haben, oder Pech.
+
+8
+00:00:30,933 --> 00:00:32,933
+Kreuzvalidierung löst das.
+
+9
+00:00:32,933 --> 00:00:37,667
+Teile die Daten in 5 gleich
+große Teile, sogenannte Folds.
+
+10
+00:00:37,667 --> 00:00:40,900
+Trainiere auf vier, teste auf dem fünften.
+
+11
+00:00:40,900 --> 00:00:45,500
+Dann rotiere, bis jeder
+Fold einmal das Testset war.
+
+12
+00:00:46,067 --> 00:00:52,900
+Du bekommst 5 Werte statt einem. Ihr
+Mittelwert, 85 %, ist eine stabilere Schätzung.
+
+13
+00:00:52,900 --> 00:00:58,500
+Und ihre Streuung, plus minus 3 %, zeigt
+dir, wie weit du ihr trauen kannst.
+
+14
+00:00:59,267 --> 00:01:04,667
+So wählt man auch Einstellungen, etwa
+das k bei den k-nächsten Nachbarn.
+
+15
+00:01:04,667 --> 00:01:10,633
+Probiere jeden Wert, validiere jeden
+kreuzweise und behalte den besten.
+
+16
+00:01:10,633 --> 00:01:13,000
+Hier ist k gleich 25.
+
+17
+00:01:13,967 --> 00:01:20,867
+Schließ vor all dem ein finales Testset
+weg. Nutze es nur einmal, ganz am Ende.
+
+18
+00:01:22,833 --> 00:01:26,767
+Wenn eine Klasse selten ist,
+nutze stratifizierte Folds,
+
+19
+00:01:26,767 --> 00:01:29,933
+damit jeder Fold dieselbe Mischung behält.
+
+20
+00:01:29,933 --> 00:01:32,600
+Bei Daten über die Zeit: niemals mischen.
+
+21
+00:01:32,600 --> 00:01:36,367
+Trainiere auf der Vergangenheit
+und teste auf der Zukunft,
+
+22
+00:01:36,367 --> 00:01:39,167
+sonst sickern Informationen durch.
+
+23
+00:01:40,133 --> 00:01:45,100
+Der Preis ist Zeit: 5 Folds
+heißt 5 Modelle trainieren.
+
+24
+00:01:46,067 --> 00:01:49,300
+Kurz gesagt: Testset
+rotieren, Werte mitteln,
+
+25
+00:01:49,300 --> 00:01:53,933
+auf Folds abstimmen und ein
+finales Testset wegschließen.
+
+26
+00:01:53,933 --> 00:01:57,600
+Folge mir für mehr Machine
+Learning, visualisiert.

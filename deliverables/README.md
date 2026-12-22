@@ -10,7 +10,7 @@ Finished files ready to post, one numbered folder per video in posting order (1�
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–10 made (1f/g/r to 10f/g/r, awaiting review); next: videos 11–13. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–13 made (1f/g/r to 13f/g/r, awaiting review); next: videos 14–16. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
@@ -24,9 +24,9 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 8 | Logistic regression | 🟡 [8/en](8/en) (awaiting review) | 🟡 [8/fr](8/fr) (awaiting review) | 🟡 [8/de](8/de) (awaiting review) | 🟡 [8/ru](8/ru) (awaiting review) |
 | 9 | Feature scaling | 🟡 [9/en](9/en) (awaiting review) | 🟡 [9/fr](9/fr) (awaiting review) | 🟡 [9/de](9/de) (awaiting review) | 🟡 [9/ru](9/ru) (awaiting review) |
 | 10 | Overfitting and the bias–variance trade-off | 🟡 [10/en](10/en) (awaiting review) | 🟡 [10/fr](10/fr) (awaiting review) | 🟡 [10/de](10/de) (awaiting review) | 🟡 [10/ru](10/ru) (awaiting review) |
-| 11 | k-nearest neighbours | 🟡 [11/en](11/en) (awaiting review) | | | |
-| 12 | Random forests | 🟡 [12/en](12/en) (awaiting review) | | | |
-| 13 | Cross-validation | 🟡 [13/en](13/en) (awaiting review) | | | |
+| 11 | k-nearest neighbours | 🟡 [11/en](11/en) (awaiting review) | 🟡 [11/fr](11/fr) (awaiting review) | 🟡 [11/de](11/de) (awaiting review) | 🟡 [11/ru](11/ru) (awaiting review) |
+| 12 | Random forests | 🟡 [12/en](12/en) (awaiting review) | 🟡 [12/fr](12/fr) (awaiting review) | 🟡 [12/de](12/de) (awaiting review) | 🟡 [12/ru](12/ru) (awaiting review) |
+| 13 | Cross-validation | 🟡 [13/en](13/en) (awaiting review) | 🟡 [13/fr](13/fr) (awaiting review) | 🟡 [13/de](13/de) (awaiting review) | 🟡 [13/ru](13/ru) (awaiting review) |
 | 14 | Confusion matrix | 🟡 [14/en](14/en) (awaiting review) | | | |
 | 15 | Gradient boosting | 🟡 [15/en](15/en) (awaiting review) | | | |
 | 16 | The neuron and activation functions | 🟡 [16/en](16/en) (awaiting review) | | | |

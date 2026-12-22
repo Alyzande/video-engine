@@ -1,0 +1,7 @@
+{
+ "transcript": "Ein Fitnessstudio will vorhersagen, welche seiner 250 Mitglieder ihre Mitgliedschaft verlängern. Wir halten einige Mitglieder zurück, um das Modell zu testen. Aber welche? Teile die Daten zufällig auf, und der Wert hängt davon ab, welche Mitglieder im Testset gelandet sind. Fünf verschiedene Splits ergeben irgendetwas zwischen 73 % und 93 %. Ein Split kann Glück haben, oder Pech. Kreuzvalidierung löst das. Teile die Daten in 5 gleich große Teile, sogenannte Folds. Trainiere auf vier, teste auf dem fünften. Dann rotiere, bis jeder Fold einmal das Testset war. Du bekommst 5 Werte statt einem. Ihr Mittelwert, 85 %, ist eine stabilere Schätzung. Und ihre Streuung, plus minus 3 %, zeigt dir, wie weit du ihr trauen kannst. So wählt man auch Einstellungen, etwa das k bei den k-nächsten Nachbarn. Probiere jeden Wert, validiere jeden kreuzweise und behalte den besten. Hier ist k gleich 25. Schließ vor all dem ein finales Testset weg. Nutze es nur einmal, ganz am Ende. Wenn eine Klasse selten ist, nutze stratifizierte Folds, damit jeder Fold dieselbe Mischung behält. Bei Daten über die Zeit: niemals mischen. Trainiere auf der Vergangenheit und teste auf der Zukunft, sonst sickern Informationen durch. Der Preis ist Zeit: 5 Folds heißt 5 Modelle trainieren. Kurz gesagt: Testset rotieren, Werte mitteln, auf Folds abstimmen und ein finales Testset wegschließen. Folge mir für mehr Machine Learning, visualisiert.",
+ "differences": [],
+ "video": 13,
+ "lesson": "cv",
+ "file": "deliverables/13/de/cross-validation-de.mp4"
+}

@@ -1,0 +1,131 @@
+1
+00:00:00,267 --> 00:00:06,600
+Hier sind 300 Flüge, mit Abflugzeit,
+Windgeschwindigkeit und Betrieb am Flughafen,
+
+2
+00:00:06,600 --> 00:00:09,367
+und ob jeder davon verspätet war.
+
+3
+00:00:09,367 --> 00:00:13,633
+Können wir vorhersagen,
+welche Flüge sich verspäten?
+
+4
+00:00:14,200 --> 00:00:18,567
+Ein Entscheidungsbaum ist ein
+guter Anfang, aber er ist fragil.
+
+5
+00:00:18,567 --> 00:00:24,233
+Ändere die Daten ein wenig, und du
+bekommst womöglich einen ganz anderen Baum.
+
+6
+00:00:24,233 --> 00:00:28,733
+Das ist hohe Varianz: Der Baum overfittet.
+
+7
+00:00:29,500 --> 00:00:32,633
+Ein Random Forest lässt
+viele Bäume wachsen,
+
+8
+00:00:32,633 --> 00:00:38,433
+jeden auf einer anderen Zufallsstichprobe
+der Zeilen, gezogen mit Zurücklegen.
+
+9
+00:00:38,433 --> 00:00:44,667
+Das nennt man Bootstrapping. Jede Stichprobe
+lässt etwa ein Drittel der Zeilen aus.
+
+10
+00:00:45,433 --> 00:00:47,467
+Es gibt eine zweite Dosis Zufall.
+
+11
+00:00:47,467 --> 00:00:52,300
+Bei jedem Split darf ein Baum nur aus
+ein paar zufälligen Merkmalen wählen.
+
+12
+00:00:52,300 --> 00:00:55,700
+So verlässt sich nicht jeder
+Baum auf dasselbe starke Merkmal,
+
+13
+00:00:55,700 --> 00:00:59,167
+und die Bäume sind sich auf
+nützliche Weise uneinig.
+
+14
+00:00:59,933 --> 00:01:02,733
+Zur Vorhersage stimmt jeder Baum ab.
+
+15
+00:01:02,733 --> 00:01:08,867
+78 von 100 Bäumen sagen, dieser Flug wird
+verspätet sein, also sagt der Forest:
+
+16
+00:01:08,867 --> 00:01:09,867
+verspätet.
+
+17
+00:01:09,867 --> 00:01:14,100
+Für Zahlen bildet er stattdessen
+den Mittelwert der Bäume.
+
+18
+00:01:14,867 --> 00:01:21,733
+Jeder Baum macht seine eigenen Fehler,
+und das Mitteln hebt viele davon auf.
+
+19
+00:01:21,733 --> 00:01:26,067
+Ein Baum liegt bei 76 %
+der neuen Flüge richtig.
+
+20
+00:01:26,067 --> 00:01:28,100
+Der Forest bei 82 %.
+
+21
+00:01:28,100 --> 00:01:32,967
+Mehr Bäume führen nicht zu Overfitting.
+Die Genauigkeit pendelt sich einfach ein.
+
+22
+00:01:33,933 --> 00:01:39,667
+Die Zeilen, die ein Baum nie gesehen
+hat, liefern einen kostenlosen Testwert,
+
+23
+00:01:39,667 --> 00:01:41,533
+die Out-of-Bag-Schätzung.
+
+24
+00:01:41,533 --> 00:01:45,267
+Hier sind es 80 %, nah am echten Testwert.
+
+25
+00:01:46,233 --> 00:01:49,933
+Der Preis: Du verlierst den
+einzelnen, lesbaren Baum.
+
+26
+00:01:49,933 --> 00:01:54,000
+Ein Forest ist schwerer
+zu erklären und langsamer.
+
+27
+00:01:54,967 --> 00:02:02,400
+Kurz gesagt: zufällige Zeilen, zufällige
+Merkmale, viele Bäume, eine Abstimmung.
+
+28
+00:02:02,400 --> 00:02:05,933
+Folge mir für mehr Machine
+Learning, visualisiert.

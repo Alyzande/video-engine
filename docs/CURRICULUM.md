@@ -3,7 +3,7 @@
 Status: ✅ approved or posted · 🟡 made, awaiting review · 🛠 building · 📝 script with Alyzande for review · ○ not started.
 ★ = mostly reuses components that already exist.
 
-**Progress (English):** 60 of 60 made · 3 posted · 6 approved · 51 awaiting review. **French, German, Russian:** 10 of 60 made in each (videos 1–10, awaiting review); next: videos 11–13; process in [LOCALISATION.md](LOCALISATION.md).
+**Progress (English):** 60 of 60 made · 3 posted · 6 approved · 51 awaiting review. **French, German, Russian:** 13 of 60 made in each (videos 1–13, awaiting review); next: videos 14–16; process in [LOCALISATION.md](LOCALISATION.md).
 
 ## Pipeline
 Batches of three, mixed across areas so LinkedIn followers see variety. While Alyzande reviews the scripts for batch N+1, batch N is built:
@@ -14,7 +14,7 @@ Batches of three, mixed across areas so LinkedIn followers see variety. While Al
 | 2 | Linear regression · Gradient descent · Precision and recall | 🟡 posted (2, 3) · awaiting review (4) · fr/de/ru made, awaiting review · [batch-02-draft.md](scripts/batch-02-draft.md) |
 | 3 | Decision trees · Train/test splits and data leakage · PCA | 🟡 awaiting review (5, 6, 7) · fr/de/ru made, awaiting review · [batch-03-draft.md](scripts/batch-03-draft.md) |
 | 4 | Logistic regression · Feature scaling · Overfitting and the bias–variance trade-off | 🟡 awaiting review (8, 9, 10) · fr/de/ru made, awaiting review · [batch-04-draft.md](scripts/batch-04-draft.md) |
-| 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 awaiting review (11, 12, 13) · [batch-05-draft.md](scripts/batch-05-draft.md) |
+| 5 | k-nearest neighbours · Random forests · Cross-validation | 🟡 awaiting review (11, 12, 13) · fr/de/ru made, awaiting review · [batch-05-draft.md](scripts/batch-05-draft.md) |
 | 6 | Confusion matrix · Gradient boosting · The neuron and activation functions | 🟡 awaiting review (14, 15, 16) · [batch-06-draft.md](scripts/batch-06-draft.md) |
 | 7 | Support vector machines · Missing data · Backpropagation | 🟡 awaiting review (17, 18, 19) · [batch-07-draft.md](scripts/batch-07-draft.md) |
 | 8 | Naive Bayes · Encoding categories · Optimisers: SGD, momentum, Adam | 🟡 awaiting review (20, 21, 22) · [batch-08-draft.md](scripts/batch-08-draft.md) |
