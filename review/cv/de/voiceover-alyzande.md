@@ -1,6 +1,6 @@
 # Voiceover script — Kreuzvalidierung (de) — Alyzande
 
-Version 1 · 16 lines · 222 words · about 111 s of video.
+Version 1 · 16 lines · 223 words · about 112 s of video.
 
 ## Before you press record
 
@@ -74,7 +74,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 5 · Einstellungen auf Folds wählen
 
-**9.** So wählt man auch Einstellungen, etwa das k bei k-nächste Nachbarn.  <sub>`s5.c9`</sub>
+**9.** So wählt man auch Einstellungen, etwa das k bei den k-nächsten Nachbarn.  <sub>`s5.c9`</sub>
 
 ⏸
 

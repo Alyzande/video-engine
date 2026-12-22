@@ -17,7 +17,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 5 | `s3.c5` | La validation croisée règle ce problème. Divisez les données en 5 parts égales, appelées blocs. |
 | 6 | `s3.c6` | Entraînez sur quatre, testez sur le cinquième. Puis faites tourner, jusqu'à ce que chaque bloc ait servi de test une fois. |
 | 7 | `s4.c7` | Vous obtenez 5 scores au lieu d'un. Leur moyenne, 85 %, est une estimation plus stable. |
-| 8 | `s4.c8` | Et leur dispersion, plus ou moins 3 %, vous dit jusqu'où vous y fier. |
+| 8 | `s4.c8` | Et leur dispersion, plus ou moins 3 %, vous dit quelle confiance lui accorder. |
 | 9 | `s5.c9` | C'est aussi comme ça qu'on choisit les réglages, comme le k des k plus proches voisins. |
 | 10 | `s5.c10` | Essayez chaque valeur, validez chacune par validation croisée, et gardez la meilleure. Ici, k égal 25. |
 | 11 | `s6.c11` | Avant tout cela, mettez de côté un jeu de test final, sous clé. Ne l'utilisez qu'une fois, tout à la fin. |

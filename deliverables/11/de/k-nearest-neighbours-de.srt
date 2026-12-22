@@ -1,0 +1,136 @@
+1
+00:00:00,267 --> 00:00:05,633
+Hier sind 40 Songs aus einer
+Streaming-App, nach Tempo und Energie,
+
+2
+00:00:05,633 --> 00:00:09,900
+jeder in einer Workout-
+oder einer Chill-Playlist.
+
+3
+00:00:09,900 --> 00:00:15,167
+Ein neuer Song kommt dazu.
+In welche Playlist gehört er?
+
+4
+00:00:15,733 --> 00:00:20,433
+k-nächste Nachbarn hat eine
+einfache Antwort: Finde die 5 Songs,
+
+5
+00:00:20,433 --> 00:00:24,267
+die ihm am nächsten sind,
+und lass sie abstimmen.
+
+6
+00:00:24,267 --> 00:00:30,067
+4 der 5 sind Workout-Songs. Also kommt
+der neue Song in die Workout-Playlist.
+
+7
+00:00:30,633 --> 00:00:32,767
+Es gibt keinen Trainingsschritt.
+
+8
+00:00:32,767 --> 00:00:38,133
+Das Modell merkt sich einfach jedes
+Beispiel und erledigt die ganze Arbeit erst,
+
+9
+00:00:38,133 --> 00:00:40,200
+wenn eine Frage kommt.
+
+10
+00:00:40,967 --> 00:00:45,767
+Nähe wird als Abstand gemessen,
+also skaliere zuerst deine Merkmale.
+
+11
+00:00:45,767 --> 00:00:49,267
+In rohen Einheiten übertönt
+das Tempo die Energie,
+
+12
+00:00:49,267 --> 00:00:52,733
+und die Nachbarn sind die falschen Songs.
+
+13
+00:00:53,700 --> 00:00:55,867
+Die Wahl von k ist wichtig.
+
+14
+00:00:55,867 --> 00:01:02,100
+Mit k gleich eins zählt jeder Song, auch
+Ausreißer, und die Grenze ist zackig.
+
+15
+00:01:02,100 --> 00:01:03,900
+Das ist Overfitting.
+
+16
+00:01:03,900 --> 00:01:08,767
+Mit einem sehr großen k ist die Grenze
+zu glatt und übersieht echte Details.
+
+17
+00:01:08,767 --> 00:01:10,333
+Das ist Underfitting.
+
+18
+00:01:10,333 --> 00:01:14,600
+Nimm bei zwei Klassen ein ungerades
+k, um Gleichstände zu vermeiden,
+
+19
+00:01:14,600 --> 00:01:17,900
+und wähle seinen Wert
+per Kreuzvalidierung.
+
+20
+00:01:18,867 --> 00:01:21,033
+Es kann auch Zahlen vorhersagen.
+
+21
+00:01:21,033 --> 00:01:23,467
+Mittle die Bewertungen der Nachbarn,
+
+22
+00:01:23,467 --> 00:01:27,433
+und der neue Song bekommt
+vorhergesagt 3,8 Sterne.
+
+23
+00:01:28,400 --> 00:01:33,500
+Der Haken: Jede Vorhersage misst den
+Abstand zu jedem gespeicherten Beispiel.
+
+24
+00:01:33,500 --> 00:01:38,167
+Bei Millionen Songs ist das ohne
+clevere Indizierung langsam.
+
+25
+00:01:39,333 --> 00:01:42,633
+Die Idee steckt hinter
+„Mehr davon“-Empfehlungen,
+
+26
+00:01:42,633 --> 00:01:47,433
+und hinter dem Auffüllen fehlender
+Werte aus ähnlichen Zeilen.
+
+27
+00:01:48,400 --> 00:01:53,100
+Kurz gesagt: Merk dir die
+Beispiele, skaliere die Merkmale,
+
+28
+00:01:53,100 --> 00:01:57,167
+finde die k nächsten
+und lass sie abstimmen.
+
+29
+00:01:57,167 --> 00:02:00,867
+Folge mir für mehr Machine
+Learning, visualisiert.

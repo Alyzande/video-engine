@@ -1,0 +1,140 @@
+1
+00:00:00,267 --> 00:00:02,933
+Voici 300 vols, avec leur heure de départ,
+
+2
+00:00:02,933 --> 00:00:08,467
+la vitesse du vent et l'affluence à
+l'aéroport, et pour chacun, s'il a été retardé.
+
+3
+00:00:08,467 --> 00:00:12,000
+Peut-on prédire quels
+vols seront en retard ?
+
+4
+00:00:12,567 --> 00:00:15,833
+Un arbre de décision est un
+bon début, mais il est fragile.
+
+5
+00:00:15,833 --> 00:00:20,233
+Changez un peu les données, et vous
+pouvez obtenir un arbre très différent.
+
+6
+00:00:20,233 --> 00:00:24,867
+C'est une variance élevée :
+l'arbre fait du surapprentissage.
+
+7
+00:00:25,633 --> 00:00:28,733
+Une forêt aléatoire fait
+pousser de nombreux arbres,
+
+8
+00:00:28,733 --> 00:00:33,400
+chacun sur un échantillon aléatoire
+différent des lignes, tiré avec remise.
+
+9
+00:00:33,400 --> 00:00:35,267
+C'est ce qu'on appelle le bootstrap.
+
+10
+00:00:35,267 --> 00:00:39,067
+Chaque échantillon laisse de
+côté environ un tiers des lignes.
+
+11
+00:00:39,833 --> 00:00:43,000
+Il y a une deuxième dose de
+hasard. À chaque coupure,
+
+12
+00:00:43,000 --> 00:00:47,467
+un arbre ne peut choisir que parmi
+quelques variables tirées au hasard.
+
+13
+00:00:47,467 --> 00:00:51,367
+Ainsi, les arbres ne s'appuient pas
+tous sur la même variable forte,
+
+14
+00:00:51,367 --> 00:00:53,800
+et ils divergent de façon utile.
+
+15
+00:00:54,567 --> 00:00:56,967
+Pour prédire, chaque arbre vote.
+
+16
+00:00:56,967 --> 00:01:02,967
+78 arbres sur 100 disent que ce vol sera
+retardé : la forêt dit donc retardé.
+
+17
+00:01:02,967 --> 00:01:06,500
+Pour des nombres, elle fait
+plutôt la moyenne des arbres.
+
+18
+00:01:07,267 --> 00:01:12,500
+Chaque arbre fait ses propres erreurs,
+et la moyenne en compense beaucoup.
+
+19
+00:01:12,500 --> 00:01:16,033
+Un arbre seul a raison sur
+76 % des nouveaux vols.
+
+20
+00:01:16,033 --> 00:01:17,633
+La forêt, sur 82 %.
+
+21
+00:01:17,633 --> 00:01:20,500
+Ajouter des arbres ne cause
+pas de surapprentissage.
+
+22
+00:01:20,500 --> 00:01:23,167
+L'exactitude se stabilise, simplement.
+
+23
+00:01:24,133 --> 00:01:29,133
+Les lignes qu'un arbre n'a jamais
+vues donnent un score de test gratuit,
+
+24
+00:01:29,133 --> 00:01:31,300
+appelé l'estimation out-of-bag.
+
+25
+00:01:31,300 --> 00:01:34,667
+Ici, 80 %, proche du vrai score de test.
+
+26
+00:01:35,633 --> 00:01:38,067
+Le prix : on perd l'arbre
+unique et lisible.
+
+27
+00:01:38,067 --> 00:01:42,367
+Une forêt est plus difficile à
+expliquer, et plus lente à exécuter.
+
+28
+00:01:43,333 --> 00:01:48,100
+En bref : des lignes au hasard, des
+variables au hasard, beaucoup d'arbres,
+
+29
+00:01:48,100 --> 00:01:49,467
+un seul vote.
+
+30
+00:01:49,467 --> 00:01:53,033
+Abonnez-vous pour plus de
+machine learning, visualisé.

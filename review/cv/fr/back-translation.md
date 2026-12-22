@@ -182,7 +182,7 @@ Pointers to other videos in the series are dropped in the translation (no refere
   _EN:_ Train on four, test on the fifth. Then rotate, until every fold has been the test set once.
 - **s4.c7**: Vous obtenez {folds} scores au lieu d'un. Leur moyenne, {cvMean}, est une estimation plus stable.  
   _EN:_ You get {folds} scores instead of one. Their average, {cvMean}, is a steadier estimate.
-- **s4.c8**: Et leur dispersion, plus ou moins {cvSd}, vous dit jusqu'où vous y fier.  
+- **s4.c8**: Et leur dispersion, plus ou moins {cvSd}, vous dit quelle confiance lui accorder.  
   _EN:_ And their spread, plus or minus {cvSd}, tells you how far to trust it.
 - **s5.c9**: C'est aussi comme ça qu'on choisit les réglages, comme le k des k plus proches voisins.  
   _EN:_ It's also how we choose settings, like the k in k-nearest neighbours.

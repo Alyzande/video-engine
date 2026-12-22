@@ -184,7 +184,7 @@ Pointers to other videos in the series are dropped in the translation (no refere
   _EN:_ You get {folds} scores instead of one. Their average, {cvMean}, is a steadier estimate.
 - **s4.c8**: Und ihre Streuung, plus minus {cvSd}, zeigt dir, wie weit du ihr trauen kannst.  
   _EN:_ And their spread, plus or minus {cvSd}, tells you how far to trust it.
-- **s5.c9**: So wählt man auch Einstellungen, etwa das k bei k-nächste Nachbarn.  
+- **s5.c9**: So wählt man auch Einstellungen, etwa das k bei den k-nächsten Nachbarn.  
   _EN:_ It's also how we choose settings, like the k in k-nearest neighbours.
 - **s5.c10**: Probiere jeden Wert, validiere jeden kreuzweise und behalte den besten. Hier ist k gleich {kBest}.  
   _EN:_ Try each value, cross-validate each one, and keep the best. Here, k equals {kBest}.

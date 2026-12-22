@@ -1,0 +1,141 @@
+1
+00:00:00,267 --> 00:00:05,167
+Voici 40 titres d'une appli de streaming,
+selon leur tempo et leur énergie,
+
+2
+00:00:05,167 --> 00:00:08,167
+chacun dans une playlist sport ou détente.
+
+3
+00:00:08,167 --> 00:00:11,933
+Un nouveau titre arrive. Dans
+quelle playlist le mettre ?
+
+4
+00:00:12,500 --> 00:00:15,367
+Les k plus proches voisins
+donnent une réponse simple :
+
+5
+00:00:15,367 --> 00:00:18,667
+trouvez les 5 titres les plus
+proches, et faites-les voter.
+
+6
+00:00:18,667 --> 00:00:25,100
+4 des 5 sont des titres de sport. Le nouveau
+titre rejoint donc la playlist sport.
+
+7
+00:00:25,667 --> 00:00:27,600
+Il n'y a pas d'étape d'entraînement.
+
+8
+00:00:27,600 --> 00:00:29,967
+Le modèle retient
+simplement chaque exemple,
+
+9
+00:00:29,967 --> 00:00:33,233
+et fait tout le travail
+quand une question arrive.
+
+10
+00:00:34,000 --> 00:00:36,267
+La proximité se mesure par une distance :
+
+11
+00:00:36,267 --> 00:00:39,033
+mettez donc d'abord vos
+variables à l'échelle.
+
+12
+00:00:39,033 --> 00:00:41,533
+En unités brutes, le
+tempo écrase l'énergie,
+
+13
+00:00:41,533 --> 00:00:44,567
+et les voisins ne sont
+pas les bons titres.
+
+14
+00:00:45,533 --> 00:00:46,900
+Le choix de k compte.
+
+15
+00:00:46,900 --> 00:00:50,967
+Avec k égal à un, chaque titre
+compte, même les plus atypiques,
+
+16
+00:00:50,967 --> 00:00:52,833
+et la frontière est dentelée.
+
+17
+00:00:52,833 --> 00:00:54,767
+C'est du surapprentissage.
+
+18
+00:00:54,767 --> 00:00:59,400
+Avec un k très grand, la frontière est
+trop lisse et manque de vrais détails.
+
+19
+00:00:59,400 --> 00:01:01,300
+C'est du sous-apprentissage.
+
+20
+00:01:01,300 --> 00:01:05,267
+Avec deux classes, prenez un k
+impair pour éviter les égalités,
+
+21
+00:01:05,267 --> 00:01:08,800
+et choisissez sa valeur
+par validation croisée.
+
+22
+00:01:09,767 --> 00:01:11,467
+Il prédit aussi des nombres.
+
+23
+00:01:11,467 --> 00:01:16,867
+Faites la moyenne des notes des voisins :
+le nouveau titre obtient 3,8 étoiles.
+
+24
+00:01:17,833 --> 00:01:22,267
+Le revers : chaque prédiction mesure
+la distance à chaque exemple stocké.
+
+25
+00:01:22,267 --> 00:01:26,967
+Avec des millions de titres, c'est
+lent sans indexation astucieuse.
+
+26
+00:01:28,133 --> 00:01:31,767
+On retrouve cette idée derrière les
+recommandations « dans le même style »,
+
+27
+00:01:31,767 --> 00:01:35,733
+et pour combler des valeurs manquantes
+à partir de lignes semblables.
+
+28
+00:01:36,700 --> 00:01:40,433
+En bref : retenez les exemples,
+mettez les variables à l'échelle,
+
+29
+00:01:40,433 --> 00:01:43,700
+trouvez les k plus proches,
+et faites-les voter.
+
+30
+00:01:43,700 --> 00:01:47,100
+Abonnez-vous pour plus de
+machine learning, visualisé.

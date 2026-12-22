@@ -18,7 +18,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 6 | `s3.c6` | Trainiere auf vier, teste auf dem fünften. Dann rotiere, bis jeder Fold einmal das Testset war. |
 | 7 | `s4.c7` | Du bekommst 5 Werte statt einem. Ihr Mittelwert, 85 %, ist eine stabilere Schätzung. |
 | 8 | `s4.c8` | Und ihre Streuung, plus minus 3 %, zeigt dir, wie weit du ihr trauen kannst. |
-| 9 | `s5.c9` | So wählt man auch Einstellungen, etwa das k bei k-nächste Nachbarn. |
+| 9 | `s5.c9` | So wählt man auch Einstellungen, etwa das k bei den k-nächsten Nachbarn. |
 | 10 | `s5.c10` | Probiere jeden Wert, validiere jeden kreuzweise und behalte den besten. Hier ist k gleich 25. |
 | 11 | `s6.c11` | Schließ vor all dem ein finales Testset weg. Nutze es nur einmal, ganz am Ende. |
 | 12 | `s7.c12` | Wenn eine Klasse selten ist, nutze stratifizierte Folds, damit jeder Fold dieselbe Mischung behält. |

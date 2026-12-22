@@ -7,5 +7,8 @@
   "s5.c10: transcript still differs from the script (dropped \"\u00e9gal\") \u2014 listen to this line"
  ],
  "gainDb": 4.6,
- "totalSpeechSec": 89.59
+ "totalSpeechSec": 89.59,
+ "repaired": [
+  "s4.c8"
+ ]
 }

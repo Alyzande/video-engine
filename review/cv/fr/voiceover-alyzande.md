@@ -68,7 +68,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸
 
-**8.** Et leur dispersion, plus ou moins 3 %, vous dit jusqu'où vous y fier.  <sub>`s4.c8`</sub>
+**8.** Et leur dispersion, plus ou moins 3 %, vous dit quelle confiance lui accorder.  <sub>`s4.c8`</sub>
 
 ⏸⏸
 
