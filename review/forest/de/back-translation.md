@@ -194,7 +194,7 @@ More memory
   _EN:_ That stops every tree from relying on the same strong feature, so the trees disagree in useful ways.
 - **s5.c9**: Zur Vorhersage stimmt jeder Baum ab. {votesDelayed} von {nTrees} Bäumen sagen, dieser Flug wird verspätet sein, also sagt der Forest: verspätet.  
   _EN:_ To predict, every tree votes. {votesDelayed} of {nTrees} trees say this flight will be delayed, so the forest says delayed.
-- **s5.c10**: Bei Zahlen mittelt er stattdessen die Bäume.  
+- **s5.c10**: Für Zahlen bildet er stattdessen den Mittelwert der Bäume.  
   _EN:_ For numbers, it averages the trees instead.
 - **s6.c11**: Jeder Baum macht seine eigenen Fehler, und das Mitteln hebt viele davon auf. Ein Baum liegt bei {accTree} der neuen Flüge richtig. Der Forest bei {accForest}.  
   _EN:_ Each tree makes its own mistakes, and averaging cancels many of them out. One tree gets {accTree} of new flights right. The forest gets {accForest}.

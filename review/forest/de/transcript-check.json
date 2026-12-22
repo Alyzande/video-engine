@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Hier sind 300 Flüge, mit Abflugzeit, Windgeschwindigkeit und Betrieb am Flughafen, und ob jeder davon verspätet war.",
+  "heard": "Hier sind 300 Flüge mit Abflugzeit, Windgeschwindigkeit und Betrieb am Flughafen und ob jeder davon verspätet war.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Können wir vorhersagen, welche Flüge sich verspäten?",
+  "heard": "Können wir vorhersagen, welche Flüge sich verspäten?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Ein Entscheidungsbaum ist ein guter Anfang, aber er ist fragil. Ändere die Daten ein wenig, und du bekommst womöglich einen ganz anderen Baum.",
+  "heard": "Ein Entscheidungsbaum ist ein guter Anfang, aber er ist fragil. Ändere die Daten ein wenig und du bekommst womöglich einen ganz anderen Baum.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Das ist hohe Varianz: Der Baum overfittet.",
+  "heard": "Das ist hohe Varianz. Der Baum overfittet.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Ein Random Forest lässt viele Bäume wachsen, jeden auf einer anderen Zufallsstichprobe der Zeilen, gezogen mit Zurücklegen.",
+  "heard": "Ein Random Forest lässt viele Bäume wachsen, jeden auf einer anderen Zufallsstichprobe der Zeilen, gezogen mit Zurücklegen.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Das nennt man Bootstrapping. Jede Stichprobe lässt etwa ein Drittel der Zeilen aus.",
+  "heard": "Das nennt man Bootstrapping. Jede Stichprobe lässt etwa ein Drittel der Zeilen aus.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Es gibt eine zweite Dosis Zufall. Bei jedem Split darf ein Baum nur aus ein paar zufälligen Merkmalen wählen.",
+  "heard": "Es gibt eine zweite Dosis Zufall. Bei jedem Split darf ein Baum nur aus ein paar zufälligen Merkmalen wählen.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "So verlässt sich nicht jeder Baum auf dasselbe starke Merkmal, und die Bäume sind sich auf nützliche Weise uneinig.",
+  "heard": "So verlässt sich nicht jeder Baum auf dasselbe starke Merkmal und die Bäume sind sich auf nützliche Weise uneinig.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Zur Vorhersage stimmt jeder Baum ab. 78 von 100 Bäumen sagen, dieser Flug wird verspätet sein, also sagt der Forest: verspätet.",
+  "heard": "Zur Vorhersage stimmt jeder Baum ab. 78 von 100 Bäumen sagen, dieser Flug wird verspätet sein. Also sagt der Forest: Verspätet.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Bei Zahlen mittelt er stattdessen die Bäume.",
+  "heard": "Bezahlen, mietet er stattdessen die Bäume.",
+  "issues": [
+   "dropped \"bei zahlen mittelt\"",
+   "added \"bezahlen mietet\""
+  ]
+ },
+ {
+  "id": "s6.c11",
+  "script": "Jeder Baum macht seine eigenen Fehler, und das Mitteln hebt viele davon auf. Ein Baum liegt bei 76 % der neuen Flüge richtig. Der Forest bei 82 %.",
+  "heard": "Jeder Baum macht seine eigenen Fehler und das Mitteln hebt viele davon auf. Ein Baum liegt bei 66 Prozent der neuen Flüge richtig, der Forest bei 82 Prozent.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Mehr Bäume führen nicht zu Overfitting. Die Genauigkeit pendelt sich einfach ein.",
+  "heard": "Mehr Bäume führen nicht zu Overfitting. Die Genauigkeit pendelt sich einfach ein.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Die Zeilen, die ein Baum nie gesehen hat, liefern einen kostenlosen Testwert, die Out-of-Bag-Schätzung. Hier sind es 80 %, nah am echten Testwert.",
+  "heard": "Die Zeilen, die ein Baum nie gesehen hat, liefern einen kostenlosen Testwert, die Out-of-Bag-Schätzung. Hier sind es 80 %, nah am echten Testwert.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Der Preis: Du verlierst den einzelnen, lesbaren Baum. Ein Forest ist schwerer zu erklären und langsamer.",
+  "heard": "Der Preis: Du verlierst den einzelnen lesbaren Baum. Ein Forest ist schwerer zu erklären und langsamer.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Kurz gesagt: zufällige Zeilen, zufällige Merkmale, viele Bäume, eine Abstimmung.",
+  "heard": "Kurz gesagt, zufällige Zeilen, zufällige Merkmale, viele Bäume, eine Abstimmung.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

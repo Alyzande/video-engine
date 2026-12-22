@@ -19,7 +19,7 @@ Numbers are spelled out so the synthetic voice reads them the British way (“an
 | 7 | `s4.c7` | Es gibt eine zweite Dosis Zufall. Bei jedem Split darf ein Baum nur aus ein paar zufälligen Merkmalen wählen. |
 | 8 | `s4.c8` | So verlässt sich nicht jeder Baum auf dasselbe starke Merkmal, und die Bäume sind sich auf nützliche Weise uneinig. |
 | 9 | `s5.c9` | Zur Vorhersage stimmt jeder Baum ab. 78 von 100 Bäumen sagen, dieser Flug wird verspätet sein, also sagt der Forest: verspätet. |
-| 10 | `s5.c10` | Bei Zahlen mittelt er stattdessen die Bäume. |
+| 10 | `s5.c10` | Für Zahlen bildet er stattdessen den Mittelwert der Bäume. |
 | 11 | `s6.c11` | Jeder Baum macht seine eigenen Fehler, und das Mitteln hebt viele davon auf. Ein Baum liegt bei 76 % der neuen Flüge richtig. Der Forest bei 82 %. |
 | 12 | `s6.c12` | Mehr Bäume führen nicht zu Overfitting. Die Genauigkeit pendelt sich einfach ein. |
 | 13 | `s7.c13` | Die Zeilen, die ein Baum nie gesehen hat, liefern einen kostenlosen Testwert, die Out-of-Bag-Schätzung. Hier sind es 80 %, nah am echten Testwert. |

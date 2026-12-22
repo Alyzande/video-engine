@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Voici 300 vols, avec leur heure de départ, la vitesse du vent et l'affluence à l'aéroport, et pour chacun, s'il a été retardé.",
+  "heard": "Voici 300 vols, avec leur heure de départ, la vitesse du vent, et l'affluence à l'aéroport. Et pour chacun, s'il a été retardé.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Peut-on prédire quels vols seront en retard ?",
+  "heard": "Peut-on prédire quels vols seront en retard ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Un arbre de décision est un bon début, mais il est fragile. Changez un peu les données, et vous pouvez obtenir un arbre très différent.",
+  "heard": "Un arbre de décision est un bon début, mais il est fragile. Changez un peu les données, et vous pouvez obtenir un arbre très différent.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "C'est une variance élevée : l'arbre fait du surapprentissage.",
+  "heard": "C'est une variance élevée, l'arbre fait du sur-apprentissage.",
+  "issues": [
+   "dropped \"surapprentissage\"",
+   "added \"sur apprentissage\""
+  ]
+ },
+ {
+  "id": "s3.c5",
+  "script": "Une forêt aléatoire fait pousser de nombreux arbres, chacun sur un échantillon aléatoire différent des lignes, tiré avec remise.",
+  "heard": "Une forêt aléatoire fait pousser de nombreux arbres, chacun sur un échantillon aléatoire différent des lignes, tiré avec remise.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "C'est ce qu'on appelle le bootstrap. Chaque échantillon laisse de côté environ un tiers des lignes.",
+  "heard": "C'est ce qu'on appelle le bootstrap. Chaque échantillon laisse de côté environ un tiers des lignes.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Il y a une deuxième dose de hasard. À chaque coupure, un arbre ne peut choisir que parmi quelques variables tirées au hasard.",
+  "heard": "Il y a une deuxième dose de hasard. À chaque coupure, un arbre ne peut choisir que parmi quelques variables tirées au hasard.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Ainsi, les arbres ne s'appuient pas tous sur la même variable forte, et ils divergent de façon utile.",
+  "heard": "Ainsi, les arbres ne s'appuient pas tous sur la même variable forte, et ils divergent de façon utile.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "Pour prédire, chaque arbre vote. 78 arbres sur 100 disent que ce vol sera retardé : la forêt dit donc retardé.",
+  "heard": "Pour prédire, chaque arbre vote. 78 arbres sur 100 disent que ce vol sera retardé. La forêt dit donc : retardé.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Pour des nombres, elle fait plutôt la moyenne des arbres.",
+  "heard": "pour des nombres, elle fait plutôt la moyenne des arbres.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Chaque arbre fait ses propres erreurs, et la moyenne en compense beaucoup. Un arbre seul a raison sur 76 % des nouveaux vols. La forêt, sur 82 %.",
+  "heard": "Chaque arbre fait ses propres erreurs et la moyenne en compense beaucoup. Un arbre seul a raison sur 76 % des nouveaux vols, la forêt sur 82 %.",
+  "issues": []
+ },
+ {
+  "id": "s6.c12",
+  "script": "Ajouter des arbres ne cause pas de surapprentissage. L'exactitude se stabilise, simplement.",
+  "heard": "Ajouter des arbres ne cause pas de surapprentissage, l'exactitude se stabilise simplement.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Les lignes qu'un arbre n'a jamais vues donnent un score de test gratuit, appelé l'estimation out-of-bag. Ici, 80 %, proche du vrai score de test.",
+  "heard": "Les lignes qu'un arbre n'a jamais vues donnent un score de test gratuit, appelé l'estimation out-of-bag. Ici, 80 %, proche du vrai score de test.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Le prix : on perd l'arbre unique et lisible. Une forêt est plus difficile à expliquer, et plus lente à exécuter.",
+  "heard": "Le prix, on perd l'arbre unique et lisible. Une forêt est plus difficile à expliquer et plus lente à exécuter.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "En bref : des lignes au hasard, des variables au hasard, beaucoup d'arbres, un seul vote.",
+  "heard": "En bref, des lignes au hasard, des variables au hasard, beaucoup d'arbres, un seul vote.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé.",
+  "issues": []
+ }
+]

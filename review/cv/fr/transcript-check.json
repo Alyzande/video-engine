@@ -1,0 +1,103 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Une salle de sport veut prédire lesquels de ses 250 adhérents vont renouveler leur abonnement.",
+  "heard": "Une salle de sport veut prédire lesquels de ses 250 adhérents vont renouveler leur abonnement.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "On garde de côté des adhérents pour tester le modèle. Mais lesquels ?",
+  "heard": "On garde de côté des adhérents pour tester le modèle, mais lesquels ?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Découpez les données au hasard, et le score dépend des adhérents tombés dans le jeu de test.",
+  "heard": "Découpez les données au hasard et le score dépend des adhérents tombés dans le jeu de test.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Cinq découpages différents donnent entre 73 % et 93 %. Un découpage peut être chanceux, ou malchanceux.",
+  "heard": "Cinq découpages différents donnent entre 73 % et 93 %. Un découpage peut être chanceux ou malchanceux.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "La validation croisée règle ce problème. Divisez les données en 5 parts égales, appelées blocs.",
+  "heard": "La validation croisée règle ce problème. Divisez les données en cinq parts égales, appelées blocs.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Entraînez sur quatre, testez sur le cinquième. Puis faites tourner, jusqu'à ce que chaque bloc ait servi de test une fois.",
+  "heard": "Entraînez sur quatre, testez sur le cinquième, puis faites tourner jusqu'à ce que chaque bloc ait servi de test une fois.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Vous obtenez 5 scores au lieu d'un. Leur moyenne, 85 %, est une estimation plus stable.",
+  "heard": "Vous obtenez cinq scores au lieu d'un. Leur moyenne, 85 %, est une estimation plus stable",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Et leur dispersion, plus ou moins 3 %, vous dit jusqu'où vous y fier.",
+  "heard": "Et leur dispersion, plus ou moins 3 %, vous dit jusqu'où vous y fiez.",
+  "issues": [
+   "dropped \"fier\"",
+   "added \"fiez\""
+  ]
+ },
+ {
+  "id": "s5.c9",
+  "script": "C'est aussi comme ça qu'on choisit les réglages, comme le k des k plus proches voisins.",
+  "heard": "C'est aussi comme ça qu'on choisit les réglages, comme le k des k plus proches voisins.",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Essayez chaque valeur, validez chacune par validation croisée, et gardez la meilleure. Ici, k égal 25.",
+  "heard": "Essayez chaque valeur, valider chacune par validation croisée et garder la meilleure. Ici, k = 25.",
+  "issues": [
+   "dropped \"égal\""
+  ]
+ },
+ {
+  "id": "s6.c11",
+  "script": "Avant tout cela, mettez de côté un jeu de test final, sous clé. Ne l'utilisez qu'une fois, tout à la fin.",
+  "heard": "Avant tout cela, mettez de côté un jeu de test final sous clé. Ne l'utilisez qu'une fois, tout à la fin.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Si une classe est rare, utilisez des blocs stratifiés, pour que chaque bloc garde le même mélange.",
+  "heard": "Si une classe est rare, utilisez des blocs stratifiés pour que chaque bloc garde le même mélange.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Pour des données dans le temps, ne mélangez jamais. Entraînez sur le passé et testez sur l'avenir, sinon il y a fuite.",
+  "heard": "Pour des données dans le temps, ne mélangez jamais. Entraînez sur le passé et testez sur l'avenir. Sinon, il y a fuite.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Le coût, c'est le temps : 5 blocs, c'est 5 modèles à entraîner.",
+  "heard": "Le coût, c'est le temps. Cinq blocs, c'est cinq modèles à entraîner.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "En bref : faites tourner le jeu de test, faites la moyenne des scores, réglez sur les blocs, et gardez un test final sous clé.",
+  "heard": "En bref, faites tourner le jeu de test, faites la moyenne des scores, réglez sur les blocs et gardez un test final sous clé.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Abonnez-vous pour plus de machine learning, visualisé.",
+  "heard": "Abonnez-vous pour plus de machine learning visualisé.",
+  "issues": []
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "s1.c1",
+  "script": "Ein Fitnessstudio will vorhersagen, welche seiner 250 Mitglieder ihre Mitgliedschaft verlängern.",
+  "heard": "Ein Fitnessstudio will vorhersagen, welche seiner 250 Mitglieder ihre Mitgliedschaft verlängern.",
+  "issues": []
+ },
+ {
+  "id": "s1.c2",
+  "script": "Wir halten einige Mitglieder zurück, um das Modell zu testen. Aber welche?",
+  "heard": "Wir halten einige Mitglieder zurück, um das Modell zu testen. Aber welche?",
+  "issues": []
+ },
+ {
+  "id": "s2.c3",
+  "script": "Teile die Daten zufällig auf, und der Wert hängt davon ab, welche Mitglieder im Testset gelandet sind.",
+  "heard": "Teile die Daten zufällig auf und der Wert hängt davon ab, welche Mitglieder im Testset gelandet sind.",
+  "issues": []
+ },
+ {
+  "id": "s2.c4",
+  "script": "Fünf verschiedene Splits ergeben irgendetwas zwischen 73 % und 93 %. Ein Split kann Glück haben, oder Pech.",
+  "heard": "Fünf verschiedene Splits ergeben irgendetwas zwischen 73 % und 93 %. Ein Split kann Glück haben oder Pech.",
+  "issues": []
+ },
+ {
+  "id": "s3.c5",
+  "script": "Kreuzvalidierung löst das. Teile die Daten in 5 gleich große Teile, sogenannte Folds.",
+  "heard": "Kreuzvalidierung löst das. Teile die Daten in fünf gleich große Teile, sogenannte Folds.",
+  "issues": []
+ },
+ {
+  "id": "s3.c6",
+  "script": "Trainiere auf vier, teste auf dem fünften. Dann rotiere, bis jeder Fold einmal das Testset war.",
+  "heard": "Trainiere auf vier, teste auf dem fünften. Dann rotiere, bis jeder Fold einmal das Testset war.",
+  "issues": []
+ },
+ {
+  "id": "s4.c7",
+  "script": "Du bekommst 5 Werte statt einem. Ihr Mittelwert, 85 %, ist eine stabilere Schätzung.",
+  "heard": "Du bekommst fünf Werte statt einem. Ihr Mittelwert, 85 %, ist eine stabilere Schätzung.",
+  "issues": []
+ },
+ {
+  "id": "s4.c8",
+  "script": "Und ihre Streuung, plus minus 3 %, zeigt dir, wie weit du ihr trauen kannst.",
+  "heard": "Und ihre Streuung, plus minus drei Prozent, zeigt dir, wie weit du ihr trauen kannst.",
+  "issues": []
+ },
+ {
+  "id": "s5.c9",
+  "script": "So wählt man auch Einstellungen, etwa das k bei k-nächste Nachbarn.",
+  "heard": "So wählt man auch Einstellungen, etwa das k bei den k-nächsten Nachbarn",
+  "issues": []
+ },
+ {
+  "id": "s5.c10",
+  "script": "Probiere jeden Wert, validiere jeden kreuzweise und behalte den besten. Hier ist k gleich 25.",
+  "heard": "Probiere jeden Wert, validiere jeden kreuzweise und behalte den besten. Hier ist k gleich 25.",
+  "issues": []
+ },
+ {
+  "id": "s6.c11",
+  "script": "Schließ vor all dem ein finales Testset weg. Nutze es nur einmal, ganz am Ende.",
+  "heard": "Schließ vor alledem ein finales Testset weg. Nutze es nur einmal, ganz am Ende.",
+  "issues": []
+ },
+ {
+  "id": "s7.c12",
+  "script": "Wenn eine Klasse selten ist, nutze stratifizierte Folds, damit jeder Fold dieselbe Mischung behält.",
+  "heard": "Wenn eine Klasse selten ist, nutze stratifizierte Folds, damit jeder Fold dieselbe Mischung behält.",
+  "issues": []
+ },
+ {
+  "id": "s7.c13",
+  "script": "Bei Daten über die Zeit: niemals mischen. Trainiere auf der Vergangenheit und teste auf der Zukunft, sonst sickern Informationen durch.",
+  "heard": "Bei Daten über die Zeit niemals mischen. Trainiere auf der Vergangenheit und teste auf der Zukunft, sonst sickern Informationen durch.",
+  "issues": []
+ },
+ {
+  "id": "s8.c14",
+  "script": "Der Preis ist Zeit: 5 Folds heißt 5 Modelle trainieren.",
+  "heard": "Der Preis ist Zeit. Fünf Folds heißt fünf Modelle trainieren.",
+  "issues": []
+ },
+ {
+  "id": "s9.c15",
+  "script": "Kurz gesagt: Testset rotieren, Werte mitteln, auf Folds abstimmen und ein finales Testset wegschließen.",
+  "heard": "Kurz gesagt, Testset rotieren, Werte mitteln, auf Folds abstimmen und ein finales Testset wegschließen.",
+  "issues": []
+ },
+ {
+  "id": "s9.c16",
+  "script": "Folge mir für mehr Machine Learning, visualisiert.",
+  "heard": "Folge mir für mehr Machine Learning visualisiert.",
+  "issues": []
+ }
+]

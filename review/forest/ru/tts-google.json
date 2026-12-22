@@ -1,0 +1,11 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "ru-ru-podcaster-1",
+ "mode": "block",
+ "style": "calm, warm teacher",
+ "warnings": [
+  "s7.c13: transcript still differs from the script (dropped \"\u0430\u0443\u0442 \u043e\u0444 \u0431\u044d\u0433\", added \"out of bag\") \u2014 listen to this line"
+ ],
+ "gainDb": 1.7,
+ "totalSpeechSec": 98.97
+}

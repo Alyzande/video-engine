@@ -1,6 +1,6 @@
 # Voiceover script — Random Forests (de) — Alyzande
 
-Version 1 · 16 lines · 246 words · about 119 s of video.
+Version 1 · 16 lines · 248 words · about 120 s of video.
 
 ## Before you press record
 
@@ -78,7 +78,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ⏸
 
-**10.** Bei Zahlen mittelt er stattdessen die Bäume.  <sub>`s5.c10`</sub>
+**10.** Für Zahlen bildet er stattdessen den Mittelwert der Bäume.  <sub>`s5.c10`</sub>
 
 ⏸⏸
 

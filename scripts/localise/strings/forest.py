@@ -93,7 +93,7 @@ DE = {
  "s4.c7": {"say": "Es gibt eine zweite Dosis Zufall. Bei jedem Split darf ein Baum nur aus ein paar zufälligen Merkmalen wählen.", "emphasis": ["ein paar zufälligen Merkmalen"]},
  "s4.c8": {"say": "So verlässt sich nicht jeder Baum auf dasselbe starke Merkmal, und die Bäume sind sich auf nützliche Weise uneinig.", "emphasis": ["auf nützliche Weise uneinig"]},
  "s5.c9": {"say": "Zur Vorhersage stimmt jeder Baum ab. {votesDelayed} von {nTrees} Bäumen sagen, dieser Flug wird verspätet sein, also sagt der Forest: verspätet.", "emphasis": ["stimmt jeder Baum ab"]},
- "s5.c10": {"say": "Bei Zahlen mittelt er stattdessen die Bäume.", "emphasis": ["mittelt"]},
+ "s5.c10": {"say": "Für Zahlen bildet er stattdessen den Mittelwert der Bäume.", "emphasis": ["Mittelwert"]},
  "s6.c11": {"say": "Jeder Baum macht seine eigenen Fehler, und das Mitteln hebt viele davon auf. Ein Baum liegt bei {accTree} der neuen Flüge richtig. Der Forest bei {accForest}.", "emphasis": ["Der Forest bei {accForest}"]},
  "s6.c12": {"say": "Mehr Bäume führen nicht zu Overfitting. Die Genauigkeit pendelt sich einfach ein.", "emphasis": ["pendelt sich einfach ein"]},
  "s7.c13": {"say": "Die Zeilen, die ein Baum nie gesehen hat, liefern einen kostenlosen Testwert, die Out-of-Bag-Schätzung. Hier sind es {oobAcc}, nah am echten Testwert.", "emphasis": ["Out-of-Bag"]},

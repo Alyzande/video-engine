@@ -141,9 +141,9 @@
   ]
  },
  "s5.c10": {
-  "say": "Bei Zahlen mittelt er stattdessen die Bäume.",
+  "say": "Für Zahlen bildet er stattdessen den Mittelwert der Bäume.",
   "emphasis": [
-   "mittelt"
+   "Mittelwert"
   ]
  },
  "s6.c11": {
