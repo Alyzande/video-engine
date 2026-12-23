@@ -17,7 +17,7 @@ When each LinkedIn post goes out: Tuesdays and Thursdays, at about 4pm UK time. 
 | Tue 5 Jan | 27 | [Attention and transformers](27/en) | English | ✅ Up |
 | Thu 7 Jan | – | [First computer (add an old photo if you have one)](../other-posts/2027-01-07-first-computer) | English | ✅ Up |
 | Tue 12 Jan | 56 | [UK GDPR and data protection for ML](56/en) | English | ✅ Up |
-| Thu 14 Jan | 1 | [K-means](1/fr) | French | To review |
+| Thu 14 Jan | 1 | [K-means](1/fr) | French | ✅ Up |
 | Tue 19 Jan | 42 | [Confidence intervals](42/en) | English | Approved |
 | Thu 21 Jan | – | [Russian "everything" (with the keyboard picture)](../other-posts/2027-01-21-russian-everything) | English | Approved |
 | Tue 26 Jan | 50 | [Matrices as transformations](50/en) | English | Approved |
