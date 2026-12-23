@@ -2,21 +2,21 @@
 
 When each LinkedIn post goes out: Tuesdays and Thursdays, at about 4pm UK time. Tap a post to open its folder, which has the text to copy and the files to upload.
 
-"To review" means the video or post still needs checking before it goes out. Videos 1–3 were posted in English before this schedule began.
+"✅ Up" means it has been posted or is scheduled on LinkedIn. "To review" means the video or post still needs checking before it goes out. Videos 1–3 were posted in English before this schedule began.
 
 ## December 2026
 
 | Date | Video | Post | Language | Status |
 |---|---|---|---|---|
-| Wed 23 Dec | 45 | [Vectors, dot products and distance](45/en) | English | Approved |
+| Wed 23 Dec | 45 | [Vectors, dot products and distance](45/en) | English | ✅ Up |
 
 ## January 2027
 
 | Date | Video | Post | Language | Status |
 |---|---|---|---|---|
-| Tue 5 Jan | 27 | [Attention and transformers](27/en) | English | Approved |
-| Thu 7 Jan | – | [First computer (add an old photo if you have one)](../other-posts/2027-01-07-first-computer) | English | Approved |
-| Tue 12 Jan | 56 | [UK GDPR and data protection for ML](56/en) | English | Approved |
+| Tue 5 Jan | 27 | [Attention and transformers](27/en) | English | ✅ Up |
+| Thu 7 Jan | – | [First computer (add an old photo if you have one)](../other-posts/2027-01-07-first-computer) | English | ✅ Up |
+| Tue 12 Jan | 56 | [UK GDPR and data protection for ML](56/en) | English | ✅ Up |
 | Thu 14 Jan | 1 | [K-means](1/fr) | French | To review |
 | Tue 19 Jan | 42 | [Confidence intervals](42/en) | English | Approved |
 | Thu 21 Jan | – | [Russian "everything" (with the keyboard picture)](../other-posts/2027-01-21-russian-everything) | English | Approved |
