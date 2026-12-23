@@ -182,5 +182,5 @@
    "visualised"
   ]
  },
- "linkedin.post": "Each tree fixes the last one's mistakes.\n\nThat's gradient boosting in one line. Here it predicts a household's daily electricity use from the outside temperature:\n\n→ Start with the average, 11.0 kWh, every day\n→ Fit a small decision tree to the errors, not to the usage\n→ Add a little of that tree's answer (the learning rate, here 0.1)\n→ Repeat: each new tree learns the errors that are left\n→ Watch the error on validation data and stop when it stops improving (early stopping)\n\nAfter 28 trees the average training error falls from 2.2 to 0.7 kWh. Keep going to 300 and the training error keeps falling, but the error on new days rises again. That's overfitting.\n\nA random forest grows its trees side by side and averages them. Boosting grows them in a chain, each one correcting the last. Libraries like XGBoost, LightGBM and CatBoost make it fast, and it's often the strongest model for tables of data.\n\nIllustrative data. Built with scikit-learn's GradientBoostingRegressor.\n\n#MachineLearning #DataScience #GradientBoosting #XGBoost #MLEngineering #Apprenticeship"
+ "linkedin.post": "Make a guess. See how wrong you were. Fix a little bit of it. Repeat.\n\nThat's gradient boosting. It's also most DIY."
 }

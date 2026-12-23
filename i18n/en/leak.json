@@ -179,7 +179,7 @@
    "visualised"
   ]
  },
- "linkedin.post": "Why your model scored 99% and failed.\n\nA test score only means something if the model has never seen the test data. Data leakage is when information from the test set, or from the future, sneaks into training, and the score looks far better than reality.\n\nThree leaks to watch for:\n• Preprocessing: scaling or filling gaps with statistics from all the data. Fit those steps on the training data only.\n• Time: a random split lets the model learn from the future. Split by date.\n• Leaky features: a column that only exists because of the outcome, like the date an account closed when predicting who leaves.\n\nTune on a validation set, and touch the test set once, at the end.\n\n#MachineLearning #DataScience #DataLeakage #MLOps #Apprenticeships",
+ "linkedin.post": "If your model scores 99%, don't celebrate yet. Check whether it's already seen the exam paper.",
  "card.test.big": "99%",
  "card.prod.big": "61%",
  "cur.prefix": "£",

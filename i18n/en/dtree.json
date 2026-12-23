@@ -191,5 +191,5 @@
    "visualised"
   ]
  },
- "linkedin.post": "How a decision tree decides, visualised.\n\nA tree asks one yes-or-no question at a time, choosing the cut that leaves each side as pure as possible (lowest Gini impurity), then repeats on each side.\n\nIn the video, 120 parcel deliveries: long routes with many stops are likely to be late. Grow the tree without limits and it scores 100% on its training data but only 78% on new deliveries. Limited to depth 2, it scores 87%.\n\nEvery tree in the video is grown with scikit-learn, so you can reproduce it.\n\n#MachineLearning #DataScience #DecisionTrees #Overfitting #Apprenticeships"
+ "linkedin.post": "A decision tree is basically twenty questions, played by a computer. Here's one working out which parcels are going to be late. 📦"
 }

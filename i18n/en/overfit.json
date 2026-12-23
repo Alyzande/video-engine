@@ -169,5 +169,5 @@
    "visualised"
   ]
  },
- "linkedin.post": "Too simple, too clever, just right.\n\nA café's ice-cream sales rise with temperature, faster on hot days. Fit a straight line and it misses the bend: error stays high on the training days and on new days (underfitting, high bias). Fit a very flexible curve and it hugs all 15 training days, then does worse on new days (overfitting, high variance).\n\nPlot error against model complexity and training error keeps falling, while error on new days falls, then rises: the best model sits at the bottom of that U. Here, a gentle curve (degree 2) wins.\n\nFixes: for overfitting, more data, a simpler model or regularisation; for underfitting, a more flexible model or better features. With 150 days instead of 15, even the flexible curve calms down.\n\nThe café data is simulated for teaching; every error is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #Overfitting #BiasVariance #Apprenticeships"
+ "linkedin.post": "Hot day, more ice cream sold. You'd be amazed how many ways a computer can get that wrong. 🍦"
 }

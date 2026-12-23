@@ -182,5 +182,5 @@
    "visualised"
   ]
  },
- "linkedin.post": "PCA: fewer columns, same story.\n\nMany columns say almost the same thing. Height and arm span, for example. Principal component analysis finds the direction where the data spreads out most, and projects each point onto it: one number instead of two, keeping 96% of the variation.\n\nOn 1,797 handwritten digits (8×8 pixels, so 64 columns), 10 components keep 74% of the variation, and just 2 are enough to see the digits form groups.\n\nTwo cautions: standardise first, or the column with the biggest units takes over, and remember each component is a blend of the original columns, so it's harder to explain.\n\nThe digits are scikit-learn's real dataset; every figure is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #PCA #DimensionalityReduction #Apprenticeships"
+ "linkedin.post": "Height and arm span tell you almost the same thing, so do you really need both? Here's how to squash a big table of data without losing the plot."
 }

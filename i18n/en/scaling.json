@@ -197,5 +197,5 @@
  },
  "cur.prefix": "£",
  "cur.suffix": "",
- "linkedin.post": "Why miles drown out years.\n\nAsk which used car is most like another, by mileage and age, and in raw units mileage wins every time: a gap of a thousand miles counts a thousand times more than a year. In the video, the 'nearest' car has almost the same mileage, but is six years older.\n\nStandardise each column (subtract its mean, divide by its standard deviation) and age finally counts: the nearest car changes. It helps training too: on the same data, gradient descent needs 5 steps instead of 88.\n\nMin-max scaling is the other common option, but one extreme value, like a 310,000-mile taxi, squashes everything else.\n\nK-means, nearest neighbours, PCA and neural networks need scaling; decision trees and random forests don't. And fit the scaler on training data only.\n\nThe cars are simulated for teaching; every number is computed and cross-checked against scikit-learn.\n\n#MachineLearning #DataScience #FeatureEngineering #DataPreparation #Apprenticeships"
+ "linkedin.post": "In raw numbers, a computer thinks a thousand miles on the clock matters a thousand times more than an extra year. Don't let it buy your car until you've watched this."
 }
