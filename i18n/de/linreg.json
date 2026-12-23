@@ -200,5 +200,5 @@
    "visualisiert"
   ]
  },
- "linkedin.post": "Lineare Regression, visualisiert.\n\nDie Idee ist einfach: Zeichne die Gerade, die den Daten am besten folgt. „Am besten“ heißt hier etwas Genaues: Jeden Fehler quadrieren, alle aufaddieren und die Gerade mit der kleinsten Summe wählen. Das ist die Methode der kleinsten Quadrate.\n\nIn diesem Beispiel mit 40 Wohnungen kostet jeder zusätzliche Quadratmeter etwa 15 € Miete im Monat, und die Fläche erklärt 87 % der Streuung. Jede Zahl im Video stammt aus einer echten Anpassung, gegengeprüft mit scikit-learn.\n\nDrei Dinge, auf die du achten solltest: Ausreißer, die die Gerade wegziehen, gekrümmte Zusammenhänge und Vorhersagen weit außerhalb deiner Daten.\n\n#MachineLearning #DataScience #LineareRegression #Statistik #Weiterbildung"
+ "linkedin.post": "Wie viel mehr Miete kostet ein zusätzlicher Quadratmeter? Eine gerade Linie verrät es.\n\nLinear regression, now in German."
 }

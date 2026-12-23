@@ -200,5 +200,5 @@
    "visualisé"
   ]
  },
- "linkedin.post": "La régression linéaire, visualisée.\n\nL'idée est simple : tracer la droite qui suit le mieux les données. « Le mieux » a un sens précis : élever chaque erreur au carré, les additionner, et choisir la droite au plus petit total. Ce sont les moindres carrés.\n\nDans cet exemple, 40 appartements : chaque mètre carré en plus ajoute environ 15 € de loyer par mois, et la surface explique 87 % de la variation. Chaque chiffre de la vidéo vient d'un vrai ajustement, vérifié avec scikit-learn.\n\nTrois pièges à surveiller : les valeurs aberrantes qui tirent la droite, les relations courbes, et les prédictions loin de vos données.\n\n#MachineLearning #DataScience #RegressionLineaire #Statistiques #Formation"
+ "linkedin.post": "Combien coûte un mètre carré de plus ? Une simple droite suffit pour le dire.\n\nLinear regression, now in French."
 }

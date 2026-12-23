@@ -200,5 +200,5 @@
    "visualisé"
   ]
  },
- "linkedin.post": "Pourquoi 99 % d'exactitude peut ne servir à rien.\n\nSur 1 000 paiements par carte dont 10 frauduleux, un modèle qui ne signale jamais rien est exact à 99 %, et ne détecte rien.\n\nLa précision demande : parmi les paiements signalés, combien étaient vraiment frauduleux ? Le rappel demande : de toute la fraude, quelle part a-t-on détectée ? Déplacer le seuil échange l'une contre l'autre : choisissez-le selon le coût de chaque erreur. Un filtre anti-spam a besoin de précision, le dépistage d'une maladie comme le diabète a besoin de rappel.\n\nChaque chiffre de la vidéo vient d'une vraie exécution, vérifiée avec scikit-learn.\n\n#MachineLearning #DataScience #EvaluationDesModeles #Classification #Formation"
+ "linkedin.post": "Exact à 99 %, et pas une seule fraude détectée. Comme quoi, l'exactitude ne fait pas tout.\n\nPrecision and recall, now in French."
 }

@@ -181,7 +181,7 @@
    "visualisiert"
   ]
  },
- "linkedin.post": "Warum dein Modell 99 % hatte und trotzdem scheiterte.\n\nEin Testergebnis sagt nur etwas, wenn das Modell die Testdaten nie gesehen hat. Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training, und das Ergebnis sieht viel besser aus als die Realität.\n\nDrei Lecks, auf die du achten solltest:\n• Vorverarbeitung: Skalieren oder Lücken füllen mit Statistiken aus allen Daten. Pass diese Schritte nur auf den Trainingsdaten an.\n• Zeit: Ein zufälliger Split lässt das Modell aus der Zukunft lernen. Teil nach Datum.\n• Undichte Merkmale: eine Spalte, die es nur wegen des Ergebnisses gibt, etwa das Kündigungsdatum, wenn du vorhersagst, wer kündigt.\n\nTune auf einem Validierungsset, und fass das Testset nur einmal an, ganz am Ende.\n\n#MachineLearning #DataScience #DataLeakage #MLOps #Weiterbildung",
+ "linkedin.post": "99 % im Test? Vielleicht kannte dein Modell die Prüfungsfragen schon.\n\nData leakage, now in German.",
  "card.test.big": "99 %",
  "card.prod.big": "61 %",
  "cur.prefix": "",
