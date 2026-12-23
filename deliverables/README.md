@@ -1,6 +1,8 @@
 # Deliverables
 
-Finished files ready to post, one numbered folder per video in posting order (1–3 already posted), with a subfolder per language:
+**What to post and when: [SCHEDULE.md](SCHEDULE.md)**
+
+Finished files ready to post, one numbered folder per video (1–3 already posted), with a subfolder per language:
 
 - `<video-name>-<lang>.mp4`: the video (1080×1920, 30 fps, Google voice, captions burned in)
 - `<video-name>-<lang>-thumbnail.png`: optional cover image
