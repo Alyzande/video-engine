@@ -80,7 +80,7 @@ Code-along versions (type 2) and the companion application series are scheduled 
 | RAG | student handbook chatbot | Higher education |
 | Anomaly detection | staff expense claims | Finance and audit |
 | A/B testing models | podcast app recommendations | Audio streaming |
-| Bias and fairness | apprenticeship applicant shortlisting (by age) | Training and skills |
+| Bias and fairness | brewery technician shortlisting (by age) | Food and drink manufacturing |
 | Outliers | second-hand bike listings | Online marketplace |
 | Confidence intervals | audience spending on the night | Theatre |
 | Explainability | missed appointments | Vet practice |

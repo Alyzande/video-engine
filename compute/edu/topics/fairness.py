@@ -3,19 +3,19 @@
 Run:  python3 compute/run.py fairness
 Out:  data/generated/fairness.json
 
-Made-up applicants to an apprenticeship training provider's engineering programme. Each has an aptitude test
-score, a maths GCSE grade, hands-on experience, years since their GCSEs and years of work history. Whether
-someone would finish the programme depends on those, not on age. But the historical label the model learns
-from is "offered a place and finished", and past offers favoured school leavers, so older applicants who
-would have finished often weren't offered a place. Age is never a model input; years since GCSEs and years
+Made-up applicants for technician jobs at a brewery. Each has an aptitude test score, a maths GCSE grade,
+hands-on experience, years since their GCSEs and years of work history. Whether someone would stay past their
+first year if hired depends on those, not on age. But the historical label the model learns from is "hired
+and stayed past their first year", and past hiring favoured school leavers, so older applicants who would
+have stayed often weren't hired. Age is never a model input; years since GCSEs and years
 of work history act as proxies for it.
 
 A real scikit-learn logistic regression is trained on past applicants. Accuracy is measured the usual way,
 on held-out past applicants. This year's applicants are then scored and the top `shortlistShare` shortlisted;
-because these are simulated, we know who would go on to finish, so we can measure by age group the share
-shortlisted and, among those who would finish, the share shortlisted. Then the proxies are removed and the
+because these are simulated, we know who would stay, so we can measure by age group the share
+shortlisted and, among those who would stay, the share shortlisted. Then the proxies are removed and the
 model retrained. Finally, group-specific cut-offs show that equal shortlist rates and equal rates among
-finishers can't both hold when groups differ.
+stayers can't both hold when groups differ.
 """
 from __future__ import annotations
 
@@ -71,7 +71,7 @@ def build(config: dict = CONFIG) -> dict:
     rng = np.random.default_rng(config["seed"])
     Xp, olderP, zP = applicants(rng, config["nPast"], config["olderSharePast"])
     finishP = zP > config["finishCut"]
-    # past offers: assessors' judgement (noisy view of potential) with a preference for school leavers
+    # past hiring: managers' judgement (noisy view of potential) with a preference for school leavers
     offered = rng.random(config["nPast"]) < 1 / (1 + np.exp(-(1.2 * zP + 0.2 - config["offerBias"] * olderP)))
     yP = (offered & finishP).astype(int)
     idx = rng.permutation(config["nPast"])

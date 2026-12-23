@@ -6,7 +6,7 @@ Each script stands alone: no references to other videos in the series.
 
 This batch mixes an unsupervised topic, a production topic and the first responsible-AI topic. All three are new: none is on the curriculum's list as started. Two are priority (★) topics.
 
-New sectors this batch, to keep the range wide: a company's staff expense claims (finance and audit), a podcast app (recommendations), and an apprenticeship training provider (shortlisting applicants).
+New sectors this batch, to keep the range wide: a company's staff expense claims (finance and audit), a podcast app (recommendations), and a brewery (shortlisting applicants for technician jobs).
 
 ---
 
@@ -122,9 +122,9 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 
 **Scene 1 · The question**
 
-*An apprenticeship training provider's application form. A model trained on past applicants who completed the programme. A shortlist forming.*
+*A brewery's application form for technician jobs. A model trained on past applicants who were hired and stayed past their first year. A shortlist forming.*
 
-1. An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished the programme.
+1. A brewery uses a model to shortlist applicants for technician jobs. It learned from past applicants: who was hired and stayed past their first year.
 
 **Scene 2 · Accurate overall**
 
@@ -134,15 +134,15 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 
 **Scene 3 · Where bias comes from**
 
-*Past cohorts: mostly school leavers. The age column removed, but features like the year of someone's GCSEs and their years of work history carry much of the same information.*
+*Past hires: mostly school leavers. The age column removed, but features like the year of someone's GCSEs and their years of work history carry much of the same information.*
 
-3. The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.
+3. The model learned from history, and past hires were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.
 
 **Scene 4 · Measuring fairness**
 
-*Two measures side by side, by group: the share shortlisted; and, among applicants who would go on to finish, the share shortlisted.*
+*Two measures side by side, by group: the share shortlisted; and, among applicants who would stay past their first year if hired, the share shortlisted.*
 
-4. To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's {tprYoung} of under-25s, and {tprOlder} of those aged 25 and over.
+4. To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd stay past their first year if hired, and asks: what share of them did the model shortlist? Here, it's {tprYoung} of under-25s, and {tprOlder} of those aged 25 and over.
 
 **Scene 5 · You can't have every measure**
 
@@ -154,7 +154,7 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 
 *A checklist: better and broader data; drop or test proxy features; check the cut-off by group; a person reviews borderline cases; measure again.*
 
-6. Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from {gapBefore} to {gapAfter} points.
+6. Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in shortlisting among those who'd stay narrows from {gapBefore} to {gapAfter} points.
 
 **Scene 7 · Watch out**
 
@@ -172,7 +172,7 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 ## Decisions (review)
 
 1. Topics approved: anomaly detection, A/B testing models, bias and fairness.
-2. Sectors approved: staff expense claims, a podcast app, an apprenticeship training provider.
+2. Sectors approved: staff expense claims, a podcast app, a brewery (fairness: shortlisting technicians; setting changed on 23 December 2026, with the same data, numbers and teaching points).
 3. Anomaly detection: real isolation forest (scikit-learn) on simulated claims with planted problems.
 4. A/B testing: simulate the test (listeners, daily wobble, novelty effect).
 5. Fairness: group by age (under 25 vs 25 and over); script updated. The Equality Act stays named, as drafted (no change requested).
@@ -182,7 +182,7 @@ New sectors this batch, to keep the range wide: a company's staff expense claims
 ## Original questions
 
 1. **Topics:** anomaly detection, A/B testing models, and bias and fairness. Happy with these, or swap any? Other topics still to come include loss functions, outliers, vectors and dot products, feature engineering, and explainability.
-2. **Sectors:** a company's staff expense claims, a podcast app, and an apprenticeship training provider. Happy with these? The fairness example is close to home for the audience, which could make it land well, or feel too pointed. I can switch it to another setting (for example, a gym chain's membership discounts) if you prefer.
+2. **Sectors:** a company's staff expense claims, a podcast app, and a shortlisting model for the fairness example. Happy with these?
 3. **Anomaly detection:** run a real isolation forest (scikit-learn) on simulated claims with planted problems, so the hit counts are real results? Or keep it illustrative?
 4. **A/B testing:** simulate the test (listeners, daily wobble, novelty effect), so the interval and the "day 3 win, day 6 loss" pattern come from the simulation? Or illustrative?
 5. **Fairness:** group by sex, as drafted, or use another characteristic, such as age band? And should I name the Equality Act 2010 on screen, or keep the legal point general ("UK equality law")?

@@ -34,7 +34,7 @@
  "af.k4": "Years of work",
  "af.v4": "9",
  "af.model": "SHORTLISTING MODEL",
- "af.learned": "learned from past applicants:\noffered a place, and finished",
+ "af.learned": "learned from past applicants:\nhired, and stayed past year one",
  "af.shortlist": "THIS YEAR'S SHORTLIST",
  "af.n0": "Applicant 1",
  "af.n1": "Applicant 2",
@@ -48,7 +48,7 @@
  "grp.older": "25 and over",
  "pv.past": "PAST APPLICANTS",
  "pv.youngShare": "{p} UNDER 25",
- "pv.offered": "Would have finished, and were offered a place:",
+ "pv.offered": "Would have stayed, and were hired:",
  "pv.features": "MODEL INPUTS",
  "pv.age": "AGE",
  "pv.removed": "removed: never used",
@@ -56,12 +56,12 @@
  "pv.yearsWork": "YEARS OF WORK",
  "pv.tracks": "tracks age: {r}",
  "tm.rate": "SHARE\nSHORTLISTED",
- "tm.tpr": "WOULD FINISH:\nSHARE SHORTLISTED",
+ "tm.tpr": "WOULD STAY A YEAR:\nSHARE SHORTLISTED",
  "to.title": "Different cut-offs by group, same size shortlist",
  "to.a": "MAKE SHORTLIST RATES EQUAL",
- "to.b": "MAKE RATES AMONG FINISHERS EQUAL",
+ "to.b": "MAKE RATES AMONG STAYERS EQUAL",
  "to.rate": "Shortlisted",
- "to.tpr": "Finishers shortlisted",
+ "to.tpr": "Stayers shortlisted",
  "to.equal": "EQUAL",
  "to.apart": "APART",
  "fx.i0": "Gather broader data",
@@ -69,7 +69,7 @@
  "fx.i2": "Check the cut-off by group",
  "fx.i3": "A person reviews borderline cases",
  "fx.i4": "Measure again",
- "fx.measure": "Would finish: share shortlisted",
+ "fx.measure": "Would stay: share shortlisted",
  "fx.before": "BEFORE",
  "fx.after": "PROXIES REMOVED",
  "fx.gap": "GAP: {n} POINTS",
@@ -94,7 +94,7 @@
  "s1.title": "Bias and fairness",
  "s1.highlight": "fairness",
  "s1.c1": {
-  "say": "An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished the programme.",
+  "say": "A brewery uses a model to shortlist applicants for technician jobs. It learned from past applicants: who was hired and stayed past their first year.",
   "emphasis": [
    "learned from past applicants"
   ]
@@ -112,7 +112,7 @@
  "s3.title": "History and proxies",
  "s3.highlight": "proxies",
  "s3.c3": {
-  "say": "The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
+  "say": "The model learned from history, and past hires were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
   "emphasis": [
    "They act as proxies"
   ]
@@ -121,7 +121,7 @@
  "s4.title": "Compare groups",
  "s4.highlight": "groups",
  "s4.c4": {
-  "say": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's {tprYoung} of under-25s, and {tprOlder} of those aged 25 and over.",
+  "say": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd stay past their first year if hired, and asks: what share of them did the model shortlist? Here, it's {tprYoung} of under-25s, and {tprOlder} of those aged 25 and over.",
   "emphasis": [
    "compare groups"
   ]
@@ -139,7 +139,7 @@
  "s6.title": "Act on it",
  "s6.highlight": "Act",
  "s6.c6": {
-  "say": "Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from {gapBefore} to {gapAfter} points.",
+  "say": "Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in shortlisting among those who'd stay narrows from {gapBefore} to {gapAfter} points.",
   "emphasis": [
    "narrows"
   ]

@@ -123,7 +123,7 @@ export const GroupRates: React.FC<{
   </svg>
 );
 
-/** S3: history (mostly school leavers, older finishers rarely offered) and proxies that track age. */
+/** S3: history (mostly school leavers, older applicants who would have stayed rarely hired) and proxies that track age. */
 export const ProxyView: React.FC<{
   width: number;
   olderSharePast: number;
@@ -256,7 +256,7 @@ export const TradeOff: React.FC<{
   );
 };
 
-/** S6: a checklist, then the gap in finishers shortlisted before and after removing proxies. */
+/** S6: a checklist, then the gap in shortlisting among those who would stay, before and after removing proxies. */
 export const FixList: React.FC<{
   width: number;
   before: { young: { tpr: number }; older: { tpr: number } };

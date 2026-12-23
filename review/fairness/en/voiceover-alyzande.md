@@ -1,6 +1,6 @@
 # Voiceover script — Bias and fairness (en) — Alyzande
 
-Version 1 · 9 lines · 311 words · about 133 s of video.
+Version 1 · 9 lines · 312 words · about 133 s of video.
 
 ## Before you press record
 
@@ -38,7 +38,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 1 · Bias and fairness
 
-**1.** An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished the programme.  <sub>`s1.c1`</sub>
+**1.** A brewery uses a model to shortlist applicants for technician jobs. It learned from past applicants: who was hired and stayed past their first year.  <sub>`s1.c1`</sub>
 
 ⏸⏸
 
@@ -50,13 +50,13 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 3 · History and proxies
 
-**3.** The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.  <sub>`s3.c3`</sub>
+**3.** The model learned from history, and past hires were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.  <sub>`s3.c3`</sub>
 
 ⏸⏸
 
 ### Scene 4 · Compare groups
 
-**4.** To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's sixty-two percent of under-twenty-fives, and thirty percent of those aged twenty-five and over.  <sub>`s4.c4`</sub>
+**4.** To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd stay past their first year if hired, and asks: what share of them did the model shortlist? Here, it's sixty-two percent of under-twenty-fives, and thirty percent of those aged twenty-five and over.  <sub>`s4.c4`</sub>
 
 ⏸⏸
 
@@ -68,7 +68,7 @@ No noise reduction or effects needed — the tool normalises the loudness.
 
 ### Scene 6 · Act on it
 
-**6.** Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from thirty-three to two points.  <sub>`s6.c6`</sub>
+**6.** Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in shortlisting among those who'd stay narrows from thirty-three to two points.  <sub>`s6.c6`</sub>
 
 ⏸⏸
 

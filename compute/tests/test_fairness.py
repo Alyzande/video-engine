@@ -1,5 +1,5 @@
 """Consistency tests for the bias and fairness lesson: age is never a model input, the model is fairly accurate
-but shortlists fewer older applicants, including fewer who would finish; the proxies track age; removing them
+but shortlists fewer older applicants, including fewer who would stay; the proxies track age; removing them
 narrows the gap; and group cut-offs can equalise one measure but not both."""
 from __future__ import annotations
 
@@ -28,7 +28,7 @@ def test_accurate_but_unequal(d):
     assert d["acc"] > 0.7
     assert d["rateYoung"] > d["rateOlder"] + 0.1
     assert d["tprYoung"] > d["tprOlder"] + 0.2
-    # older applicants are not less likely to finish
+    # older applicants are not less likely to stay past their first year
     assert d["before"]["older"]["finishRate"] >= d["before"]["young"]["finishRate"]
 
 
