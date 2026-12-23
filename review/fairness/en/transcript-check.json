@@ -1,29 +1,26 @@
 [
  {
   "id": "s1.c1",
-  "script": "An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants: who was offered a place and finished the programme.",
-  "heard": "An apprenticeship training provider uses a model to shortlist applicants for an engineering apprenticeship. It learned from past applicants who was offered a place and finished the program.",
-  "issues": [
-   "dropped \"programme\"",
-   "added \"program\""
-  ]
+  "script": "A brewery uses a model to shortlist applicants for technician jobs. It learned from past applicants: who was hired and stayed past their first year.",
+  "heard": "A brewery uses a model to shortlist applicants for technician jobs. It learned from past applicants who was hired and stayed past their first year",
+  "issues": []
  },
  {
   "id": "s2.c2",
   "script": "Overall, the model is seventy-five percent accurate. But split the shortlist by age, and it picks thirty-seven percent of applicants under twenty-five, against twenty percent of those aged twenty-five and over.",
-  "heard": "Overall the model is 75% accurate. But split the short list by age and it picks 37% of applicants under 25 against 20% of those aged 25 and over.",
+  "heard": "Overall, the model is 75% accurate, but split the shortlist by age, and it picks 37% of applicants under 25, against 20% of those aged 25 and over.",
   "issues": []
  },
  {
   "id": "s3.c3",
-  "script": "The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
-  "heard": "The model learned from history, and past cohorts were mostly school leavers. Removing the age column doesn't fix it. Other features, like the year someone took their GCSEs or how many years they've worked, carry much of the same information. They act as proxies.",
+  "script": "The model learned from history, and past hires were mostly school leavers. Removing the age column doesn't fix it: other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
+  "heard": "The model learned from history, and past hires were mostly school leavers. Removing the age column doesn't fix it. Other features, like the year someone took their GCSEs, or how many years they've worked, carry much of the same information. They act as proxies.",
   "issues": []
  },
  {
   "id": "s4.c4",
-  "script": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd go on to finish the programme, and asks: what share of them did the model shortlist? Here, it's sixty-two percent of under-twenty-fives, and thirty percent of those aged twenty-five and over.",
-  "heard": "To measure fairness, compare groups. One check is the share of each group that gets short-listed. Another looks only at applicants who go on to finish the program, and asks, what share of them did the model short-list? Here, it's 62% of under-25s and 30% of those aged 25 and over.",
+  "script": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd stay past their first year if hired, and asks: what share of them did the model shortlist? Here, it's sixty-two percent of under-twenty-fives, and thirty percent of those aged twenty-five and over.",
+  "heard": "To measure fairness, compare groups. One check is the share of each group that gets shortlisted. Another looks only at applicants who'd stay past their first year if hired, and asks what share of them did the model shortlist? Here, it's 62% of under-25s and 30% of those aged 25 and over.",
   "issues": []
  },
  {
@@ -34,14 +31,14 @@
  },
  {
   "id": "s6.c6",
-  "script": "Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from thirty-three to two points.",
-  "heard": "Then, act on it. Gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in finishers shortlisted narrows from 33 to two points.",
+  "script": "Then act on it: gather broader data, test and drop proxy features, check how the cut-off treats each group, and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in shortlisting among those who'd stay narrows from thirty-three to two points.",
+  "heard": "then act on it. Gather broader data, test and drop proxy features, check how the cut off treats each group and have a person review borderline cases. Here, after removing the proxies and retraining, the gap in shortlisting among those who'd stay narrows from 33 to two points.",
   "issues": []
  },
  {
   "id": "s7.c7",
   "script": "Watch out: fairness isn't one number to tick off. In the UK, the Equality Act protects characteristics like sex, age, disability and race, so check those groups, document what you checked and why, and keep measuring after launch.",
-  "heard": "Watch out, fairness isn't one number to tick off. In the UK, the Equality Act protects characteristics like sex, age, disability and race. So check those groups, document what you checked and why, and keep measuring after launch.",
+  "heard": "Watch out. Fairness isn't one number to tick off. In the UK, the Equality Act protects characteristics like sex, age, disability and race. So check those groups, document what you checked and why, and keep measuring after launch.",
   "issues": []
  },
  {
