@@ -11,7 +11,7 @@ Last updated: 23 December 2026
 | To check | 2 |
 | Still to schedule | 74 |
 
-## 1. Already published
+## Already published
 
 | Date | Video | Post | Language |
 |---|---|---|---|
@@ -19,18 +19,18 @@ Last updated: 23 December 2026
 | 17 December | 2 | [Linear regression](2/en) | English |
 | 18 December | 3 | [Gradient descent](3/en) | English |
 
-## 2. Scheduled on LinkedIn
+## Scheduled on LinkedIn
 
 Nothing to do. LinkedIn will post these by itself.
 
-### 1. Thursday 24 December: Vectors, dot products and distance
+### Post 1 · Thursday 24 December · Vectors, dot products and distance
 
 **✅ Scheduled on LinkedIn for 4pm**  
 English, video 45. [Files](45/en)
 
 > For anyone hiding from their relatives with a book: here's how a computer decides what you should read next.
 
-### 2. Tuesday 5 January: Attention and transformers
+### Post 2 · Tuesday 5 January · Attention and transformers
 
 **✅ Scheduled on LinkedIn for 4pm**  
 English, video 27. [Files](27/en)
@@ -39,7 +39,7 @@ English, video 27. [Files](27/en)
 >
 > You know what "it" is. A computer has to work it out. Here's how.
 
-### 5. Thursday 14 January: K-means
+### Post 5 · Thursday 14 January · K-means
 
 **✅ Scheduled on LinkedIn for 4pm**  
 French, video 1. [Files](1/fr)
@@ -48,11 +48,11 @@ French, video 1. [Files](1/fr)
 >
 > K-means again, this time in French.
 
-## 3. To check
+## To check
 
 These were marked as done, but LinkedIn's scheduled list doesn't show them.
 
-### 3. Thursday 7 January: First computer
+### Post 3 · Thursday 7 January · First computer
 
 **❓ Not in LinkedIn's scheduled list. Check whether it has already gone out**  
 English, no video, add an old photo if you have one. [Files](../other-posts/2027-01-07-first-computer)
@@ -65,7 +65,7 @@ English, no video, add an old photo if you have one. [Files](../other-posts/2027
 >
 > What was your first computer?
 
-### 4. Tuesday 12 January: UK GDPR and data protection for ML
+### Post 4 · Tuesday 12 January · UK GDPR and data protection for ML
 
 **❓ Not in LinkedIn's scheduled list. Check whether it has already gone out**  
 English, video 56. [Files](56/en)
@@ -74,20 +74,20 @@ English, video 56. [Files](56/en)
 >
 > (General guidance, not legal advice.)
 
-## 4. Still to schedule
+## Still to schedule
 
 Work down from the top.
 
 ## January 2027
 
-### 6. Tuesday 19 January: Confidence intervals
+### Post 6 · Tuesday 19 January · Confidence intervals
 
 **▶️ Ready to schedule**  
 English, video 42. [Files](42/en)
 
 > Ask 40 theatregoers what they spent on the night and you'll get an average. Ask another 40 and you'll get a different one. So how much should you trust the first?
 
-### 7. Thursday 21 January: Russian "everything"
+### Post 7 · Thursday 21 January · Russian "everything"
 
 **▶️ Ready to schedule**  
 English, no video, use the keyboard picture. [Files](../other-posts/2027-01-21-russian-everything)
@@ -98,14 +98,14 @@ English, no video, use the keyboard picture. [Files](../other-posts/2027-01-21-r
 >
 > So you work it out from the rest of the sentence, which is also roughly how AI does it. The AI doesn't have five keyboards to choose from, though. Two of mine are Russian, and I still pick the wrong one.
 
-### 8. Tuesday 26 January: Matrices as transformations
+### Post 8 · Tuesday 26 January · Matrices as transformations
 
 **▶️ Ready to schedule**  
 English, video 50. [Files](50/en)
 
 > Sadly, no Keanu. This matrix is still quite cool, though.
 
-### 9. Thursday 28 January: Linear regression
+### Post 9 · Thursday 28 January · Linear regression
 
 **👀 Watch the video first, then schedule**  
 German, video 2. [Files](2/de)
@@ -116,14 +116,14 @@ German, video 2. [Files](2/de)
 
 ## February 2027
 
-### 10. Tuesday 2 February: Confusion matrix
+### Post 10 · Tuesday 2 February · Confusion matrix
 
 **👀 Watch the video first, then schedule**  
 English, video 14. [Files](14/en)
 
 > Eleven badgers were mistaken for hedgehogs in the making of this video. 🦡
 
-### 11. Thursday 4 February: 1940s leaflet
+### Post 11 · Thursday 4 February · 1940s leaflet
 
 **📷 Needs a photo of a page from the leaflet first**  
 English, no video. [Files](../other-posts/2027-02-04-make-do-and-mend)
@@ -132,14 +132,14 @@ English, no video. [Files](../other-posts/2027-02-04-make-do-and-mend)
 >
 > I'd like whoever wrote it to have a go at my inbox.
 
-### 12. Tuesday 9 February: Loss functions
+### Post 12 · Tuesday 9 February · Loss functions
 
 **▶️ Ready to schedule**  
 English, video 44. [Files](44/en)
 
 > Spare a thought for florists this week. Too many bouquets and they're binned. Too few and someone's sleeping on the sofa. 💐
 
-### 13. Thursday 11 February: Confusion matrix
+### Post 13 · Thursday 11 February · Confusion matrix
 
 **👀 Watch the video first, then schedule**  
 French, video 14. [Files](14/fr)
@@ -148,28 +148,28 @@ French, video 14. [Files](14/fr)
 >
 > The badgers are back, and they've learned French.
 
-### 14. Tuesday 16 February: Imbalanced classes
+### Post 14 · Tuesday 16 February · Imbalanced classes
 
 **👀 Watch the video first, then schedule**  
 English, video 26. [Files](26/en)
 
 > This model is 98% accurate at checking railway track. It has never found a fault. 🚆
 
-### 15. Thursday 18 February: How LLMs generate text
+### Post 15 · Thursday 18 February · How LLMs generate text
 
 **👀 Watch the video first, then schedule**  
 English, video 34. [Files](34/en)
 
 > When a chatbot answers one word at a time, it isn't doing it for dramatic effect. It really is making it up as it goes along.
 
-### 16. Tuesday 23 February: Wholesale: which customers are about to stop ordering
+### Post 16 · Tuesday 23 February · Wholesale: which customers are about to stop ordering
 
 **👀 Watch the video first, then schedule**  
 English, video 58. [Files](58/en)
 
 > Some customers never say goodbye. They just stop ordering. Here's how to spot them while there's still time to pick up the phone.
 
-### 17. Thursday 25 February: Gradient descent
+### Post 17 · Thursday 25 February · Gradient descent
 
 **👀 Watch the video first, then schedule**  
 Russian, video 3. [Files](3/ru)
@@ -180,21 +180,21 @@ Russian, video 3. [Files](3/ru)
 
 ## March 2027
 
-### 18. Tuesday 2 March: DBSCAN
+### Post 18 · Tuesday 2 March · DBSCAN
 
 **👀 Watch the video first, then schedule**  
 English, video 36. [Files](36/en)
 
 > 556 pothole reports, one map. Where do you send the crew first?
 
-### 19. Thursday 4 March: Correlation vs causation
+### Post 19 · Thursday 4 March · Correlation vs causation
 
 **👀 Watch the video first, then schedule**  
 English, video 28. [Files](28/en)
 
 > The libraries with the most staff get the most complaints. Before anybody sacks a librarian, watch this. 📚
 
-### 20. Tuesday 9 March: ML pipelines and experiment tracking
+### Post 20 · Tuesday 9 March · ML pipelines and experiment tracking
 
 **👀 Watch the video first, then schedule**  
 English, video 54. [Files](54/en)
@@ -203,7 +203,7 @@ English, video 54. [Files](54/en)
 >
 > A perfectly fair question. Slightly awkward if nobody can find March's model.
 
-### 21. Thursday 11 March: K-means
+### Post 21 · Thursday 11 March · K-means
 
 **👀 Watch the video first, then schedule**  
 German, video 1. [Files](1/de)
@@ -212,7 +212,7 @@ German, video 1. [Files](1/de)
 >
 > K-means, now in German.
 
-### 22. Tuesday 16 March: Lending: credit scoring, accuracy vs fairness
+### Post 22 · Tuesday 16 March · Lending: credit scoring, accuracy vs fairness
 
 **👀 Watch the video first, then schedule**  
 English, video 60. [Files](60/en)
@@ -221,14 +221,14 @@ English, video 60. [Files](60/en)
 >
 > (General information, not legal advice.)
 
-### 23. Thursday 18 March: Banking: card fraud detection
+### Post 23 · Thursday 18 March · Banking: card fraud detection
 
 **👀 Watch the video first, then schedule**  
 English, video 57. [Files](57/en)
 
 > Your bank has a fraction of a second to decide whether that's really you buying trainers at midnight. No pressure. 👟
 
-### 24. Tuesday 23 March: Probability and Bayes' theorem
+### Post 24 · Tuesday 23 March · Probability and Bayes' theorem
 
 **👀 Watch the video first, then schedule**  
 English, video 46. [Files](46/en)
@@ -237,7 +237,7 @@ English, video 46. [Files](46/en)
 >
 > Have a guess before you watch. 🍫
 
-### 25. Thursday 25 March: Linear regression
+### Post 25 · Thursday 25 March · Linear regression
 
 **👀 Watch the video first, then schedule**  
 French, video 2. [Files](2/fr)
@@ -246,7 +246,7 @@ French, video 2. [Files](2/fr)
 >
 > Linear regression, now in French.
 
-### 26. Tuesday 30 March: Precision and recall
+### Post 26 · Tuesday 30 March · Precision and recall
 
 **👀 Watch the video first, then schedule**  
 English, video 4. [Files](4/en)
@@ -255,21 +255,21 @@ English, video 4. [Files](4/en)
 
 ## April 2027
 
-### 27. Thursday 1 April: Fine-tuning vs prompting
+### Post 27 · Thursday 1 April · Fine-tuning vs prompting
 
 **👀 Watch the video first, then schedule**  
 English, video 53. [Files](53/en)
 
 > You can tell an AI what you want, or you can teach it. Telling takes minutes. Teaching takes thousands of examples and rather more patience.
 
-### 28. Tuesday 6 April: Hypothesis tests and p-values
+### Post 28 · Tuesday 6 April · Hypothesis tests and p-values
 
 **👀 Watch the video first, then schedule**  
 English, video 30. [Files](30/en)
 
 > The new checkout page sold more plants. Brilliant design, or just a lucky week? Here's how to tell. 🪴
 
-### 29. Thursday 8 April: Precision and recall
+### Post 29 · Thursday 8 April · Precision and recall
 
 **👀 Watch the video first, then schedule**  
 German, video 4. [Files](4/de)
@@ -278,28 +278,28 @@ German, video 4. [Files](4/de)
 >
 > Why accuracy isn't everything, in German.
 
-### 30. Tuesday 13 April: The neuron and activation functions
+### Post 30 · Tuesday 13 April · The neuron and activation functions
 
 **👀 Watch the video first, then schedule**  
 English, video 16. [Files](16/en)
 
 > Meet a single artificial neuron. Its job is deciding when to open the greenhouse vents. Everyone has to start somewhere. 🌱
 
-### 31. Thursday 15 April: Missing data
+### Post 31 · Thursday 15 April · Missing data
 
 **👀 Watch the video first, then schedule**  
 English, video 18. [Files](18/en)
 
 > People who skip the income question are telling you something. Please don't just fill the gap with the average.
 
-### 32. Tuesday 20 April: Time series forecasting
+### Post 32 · Tuesday 20 April · Time series forecasting
 
 **👀 Watch the video first, then schedule**  
 English, video 32. [Files](32/en)
 
 > Want to know how many bikes you'll need next Tuesday? Start with last Tuesday. 🚲
 
-### 33. Thursday 22 April: The neuron and activation functions
+### Post 33 · Thursday 22 April · The neuron and activation functions
 
 **👀 Watch the video first, then schedule**  
 French, video 16. [Files](16/fr)
@@ -308,14 +308,14 @@ French, video 16. [Files](16/fr)
 >
 > The greenhouse neuron, now in French.
 
-### 34. Tuesday 27 April: The normal distribution
+### Post 34 · Tuesday 27 April · The normal distribution
 
 **👀 Watch the video first, then schedule**  
 English, video 23. [Files](23/en)
 
 > Weigh a thousand loaves and a perfect-looking bell appears. It's not magic, just lots of tiny differences adding up. 🍞
 
-### 35. Thursday 29 April: Anomaly detection
+### Post 35 · Thursday 29 April · Anomaly detection
 
 **👀 Watch the video first, then schedule**  
 English, video 38. [Files](38/en)
@@ -324,14 +324,14 @@ English, video 38. [Files](38/en)
 
 ## May 2027
 
-### 36. Tuesday 4 May: Tokenisation
+### Post 36 · Tuesday 4 May · Tokenisation
 
 **👀 Watch the video first, then schedule**  
 English, video 31. [Files](31/en)
 
 > Chatbots don't read letters. They don't quite read words, either. They read odd little chunks, and here's where the chunks come from.
 
-### 37. Thursday 6 May: Confusion matrix
+### Post 37 · Thursday 6 May · Confusion matrix
 
 **👀 Watch the video first, then schedule**  
 German, video 14. [Files](14/de)
@@ -340,28 +340,28 @@ German, video 14. [Files](14/de)
 >
 > The badgers do German, too.
 
-### 38. Tuesday 11 May: Train/test splits and data leakage
+### Post 38 · Tuesday 11 May · Train/test splits and data leakage
 
 **👀 Watch the video first, then schedule**  
 English, video 6. [Files](6/en)
 
 > If your model scores 99%, don't celebrate yet. Check whether it's already seen the exam paper.
 
-### 39. Thursday 13 May: Retrieval-augmented generation (RAG)
+### Post 39 · Thursday 13 May · Retrieval-augmented generation (RAG)
 
 **👀 Watch the video first, then schedule**  
 English, video 37. [Files](37/en)
 
 > Ask a chatbot about your university's exam rules and it may well make them up, very politely. Here's how to get it to look things up first.
 
-### 40. Tuesday 18 May: Logistic regression
+### Post 40 · Tuesday 18 May · Logistic regression
 
 **👀 Watch the video first, then schedule**  
 English, video 8. [Files](8/en)
 
 > Take a shot from far enough out and this model says your chance of scoring is less than zero. Harsh. Here's how to fix it. ⚽
 
-### 41. Thursday 20 May: Precision and recall
+### Post 41 · Thursday 20 May · Precision and recall
 
 **👀 Watch the video first, then schedule**  
 French, video 4. [Files](4/fr)
@@ -370,14 +370,14 @@ French, video 4. [Files](4/fr)
 >
 > Precision and recall, now in French.
 
-### 42. Tuesday 25 May: Bias and fairness
+### Post 42 · Tuesday 25 May · Bias and fairness
 
 **👀 Watch the video first, then schedule**  
 English, video 40. [Files](40/en)
 
 > Nobody told the model how old anyone was. It worked it out anyway, and the over-25s lost out.
 
-### 43. Thursday 27 May: Fashion retail: store demand forecasting
+### Post 43 · Thursday 27 May · Fashion retail: store demand forecasting
 
 **👀 Watch the video first, then schedule**  
 English, video 59. [Files](59/en)
@@ -386,7 +386,7 @@ English, video 59. [Files](59/en)
 
 ## June 2027
 
-### 44. Tuesday 1 June: Gradient boosting
+### Post 44 · Tuesday 1 June · Gradient boosting
 
 **👀 Watch the video first, then schedule**  
 English, video 15. [Files](15/en)
@@ -395,7 +395,7 @@ English, video 15. [Files](15/en)
 >
 > That's gradient boosting. It's also most DIY.
 
-### 45. Thursday 3 June: Logistic regression
+### Post 45 · Thursday 3 June · Logistic regression
 
 **👀 Watch the video first, then schedule**  
 German, video 8. [Files](8/de)
@@ -404,28 +404,28 @@ German, video 8. [Files](8/de)
 >
 > Shots at goal and logistic regression, in German.
 
-### 46. Tuesday 8 June: Explainability: feature importance
+### Post 46 · Tuesday 8 June · Explainability: feature importance
 
 **👀 Watch the video first, then schedule**  
 English, video 43. [Files](43/en)
 
 > The model thinks you're going to miss your vet appointment. Rude. But what's it basing that on? 🐈
 
-### 47. Thursday 10 June: Decision trees
+### Post 47 · Thursday 10 June · Decision trees
 
 **👀 Watch the video first, then schedule**  
 English, video 5. [Files](5/en)
 
 > A decision tree is basically twenty questions, played by a computer. Here's one working out which parcels are going to be late. 📦
 
-### 48. Tuesday 15 June: Cross-validation
+### Post 48 · Tuesday 15 June · Cross-validation
 
 **👀 Watch the video first, then schedule**  
 English, video 13. [Files](13/en)
 
 > Test your model once and you might just get lucky. Test it five times and you'll find out how lucky.
 
-### 49. Thursday 17 June: The neuron and activation functions
+### Post 49 · Thursday 17 June · The neuron and activation functions
 
 **👀 Watch the video first, then schedule**  
 Russian, video 16. [Files](16/ru)
@@ -434,21 +434,21 @@ Russian, video 16. [Files](16/ru)
 >
 > The greenhouse neuron, now in Russian.
 
-### 50. Tuesday 22 June: Outliers
+### Post 50 · Tuesday 22 June · Outliers
 
 **👀 Watch the video first, then schedule**  
 English, video 41. [Files](41/en)
 
 > Someone's listed a £150 bike for £15,000. It's either a typo or a very optimistic seller. Either way, there goes your average.
 
-### 51. Thursday 24 June: Overfitting and the bias–variance trade-off
+### Post 51 · Thursday 24 June · Overfitting and the bias–variance trade-off
 
 **👀 Watch the video first, then schedule**  
 English, video 10. [Files](10/en)
 
 > Hot day, more ice cream sold. You'd be amazed how many ways a computer can get that wrong. 🍦
 
-### 52. Tuesday 29 June: Mean, median and spread
+### Post 52 · Tuesday 29 June · Mean, median and spread
 
 **👀 Watch the video first, then schedule**  
 English, video 47. [Files](47/en)
@@ -459,7 +459,7 @@ English, video 47. [Files](47/en)
 
 ## July 2027
 
-### 53. Thursday 1 July: Overfitting and the bias–variance trade-off
+### Post 53 · Thursday 1 July · Overfitting and the bias–variance trade-off
 
 **👀 Watch the video first, then schedule**  
 French, video 10. [Files](10/fr)
@@ -468,7 +468,7 @@ French, video 10. [Files](10/fr)
 >
 > Overfitting and ice cream, in French.
 
-### 54. Tuesday 6 July: Monitoring and data drift
+### Post 54 · Tuesday 6 July · Monitoring and data drift
 
 **👀 Watch the video first, then schedule**  
 English, video 33. [Files](33/en)
@@ -477,21 +477,21 @@ English, video 33. [Files](33/en)
 >
 > So what happened?
 
-### 55. Thursday 8 July: Naive Bayes
+### Post 55 · Thursday 8 July · Naive Bayes
 
 **👀 Watch the video first, then schedule**  
 English, video 20. [Files](20/en)
 
 > It's called Naive Bayes, which seems a bit unkind. It's very good at sorting broadband complaints.
 
-### 56. Tuesday 13 July: Deploying models: batch vs real-time
+### Post 56 · Tuesday 13 July · Deploying models: batch vs real-time
 
 **👀 Watch the video first, then schedule**  
 English, video 55. [Files](55/en)
 
 > Some decisions can wait until tonight. Some can't wait a fifth of a second. Here's how to handle both.
 
-### 57. Thursday 15 July: Train/test splits and data leakage
+### Post 57 · Thursday 15 July · Train/test splits and data leakage
 
 **👀 Watch the video first, then schedule**  
 German, video 6. [Files](6/de)
@@ -500,14 +500,14 @@ German, video 6. [Files](6/de)
 >
 > Data leakage, now in German.
 
-### 58. Tuesday 20 July: Feature scaling
+### Post 58 · Tuesday 20 July · Feature scaling
 
 **👀 Watch the video first, then schedule**  
 English, video 9. [Files](9/en)
 
 > In raw numbers, a computer thinks a thousand miles on the clock matters a thousand times more than an extra year. Don't let it buy your car until you've watched this.
 
-### 59. Thursday 22 July: Encoding categories
+### Post 59 · Thursday 22 July · Encoding categories
 
 **👀 Watch the video first, then schedule**  
 English, video 21. [Files](21/en)
@@ -516,7 +516,7 @@ English, video 21. [Files](21/en)
 >
 > Geography teachers, look away.
 
-### 60. Tuesday 27 July: Regression metrics: MAE, RMSE, R²
+### Post 60 · Tuesday 27 July · Regression metrics: MAE, RMSE, R²
 
 **👀 Watch the video first, then schedule**  
 English, video 35. [Files](35/en)
@@ -525,7 +525,7 @@ English, video 35. [Files](35/en)
 >
 > Which would you pick?
 
-### 61. Thursday 29 July: Decision trees
+### Post 61 · Thursday 29 July · Decision trees
 
 **👀 Watch the video first, then schedule**  
 French, video 5. [Files](5/fr)
@@ -536,28 +536,28 @@ French, video 5. [Files](5/fr)
 
 ## August 2027
 
-### 62. Tuesday 3 August: Convolutional networks (CNNs)
+### Post 62 · Tuesday 3 August · Convolutional networks (CNNs)
 
 **👀 Watch the video first, then schedule**  
 English, video 25. [Files](25/en)
 
 > You see a seven. A computer sees 64 little squares. Here's how it learns to read.
 
-### 63. Thursday 5 August: Gradients, the intuition
+### Post 63 · Thursday 5 August · Gradients, the intuition
 
 **👀 Watch the video first, then schedule**  
 English, video 51. [Files](51/en)
 
 > Which way is uphill? Easy enough on a walk. Trickier when the hill is made of TV adverts.
 
-### 64. Tuesday 10 August: Sampling and the central limit theorem
+### Post 64 · Tuesday 10 August · Sampling and the central limit theorem
 
 **👀 Watch the video first, then schedule**  
 English, video 48. [Files](48/en)
 
 > How long does it take to process a licence application? You could check all 24,000. Or you could pick 50 at random and put the kettle on. ☕
 
-### 65. Thursday 12 August: Gradient boosting
+### Post 65 · Thursday 12 August · Gradient boosting
 
 **👀 Watch the video first, then schedule**  
 German, video 15. [Files](15/de)
@@ -568,28 +568,28 @@ German, video 15. [Files](15/de)
 >
 > Gradient boosting (and DIY), in German.
 
-### 66. Tuesday 17 August: Backpropagation
+### Post 66 · Tuesday 17 August · Backpropagation
 
 **👀 Watch the video first, then schedule**  
 English, video 19. [Files](19/en)
 
 > How does a neural network learn from its mistakes? It works out exactly who's to blame, then has a quiet word with each of them.
 
-### 67. Thursday 19 August: Random forests
+### Post 67 · Thursday 19 August · Random forests
 
 **👀 Watch the video first, then schedule**  
 English, video 12. [Files](12/en)
 
 > One decision tree is a bit flaky. A hundred of them taking a vote is surprisingly sensible. 🌳
 
-### 68. Tuesday 24 August: Regularisation
+### Post 68 · Tuesday 24 August · Regularisation
 
 **👀 Watch the video first, then schedule**  
 English, video 29. [Files](29/en)
 
 > Give a model 40 columns and only 72 months of data and it'll find patterns that aren't there. So does anyone who's ever read a horoscope.
 
-### 69. Thursday 26 August: Cross-validation
+### Post 69 · Thursday 26 August · Cross-validation
 
 **👀 Watch the video first, then schedule**  
 French, video 13. [Files](13/fr)
@@ -598,7 +598,7 @@ French, video 13. [Files](13/fr)
 >
 > Cross-validation, now in French.
 
-### 70. Tuesday 31 August: A/B testing models
+### Post 70 · Tuesday 31 August · A/B testing models
 
 **👀 Watch the video first, then schedule**  
 English, video 39. [Files](39/en)
@@ -607,21 +607,21 @@ English, video 39. [Files](39/en)
 
 ## September 2027
 
-### 71. Thursday 2 September: Principal component analysis
+### Post 71 · Thursday 2 September · Principal component analysis
 
 **👀 Watch the video first, then schedule**  
 English, video 7. [Files](7/en)
 
 > Height and arm span tell you almost the same thing, so do you really need both? Here's how to squash a big table of data without losing the plot.
 
-### 72. Tuesday 7 September: k-nearest neighbours
+### Post 72 · Tuesday 7 September · k-nearest neighbours
 
 **👀 Watch the video first, then schedule**  
 English, video 11. [Files](11/en)
 
 > Is this a workout song or a chill one? The computer doesn't know either, so it asks the neighbours.
 
-### 73. Thursday 9 September: Random forests
+### Post 73 · Thursday 9 September · Random forests
 
 **👀 Watch the video first, then schedule**  
 German, video 12. [Files](12/de)
@@ -630,28 +630,28 @@ German, video 12. [Files](12/de)
 >
 > Random forests, now in German.
 
-### 74. Tuesday 14 September: Support vector machines
+### Post 74 · Tuesday 14 September · Support vector machines
 
 **👀 Watch the video first, then schedule**  
 English, video 17. [Files](17/en)
 
 > Plenty of lines would separate these two groups. This algorithm holds out for the one with the most elbow room.
 
-### 75. Thursday 16 September: ROC curves and AUC
+### Post 75 · Thursday 16 September · ROC curves and AUC
 
 **👀 Watch the video first, then schedule**  
 English, video 24. [Files](24/en)
 
 > A charity can't afford to write to all 4,000 supporters. So who gets a letter?
 
-### 76. Tuesday 21 September: Feature engineering
+### Post 76 · Tuesday 21 September · Feature engineering
 
 **👀 Watch the video first, then schedule**  
 English, video 49. [Files](49/en)
 
 > Same data. Same model. Better score. The trick is in the columns.
 
-### 77. Thursday 23 September: k-nearest neighbours
+### Post 77 · Thursday 23 September · k-nearest neighbours
 
 **👀 Watch the video first, then schedule**  
 French, video 11. [Files](11/fr)
@@ -660,14 +660,14 @@ French, video 11. [Files](11/fr)
 >
 > k-nearest neighbours, now in French.
 
-### 78. Tuesday 28 September: Optimisers: SGD, momentum, Adam
+### Post 78 · Tuesday 28 September · Optimisers: SGD, momentum, Adam
 
 **👀 Watch the video first, then schedule**  
 English, video 22. [Files](22/en)
 
 > Three ways to get to the bottom of a valley. One zigzags, one builds up speed and one adjusts every step as it goes. Place your bets.
 
-### 79. Thursday 30 September: Hierarchical clustering
+### Post 79 · Thursday 30 September · Hierarchical clustering
 
 **👀 Watch the video first, then schedule**  
 English, video 52. [Files](52/en)
