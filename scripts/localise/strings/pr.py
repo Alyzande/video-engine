@@ -49,11 +49,7 @@ FR = {
  "s9.c18": {"say": "En résumé : l'exactitude peut tromper quand une classe est rare.", "emphasis": ["rare"]},
  "s9.c19": {"say": "Vérifiez la précision et le rappel, et choisissez le seuil selon le coût de chaque erreur.", "emphasis": ["coût de chaque erreur"]},
  "s9.c20": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("Pourquoi 99 % d'exactitude peut ne servir à rien.\n\n"
-   "Sur 1 000 paiements par carte dont 10 frauduleux, un modèle qui ne signale jamais rien est exact à 99 %, et ne détecte rien.\n\n"
-   "La précision demande : parmi les paiements signalés, combien étaient vraiment frauduleux ? Le rappel demande : de toute la fraude, quelle part a-t-on détectée ? Déplacer le seuil échange l'une contre l'autre : choisissez-le selon le coût de chaque erreur. Un filtre anti-spam a besoin de précision, le dépistage d'une maladie comme le diabète a besoin de rappel.\n\n"
-   "Chaque chiffre de la vidéo vient d'une vraie exécution, vérifiée avec scikit-learn.\n\n"
-   "#MachineLearning #DataScience #EvaluationDesModeles #Classification #Formation"),
+ "linkedin.post": ("Exact à 99 %, et pas une seule fraude détectée. Comme quoi, l'exactitude ne fait pas tout.\n\nPrecision and recall, now in French."),
 }
 DE = {
  "lesson.title": "Precision und Recall", "lesson.titleHighlight": "Recall", "category": "Modellbewertung",
@@ -103,11 +99,7 @@ DE = {
  "s9.c18": {"say": "Zusammengefasst: Die Genauigkeit kann täuschen, wenn eine Klasse selten ist.", "emphasis": ["selten"]},
  "s9.c19": {"say": "Prüfe Precision und Recall, und wähle die Schwelle nach den Kosten jedes Fehlers.", "emphasis": ["Kosten jedes Fehlers"]},
  "s9.c20": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Warum 99 % Genauigkeit nutzlos sein kann.\n\n"
-   "Bei 1.000 Kartenzahlungen mit 10 Betrugsfällen ist ein Modell, das nie etwas markiert, zu 99 % genau, und erkennt nichts.\n\n"
-   "Die Precision fragt: Von den markierten Zahlungen, wie viele waren wirklich Betrug? Der Recall fragt: Wie viel vom gesamten Betrug haben wir erwischt? Wer die Schwelle verschiebt, tauscht das eine gegen das andere, also wähle sie nach den Kosten jedes Fehlers: Ein Spamfilter braucht Precision, ein Screening auf eine Krankheit wie Diabetes braucht Recall.\n\n"
-   "Jede Zahl im Video stammt aus einem echten Durchlauf, gegengeprüft mit scikit-learn.\n\n"
-   "#MachineLearning #DataScience #Modellbewertung #Klassifikation #Weiterbildung"),
+ "linkedin.post": ("99 % Genauigkeit und kein einziger Betrug erkannt. Klingt nur auf dem Papier gut.\n\nWhy accuracy isn't everything, in German."),
 }
 RU = {
  "lesson.title": "Точность и полнота", "lesson.titleHighlight": "полнота", "category": "Оценка моделей",
@@ -158,10 +150,6 @@ RU = {
  "s9.c18": {"say": "Итак: доля верных ответов может обманывать, когда один класс редок.", "emphasis": ["редок"]},
  "s9.c19": {"say": "Проверяйте точность и полноту и выбирайте порог по цене каждой ошибки.", "emphasis": ["цене каждой ошибки"]},
  "s9.c20": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Почему 99 % верных ответов могут ничего не стоить.\n\n"
-   "Среди 1000 платежей по картам 10 мошеннических. Модель, которая никогда ничего не помечает, права в 99 % случаев и не ловит ничего.\n\n"
-   "Точность (precision) спрашивает: из помеченных платежей сколько действительно мошеннические? Полнота (recall) спрашивает: какую часть всего мошенничества мы поймали? Сдвигая порог, мы меняем одно на другое, поэтому выбирайте его по цене каждой ошибки: спам-фильтру нужна точность, скринингу болезни вроде диабета — полнота.\n\n"
-   "Каждое число в видео взято из настоящего запуска и сверено со scikit-learn.\n\n"
-   "#MachineLearning #DataScience #ModelEvaluation #МашинноеОбучение #Классификация"),
+ "linkedin.post": ("99 % верных ответов — и ни одного пойманного мошенничества. Доля верных ответов — это ещё не всё.\n\nPrecision and recall, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

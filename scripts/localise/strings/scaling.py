@@ -57,13 +57,7 @@ FR = {
  "s8.c15": {"say": "Et ajustez le scaler sur les données d'entraînement seulement, sinon le jeu de test fuit dans le modèle.", "emphasis": ["d'entraînement seulement"]},
  "s9.c16": {"say": "En résumé : standardisez pour les modèles à distances et à gradient, méfiez-vous des valeurs extrêmes, et ajustez sur l'entraînement seulement.", "emphasis": ["l'entraînement seulement"]},
  "s9.c17": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("Pourquoi les kilomètres écrasent les années.\n\n"
-   "Demandez quelle voiture d'occasion ressemble le plus à une autre, selon le kilométrage et l'âge : en unités brutes, le kilométrage gagne à tous les coups, car un écart de mille kilomètres compte mille fois plus qu'une année. Dans la vidéo, la voiture « la plus proche » a presque le même kilométrage, mais six ans de plus.\n\n"
-   "Standardisez chaque colonne (retirez sa moyenne, divisez par son écart-type) et l'âge compte enfin : la voiture la plus proche change. L'entraînement en profite aussi : sur les mêmes données, la descente de gradient a besoin de 5 pas au lieu de 224.\n\n"
-   "La normalisation min-max est l'autre option courante, mais une seule valeur extrême, comme un taxi à 500 000 km, écrase tout le reste.\n\n"
-   "K-means, les plus proches voisins, l'ACP et les réseaux de neurones ont besoin de mise à l'échelle ; les arbres de décision et les forêts aléatoires, non. Et ajustez le scaler sur les données d'entraînement seulement.\n\n"
-   "Les voitures sont simulées à des fins pédagogiques ; chaque chiffre est calculé et vérifié avec scikit-learn.\n\n"
-   "#MachineLearning #DataScience #FeatureEngineering #PréparationDesDonnées #IntelligenceArtificielle"),
+ "linkedin.post": ("En chiffres bruts, un ordinateur pense que mille kilomètres au compteur comptent mille fois plus qu'une année de plus. Ne le laissez pas choisir votre voiture avant d'avoir vu cette vidéo.\n\nFeature scaling, now in French."),
 }
 DE = {
  "lesson.title": "Feature Scaling", "lesson.titleHighlight": "Scaling", "category": "Daten vorbereiten",
@@ -116,13 +110,7 @@ DE = {
  "s8.c15": {"say": "Und pass den Scaler nur auf den Trainingsdaten an, sonst sickert das Testset durch.", "emphasis": ["nur auf den Trainingsdaten"]},
  "s9.c16": {"say": "Kurz gesagt: Standardisiere für Abstands- und Gradientenmodelle, achte auf Extremwerte und passe nur auf Trainingsdaten an.", "emphasis": ["nur auf Trainingsdaten"]},
  "s9.c17": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Warum Kilometer die Jahre übertönen.\n\n"
-   "Frag, welcher Gebrauchtwagen einem anderen am ähnlichsten ist, nach Kilometerstand und Alter, und in rohen Einheiten gewinnt jedes Mal der Kilometerstand: Tausend Kilometer Unterschied zählen tausendmal so viel wie ein Jahr. Im Video hat das „nächste“ Auto fast denselben Kilometerstand, ist aber sechs Jahre älter.\n\n"
-   "Standardisiere jede Spalte (Mittelwert abziehen, durch die Standardabweichung teilen), und das Alter zählt endlich: Das nächste Auto ändert sich. Auch das Training profitiert: Auf denselben Daten braucht der Gradientenabstieg 5 Schritte statt 224.\n\n"
-   "Die Min-Max-Skalierung ist die andere gängige Option, aber ein einziger Extremwert, etwa ein Taxi mit 500.000 km, quetscht alles andere zusammen.\n\n"
-   "K-Means, nächste Nachbarn, PCA und neuronale Netze brauchen Skalierung; Entscheidungsbäume und Random Forests nicht. Und pass den Scaler nur auf den Trainingsdaten an.\n\n"
-   "Die Autos sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n"
-   "#MachineLearning #DataScience #FeatureEngineering #Datenvorbereitung #KünstlicheIntelligenz"),
+ "linkedin.post": ("In rohen Zahlen glaubt ein Computer, tausend Kilometer mehr auf dem Tacho zählen tausendmal mehr als ein Jahr. Lass ihn dein Auto erst aussuchen, wenn du dir das angesehen hast.\n\nFeature scaling, now in German."),
 }
 RU = {
  "lesson.title": "Масштабирование признаков", "lesson.titleHighlight": "Масштабирование", "category": "Подготовка данных",
@@ -175,12 +163,6 @@ RU = {
  "s8.c15": {"say": "И обучайте скейлер только на обучающих данных, иначе тестовая выборка просочится в модель.", "emphasis": ["только на обучающих данных"]},
  "s9.c16": {"say": "Итак: стандартизируйте для моделей на расстояниях и градиентах, следите за экстремальными значениями и обучайте только на обучающих данных.", "emphasis": ["только на обучающих данных"]},
  "s9.c17": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Почему километры заглушают годы.\n\n"
-   "Спросите, какая подержанная машина больше всего похожа на другую по пробегу и возрасту, и в сырых единицах каждый раз побеждает пробег: разница в тысячу километров весит в тысячу раз больше, чем год. В видео «ближайшая» машина имеет почти тот же пробег, но старше на шесть лет.\n\n"
-   "Стандартизируйте каждый столбец (вычтите среднее, разделите на стандартное отклонение), и возраст наконец учитывается: ближайшая машина меняется. Обучению это тоже помогает: на тех же данных градиентному спуску нужно 5 шагов вместо 224.\n\n"
-   "Другой распространённый вариант — min-max-масштабирование, но одно экстремальное значение, например такси с пробегом 500 000 км, сплющивает всё остальное.\n\n"
-   "K-means, ближайшим соседям, PCA и нейросетям масштабирование нужно; деревьям решений и случайному лесу — нет. И обучайте скейлер только на обучающих данных.\n\n"
-   "Машины смоделированы для обучения; каждое число рассчитано и сверено со scikit-learn.\n\n"
-   "#MachineLearning #DataScience #FeatureEngineering #ПодготовкаДанных #МашинноеОбучение"),
+ "linkedin.post": ("В сырых числах компьютер считает, что тысяча километров пробега весит в тысячу раз больше, чем лишний год. Не доверяйте ему выбор машины, пока не посмотрите это видео.\n\nFeature scaling, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

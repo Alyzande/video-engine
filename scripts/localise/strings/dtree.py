@@ -50,11 +50,7 @@ FR = {
  "s8.c17": {"say": "Mais un arbre seul est instable : un petit changement dans les données peut beaucoup le modifier. Les forêts aléatoires corrigent cela.", "emphasis": ["instable"]},
  "s9.c18": {"say": "En résumé : posez la question qui sépare le mieux les groupes, répétez, et arrêtez avant qu'il ne mémorise.", "emphasis": ["arrêtez"]},
  "s9.c19": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("Comment décide un arbre de décision, visualisé.\n\n"
-   "Un arbre pose une question oui/non à la fois, en choisissant la coupure qui rend chaque côté aussi pur que possible (l'impureté de Gini la plus basse), puis recommence de chaque côté.\n\n"
-   "Dans la vidéo, 120 livraisons de colis : les longs trajets avec beaucoup d'arrêts risquent d'être en retard. Sans limite, l'arbre obtient 100 % sur ses données d'entraînement, mais seulement 78 % sur de nouvelles livraisons. Limité à une profondeur de 2, il obtient 87 %.\n\n"
-   "Chaque arbre de la vidéo est construit avec scikit-learn : vous pouvez le reproduire.\n\n"
-   "#MachineLearning #DataScience #ArbresDeDecision #Surapprentissage #Formation"),
+ "linkedin.post": ("Un arbre de décision, c'est un peu « Qui est-ce ? », mais avec des colis en retard. 📦\n\nDecision trees, now in French."),
 }
 DE = {
  "lesson.title": "Entscheidungsbäume", "lesson.titleHighlight": "bäume", "category": "Überwachtes Lernen",
@@ -104,11 +100,7 @@ DE = {
  "s8.c17": {"say": "Aber ein einzelner Baum ist instabil: Kleine Änderungen an den Daten können ihn stark verändern. Random Forests lösen das.", "emphasis": ["instabil"]},
  "s9.c18": {"say": "Kurz gesagt: Stell die Frage, die die Gruppen am besten trennt, wiederhol das, und hör auf, bevor er auswendig lernt.", "emphasis": ["hör auf"]},
  "s9.c19": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Wie ein Entscheidungsbaum entscheidet, visualisiert.\n\n"
-   "Ein Baum stellt immer nur eine Ja-oder-Nein-Frage. Er wählt die Teilung, nach der jede Seite so rein wie möglich ist (niedrigste Gini-Unreinheit), und wiederholt das dann auf jeder Seite.\n\n"
-   "Im Video: 120 Paketlieferungen. Lange Routen mit vielen Stopps kommen eher zu spät. Ohne Grenzen erreicht der Baum 100 % auf seinen Trainingsdaten, auf neuen Lieferungen aber nur 78 %. Auf Tiefe 2 begrenzt, sind es 87 %.\n\n"
-   "Jeder Baum im Video ist mit scikit-learn gebaut, du kannst ihn also nachbauen.\n\n"
-   "#MachineLearning #DataScience #Entscheidungsbaum #Overfitting #Weiterbildung"),
+ "linkedin.post": ("Ein Entscheidungsbaum ist im Grunde „Wer bin ich?“, gespielt von einem Computer. Hier findet einer heraus, welche Pakete zu spät kommen. 📦\n\nDecision trees, now in German."),
 }
 RU = {
  "lesson.title": "Деревья решений", "lesson.titleHighlight": "Деревья", "category": "Обучение с учителем",
@@ -158,10 +150,6 @@ RU = {
  "s8.c17": {"say": "Но одно дерево неустойчиво: небольшие изменения в данных могут сильно его изменить. Случайный лес решает эту проблему.", "emphasis": ["неустойчиво"]},
  "s9.c18": {"say": "Итак: задайте вопрос, который лучше всего разделяет группы, повторите и остановитесь, пока дерево не начало запоминать.", "emphasis": ["остановитесь"]},
  "s9.c19": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Как решает дерево решений, наглядно.\n\n"
-   "Дерево задаёт по одному вопросу с ответом да или нет. Оно выбирает разбиение, после которого каждая сторона как можно чище (наименьшая неоднородность Джини), и повторяет это с каждой стороны.\n\n"
-   "В видео 120 доставок посылок: длинные маршруты с большим числом остановок чаще опаздывают. Без ограничений дерево набирает 100 % на обучающих данных, но только 78 % на новых доставках. С глубиной 2 — 87 %.\n\n"
-   "Каждое дерево в видео построено в scikit-learn, так что его можно воспроизвести.\n\n"
-   "#MachineLearning #DataScience #DecisionTrees #МашинноеОбучение #Переобучение"),
+ "linkedin.post": ("Дерево решений — это игра в вопросы «да или нет», только играет компьютер. Здесь оно угадывает, какие посылки опоздают. 📦\n\nDecision trees, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

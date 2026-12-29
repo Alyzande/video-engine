@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:84c36afc81320b5a@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270102T100000
 DTEND;TZID=Europe/London:20270102T110000
 SUMMARY:Schedule LinkedIn for week of 4 Jan: Thu[EN] (check one first)
@@ -47,10 +47,11 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7890c2cc16486c83@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270109T100000
 DTEND;TZID=Europe/London:20270109T110000
-SUMMARY:Schedule LinkedIn for week of 11 Jan: Tue[EN] (check one first)
+SUMMARY:Schedule LinkedIn for week of 11 Jan: Tue[EN] Wed[DE] (check one fi
+ rst)
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
  video marked "Watch the video first" before scheduling it.\n\n[EN] Post 4 
  · Tuesday 12 January at 4pm · UK GDPR and data protection for ML\nEnglis
@@ -59,77 +60,93 @@ DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any
  yzande/video-engine/tree/main/deliverables/56/en\n\nText to paste:\nJust b
  ecause you have the data doesn't mean you should use it. Two and a half mi
  nutes on GDPR\, and I promise it's prettier than the training you're pictu
- ring.\n\n(General guidance\, not legal advice.)
+ ring.\n\n(General guidance\, not legal advice.)\n\n----------\n\n[DE] Post
+  5 · Wednesday 13 January at 4pm · K-means\nGerman\, video 1\nStatus: 
+ 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
+ ande/video-engine/tree/main/deliverables/1/de\n\nText to paste:\n60 Punkte
+  und keine Beschriftung. Findet der Algorithmus die Gruppen trotzdem?\n\nK
+ -means\, now in German.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 11 Jan: Tue[EN] (check one first)
+DESCRIPTION:Schedule LinkedIn for week of 11 Jan: Tue[EN] Wed[DE] (check on
+ e first)
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3a7878dcd1c0d2e7@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270116T100000
 DTEND;TZID=Europe/London:20270116T110000
-SUMMARY:Schedule LinkedIn for week of 18 Jan: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 18 Jan: Tue[EN] Wed[FR] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 6 
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 7 
  · Tuesday 19 January at 4pm · Confidence intervals\nEnglish\, video 42\n
  Status: ▶️ Ready to schedule\nFiles: https://github.com/Alyzande/video
  -engine/tree/main/deliverables/42/en\n\nText to paste:\nAsk 40 theatregoer
  s what they spent on the night and you'll get an average. Ask another 40 a
  nd you'll get a different one. So how much should you trust the first?\n\n
- ----------\n\n[EN] Post 7 · Thursday 21 January at 4pm · Russian "everyt
- hing"\nEnglish\, no video\, use the keyboard picture\nStatus: ▶️ Ready
-  to schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/ot
- her-posts/2027-01-21-russian-everything\n\nText to paste:\nThe Russian for
-  "everything" is всё. The Russian for "everyone" is все.\n\nThe only
-  difference is two dots\, and Russians usually leave them off.\n\nSo you w
- ork it out from the rest of the sentence\, which is also roughly how AI do
- es it. The AI doesn't have five keyboards to choose from\, though. Two of 
- mine are Russian\, and I still pick the wrong one.
+ ----------\n\n[FR] Post 8 · Wednesday 20 January at 4pm · Linear regress
+ ion\nFrench\, video 2\nStatus: 👀 Watch the video first\, then schedule\
+ nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverables/2/
+ fr\n\nText to paste:\nCombien coûte un mètre carré de plus ? Une simpl
+ e droite suffit pour le dire.\n\nLinear regression\, now in French.\n\n---
+ -------\n\n[EN] Post 9 · Thursday 21 January at 4pm · Russian "everythin
+ g"\nEnglish\, no video\, use the keyboard picture\nStatus: ▶️ Ready to
+  schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/other
+ -posts/2027-01-21-russian-everything\n\nText to paste:\nThe Russian for "e
+ verything" is всё. The Russian for "everyone" is все.\n\nThe only di
+ fference is two dots\, and Russians usually leave them off.\n\nSo you work
+  it out from the rest of the sentence\, which is also roughly how AI does 
+ it. The AI doesn't have five keyboards to choose from\, though. Two of min
+ e are Russian\, and I still pick the wrong one.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 18 Jan: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 18 Jan: Tue[EN] Wed[FR] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5fd2c7a9e9f283f@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270123T100000
 DTEND;TZID=Europe/London:20270123T110000
-SUMMARY:Schedule LinkedIn for week of 25 Jan: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 25 Jan: Tue[EN] Wed[DE] Thu[FR]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 8 
- · Tuesday 26 January at 4pm · Matrices as transformations\nEnglish\, vid
- eo 50\nStatus: ▶️ Ready to schedule\nFiles: https://github.com/Alyzand
- e/video-engine/tree/main/deliverables/50/en\n\nText to paste:\nSadly\, no 
- Keanu. This matrix is still quite cool\, though.\n\n----------\n\n[DE] Pos
- t 9 · Thursday 28 January at 4pm · Linear regression\nGerman\, video 2\n
- Status: 👀 Watch the video first\, then schedule\nFiles: https://github.
- com/Alyzande/video-engine/tree/main/deliverables/2/de\n\nText to paste:\nW
- ie viel mehr Miete kostet ein zusätzlicher Quadratmeter? Eine gerade Lini
- e verrät es.\n\nLinear regression\, now in German.
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 10
+  · Tuesday 26 January at 4pm · Matrices as transformations\nEnglish\, vi
+ deo 50\nStatus: ▶️ Ready to schedule\nFiles: https://github.com/Alyzan
+ de/video-engine/tree/main/deliverables/50/en\n\nText to paste:\nSadly\, no
+  Keanu. This matrix is still quite cool\, though.\n\n----------\n\n[DE] Po
+ st 11 · Wednesday 27 January at 4pm · Linear regression\nGerman\, video 
+ 2\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://gith
+ ub.com/Alyzande/video-engine/tree/main/deliverables/2/de\n\nText to paste:
+ \nWie viel mehr Miete kostet ein zusätzlicher Quadratmeter? Eine gerade L
+ inie verrät es.\n\nLinear regression\, now in German.\n\n----------\n\n[F
+ R] Post 12 · Thursday 28 January at 4pm · Gradient descent\nFrench\, vid
+ eo 3\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://g
+ ithub.com/Alyzande/video-engine/tree/main/deliverables/3/fr\n\nText to pas
+ te:\nComment trouver le point le plus bas ? En descendant\, un pas après
+  l'autre.\n\nGradient descent\, now in French.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 25 Jan: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 25 Jan: Tue[EN] Wed[DE] Thu[FR]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9652112d7cce3be7@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270130T100000
 DTEND;TZID=Europe/London:20270130T110000
 SUMMARY:Schedule LinkedIn for week of 1 Feb: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 10
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 13
   · Tuesday 2 February at 4pm · Confusion matrix\nEnglish\, video 14\nSta
  tus: 👀 Watch the video first\, then schedule\nFiles: https://github.com
  /Alyzande/video-engine/tree/main/deliverables/14/en\n\nText to paste:\nEle
  ven badgers were mistaken for hedgehogs in the making of this video. 🦡\
- n\n----------\n\n[EN] Post 11 · Thursday 4 February at 4pm · 1940s leafl
+ n\n----------\n\n[EN] Post 14 · Thursday 4 February at 4pm · 1940s leafl
  et\nEnglish\, no video\nStatus: 📷 Needs a photo of a page from the leaf
  let first\nFiles: https://github.com/Alyzande/video-engine/tree/main/other
  -posts/2027-02-04-make-do-and-mend\n\nText to paste:\nIn 1943\, the govern
@@ -144,41 +161,47 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38fff89837d25ec9@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270206T100000
 DTEND;TZID=Europe/London:20270206T110000
-SUMMARY:Schedule LinkedIn for week of 8 Feb: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 8 Feb: Tue[EN] Wed[DE] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 12
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 15
   · Tuesday 9 February at 4pm · Loss functions\nEnglish\, video 44\nStatu
  s: ▶️ Ready to schedule\nFiles: https://github.com/Alyzande/video-engi
  ne/tree/main/deliverables/44/en\n\nText to paste:\nSpare a thought for flo
  rists this week. Too many bouquets and they're binned. Too few and someone
- 's sleeping on the sofa. 💐\n\n----------\n\n[FR] Post 13 · Thursday 11
-  February at 4pm · Confusion matrix\nFrench\, video 14\nStatus: 👀 Watc
+ 's sleeping on the sofa. 💐\n\n----------\n\n[DE] Post 16 · Wednesday 1
+ 0 February at 4pm · Gradient descent\nGerman\, video 3\nStatus: 👀 Watc
  h the video first\, then schedule\nFiles: https://github.com/Alyzande/vide
- o-engine/tree/main/deliverables/14/fr\n\nText to paste:\nOnze blaireaux on
- t été pris pour des hérissons pendant la réalisation de cette vidéo. 
- 🦡\n\nThe badgers are back\, and they've learned French.
+ o-engine/tree/main/deliverables/3/de\n\nText to paste:\nWie findet man den
+  tiefsten Punkt? Bergab\, Schritt für Schritt.\n\nGradient descent\, now 
+ in German.\n\n----------\n\n[RU] Post 17 · Thursday 11 February at 4pm ·
+  K-means\nRussian\, video 1\nStatus: 👀 Watch the video first\, then sch
+ edule\nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverab
+ les/1/ru\n\nText to paste:\nШестьдесят точек и ни одн
+ ой подписи. Найдёт ли алгоритм группы са
+ м?\n\nK-means\, now in Russian. I'm still studying Russian\, so correctio
+ ns are welcome.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 8 Feb: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 8 Feb: Tue[EN] Wed[DE] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac43d12d9551bb39@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270213T100000
 DTEND;TZID=Europe/London:20270213T110000
 SUMMARY:Schedule LinkedIn for week of 15 Feb: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 14
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 18
   · Tuesday 16 February at 4pm · Imbalanced classes\nEnglish\, video 26\n
  Status: 👀 Watch the video first\, then schedule\nFiles: https://github.
  com/Alyzande/video-engine/tree/main/deliverables/26/en\n\nText to paste:\n
  This model is 98% accurate at checking railway track. It has never found a
-  fault. 🚆\n\n----------\n\n[EN] Post 15 · Thursday 18 February at 4pm 
+  fault. 🚆\n\n----------\n\n[EN] Post 19 · Thursday 18 February at 4pm 
  · How LLMs generate text\nEnglish\, video 34\nStatus: 👀 Watch the vide
  o first\, then schedule\nFiles: https://github.com/Alyzande/video-engine/t
  ree/main/deliverables/34/en\n\nText to paste:\nWhen a chatbot answers one 
@@ -192,91 +215,102 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:96bbc6c1a9c494f1@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270220T100000
 DTEND;TZID=Europe/London:20270220T110000
-SUMMARY:Schedule LinkedIn for week of 22 Feb: Tue[EN] Thu[RU]
+SUMMARY:Schedule LinkedIn for week of 22 Feb: Tue[EN] Wed[FR] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 16
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 20
   · Tuesday 23 February at 4pm · Wholesale: which customers are about to 
  stop ordering\nEnglish\, video 58\nStatus: 👀 Watch the video first\, th
  en schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/del
  iverables/58/en\n\nText to paste:\nSome customers never say goodbye. They 
  just stop ordering. Here's how to spot them while there's still time to pi
- ck up the phone.\n\n----------\n\n[RU] Post 17 · Thursday 25 February at 
- 4pm · Gradient descent\nRussian\, video 3\nStatus: 👀 Watch the video f
- irst\, then schedule\nFiles: https://github.com/Alyzande/video-engine/tree
- /main/deliverables/3/ru\n\nText to paste:\nКак найти самую н
- изкую точку? Идти вниз\, шаг за шагом.\n\nGrad
- ient descent in Russian. I'm still studying it\, so corrections are welcom
- e.
+ ck up the phone.\n\n----------\n\n[FR] Post 21 · Wednesday 24 February at
+  4pm · Confusion matrix\nFrench\, video 14\nStatus: 👀 Watch the video 
+ first\, then schedule\nFiles: https://github.com/Alyzande/video-engine/tre
+ e/main/deliverables/14/fr\n\nText to paste:\nOnze blaireaux ont été pris
+  pour des hérissons pendant la réalisation de cette vidéo. 🦡\n\nThe 
+ badgers are back\, and they've learned French.\n\n----------\n\n[RU] Post 
+ 22 · Thursday 25 February at 4pm · Linear regression\nRussian\, video 2\
+ nStatus: 👀 Watch the video first\, then schedule\nFiles: https://github
+ .com/Alyzande/video-engine/tree/main/deliverables/2/ru\n\nText to paste:\n
+ Сколько стоит ещё один квадратный метр? 
+ Прямая линия подскажет.\n\nLinear regression\, now in 
+ Russian.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 22 Feb: Tue[EN] Thu[RU]
+DESCRIPTION:Schedule LinkedIn for week of 22 Feb: Tue[EN] Wed[FR] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9ddf76e5e053c0cb@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270227T100000
 DTEND;TZID=Europe/London:20270227T110000
-SUMMARY:Schedule LinkedIn for week of 1 Mar: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 1 Mar: Tue[EN] Wed[DE] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 18
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 23
   · Tuesday 2 March at 4pm · DBSCAN\nEnglish\, video 36\nStatus: 👀 Wat
  ch the video first\, then schedule\nFiles: https://github.com/Alyzande/vid
  eo-engine/tree/main/deliverables/36/en\n\nText to paste:\n556 pothole repo
- rts\, one map. Where do you send the crew first?\n\n----------\n\n[EN] Pos
- t 19 · Thursday 4 March at 4pm · Correlation vs causation\nEnglish\, vid
- eo 28\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://
- github.com/Alyzande/video-engine/tree/main/deliverables/28/en\n\nText to p
- aste:\nThe libraries with the most staff get the most complaints. Before a
- nybody sacks a librarian\, watch this. 📚
+ rts\, one map. Where do you send the crew first?\n\n----------\n\n[DE] Pos
+ t 24 · Wednesday 3 March at 4pm · Confusion matrix\nGerman\, video 14\nS
+ tatus: 👀 Watch the video first\, then schedule\nFiles: https://github.c
+ om/Alyzande/video-engine/tree/main/deliverables/14/de\n\nText to paste:\nE
+ lf Dachse wurden in diesem Video für Igel gehalten. 🦡\n\nThe badgers d
+ o German\, too.\n\n----------\n\n[EN] Post 25 · Thursday 4 March at 4pm 
+ · Correlation vs causation\nEnglish\, video 28\nStatus: 👀 Watch the vi
+ deo first\, then schedule\nFiles: https://github.com/Alyzande/video-engine
+ /tree/main/deliverables/28/en\n\nText to paste:\nThe libraries with the mo
+ st staff get the most complaints. Before anybody sacks a librarian\, watch
+  this. 📚
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 1 Mar: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 1 Mar: Tue[EN] Wed[DE] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:433c1ea2d43b8935@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270306T100000
 DTEND;TZID=Europe/London:20270306T110000
-SUMMARY:Schedule LinkedIn for week of 8 Mar: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 8 Mar: Tue[EN] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 20
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 26
   · Tuesday 9 March at 4pm · ML pipelines and experiment tracking\nEnglis
  h\, video 54\nStatus: 👀 Watch the video first\, then schedule\nFiles: h
  ttps://github.com/Alyzande/video-engine/tree/main/deliverables/54/en\n\nTe
  xt to paste:\n"Why did my car insurance change in March?"\n\nA perfectly f
  air question. Slightly awkward if nobody can find March's model.\n\n------
- ----\n\n[DE] Post 21 · Thursday 11 March at 4pm · K-means\nGerman\, vide
- o 1\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://gi
- thub.com/Alyzande/video-engine/tree/main/deliverables/1/de\n\nText to past
- e:\n60 Punkte und keine Beschriftung. Findet der Algorithmus die Gruppen t
- rotzdem?\n\nK-means\, now in German.
+ ----\n\n[RU] Post 27 · Thursday 11 March at 4pm · Gradient descent\nRuss
+ ian\, video 3\nStatus: 👀 Watch the video first\, then schedule\nFiles: 
+ https://github.com/Alyzande/video-engine/tree/main/deliverables/3/ru\n\nTe
+ xt to paste:\nКак найти самую низкую точку? Идт
+ и вниз\, шаг за шагом.\n\nGradient descent\, now in Russian
+ .
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 8 Mar: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 8 Mar: Tue[EN] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ea28cdf3fe9cab4@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270313T100000
 DTEND;TZID=Europe/London:20270313T110000
 SUMMARY:Schedule LinkedIn for week of 15 Mar: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 22
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 28
   · Tuesday 16 March at 4pm · Lending: credit scoring\, accuracy vs fairn
  ess\nEnglish\, video 60\nStatus: 👀 Watch the video first\, then schedul
  e\nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverables/
  60/en\n\nText to paste:\nThis lender's model is accurate and profitable. B
  ut is it fair? That's where it gets interesting.\n\n(General information\,
-  not legal advice.)\n\n----------\n\n[EN] Post 23 · Thursday 18 March at 
+  not legal advice.)\n\n----------\n\n[EN] Post 29 · Thursday 18 March at 
  4pm · Banking: card fraud detection\nEnglish\, video 57\nStatus: 👀 Wat
  ch the video first\, then schedule\nFiles: https://github.com/Alyzande/vid
  eo-engine/tree/main/deliverables/57/en\n\nText to paste:\nYour bank has a 
@@ -290,42 +324,42 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62e4b78530e56ef3@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270320T100000
 DTEND;TZID=Europe/London:20270320T110000
-SUMMARY:Schedule LinkedIn for week of 22 Mar: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 22 Mar: Tue[EN] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 24
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 30
   · Tuesday 23 March at 4pm · Probability and Bayes' theorem\nEnglish\, v
  ideo 46\nStatus: 👀 Watch the video first\, then schedule\nFiles: https:
  //github.com/Alyzande/video-engine/tree/main/deliverables/46/en\n\nText to
   paste:\nA camera catches 96% of faulty chocolate bars. It's just flagged 
  one. What are the chances it's really faulty?\n\nHave a guess before you w
- atch. 🍫\n\n----------\n\n[FR] Post 25 · Thursday 25 March at 4pm · Li
- near regression\nFrench\, video 2\nStatus: 👀 Watch the video first\, th
- en schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/del
- iverables/2/fr\n\nText to paste:\nCombien coûte un mètre carré de plus 
- ? Une simple droite suffit pour le dire.\n\nLinear regression\, now in Fre
- nch.
+ atch. 🍫\n\n----------\n\n[RU] Post 31 · Thursday 25 March at 4pm · Co
+ nfusion matrix\nRussian\, video 14\nStatus: 👀 Watch the video first\, t
+ hen schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/de
+ liverables/14/ru\n\nText to paste:\nОдиннадцать барсуко
+ в приняли за ежей\, пока снималось это ви
+ део. 🦡\n\nThe badgers have learned Russian\, too.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 22 Mar: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 22 Mar: Tue[EN] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:323dbeb9a466cf5d@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270327T100000
 DTEND;TZID=Europe/London:20270327T110000
 SUMMARY:Schedule LinkedIn for week of 29 Mar: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 26
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 32
   · Tuesday 30 March at 4pm · Precision and recall\nEnglish\, video 4\nSt
  atus: 👀 Watch the video first\, then schedule\nFiles: https://github.co
  m/Alyzande/video-engine/tree/main/deliverables/4/en\n\nText to paste:\n99%
   accurate. Catches no fraud whatsoever. This is why accuracy on its own is
- n't much to brag about.\n\n----------\n\n[EN] Post 27 · Thursday 1 April 
+ n't much to brag about.\n\n----------\n\n[EN] Post 33 · Thursday 1 April 
  at 4pm · Fine-tuning vs prompting\nEnglish\, video 53\nStatus: 👀 Watch
   the video first\, then schedule\nFiles: https://github.com/Alyzande/video
  -engine/tree/main/deliverables/53/en\n\nText to paste:\nYou can tell an AI
@@ -339,42 +373,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b2ef0c9c3be7fe8@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270403T100000
 DTEND;TZID=Europe/London:20270403T110000
-SUMMARY:Schedule LinkedIn for week of 5 Apr: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 5 Apr: Tue[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 28
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 34
   · Tuesday 6 April at 4pm · Hypothesis tests and p-values\nEnglish\, vid
  eo 30\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://
  github.com/Alyzande/video-engine/tree/main/deliverables/30/en\n\nText to p
  aste:\nThe new checkout page sold more plants. Brilliant design\, or just 
- a lucky week? Here's how to tell. 🪴\n\n----------\n\n[DE] Post 29 · Th
- ursday 8 April at 4pm · Precision and recall\nGerman\, video 4\nStatus: 
- 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
- ande/video-engine/tree/main/deliverables/4/de\n\nText to paste:\n99 % Gena
- uigkeit und kein einziger Betrug erkannt. Klingt nur auf dem Papier gut.\n
- \nWhy accuracy isn't everything\, in German.
+ a lucky week? Here's how to tell. 🪴
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 5 Apr: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 5 Apr: Tue[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b5b6cb4dc3ade18@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270410T100000
 DTEND;TZID=Europe/London:20270410T110000
 SUMMARY:Schedule LinkedIn for week of 12 Apr: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 30
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 35
   · Tuesday 13 April at 4pm · The neuron and activation functions\nEnglis
  h\, video 16\nStatus: 👀 Watch the video first\, then schedule\nFiles: h
  ttps://github.com/Alyzande/video-engine/tree/main/deliverables/16/en\n\nTe
  xt to paste:\nMeet a single artificial neuron. Its job is deciding when to
   open the greenhouse vents. Everyone has to start somewhere. 🌱\n\n-----
- -----\n\n[EN] Post 31 · Thursday 15 April at 4pm · Missing data\nEnglish
+ -----\n\n[EN] Post 36 · Thursday 15 April at 4pm · Missing data\nEnglish
  \, video 18\nStatus: 👀 Watch the video first\, then schedule\nFiles: ht
  tps://github.com/Alyzande/video-engine/tree/main/deliverables/18/en\n\nTex
  t to paste:\nPeople who skip the income question are telling you something
@@ -387,43 +416,47 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a83bc8916a2f50b2@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270417T100000
 DTEND;TZID=Europe/London:20270417T110000
-SUMMARY:Schedule LinkedIn for week of 19 Apr: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 19 Apr: Tue[EN] Wed[FR] Thu[DE]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 32
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 37
   · Tuesday 20 April at 4pm · Time series forecasting\nEnglish\, video 32
  \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
  b.com/Alyzande/video-engine/tree/main/deliverables/32/en\n\nText to paste:
  \nWant to know how many bikes you'll need next Tuesday? Start with last Tu
- esday. 🚲\n\n----------\n\n[FR] Post 33 · Thursday 22 April at 4pm · T
- he neuron and activation functions\nFrench\, video 16\nStatus: 👀 Watch 
+ esday. 🚲\n\n----------\n\n[FR] Post 38 · Wednesday 21 April at 4pm · 
+ Precision and recall\nFrench\, video 4\nStatus: 👀 Watch the video first
+ \, then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/mai
+ n/deliverables/4/fr\n\nText to paste:\nExact à 99 %\, et pas une seule fr
+ aude détectée. Comme quoi\, l'exactitude ne fait pas tout.\n\nPrecision 
+ and recall\, now in French.\n\n----------\n\n[DE] Post 39 · Thursday 22 A
+ pril at 4pm · Precision and recall\nGerman\, video 4\nStatus: 👀 Watch 
  the video first\, then schedule\nFiles: https://github.com/Alyzande/video-
- engine/tree/main/deliverables/16/fr\n\nText to paste:\nVoici un neurone ar
- tificiel. Son travail : décider quand ouvrir les aérations de la serre. 
- Il faut bien commencer quelque part. 🌱\n\nThe greenhouse neuron\, now i
- n French.
+ engine/tree/main/deliverables/4/de\n\nText to paste:\n99 % Genauigkeit und
+  kein einziger Betrug erkannt. Klingt nur auf dem Papier gut.\n\nWhy accur
+ acy isn't everything\, in German.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 19 Apr: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 19 Apr: Tue[EN] Wed[FR] Thu[DE]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a20874b5ba709c5c@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270424T100000
 DTEND;TZID=Europe/London:20270424T110000
 SUMMARY:Schedule LinkedIn for week of 26 Apr: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 34
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 40
   · Tuesday 27 April at 4pm · The normal distribution\nEnglish\, video 23
  \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
  b.com/Alyzande/video-engine/tree/main/deliverables/23/en\n\nText to paste:
  \nWeigh a thousand loaves and a perfect-looking bell appears. It's not mag
  ic\, just lots of tiny differences adding up. 🍞\n\n----------\n\n[EN] P
- ost 35 · Thursday 29 April at 4pm · Anomaly detection\nEnglish\, video 3
+ ost 41 · Thursday 29 April at 4pm · Anomaly detection\nEnglish\, video 3
  8\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://gith
  ub.com/Alyzande/video-engine/tree/main/deliverables/38/en\n\nText to paste
  :\nA £14 taxi isn't suspicious. A £14 taxi at 3am on a Sunday\, claimed 
@@ -436,41 +469,48 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1ac2cd2c02548b0f@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270501T100000
 DTEND;TZID=Europe/London:20270501T110000
-SUMMARY:Schedule LinkedIn for week of 3 May: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 3 May: Tue[EN] Wed[FR] Thu[DE]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 36
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 42
   · Tuesday 4 May at 4pm · Tokenisation\nEnglish\, video 31\nStatus: 👀
   Watch the video first\, then schedule\nFiles: https://github.com/Alyzande
  /video-engine/tree/main/deliverables/31/en\n\nText to paste:\nChatbots don
  't read letters. They don't quite read words\, either. They read odd littl
- e chunks\, and here's where the chunks come from.\n\n----------\n\n[DE] Po
- st 37 · Thursday 6 May at 4pm · Confusion matrix\nGerman\, video 14\nSta
- tus: 👀 Watch the video first\, then schedule\nFiles: https://github.com
- /Alyzande/video-engine/tree/main/deliverables/14/de\n\nText to paste:\nElf
-  Dachse wurden in diesem Video für Igel gehalten. 🦡\n\nThe badgers do 
- German\, too.
+ e chunks\, and here's where the chunks come from.\n\n----------\n\n[FR] Po
+ st 43 · Wednesday 5 May at 4pm · The neuron and activation functions\nFr
+ ench\, video 16\nStatus: 👀 Watch the video first\, then schedule\nFiles
+ : https://github.com/Alyzande/video-engine/tree/main/deliverables/16/fr\n\
+ nText to paste:\nVoici un neurone artificiel. Son travail : décider quan
+ d ouvrir les aérations de la serre. Il faut bien commencer quelque part. 
+ 🌱\n\nThe greenhouse neuron\, now in French.\n\n----------\n\n[DE] Post 
+ 44 · Thursday 6 May at 4pm · The neuron and activation functions\nGerman
+ \, video 16\nStatus: 👀 Watch the video first\, then schedule\nFiles: ht
+ tps://github.com/Alyzande/video-engine/tree/main/deliverables/16/de\n\nTex
+ t to paste:\nDarf ich vorstellen: ein einzelnes künstliches Neuron. Sein 
+ Job ist zu entscheiden\, wann die Lüftung im Gewächshaus aufgeht. Irgend
+ wo muss man ja anfangen. 🌱\n\nThe greenhouse neuron\, now in German.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 3 May: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 3 May: Tue[EN] Wed[FR] Thu[DE]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6625041722855bc3@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270508T100000
 DTEND;TZID=Europe/London:20270508T110000
 SUMMARY:Schedule LinkedIn for week of 10 May: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 38
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 45
   · Tuesday 11 May at 4pm · Train/test splits and data leakage\nEnglish\,
   video 6\nStatus: 👀 Watch the video first\, then schedule\nFiles: https
  ://github.com/Alyzande/video-engine/tree/main/deliverables/6/en\n\nText to
   paste:\nIf your model scores 99%\, don't celebrate yet. Check whether it'
- s already seen the exam paper.\n\n----------\n\n[EN] Post 39 · Thursday 1
+ s already seen the exam paper.\n\n----------\n\n[EN] Post 46 · Thursday 1
  3 May at 4pm · Retrieval-augmented generation (RAG)\nEnglish\, video 37\n
  Status: 👀 Watch the video first\, then schedule\nFiles: https://github.
  com/Alyzande/video-engine/tree/main/deliverables/37/en\n\nText to paste:\n
@@ -484,41 +524,42 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3ef603565ea772e2@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270515T100000
 DTEND;TZID=Europe/London:20270515T110000
-SUMMARY:Schedule LinkedIn for week of 17 May: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 17 May: Tue[EN] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 40
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 47
   · Tuesday 18 May at 4pm · Logistic regression\nEnglish\, video 8\nStatu
  s: 👀 Watch the video first\, then schedule\nFiles: https://github.com/A
  lyzande/video-engine/tree/main/deliverables/8/en\n\nText to paste:\nTake a
   shot from far enough out and this model says your chance of scoring is le
- ss than zero. Harsh. Here's how to fix it. ⚽\n\n----------\n\n[FR] Post 
- 41 · Thursday 20 May at 4pm · Precision and recall\nFrench\, video 4\nSt
- atus: 👀 Watch the video first\, then schedule\nFiles: https://github.co
- m/Alyzande/video-engine/tree/main/deliverables/4/fr\n\nText to paste:\nExa
- ct à 99 %\, et pas une seule fraude détectée. Comme quoi\, l'exactitude
-  ne fait pas tout.\n\nPrecision and recall\, now in French.
+ ss than zero. Harsh. Here's how to fix it. ⚽\n\n----------\n\n[RU] Post 
+ 48 · Thursday 20 May at 4pm · Precision and recall\nRussian\, video 4\nS
+ tatus: 👀 Watch the video first\, then schedule\nFiles: https://github.c
+ om/Alyzande/video-engine/tree/main/deliverables/4/ru\n\nText to paste:\n99
+  % верных ответов — и ни одного пойманног
+ о мошенничества. Доля верных ответов — э
+ то ещё не всё.\n\nPrecision and recall\, now in Russian.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 17 May: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 17 May: Tue[EN] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:637db3e649ce68b3@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270522T100000
 DTEND;TZID=Europe/London:20270522T110000
 SUMMARY:Schedule LinkedIn for week of 24 May: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 42
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 49
   · Tuesday 25 May at 4pm · Bias and fairness\nEnglish\, video 40\nStatus
  : 👀 Watch the video first\, then schedule\nFiles: https://github.com/Al
  yzande/video-engine/tree/main/deliverables/40/en\n\nText to paste:\nNobody
   told the model how old anyone was. It worked it out anyway\, and the over
- -25s lost out.\n\n----------\n\n[EN] Post 43 · Thursday 27 May at 4pm · 
+ -25s lost out.\n\n----------\n\n[EN] Post 50 · Thursday 27 May at 4pm · 
  Fashion retail: store demand forecasting\nEnglish\, video 59\nStatus: 👀
   Watch the video first\, then schedule\nFiles: https://github.com/Alyzande
  /video-engine/tree/main/deliverables/59/en\n\nText to paste:\nNo sales on 
@@ -532,110 +573,132 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07a0fc76ca9b5443@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270529T100000
 DTEND;TZID=Europe/London:20270529T110000
-SUMMARY:Schedule LinkedIn for week of 31 May: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 31 May: Tue[EN] Wed[FR] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 44
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 51
   · Tuesday 1 June at 4pm · Gradient boosting\nEnglish\, video 15\nStatus
  : 👀 Watch the video first\, then schedule\nFiles: https://github.com/Al
  yzande/video-engine/tree/main/deliverables/15/en\n\nText to paste:\nMake a
   guess. See how wrong you were. Fix a little bit of it. Repeat.\n\nThat's 
- gradient boosting. It's also most DIY.\n\n----------\n\n[DE] Post 45 · Th
- ursday 3 June at 4pm · Logistic regression\nGerman\, video 8\nStatus: 
- 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
- ande/video-engine/tree/main/deliverables/8/de\n\nText to paste:\nWer von w
- eit genug draußen schießt\, trifft laut diesem Modell mit einer Wahrsche
- inlichkeit von unter null. Das sollten wir reparieren. ⚽\n\nShots at goa
- l and logistic regression\, in German.
+ gradient boosting. It's also most DIY.\n\n----------\n\n[FR] Post 52 · We
+ dnesday 2 June at 4pm · Train/test splits and data leakage\nFrench\, vide
+ o 6\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://gi
+ thub.com/Alyzande/video-engine/tree/main/deliverables/6/fr\n\nText to past
+ e:\n99 % au test ? Ne sabrez pas le champagne tout de suite. Vérifiez d'
+ abord que votre modèle n'avait pas déjà vu le sujet de l'examen.\n\nDat
+ a leakage\, now in French.\n\n----------\n\n[RU] Post 53 · Thursday 3 Jun
+ e at 4pm · The neuron and activation functions\nRussian\, video 16\nStatu
+ s: 👀 Watch the video first\, then schedule\nFiles: https://github.com/A
+ lyzande/video-engine/tree/main/deliverables/16/ru\n\nText to paste:\nЗн
+ акомьтесь: один искусственный нейрон. Ег
+ о работа — решать\, когда проветривать т
+ еплицу. 🌱\n\nThe greenhouse neuron\, now in Russian.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 31 May: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 31 May: Tue[EN] Wed[FR] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ce93413f54c23145@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270605T100000
 DTEND;TZID=Europe/London:20270605T110000
-SUMMARY:Schedule LinkedIn for week of 7 Jun: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 7 Jun: Tue[EN] Wed[DE] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 46
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 54
   · Tuesday 8 June at 4pm · Explainability: feature importance\nEnglish\,
   video 43\nStatus: 👀 Watch the video first\, then schedule\nFiles: http
  s://github.com/Alyzande/video-engine/tree/main/deliverables/43/en\n\nText 
  to paste:\nThe model thinks you're going to miss your vet appointment. Rud
- e. But what's it basing that on? 🐈\n\n----------\n\n[EN] Post 47 · Thu
- rsday 10 June at 4pm · Decision trees\nEnglish\, video 5\nStatus: 👀 Wa
- tch the video first\, then schedule\nFiles: https://github.com/Alyzande/vi
- deo-engine/tree/main/deliverables/5/en\n\nText to paste:\nA decision tree 
- is basically twenty questions\, played by a computer. Here's one working o
- ut which parcels are going to be late. 📦
+ e. But what's it basing that on? 🐈\n\n----------\n\n[DE] Post 55 · Wed
+ nesday 9 June at 4pm · Train/test splits and data leakage\nGerman\, video
+  6\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://git
+ hub.com/Alyzande/video-engine/tree/main/deliverables/6/de\n\nText to paste
+ :\n99 % im Test? Vielleicht kannte dein Modell die Prüfungsfragen schon.\
+ n\nData leakage\, now in German.\n\n----------\n\n[EN] Post 56 · Thursday
+  10 June at 4pm · Decision trees\nEnglish\, video 5\nStatus: 👀 Watch t
+ he video first\, then schedule\nFiles: https://github.com/Alyzande/video-e
+ ngine/tree/main/deliverables/5/en\n\nText to paste:\nA decision tree is ba
+ sically twenty questions\, played by a computer. Here's one working out wh
+ ich parcels are going to be late. 📦
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 7 Jun: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 7 Jun: Tue[EN] Wed[DE] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0cf545e6330e76cd@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270612T100000
 DTEND;TZID=Europe/London:20270612T110000
-SUMMARY:Schedule LinkedIn for week of 14 Jun: Tue[EN] Thu[RU]
+SUMMARY:Schedule LinkedIn for week of 14 Jun: Tue[EN] Wed[FR] Thu[DE]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 48
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 57
   · Tuesday 15 June at 4pm · Cross-validation\nEnglish\, video 13\nStatus
  : 👀 Watch the video first\, then schedule\nFiles: https://github.com/Al
  yzande/video-engine/tree/main/deliverables/13/en\n\nText to paste:\nTest y
  our model once and you might just get lucky. Test it five times and you'll
-  find out how lucky.\n\n----------\n\n[RU] Post 49 · Thursday 17 June at 
- 4pm · The neuron and activation functions\nRussian\, video 16\nStatus: 
- 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
- ande/video-engine/tree/main/deliverables/16/ru\n\nText to paste:\nЗнак
- омьтесь: один искусственный нейрон. Его 
- работа — решать\, когда проветривать теп
- лицу. 🌱\n\nThe greenhouse neuron\, now in Russian.
+  find out how lucky.\n\n----------\n\n[FR] Post 58 · Wednesday 16 June at
+  4pm · Logistic regression\nFrench\, video 8\nStatus: 👀 Watch the vide
+ o first\, then schedule\nFiles: https://github.com/Alyzande/video-engine/t
+ ree/main/deliverables/8/fr\n\nText to paste:\nTirez d'assez loin et\, selo
+ n ce modèle\, vos chances de marquer tombent sous zéro. Sévère. Voici 
+ comment corriger ça. ⚽\n\nLogistic regression\, now in French.\n\n-----
+ -----\n\n[DE] Post 59 · Thursday 17 June at 4pm · Logistic regression\nG
+ erman\, video 8\nStatus: 👀 Watch the video first\, then schedule\nFiles
+ : https://github.com/Alyzande/video-engine/tree/main/deliverables/8/de\n\n
+ Text to paste:\nWer von weit genug draußen schießt\, trifft laut diesem 
+ Modell mit einer Wahrscheinlichkeit von unter null. Das sollten wir repari
+ eren. ⚽\n\nShots at goal and logistic regression\, in German.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 14 Jun: Tue[EN] Thu[RU]
+DESCRIPTION:Schedule LinkedIn for week of 14 Jun: Tue[EN] Wed[FR] Thu[DE]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4b41d72106da980@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270619T100000
 DTEND;TZID=Europe/London:20270619T110000
-SUMMARY:Schedule LinkedIn for week of 21 Jun: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 21 Jun: Tue[EN] Wed[FR] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 50
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 60
   · Tuesday 22 June at 4pm · Outliers\nEnglish\, video 41\nStatus: 👀 W
  atch the video first\, then schedule\nFiles: https://github.com/Alyzande/v
  ideo-engine/tree/main/deliverables/41/en\n\nText to paste:\nSomeone's list
  ed a £150 bike for £15\,000. It's either a typo or a very optimistic sel
- ler. Either way\, there goes your average.\n\n----------\n\n[EN] Post 51 
- · Thursday 24 June at 4pm · Overfitting and the bias–variance trade-of
- f\nEnglish\, video 10\nStatus: 👀 Watch the video first\, then schedule\
- nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverables/10
- /en\n\nText to paste:\nHot day\, more ice cream sold. You'd be amazed how 
- many ways a computer can get that wrong. 🍦
+ ler. Either way\, there goes your average.\n\n----------\n\n[FR] Post 61 
+ · Wednesday 23 June at 4pm · Gradient boosting\nFrench\, video 15\nStatu
+ s: 👀 Watch the video first\, then schedule\nFiles: https://github.com/A
+ lyzande/video-engine/tree/main/deliverables/15/fr\n\nText to paste:\nFaire
+  une estimation. Voir à quel point on s'est trompé. En corriger un petit
+  bout. Recommencer.\n\nC'est le gradient boosting. C'est aussi la plupart 
+ des travaux de bricolage.\n\nGradient boosting (and DIY)\, in French.\n\n-
+ ---------\n\n[EN] Post 62 · Thursday 24 June at 4pm · Overfitting and th
+ e bias–variance trade-off\nEnglish\, video 10\nStatus: 👀 Watch the vi
+ deo first\, then schedule\nFiles: https://github.com/Alyzande/video-engine
+ /tree/main/deliverables/10/en\n\nText to paste:\nHot day\, more ice cream 
+ sold. You'd be amazed how many ways a computer can get that wrong. 🍦
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 21 Jun: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 21 Jun: Tue[EN] Wed[FR] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f4f1a071d520ff5c@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270626T100000
 DTEND;TZID=Europe/London:20270626T110000
-SUMMARY:Schedule LinkedIn for week of 28 Jun: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 28 Jun: Tue[EN] Wed[DE] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 52
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 63
   · Tuesday 29 June at 4pm · Mean\, median and spread\nEnglish\, video 47
  \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
  b.com/Alyzande/video-engine/tree/main/deliverables/47/en\n\nText to paste:
@@ -643,226 +706,285 @@ DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any
  ss than the "average" price. Nobody got a bargain. It's just what averages
   do.\n\n(Contains HM Land Registry data © Crown copyright and database ri
  ght 2026\, licensed under the Open Government Licence v3.0.)\n\n----------
- \n\n[FR] Post 53 · Thursday 1 July at 4pm · Overfitting and the bias–v
- ariance trade-off\nFrench\, video 10\nStatus: 👀 Watch the video first\,
-  then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/
- deliverables/10/fr\n\nText to paste:\nIl fait chaud\, on vend plus de glac
- es. Un ordinateur trouve pourtant le moyen de se tromper. 🍦\n\nOverfitt
- ing and ice cream\, in French.
+ \n\n[DE] Post 64 · Wednesday 30 June at 4pm · Gradient boosting\nGerman\
+ , video 15\nStatus: 👀 Watch the video first\, then schedule\nFiles: htt
+ ps://github.com/Alyzande/video-engine/tree/main/deliverables/15/de\n\nText
+  to paste:\nRaten. Fehler anschauen. Ein bisschen korrigieren. Wiederholen
+ .\n\nSo funktioniert Gradient Boosting. Und Heimwerken eigentlich auch.\n\
+ nGradient boosting (and DIY)\, in German.\n\n----------\n\n[RU] Post 65 ·
+  Thursday 1 July at 4pm · Train/test splits and data leakage\nRussian\, v
+ ideo 6\nStatus: 👀 Watch the video first\, then schedule\nFiles: https:/
+ /github.com/Alyzande/video-engine/tree/main/deliverables/6/ru\n\nText to p
+ aste:\nМодель набрала 99 %? Не спешите радова
+ ться. Сначала проверьте\, не видела ли он
+ а ответы на экзамен заранее.\n\nData leakage\, now 
+ in Russian.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 28 Jun: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 28 Jun: Tue[EN] Wed[DE] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ba73a16e4f26faa@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270703T100000
 DTEND;TZID=Europe/London:20270703T110000
-SUMMARY:Schedule LinkedIn for week of 5 Jul: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 5 Jul: Tue[EN] Wed[FR] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 54
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 66
   · Tuesday 6 July at 4pm · Monitoring and data drift\nEnglish\, video 33
  \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
  b.com/Alyzande/video-engine/tree/main/deliverables/33/en\n\nText to paste:
  \nIt worked well at launch. Nobody touched the code. Six months later\, it
  s delivery times were twice as far out.\n\nSo what happened?\n\n----------
- \n\n[EN] Post 55 · Thursday 8 July at 4pm · Naive Bayes\nEnglish\, video
-  20\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://gi
- thub.com/Alyzande/video-engine/tree/main/deliverables/20/en\n\nText to pas
- te:\nIt's called Naive Bayes\, which seems a bit unkind. It's very good at
-  sorting broadband complaints.
+ \n\n[FR] Post 67 · Wednesday 7 July at 4pm · Decision trees\nFrench\, vi
+ deo 5\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://
+ github.com/Alyzande/video-engine/tree/main/deliverables/5/fr\n\nText to pa
+ ste:\nUn arbre de décision\, c'est un peu « Qui est-ce ? »\, mais avec
+  des colis en retard. 📦\n\nDecision trees\, now in French.\n\n---------
+ -\n\n[EN] Post 68 · Thursday 8 July at 4pm · Naive Bayes\nEnglish\, vide
+ o 20\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://g
+ ithub.com/Alyzande/video-engine/tree/main/deliverables/20/en\n\nText to pa
+ ste:\nIt's called Naive Bayes\, which seems a bit unkind. It's very good a
+ t sorting broadband complaints.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 5 Jul: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 5 Jul: Tue[EN] Wed[FR] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7678b6c5d6846cc5@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270710T100000
 DTEND;TZID=Europe/London:20270710T110000
-SUMMARY:Schedule LinkedIn for week of 12 Jul: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 12 Jul: Tue[EN] Wed[DE] Thu[FR]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 56
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 69
   · Tuesday 13 July at 4pm · Deploying models: batch vs real-time\nEnglis
  h\, video 55\nStatus: 👀 Watch the video first\, then schedule\nFiles: h
  ttps://github.com/Alyzande/video-engine/tree/main/deliverables/55/en\n\nTe
  xt to paste:\nSome decisions can wait until tonight. Some can't wait a fif
- th of a second. Here's how to handle both.\n\n----------\n\n[DE] Post 57 
- · Thursday 15 July at 4pm · Train/test splits and data leakage\nGerman\,
-  video 6\nStatus: 👀 Watch the video first\, then schedule\nFiles: https
- ://github.com/Alyzande/video-engine/tree/main/deliverables/6/de\n\nText to
-  paste:\n99 % im Test? Vielleicht kannte dein Modell die Prüfungsfragen s
- chon.\n\nData leakage\, now in German.
+ th of a second. Here's how to handle both.\n\n----------\n\n[DE] Post 70 
+ · Wednesday 14 July at 4pm · Decision trees\nGerman\, video 5\nStatus: 
+ 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
+ ande/video-engine/tree/main/deliverables/5/de\n\nText to paste:\nEin Entsc
+ heidungsbaum ist im Grunde „Wer bin ich?“\, gespielt von einem Compute
+ r. Hier findet einer heraus\, welche Pakete zu spät kommen. 📦\n\nDecis
+ ion trees\, now in German.\n\n----------\n\n[FR] Post 71 · Thursday 15 Ju
+ ly at 4pm · Cross-validation\nFrench\, video 13\nStatus: 👀 Watch the v
+ ideo first\, then schedule\nFiles: https://github.com/Alyzande/video-engin
+ e/tree/main/deliverables/13/fr\n\nText to paste:\nTestez votre modèle une
+  seule fois et vous aurez peut-être de la chance. Testez-le cinq fois et 
+ vous saurez à quel point.\n\nCross-validation\, now in French.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 12 Jul: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 12 Jul: Tue[EN] Wed[DE] Thu[FR]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d8e2473e69317943@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270717T100000
 DTEND;TZID=Europe/London:20270717T110000
-SUMMARY:Schedule LinkedIn for week of 19 Jul: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 19 Jul: Tue[EN] Wed[DE] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 58
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 72
   · Tuesday 20 July at 4pm · Feature scaling\nEnglish\, video 9\nStatus: 
  👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
  ande/video-engine/tree/main/deliverables/9/en\n\nText to paste:\nIn raw nu
  mbers\, a computer thinks a thousand miles on the clock matters a thousand
   times more than an extra year. Don't let it buy your car until you've wat
- ched this.\n\n----------\n\n[EN] Post 59 · Thursday 22 July at 4pm · Enc
- oding categories\nEnglish\, video 21\nStatus: 👀 Watch the video first\,
-  then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/
- deliverables/21/en\n\nText to paste:\nNumber the regions: North East 1\, L
- ondon 2\, North West 3. Your model now believes London is somewhere betwee
- n the two.\n\nGeography teachers\, look away.
+ ched this.\n\n----------\n\n[DE] Post 73 · Wednesday 21 July at 4pm · Cr
+ oss-validation\nGerman\, video 13\nStatus: 👀 Watch the video first\, th
+ en schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/del
+ iverables/13/de\n\nText to paste:\nTeste dein Modell einmal\, und vielleic
+ ht hattest du nur Glück. Teste es fünfmal\, und du weißt\, wie viel Gl
+ ück.\n\nCross-validation\, now in German.\n\n----------\n\n[EN] Post 74 
+ · Thursday 22 July at 4pm · Encoding categories\nEnglish\, video 21\nSta
+ tus: 👀 Watch the video first\, then schedule\nFiles: https://github.com
+ /Alyzande/video-engine/tree/main/deliverables/21/en\n\nText to paste:\nNum
+ ber the regions: North East 1\, London 2\, North West 3. Your model now be
+ lieves London is somewhere between the two.\n\nGeography teachers\, look a
+ way.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 19 Jul: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 19 Jul: Tue[EN] Wed[DE] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:92f1813f52417541@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270724T100000
 DTEND;TZID=Europe/London:20270724T110000
-SUMMARY:Schedule LinkedIn for week of 26 Jul: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 26 Jul: Tue[EN] Wed[RU] Thu[FR]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 60
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 75
   · Tuesday 27 July at 4pm · Regression metrics: MAE\, RMSE\, R²\nEnglis
  h\, video 35\nStatus: 👀 Watch the video first\, then schedule\nFiles: h
  ttps://github.com/Alyzande/video-engine/tree/main/deliverables/35/en\n\nTe
  xt to paste:\nTwo models predict how long your house move will take. One i
  s usually closer. The other is less likely to leave you on the pavement wi
- th a sofa.\n\nWhich would you pick?\n\n----------\n\n[FR] Post 61 · Thurs
- day 29 July at 4pm · Decision trees\nFrench\, video 5\nStatus: 👀 Watch
-  the video first\, then schedule\nFiles: https://github.com/Alyzande/video
- -engine/tree/main/deliverables/5/fr\n\nText to paste:\nUn arbre de décisi
- on\, c'est un peu « Qui est-ce ? »\, mais avec des colis en retard. 📦
- \n\nDecision trees\, now in French.
+ th a sofa.\n\nWhich would you pick?\n\n----------\n\n[RU] Post 76 · Wedne
+ sday 28 July at 4pm · Logistic regression\nRussian\, video 8\nStatus: 
+ 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
+ ande/video-engine/tree/main/deliverables/8/ru\n\nText to paste:\nЕсли 
+ бить по воротам издалека\, эта модель оце
+ нит шанс забить ниже нуля. Сурово. Вот ка
+ к это исправить. ⚽\n\nLogistic regression\, now in Russian.
+ \n\n----------\n\n[FR] Post 77 · Thursday 29 July at 4pm · Overfitting a
+ nd the bias–variance trade-off\nFrench\, video 10\nStatus: 👀 Watch th
+ e video first\, then schedule\nFiles: https://github.com/Alyzande/video-en
+ gine/tree/main/deliverables/10/fr\n\nText to paste:\nIl fait chaud\, on ve
+ nd plus de glaces. Un ordinateur trouve pourtant le moyen de se tromper. 
+ 🍦\n\nOverfitting and ice cream\, in French.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 26 Jul: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 26 Jul: Tue[EN] Wed[RU] Thu[FR]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8163ae7ad4921bf5@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270731T100000
 DTEND;TZID=Europe/London:20270731T110000
-SUMMARY:Schedule LinkedIn for week of 2 Aug: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 2 Aug: Tue[EN] Wed[DE] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 62
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 78
   · Tuesday 3 August at 4pm · Convolutional networks (CNNs)\nEnglish\, vi
  deo 25\nStatus: 👀 Watch the video first\, then schedule\nFiles: https:/
  /github.com/Alyzande/video-engine/tree/main/deliverables/25/en\n\nText to 
  paste:\nYou see a seven. A computer sees 64 little squares. Here's how it 
- learns to read.\n\n----------\n\n[EN] Post 63 · Thursday 5 August at 4pm 
- · Gradients\, the intuition\nEnglish\, video 51\nStatus: 👀 Watch the v
- ideo first\, then schedule\nFiles: https://github.com/Alyzande/video-engin
- e/tree/main/deliverables/51/en\n\nText to paste:\nWhich way is uphill? Eas
- y enough on a walk. Trickier when the hill is made of TV adverts.
+ learns to read.\n\n----------\n\n[DE] Post 79 · Wednesday 4 August at 4pm
+  · Overfitting and the bias–variance trade-off\nGerman\, video 10\nStat
+ us: 👀 Watch the video first\, then schedule\nFiles: https://github.com/
+ Alyzande/video-engine/tree/main/deliverables/10/de\n\nText to paste:\nHei
+ ßer Tag\, mehr Eis verkauft. Du glaubst nicht\, auf wie viele Arten ein C
+ omputer das falsch verstehen kann. 🍦\n\nOverfitting and ice cream\, in 
+ German.\n\n----------\n\n[EN] Post 80 · Thursday 5 August at 4pm · Gradi
+ ents\, the intuition\nEnglish\, video 51\nStatus: 👀 Watch the video fir
+ st\, then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/m
+ ain/deliverables/51/en\n\nText to paste:\nWhich way is uphill? Easy enough
+  on a walk. Trickier when the hill is made of TV adverts.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 2 Aug: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 2 Aug: Tue[EN] Wed[DE] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c2f855c3e7fa7287@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270807T100000
 DTEND;TZID=Europe/London:20270807T110000
-SUMMARY:Schedule LinkedIn for week of 9 Aug: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 9 Aug: Tue[EN] Wed[RU] Thu[FR]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 64
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 81
   · Tuesday 10 August at 4pm · Sampling and the central limit theorem\nEn
  glish\, video 48\nStatus: 👀 Watch the video first\, then schedule\nFile
  s: https://github.com/Alyzande/video-engine/tree/main/deliverables/48/en\n
  \nText to paste:\nHow long does it take to process a licence application? 
  You could check all 24\,000. Or you could pick 50 at random and put the ke
- ttle on. ☕\n\n----------\n\n[DE] Post 65 · Thursday 12 August at 4pm ·
-  Gradient boosting\nGerman\, video 15\nStatus: 👀 Watch the video first\
- , then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main
- /deliverables/15/de\n\nText to paste:\nRaten. Fehler anschauen. Ein bissch
- en korrigieren. Wiederholen.\n\nSo funktioniert Gradient Boosting. Und Hei
- mwerken eigentlich auch.\n\nGradient boosting (and DIY)\, in German.
+ ttle on. ☕\n\n----------\n\n[RU] Post 82 · Wednesday 11 August at 4pm 
+ · Gradient boosting\nRussian\, video 15\nStatus: 👀 Watch the video fir
+ st\, then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/m
+ ain/deliverables/15/ru\n\nText to paste:\nУгадать. Посмотре
+ ть\, насколько ошиблись. Немного исправи
+ ть. Повторить.\n\nЭто градиентный бустинг.
+  А ещё почти любой ремонт своими руками.\n
+ \nGradient boosting (and DIY)\, in Russian.\n\n----------\n\n[FR] Post 83 
+ · Thursday 12 August at 4pm · Feature scaling\nFrench\, video 9\nStatus:
+  👀 Watch the video first\, then schedule\nFiles: https://github.com/Aly
+ zande/video-engine/tree/main/deliverables/9/fr\n\nText to paste:\nEn chiff
+ res bruts\, un ordinateur pense que mille kilomètres au compteur comptent
+  mille fois plus qu'une année de plus. Ne le laissez pas choisir votre vo
+ iture avant d'avoir vu cette vidéo.\n\nFeature scaling\, now in French.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 9 Aug: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 9 Aug: Tue[EN] Wed[RU] Thu[FR]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5ae88f44f1ff1d5@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270814T100000
 DTEND;TZID=Europe/London:20270814T110000
-SUMMARY:Schedule LinkedIn for week of 16 Aug: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 16 Aug: Tue[EN] Wed[RU] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 66
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 84
   · Tuesday 17 August at 4pm · Backpropagation\nEnglish\, video 19\nStatu
  s: 👀 Watch the video first\, then schedule\nFiles: https://github.com/A
  lyzande/video-engine/tree/main/deliverables/19/en\n\nText to paste:\nHow d
  oes a neural network learn from its mistakes? It works out exactly who's t
- o blame\, then has a quiet word with each of them.\n\n----------\n\n[EN] P
- ost 67 · Thursday 19 August at 4pm · Random forests\nEnglish\, video 12\
+ o blame\, then has a quiet word with each of them.\n\n----------\n\n[RU] P
+ ost 85 · Wednesday 18 August at 4pm · Decision trees\nRussian\, video 5\
  nStatus: 👀 Watch the video first\, then schedule\nFiles: https://github
- .com/Alyzande/video-engine/tree/main/deliverables/12/en\n\nText to paste:\
- nOne decision tree is a bit flaky. A hundred of them taking a vote is surp
- risingly sensible. 🌳
+ .com/Alyzande/video-engine/tree/main/deliverables/5/ru\n\nText to paste:\n
+ Дерево решений — это игра в вопросы «да 
+ или нет»\, только играет компьютер. Здесь
+  оно угадывает\, какие посылки опоздают. 
+ 📦\n\nDecision trees\, now in Russian.\n\n----------\n\n[EN] Post 86 · 
+ Thursday 19 August at 4pm · Random forests\nEnglish\, video 12\nStatus: 
+ 👀 Watch the video first\, then schedule\nFiles: https://github.com/Alyz
+ ande/video-engine/tree/main/deliverables/12/en\n\nText to paste:\nOne deci
+ sion tree is a bit flaky. A hundred of them taking a vote is surprisingly 
+ sensible. 🌳
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 16 Aug: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 16 Aug: Tue[EN] Wed[RU] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9bc24218caa24ec1@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270821T100000
 DTEND;TZID=Europe/London:20270821T110000
-SUMMARY:Schedule LinkedIn for week of 23 Aug: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 23 Aug: Tue[EN] Wed[DE] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 68
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 87
   · Tuesday 24 August at 4pm · Regularisation\nEnglish\, video 29\nStatus
  : 👀 Watch the video first\, then schedule\nFiles: https://github.com/Al
  yzande/video-engine/tree/main/deliverables/29/en\n\nText to paste:\nGive a
   model 40 columns and only 72 months of data and it'll find patterns that 
  aren't there. So does anyone who's ever read a horoscope.\n\n----------\n\
- n[FR] Post 69 · Thursday 26 August at 4pm · Cross-validation\nFrench\, v
- ideo 13\nStatus: 👀 Watch the video first\, then schedule\nFiles: https:
- //github.com/Alyzande/video-engine/tree/main/deliverables/13/fr\n\nText to
-  paste:\nTestez votre modèle une seule fois et vous aurez peut-être de l
- a chance. Testez-le cinq fois et vous saurez à quel point.\n\nCross-valid
- ation\, now in French.
+ n[DE] Post 88 · Wednesday 25 August at 4pm · Feature scaling\nGerman\, v
+ ideo 9\nStatus: 👀 Watch the video first\, then schedule\nFiles: https:/
+ /github.com/Alyzande/video-engine/tree/main/deliverables/9/de\n\nText to p
+ aste:\nIn rohen Zahlen glaubt ein Computer\, tausend Kilometer mehr auf de
+ m Tacho zählen tausendmal mehr als ein Jahr. Lass ihn dein Auto erst auss
+ uchen\, wenn du dir das angesehen hast.\n\nFeature scaling\, now in German
+ .\n\n----------\n\n[RU] Post 89 · Thursday 26 August at 4pm · Cross-vali
+ dation\nRussian\, video 13\nStatus: 👀 Watch the video first\, then sche
+ dule\nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverabl
+ es/13/ru\n\nText to paste:\nПроверите модель один ра
+ з — может\, вам просто повезло. Проверите
+  пять раз — узнаете\, насколько.\n\nCross-validat
+ ion\, now in Russian.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 23 Aug: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 23 Aug: Tue[EN] Wed[DE] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:328b81b7ff539430@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270828T100000
 DTEND;TZID=Europe/London:20270828T110000
 SUMMARY:Schedule LinkedIn for week of 30 Aug: Tue[EN] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 70
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 90
   · Tuesday 31 August at 4pm · A/B testing models\nEnglish\, video 39\nSt
  atus: 👀 Watch the video first\, then schedule\nFiles: https://github.co
  m/Alyzande/video-engine/tree/main/deliverables/39/en\n\nText to paste:\nDa
  y three: the new version is a triumph. Day six: it's a disaster. This is w
- hy you don't peek.\n\n----------\n\n[EN] Post 71 · Thursday 2 September a
+ hy you don't peek.\n\n----------\n\n[EN] Post 91 · Thursday 2 September a
  t 4pm · Principal component analysis\nEnglish\, video 7\nStatus: 👀 Wat
  ch the video first\, then schedule\nFiles: https://github.com/Alyzande/vid
  eo-engine/tree/main/deliverables/7/en\n\nText to paste:\nHeight and arm sp
@@ -876,97 +998,211 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08fd87ba47c93814@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270904T100000
 DTEND;TZID=Europe/London:20270904T110000
-SUMMARY:Schedule LinkedIn for week of 6 Sep: Tue[EN] Thu[DE]
+SUMMARY:Schedule LinkedIn for week of 6 Sep: Tue[EN] Thu[FR]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 72
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 92
   · Tuesday 7 September at 4pm · k-nearest neighbours\nEnglish\, video 11
  \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
  b.com/Alyzande/video-engine/tree/main/deliverables/11/en\n\nText to paste:
  \nIs this a workout song or a chill one? The computer doesn't know either\
- , so it asks the neighbours.\n\n----------\n\n[DE] Post 73 · Thursday 9 S
- eptember at 4pm · Random forests\nGerman\, video 12\nStatus: 👀 Watch t
+ , so it asks the neighbours.\n\n----------\n\n[FR] Post 93 · Thursday 9 S
+ eptember at 4pm · Random forests\nFrench\, video 12\nStatus: 👀 Watch t
  he video first\, then schedule\nFiles: https://github.com/Alyzande/video-e
- ngine/tree/main/deliverables/12/de\n\nText to paste:\nEin einzelner Entsch
- eidungsbaum ist etwas wackelig. Hundert\, die abstimmen\, sind erstaunlich
-  vernünftig. 🌳\n\nRandom forests\, now in German.
+ ngine/tree/main/deliverables/12/fr\n\nText to paste:\nUn arbre de décisio
+ n seul est un peu fragile. Cent arbres qui votent\, c'est étonnamment rai
+ sonnable. 🌳\n\nRandom forests\, now in French.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 6 Sep: Tue[EN] Thu[DE]
+DESCRIPTION:Schedule LinkedIn for week of 6 Sep: Tue[EN] Thu[FR]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:59f025ee09c3f6a7@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270911T100000
 DTEND;TZID=Europe/London:20270911T110000
-SUMMARY:Schedule LinkedIn for week of 13 Sep: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 13 Sep: Tue[EN] Wed[RU] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 74
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 94
   · Tuesday 14 September at 4pm · Support vector machines\nEnglish\, vide
  o 17\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://g
  ithub.com/Alyzande/video-engine/tree/main/deliverables/17/en\n\nText to pa
  ste:\nPlenty of lines would separate these two groups. This algorithm hold
- s out for the one with the most elbow room.\n\n----------\n\n[EN] Post 75 
- · Thursday 16 September at 4pm · ROC curves and AUC\nEnglish\, video 24\
- nStatus: 👀 Watch the video first\, then schedule\nFiles: https://github
- .com/Alyzande/video-engine/tree/main/deliverables/24/en\n\nText to paste:\
- nA charity can't afford to write to all 4\,000 supporters. So who gets a l
- etter?
+ s out for the one with the most elbow room.\n\n----------\n\n[RU] Post 95 
+ · Wednesday 15 September at 4pm · Overfitting and the bias–variance tr
+ ade-off\nRussian\, video 10\nStatus: 👀 Watch the video first\, then sch
+ edule\nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverab
+ les/10/ru\n\nText to paste:\nЖаркий день — продали бо
+ льше мороженого. Удивительно\, сколькими
+  способами компьютер может здесь ошибит
+ ься. 🍦\n\nOverfitting and ice cream\, in Russian.\n\n----------\n\n[
+ EN] Post 96 · Thursday 16 September at 4pm · ROC curves and AUC\nEnglish
+ \, video 24\nStatus: 👀 Watch the video first\, then schedule\nFiles: ht
+ tps://github.com/Alyzande/video-engine/tree/main/deliverables/24/en\n\nTex
+ t to paste:\nA charity can't afford to write to all 4\,000 supporters. So 
+ who gets a letter?
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 13 Sep: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 13 Sep: Tue[EN] Wed[RU] Thu[EN]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad89a4899d06139@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270918T100000
 DTEND;TZID=Europe/London:20270918T110000
-SUMMARY:Schedule LinkedIn for week of 20 Sep: Tue[EN] Thu[FR]
+SUMMARY:Schedule LinkedIn for week of 20 Sep: Tue[EN] Wed[DE] Thu[RU]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 76
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 97
   · Tuesday 21 September at 4pm · Feature engineering\nEnglish\, video 49
  \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
  b.com/Alyzande/video-engine/tree/main/deliverables/49/en\n\nText to paste:
  \nSame data. Same model. Better score. The trick is in the columns.\n\n---
- -------\n\n[FR] Post 77 · Thursday 23 September at 4pm · k-nearest neigh
- bours\nFrench\, video 11\nStatus: 👀 Watch the video first\, then schedu
- le\nFiles: https://github.com/Alyzande/video-engine/tree/main/deliverables
- /11/fr\n\nText to paste:\nCette chanson\, c'est pour le sport ou pour se d
- étendre ? L'ordinateur n'en sait rien\, alors il demande aux voisines. 
- 🎧\n\nk-nearest neighbours\, now in French.
+ -------\n\n[DE] Post 98 · Wednesday 22 September at 4pm · Random forests
+ \nGerman\, video 12\nStatus: 👀 Watch the video first\, then schedule\nF
+ iles: https://github.com/Alyzande/video-engine/tree/main/deliverables/12/d
+ e\n\nText to paste:\nEin einzelner Entscheidungsbaum ist etwas wackelig. H
+ undert\, die abstimmen\, sind erstaunlich vernünftig. 🌳\n\nRandom fore
+ sts\, now in German.\n\n----------\n\n[RU] Post 99 · Thursday 23 Septembe
+ r at 4pm · Feature scaling\nRussian\, video 9\nStatus: 👀 Watch the vid
+ eo first\, then schedule\nFiles: https://github.com/Alyzande/video-engine/
+ tree/main/deliverables/9/ru\n\nText to paste:\nВ сырых числах 
+ компьютер считает\, что тысяча километро
+ в пробега весит в тысячу раз больше\, чем 
+ лишний год. Не доверяйте ему выбор машин
+ ы\, пока не посмотрите это видео.\n\nFeature scal
+ ing\, now in Russian.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 20 Sep: Tue[EN] Thu[FR]
+DESCRIPTION:Schedule LinkedIn for week of 20 Sep: Tue[EN] Wed[DE] Thu[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f2b403242280bd8@alyzande-video-engine
-DTSTAMP:20261229T114204Z
+DTSTAMP:20261229T115324Z
 DTSTART;TZID=Europe/London:20270925T100000
 DTEND;TZID=Europe/London:20270925T110000
-SUMMARY:Schedule LinkedIn for week of 27 Sep: Tue[EN] Thu[EN]
+SUMMARY:Schedule LinkedIn for week of 27 Sep: Tue[EN] Wed[FR] Thu[EN]
 DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
- video marked "Watch the video first" before scheduling it.\n\n[EN] Post 78
-  · Tuesday 28 September at 4pm · Optimisers: SGD\, momentum\, Adam\nEngl
- ish\, video 22\nStatus: 👀 Watch the video first\, then schedule\nFiles:
-  https://github.com/Alyzande/video-engine/tree/main/deliverables/22/en\n\n
- Text to paste:\nThree ways to get to the bottom of a valley. One zigzags\,
-  one builds up speed and one adjusts every step as it goes. Place your bet
- s.\n\n----------\n\n[EN] Post 79 · Thursday 30 September at 4pm · Hierar
- chical clustering\nEnglish\, video 52\nStatus: 👀 Watch the video first\
- , then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main
- /deliverables/52/en\n\nText to paste:\nEven hospital clinics have a family
-  tree. This algorithm draws it one pair at a time.
+ video marked "Watch the video first" before scheduling it.\n\n[EN] Post 10
+ 0 · Tuesday 28 September at 4pm · Optimisers: SGD\, momentum\, Adam\nEng
+ lish\, video 22\nStatus: 👀 Watch the video first\, then schedule\nFiles
+ : https://github.com/Alyzande/video-engine/tree/main/deliverables/22/en\n\
+ nText to paste:\nThree ways to get to the bottom of a valley. One zigzags\
+ , one builds up speed and one adjusts every step as it goes. Place your be
+ ts.\n\n----------\n\n[FR] Post 101 · Wednesday 29 September at 4pm · Pri
+ ncipal component analysis\nFrench\, video 7\nStatus: 👀 Watch the video 
+ first\, then schedule\nFiles: https://github.com/Alyzande/video-engine/tre
+ e/main/deliverables/7/fr\n\nText to paste:\nLa taille et l'envergure des b
+ ras disent presque la même chose. Faut-il vraiment garder les deux ? Voi
+ ci comment réduire un grand tableau de données sans perdre le fil.\n\nPC
+ A\, now in French.\n\n----------\n\n[EN] Post 102 · Thursday 30 September
+  at 4pm · Hierarchical clustering\nEnglish\, video 52\nStatus: 👀 Watch
+  the video first\, then schedule\nFiles: https://github.com/Alyzande/video
+ -engine/tree/main/deliverables/52/en\n\nText to paste:\nEven hospital clin
+ ics have a family tree. This algorithm draws it one pair at a time.
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Schedule LinkedIn for week of 27 Sep: Tue[EN] Thu[EN]
+DESCRIPTION:Schedule LinkedIn for week of 27 Sep: Tue[EN] Wed[FR] Thu[EN]
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8166fe8fc489437a@alyzande-video-engine
+DTSTAMP:20261229T115324Z
+DTSTART;TZID=Europe/London:20271002T100000
+DTEND;TZID=Europe/London:20271002T110000
+SUMMARY:Schedule LinkedIn for week of 4 Oct: Tue[DE] Thu[FR]
+DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
+ video marked "Watch the video first" before scheduling it.\n\n[DE] Post 10
+ 3 · Tuesday 5 October at 4pm · Principal component analysis\nGerman\, vi
+ deo 7\nStatus: 👀 Watch the video first\, then schedule\nFiles: https://
+ github.com/Alyzande/video-engine/tree/main/deliverables/7/de\n\nText to pa
+ ste:\nKörpergröße und Armspannweite sagen fast dasselbe. Brauchst du wi
+ rklich beides? So schrumpfst du eine große Datentabelle\, ohne den Überb
+ lick zu verlieren.\n\nPCA\, now in German.\n\n----------\n\n[FR] Post 104 
+ · Thursday 7 October at 4pm · k-nearest neighbours\nFrench\, video 11\nS
+ tatus: 👀 Watch the video first\, then schedule\nFiles: https://github.c
+ om/Alyzande/video-engine/tree/main/deliverables/11/fr\n\nText to paste:\nC
+ ette chanson\, c'est pour le sport ou pour se détendre ? L'ordinateur n'
+ en sait rien\, alors il demande aux voisines. 🎧\n\nk-nearest neighbours
+ \, now in French.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Schedule LinkedIn for week of 4 Oct: Tue[DE] Thu[FR]
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c7c15afacef2edc@alyzande-video-engine
+DTSTAMP:20261229T115324Z
+DTSTART;TZID=Europe/London:20271009T100000
+DTEND;TZID=Europe/London:20271009T110000
+SUMMARY:Schedule LinkedIn for week of 11 Oct: Tue[DE] Thu[RU]
+DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
+ video marked "Watch the video first" before scheduling it.\n\n[DE] Post 10
+ 5 · Tuesday 12 October at 4pm · k-nearest neighbours\nGerman\, video 11\
+ nStatus: 👀 Watch the video first\, then schedule\nFiles: https://github
+ .com/Alyzande/video-engine/tree/main/deliverables/11/de\n\nText to paste:\
+ nIst das ein Song fürs Workout oder zum Chillen? Der Computer weiß es au
+ ch nicht\, also fragt er die Nachbarn. 🎧\n\nk-nearest neighbours\, now 
+ in German.\n\n----------\n\n[RU] Post 106 · Thursday 14 October at 4pm ·
+  Random forests\nRussian\, video 12\nStatus: 👀 Watch the video first\, 
+ then schedule\nFiles: https://github.com/Alyzande/video-engine/tree/main/d
+ eliverables/12/ru\n\nText to paste:\nОдно дерево решений 
+ довольно ненадёжно. А сотня деревьев\, ко
+ торые голосуют\, на удивление разумна. 🌳
+ \n\nRandom forests\, now in Russian.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Schedule LinkedIn for week of 11 Oct: Tue[DE] Thu[RU]
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:623a977c4a15fb25@alyzande-video-engine
+DTSTAMP:20261229T115324Z
+DTSTART;TZID=Europe/London:20271023T100000
+DTEND;TZID=Europe/London:20271023T110000
+SUMMARY:Schedule LinkedIn for week of 25 Oct: Tue[RU]
+DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
+ video marked "Watch the video first" before scheduling it.\n\n[RU] Post 10
+ 7 · Tuesday 26 October at 4pm · Principal component analysis\nRussian\, 
+ video 7\nStatus: 👀 Watch the video first\, then schedule\nFiles: https:
+ //github.com/Alyzande/video-engine/tree/main/deliverables/7/ru\n\nText to 
+ paste:\nРост и размах рук говорят почти одно
+  и то же. Нужны ли вам оба столбца? Вот как
+  сжать большую таблицу данных и не потер
+ ять главное.\n\nPCA\, now in Russian.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Schedule LinkedIn for week of 25 Oct: Tue[RU]
+TRIGGER:-PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8048d464142221e7@alyzande-video-engine
+DTSTAMP:20261229T115324Z
+DTSTART;TZID=Europe/London:20271030T100000
+DTEND;TZID=Europe/London:20271030T110000
+SUMMARY:Schedule LinkedIn for week of 1 Nov: Tue[RU]
+DESCRIPTION:Schedule these posts on LinkedIn for 4pm on the day. Watch any 
+ video marked "Watch the video first" before scheduling it.\n\n[RU] Post 10
+ 8 · Tuesday 2 November at 4pm · k-nearest neighbours\nRussian\, video 11
+ \nStatus: 👀 Watch the video first\, then schedule\nFiles: https://githu
+ b.com/Alyzande/video-engine/tree/main/deliverables/11/ru\n\nText to paste:
+ \nЭто песня для тренировки или для отдыха
+ ? Компьютер тоже не знает\, поэтому спраш
+ ивает соседей. 🎧\n\nk-nearest neighbours\, now in Russian.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Schedule LinkedIn for week of 1 Nov: Tue[RU]
 TRIGGER:-PT0M
 END:VALARM
 END:VEVENT

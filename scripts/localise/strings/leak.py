@@ -47,14 +47,7 @@ FR = {
  "s8.c15": {"say": "Réglez votre modèle sur un jeu de validation à part, et ne touchez au jeu de test qu'une fois, à la fin.", "emphasis": ["qu'une fois"]},
  "s9.c16": {"say": "En résumé : découpez d'abord, ajustez le prétraitement sur l'entraînement seulement, découpez le temps par date, et questionnez chaque variable.", "emphasis": ["questionnez chaque variable"]},
  "s9.c17": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("Pourquoi votre modèle a eu 99 % et a échoué.\n\n"
-   "Un score de test n'a de sens que si le modèle n'a jamais vu les données de test. Il y a fuite de données quand une information du jeu de test, ou du futur, se glisse dans l'entraînement : le score paraît bien meilleur que la réalité.\n\n"
-   "Trois fuites à surveiller :\n"
-   "• Prétraitement : mettre à l'échelle ou combler les trous avec des statistiques calculées sur toutes les données. Ajustez ces étapes sur l'entraînement seulement.\n"
-   "• Temps : un découpage aléatoire laisse le modèle apprendre du futur. Découpez par date.\n"
-   "• Variables qui fuient : une colonne qui n'existe qu'à cause du résultat, comme la date de clôture d'un compte quand on prédit qui va partir.\n\n"
-   "Réglez sur un jeu de validation, et ne touchez au jeu de test qu'une fois, à la fin.\n\n"
-   "#MachineLearning #DataScience #FuiteDeDonnees #MLOps #Formation"),
+ "linkedin.post": ("99 % au test ? Ne sabrez pas le champagne tout de suite. Vérifiez d'abord que votre modèle n'avait pas déjà vu le sujet de l'examen.\n\nData leakage, now in French."),
  "card.test.big": "99 %", "card.prod.big": "61 %",
  "cur.prefix": "", "cur.suffix": " €",
 }
@@ -104,14 +97,7 @@ DE = {
  "s8.c15": {"say": "Tune dein Modell auf einem eigenen Validierungsset, und fass das Testset nur einmal an, ganz am Ende.", "emphasis": ["nur einmal"]},
  "s9.c16": {"say": "Kurz gesagt: zuerst teilen, Vorverarbeitung nur auf Trainingsdaten anpassen, Zeitreihen nach Datum teilen, und jedes Merkmal hinterfragen.", "emphasis": ["jedes Merkmal hinterfragen"]},
  "s9.c17": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Warum dein Modell 99 % hatte und trotzdem scheiterte.\n\n"
-   "Ein Testergebnis sagt nur etwas, wenn das Modell die Testdaten nie gesehen hat. Data Leakage heißt: Informationen aus dem Testset, oder aus der Zukunft, schleichen sich ins Training, und das Ergebnis sieht viel besser aus als die Realität.\n\n"
-   "Drei Lecks, auf die du achten solltest:\n"
-   "• Vorverarbeitung: Skalieren oder Lücken füllen mit Statistiken aus allen Daten. Pass diese Schritte nur auf den Trainingsdaten an.\n"
-   "• Zeit: Ein zufälliger Split lässt das Modell aus der Zukunft lernen. Teil nach Datum.\n"
-   "• Undichte Merkmale: eine Spalte, die es nur wegen des Ergebnisses gibt, etwa das Kündigungsdatum, wenn du vorhersagst, wer kündigt.\n\n"
-   "Tune auf einem Validierungsset, und fass das Testset nur einmal an, ganz am Ende.\n\n"
-   "#MachineLearning #DataScience #DataLeakage #MLOps #Weiterbildung"),
+ "linkedin.post": ("99 % im Test? Vielleicht kannte dein Modell die Prüfungsfragen schon.\n\nData leakage, now in German."),
  "card.test.big": "99 %", "card.prod.big": "61 %",
  "cur.prefix": "", "cur.suffix": " €",
 }
@@ -161,14 +147,7 @@ RU = {
  "s8.c15": {"say": "Настраивайте модель на отдельной валидационной выборке, а к тестовой прикоснитесь один раз, в самом конце.", "emphasis": ["один раз"]},
  "s9.c16": {"say": "Итак: сначала разделите, предобработку настраивайте только на обучающих данных, время делите по дате и сомневайтесь в каждом признаке.", "emphasis": ["сомневайтесь в каждом признаке"]},
  "s9.c17": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Почему модель показала 99 % и провалилась.\n\n"
-   "Оценка на тесте что-то значит, только если модель никогда не видела тестовых данных. Утечка данных — это когда информация из тестовой выборки или из будущего проникает в обучение, и оценка выглядит гораздо лучше реальности.\n\n"
-   "Три утечки, за которыми стоит следить:\n"
-   "• Предобработка: масштабирование или заполнение пропусков по статистикам всех данных. Настраивайте эти шаги только на обучающих данных.\n"
-   "• Время: случайное разбиение позволяет модели учиться у будущего. Делите по дате.\n"
-   "• Протекающие признаки: столбец, который существует только из-за исхода, например дата закрытия счёта, когда вы предсказываете, кто уйдёт.\n\n"
-   "Настраивайте на валидационной выборке, а к тестовой прикоснитесь один раз, в самом конце.\n\n"
-   "#MachineLearning #DataScience #DataLeakage #МашинноеОбучение #УтечкаДанных"),
+ "linkedin.post": ("Модель набрала 99 %? Не спешите радоваться. Сначала проверьте, не видела ли она ответы на экзамен заранее.\n\nData leakage, now in Russian."),
  "card.test.big": "99 %", "card.prod.big": "61 %",
  "cur.prefix": "", "cur.suffix": " ₽",
 }

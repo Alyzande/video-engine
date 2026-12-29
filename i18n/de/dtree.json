@@ -192,5 +192,5 @@
    "visualisiert"
   ]
  },
- "linkedin.post": "Wie ein Entscheidungsbaum entscheidet, visualisiert.\n\nEin Baum stellt immer nur eine Ja-oder-Nein-Frage. Er wählt die Teilung, nach der jede Seite so rein wie möglich ist (niedrigste Gini-Unreinheit), und wiederholt das dann auf jeder Seite.\n\nIm Video: 120 Paketlieferungen. Lange Routen mit vielen Stopps kommen eher zu spät. Ohne Grenzen erreicht der Baum 100 % auf seinen Trainingsdaten, auf neuen Lieferungen aber nur 78 %. Auf Tiefe 2 begrenzt, sind es 87 %.\n\nJeder Baum im Video ist mit scikit-learn gebaut, du kannst ihn also nachbauen.\n\n#MachineLearning #DataScience #Entscheidungsbaum #Overfitting #Weiterbildung"
+ "linkedin.post": "Ein Entscheidungsbaum ist im Grunde „Wer bin ich?“, gespielt von einem Computer. Hier findet einer heraus, welche Pakete zu spät kommen. 📦\n\nDecision trees, now in German."
 }

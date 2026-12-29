@@ -47,11 +47,7 @@ FR = {
  "s9.c17": {"say": "En résumé : mesurez le gradient, descendez d'un pas, recommencez.", "emphasis": ["recommencez"]},
  "s9.c18": {"say": "Choisissez le taux d'apprentissage avec soin, et mettez vos variables à l'échelle.", "emphasis": ["taux d'apprentissage"]},
  "s9.c19": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("La descente de gradient, visualisée.\n\n"
-   "La plupart des modèles n'ont pas de formule pour leurs meilleurs paramètres. Ils apprennent en descendant : mesurer le gradient, faire un pas à l'opposé, recommencer.\n\n"
-   "La vidéo reprend les 40 appartements de la régression linéaire : on voit la descente de gradient retrouver la réponse de la formule, à un centime par mètre carré près, en 32 pas.\n\n"
-   "Deux leçons pratiques : le taux d'apprentissage décide si l'on rampe, si l'on converge ou si l'on s'envole, et des variables non mises à l'échelle étirent le bol, si bien que le chemin zigzague.\n\n"
-   "#MachineLearning #DataScience #DescenteDeGradient #DeepLearning #Formation"),
+ "linkedin.post": ("Comment trouver le point le plus bas ? En descendant, un pas après l'autre.\n\nGradient descent, now in French."),
 }
 DE = {
  "lesson.title": "Gradientenabstieg", "lesson.titleHighlight": "Gradientenabstieg", "category": "Optimierung",
@@ -99,11 +95,7 @@ DE = {
  "s9.c17": {"say": "Zusammengefasst: Gradienten messen, bergab gehen, wiederholen.", "emphasis": ["wiederholen"]},
  "s9.c18": {"say": "Wähle die Lernrate mit Bedacht, und skaliere deine Merkmale.", "emphasis": ["Lernrate"]},
  "s9.c19": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Gradientenabstieg, visualisiert.\n\n"
-   "Für die meisten Modelle gibt es keine Formel für die besten Parameter. Sie lernen, indem sie bergab gehen: Gradienten messen, einen Schritt dagegen machen, wiederholen.\n\n"
-   "Das Video nutzt dieselben 40 Wohnungen wie das Video zur linearen Regression. So siehst du, wie der Gradientenabstieg die Antwort der Formel findet: nach 32 Schritten bis auf einen Cent pro Quadratmeter genau.\n\n"
-   "Zwei Lehren für die Praxis: Die Lernrate entscheidet, ob du kriechst, ankommst oder davonfliegst, und unskalierte Merkmale strecken die Schüssel, sodass der Pfad im Zickzack läuft.\n\n"
-   "#MachineLearning #DataScience #Gradientenabstieg #DeepLearning #Weiterbildung"),
+ "linkedin.post": ("Wie findet man den tiefsten Punkt? Bergab, Schritt für Schritt.\n\nGradient descent, now in German."),
 }
 RU = {
  "lesson.title": "Градиентный спуск", "lesson.titleHighlight": "спуск", "category": "Оптимизация",
@@ -151,10 +143,6 @@ RU = {
  "s9.c17": {"say": "Итак: измерьте градиент, шагните вниз, повторите.", "emphasis": ["повторите"]},
  "s9.c18": {"say": "Выбирайте скорость обучения осознанно и масштабируйте признаки.", "emphasis": ["скорость обучения"]},
  "s9.c19": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Градиентный спуск наглядно.\n\n"
-   "У большинства моделей нет формулы для лучших параметров. Они учатся, спускаясь вниз: измерить градиент, шагнуть против него, повторить.\n\n"
-   "В видео те же 40 квартир, что и в ролике о линейной регрессии, поэтому видно, как градиентный спуск находит ответ формулы: через 32 шага с точностью до рубля за квадратный метр.\n\n"
-   "Два практических урока: скорость обучения решает, ползёте вы, сходитесь или улетаете, а немасштабированные признаки вытягивают чашу, и путь идёт зигзагом.\n\n"
-   "#MachineLearning #DataScience #GradientDescent #МашинноеОбучение #ГлубокоеОбучение"),
+ "linkedin.post": ("Как найти самую низкую точку? Идти вниз, шаг за шагом.\n\nGradient descent, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

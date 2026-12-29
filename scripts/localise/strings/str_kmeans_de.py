@@ -32,13 +32,7 @@ S = {
  "s11.i3": "Verschiebe jeden Zentroid zum Mittelwert seiner Punkte",
  "s11.i4": "Wiederhole, bis kein Punkt mehr den Cluster wechselt",
  "s11.i5": "Erst skalieren; der Ellbogen ist nur ein Richtwert",
- "linkedin.post": ("K-Means-Clustering, Schritt für Schritt visualisiert.\n\n"
-   "Der Algorithmus wechselt zwischen zwei einfachen Schritten:\n"
-   "1. Ordne jeden Punkt seinem nächsten Zentroid zu\n"
-   "2. Verschiebe jeden Zentroid zum Mittelwert seiner Punkte\n\n"
-   "Das wiederholt sich, bis kein Punkt mehr den Cluster wechselt. Jede Zahl in diesem Video stammt aus einem echten Durchlauf des Algorithmus.\n\n"
-   "Zwei Dinge solltest du dir merken: Skaliere zuerst deine Merkmale, und nimm die Ellbogenmethode als Richtwert, nicht als Regel.\n\n"
-   "#MachineLearning #DataScience #Clustering #KMeans #KünstlicheIntelligenz #Weiterbildung"),
+ "linkedin.post": ("60 Punkte und keine Beschriftung. Findet der Algorithmus die Gruppen trotzdem?\n\nK-means, now in German."),
  "sf.intro.caption": "Kann ein Algorithmus Gruppen finden, die niemand gelabelt hat?", "sf.intro.emphasis": ["Gruppen"],
  "sf.assign.label": "Zuordnen", "sf.assign.title": "Der nächste Zentroid gewinnt", "sf.assign.highlight": "Zentroid",
  "sf.assign.caption": "Jeder Punkt schließt sich dem Zentroid an, der ihm am nächsten ist.", "sf.assign.emphasis": ["am nächsten"],

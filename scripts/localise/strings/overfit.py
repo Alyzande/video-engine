@@ -46,12 +46,7 @@ FR = {
  "s8.c14": {"say": "Avec {nBig} jours au lieu de {nSmall}, même la courbe flexible se calme.", "emphasis": ["se calme"]},
  "s9.c15": {"say": "En résumé : trop simple, c'est du biais ; trop flexible, c'est de la variance ; et l'erreur sur de nouvelles données montre où est l'équilibre.", "emphasis": ["où est l'équilibre"]},
  "s9.c16": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("Trop simple, trop malin, juste bien.\n\n"
-   "Les ventes de glaces d'un café augmentent avec la température, et plus vite quand il fait chaud. Ajustez une droite et elle rate la courbure : l'erreur reste élevée sur les jours d'entraînement comme sur les nouveaux jours (sous-apprentissage, biais élevé). Ajustez une courbe très flexible et elle colle aux 15 jours d'entraînement, puis fait moins bien sur de nouveaux jours (surapprentissage, variance élevée).\n\n"
-   "Tracez l'erreur en fonction de la complexité du modèle : l'erreur d'entraînement ne fait que baisser, tandis que l'erreur sur les nouveaux jours baisse, puis remonte. Le meilleur modèle se trouve au fond de ce U. Ici, c'est une courbe douce (degré 2) qui gagne.\n\n"
-   "Remèdes : contre le surapprentissage, plus de données, un modèle plus simple ou la régularisation ; contre le sous-apprentissage, un modèle plus flexible ou de meilleures variables. Avec 150 jours au lieu de 15, même la courbe flexible se calme.\n\n"
-   "Les données du café sont simulées à des fins pédagogiques ; chaque erreur est calculée et vérifiée avec scikit-learn.\n\n"
-   "#MachineLearning #DataScience #Surapprentissage #BiaisVariance #IntelligenceArtificielle"),
+ "linkedin.post": ("Il fait chaud, on vend plus de glaces. Un ordinateur trouve pourtant le moyen de se tromper. 🍦\n\nOverfitting and ice cream, in French."),
 }
 DE = {
  "lesson.title": "Overfitting und der Bias-Varianz-Kompromiss", "lesson.titleHighlight": "Overfitting", "category": "Modellbewertung",
@@ -97,12 +92,7 @@ DE = {
  "s8.c14": {"say": "Mit {nBig} Tagen statt {nSmall} beruhigt sich sogar die flexible Kurve.", "emphasis": ["beruhigt sich"]},
  "s9.c15": {"say": "Kurz gesagt: Zu einfach heißt Bias, zu flexibel heißt Varianz, und der Fehler auf neuen Daten zeigt dir, wo die Balance liegt.", "emphasis": ["wo die Balance liegt"]},
  "s9.c16": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Zu einfach, zu schlau, genau richtig.\n\n"
-   "Der Eisverkauf eines Cafés steigt mit der Temperatur, an heißen Tagen schneller. Pass eine Gerade an, und sie verfehlt die Krümmung: Der Fehler bleibt hoch, an den Trainingstagen und an neuen Tagen (Underfitting, hoher Bias). Pass eine sehr flexible Kurve an, und sie schmiegt sich an alle 15 Trainingstage an, schneidet an neuen Tagen aber schlechter ab (Overfitting, hohe Varianz).\n\n"
-   "Trag den Fehler über der Modellkomplexität ab: Der Trainingsfehler sinkt immer weiter, der Fehler an neuen Tagen sinkt erst und steigt dann wieder. Das beste Modell liegt am Boden dieses U. Hier gewinnt eine sanfte Kurve (Grad 2).\n\n"
-   "Gegenmittel: bei Overfitting mehr Daten, ein einfacheres Modell oder Regularisierung; bei Underfitting ein flexibleres Modell oder bessere Merkmale. Mit 150 Tagen statt 15 beruhigt sich sogar die flexible Kurve.\n\n"
-   "Die Café-Daten sind für den Unterricht simuliert; jeder Fehler ist berechnet und mit scikit-learn gegengeprüft.\n\n"
-   "#MachineLearning #DataScience #Overfitting #BiasVarianz #KünstlicheIntelligenz"),
+ "linkedin.post": ("Heißer Tag, mehr Eis verkauft. Du glaubst nicht, auf wie viele Arten ein Computer das falsch verstehen kann. 🍦\n\nOverfitting and ice cream, in German."),
 }
 RU = {
  "lesson.title": "Переобучение и компромисс смещения и дисперсии", "lesson.titleHighlight": "Переобучение", "category": "Оценка моделей",
@@ -148,11 +138,6 @@ RU = {
  "s8.c14": {"say": "С {nBig} днями вместо {nSmall} даже гибкая кривая успокаивается.", "emphasis": ["успокаивается"]},
  "s9.c15": {"say": "Итак: слишком просто — это смещение, слишком гибко — дисперсия, а ошибка на новых данных показывает, где баланс.", "emphasis": ["где баланс"]},
  "s9.c16": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Слишком просто, слишком умно, в самый раз.\n\n"
-   "Продажи мороженого в кафе растут с температурой, а в жару быстрее. Подгоните прямую, и она упустит изгиб: ошибка остаётся высокой и на обучающих днях, и на новых (недообучение, высокое смещение). Подгоните очень гибкую кривую, и она прильнёт ко всем 15 обучающим дням, но на новых днях сработает хуже (переобучение, высокая дисперсия).\n\n"
-   "Постройте ошибку в зависимости от сложности модели: ошибка на обучении всё время падает, а ошибка на новых днях сначала падает, потом растёт. Лучшая модель — на дне этой буквы U. Здесь побеждает плавная кривая (степень 2).\n\n"
-   "Что делать: против переобучения — больше данных, модель попроще или регуляризация; против недообучения — модель погибче или признаки получше. Со 150 днями вместо 15 даже гибкая кривая успокаивается.\n\n"
-   "Данные кафе смоделированы для обучения; каждая ошибка рассчитана и сверена со scikit-learn.\n\n"
-   "#MachineLearning #DataScience #Переобучение #МашинноеОбучение #СмещениеИДисперсия"),
+ "linkedin.post": ("Жаркий день — продали больше мороженого. Удивительно, сколькими способами компьютер может здесь ошибиться. 🍦\n\nOverfitting and ice cream, in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

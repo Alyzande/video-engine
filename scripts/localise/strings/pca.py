@@ -50,12 +50,7 @@ FR = {
  "s8.c16": {"say": "Et l'ACP ne trouve que des tendances en ligne droite.", "emphasis": ["en ligne droite"]},
  "s9.c17": {"say": "En résumé : trouvez les directions de plus grande dispersion, gardez les premières, et mettez d'abord à l'échelle.", "emphasis": ["d'abord à l'échelle"]},
  "s9.c18": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("L'ACP : moins de colonnes, même histoire.\n\n"
-   "Beaucoup de colonnes disent presque la même chose, comme la taille et l'envergure. L'analyse en composantes principales (ACP) trouve la direction dans laquelle les données s'étalent le plus, et y projette chaque point : un nombre au lieu de deux, qui conserve 96 % de la variation.\n\n"
-   "Sur 1 797 chiffres manuscrits (8 × 8 pixels, soit 64 colonnes), 10 composantes conservent 74 % de la variation, et 2 suffisent pour voir les chiffres former des groupes.\n\n"
-   "Deux mises en garde : standardisez d'abord, sinon la colonne aux plus grandes unités prend le dessus ; et chaque composante est un mélange des colonnes d'origine, donc plus difficile à expliquer.\n\n"
-   "Les chiffres sont le vrai jeu de données de scikit-learn ; chaque valeur est calculée et vérifiée avec scikit-learn.\n\n"
-   "#MachineLearning #DataScience #ACP #ReductionDeDimension #Formation"),
+ "linkedin.post": ("La taille et l'envergure des bras disent presque la même chose. Faut-il vraiment garder les deux ? Voici comment réduire un grand tableau de données sans perdre le fil.\n\nPCA, now in French."),
 }
 DE = {
  "lesson.title": "Hauptkomponentenanalyse", "lesson.titleHighlight": "komponenten", "category": "Unüberwachtes Lernen",
@@ -104,12 +99,7 @@ DE = {
  "s8.c16": {"say": "Und PCA findet nur geradlinige Muster.", "emphasis": ["geradlinige"]},
  "s9.c17": {"say": "Kurz gesagt: Finde die Richtungen der größten Streuung, behalte die ersten paar, und skaliere zuerst.", "emphasis": ["skaliere zuerst"]},
  "s9.c18": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("PCA: weniger Spalten, gleiche Geschichte.\n\n"
-   "Viele Spalten sagen fast dasselbe, zum Beispiel Körpergröße und Armspannweite. Die Hauptkomponentenanalyse (PCA) findet die Richtung, in der die Daten am stärksten streuen, und projiziert jeden Punkt darauf: eine Zahl statt zwei, die 96 % der Streuung behält.\n\n"
-   "Bei 1.797 handgeschriebenen Ziffern (8 × 8 Pixel, also 64 Spalten) behalten 10 Komponenten 74 % der Streuung, und schon 2 reichen, um die Ziffern Gruppen bilden zu sehen.\n\n"
-   "Zwei Warnungen: Standardisiere zuerst, sonst übernimmt die Spalte mit den größten Einheiten. Und jede Komponente ist eine Mischung der ursprünglichen Spalten, also schwerer zu erklären.\n\n"
-   "Die Ziffern sind der echte Datensatz aus scikit-learn; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n"
-   "#MachineLearning #DataScience #PCA #Dimensionsreduktion #Weiterbildung"),
+ "linkedin.post": ("Körpergröße und Armspannweite sagen fast dasselbe. Brauchst du wirklich beides? So schrumpfst du eine große Datentabelle, ohne den Überblick zu verlieren.\n\nPCA, now in German."),
 }
 RU = {
  "lesson.title": "Метод главных компонент", "lesson.titleHighlight": "главных компонент", "category": "Обучение без учителя",
@@ -158,11 +148,6 @@ RU = {
  "s8.c16": {"say": "И метод главных компонент находит только прямолинейные закономерности.", "caption": "И PCA находит только прямолинейные закономерности.", "emphasis": ["прямолинейные"]},
  "s9.c17": {"say": "Итак: найдите направления наибольшего разброса, оставьте несколько первых и сначала масштабируйте.", "emphasis": ["сначала масштабируйте"]},
  "s9.c18": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("PCA: меньше столбцов, та же история.\n\n"
-   "Многие столбцы говорят почти одно и то же, например рост и размах рук. Метод главных компонент (PCA) находит направление, в котором данные разбросаны сильнее всего, и проецирует на него каждую точку: одно число вместо двух, и сохраняется 96 % разброса.\n\n"
-   "На 1797 рукописных цифрах (8 × 8 пикселей, то есть 64 столбца) 10 компонент сохраняют 74 % разброса, а уже двух хватает, чтобы увидеть, как цифры собираются в группы.\n\n"
-   "Два предостережения: сначала стандартизируйте признаки, иначе верх возьмёт столбец с самыми крупными единицами; и каждая компонента — смесь исходных столбцов, поэтому её труднее объяснить.\n\n"
-   "Цифры — настоящий набор данных из scikit-learn; каждое значение рассчитано и сверено со scikit-learn.\n\n"
-   "#MachineLearning #DataScience #PCA #МашинноеОбучение #СнижениеРазмерности"),
+ "linkedin.post": ("Рост и размах рук говорят почти одно и то же. Нужны ли вам оба столбца? Вот как сжать большую таблицу данных и не потерять главное.\n\nPCA, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

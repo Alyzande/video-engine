@@ -48,12 +48,7 @@ FR = {
  "s9.c15": {"say": "C'est l'idée derrière les buts attendus au football, et on l'utilise pour noter les demandes de prêt, car ses poids s'expliquent facilement.", "emphasis": ["s'expliquent facilement"]},
  "s10.c16": {"say": "En résumé : une droite à l'intérieur, une sigmoïde à l'extérieur, un entraînement avec la log loss, et un seuil pour décider.", "emphasis": ["un seuil pour décider"]},
  "s10.c17": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("D'une droite à une probabilité.\n\n"
-   "Prédire un résultat oui/non, par exemple si un tir au but est marqué, avec une droite ne marche pas : assez loin, elle prédit une chance inférieure à zéro.\n\n"
-   "La régression logistique garde la droite à l'intérieur (une somme pondérée des variables) et la fait passer dans une courbe en S, la sigmoïde : chaque prédiction devient une probabilité entre 0 et 1. On l'entraîne en minimisant la log loss, qui punit le plus les mauvaises réponses données avec assurance.\n\n"
-   "Sur l'échantillon de 100 tirs de la vidéo, chaque mètre de plus multiplie la cote de marquer par 0,83, et avec un seuil de 50 %, les tirs à moins de 11,2 mètres sont prédits comme buts. La même idée est derrière les buts attendus (xG) au football et le scoring de crédit en banque.\n\n"
-   "Les tirs sont simulés à des fins pédagogiques ; chaque chiffre est calculé et vérifié avec scikit-learn.\n\n"
-   "#MachineLearning #DataScience #RégressionLogistique #Classification #IntelligenceArtificielle"),
+ "linkedin.post": ("Tirez d'assez loin et, selon ce modèle, vos chances de marquer tombent sous zéro. Sévère. Voici comment corriger ça. ⚽\n\nLogistic regression, now in French."),
 }
 DE = {
  "lesson.title": "Logistische Regression", "lesson.titleHighlight": "Logistische", "category": "Überwachtes Lernen",
@@ -100,12 +95,7 @@ DE = {
  "s9.c15": {"say": "Das ist die Idee hinter Expected Goals im Fußball, und Banken bewerten damit Kreditanträge, weil die Gewichte leicht zu erklären sind.", "emphasis": ["leicht zu erklären"]},
  "s10.c16": {"say": "Kurz gesagt: innen eine Gerade, außen eine Sigmoidfunktion, trainiert mit Log Loss, und ein Schwellenwert für die Entscheidung.", "emphasis": ["Schwellenwert für die Entscheidung"]},
  "s10.c17": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Von einer Geraden zu einer Wahrscheinlichkeit.\n\n"
-   "Ein Ja-Nein-Ergebnis, zum Beispiel ob ein Torschuss reingeht, mit einer Geraden vorherzusagen, klappt nicht: Aus großer Entfernung sagt sie eine Chance unter null vorher.\n\n"
-   "Die logistische Regression behält die Gerade im Inneren (eine gewichtete Summe der Merkmale) und schickt sie durch eine S-förmige Kurve, die Sigmoidfunktion. So wird jede Vorhersage eine Wahrscheinlichkeit zwischen 0 und 1. Trainiert wird sie durch Minimieren des Log Loss, der selbstsichere falsche Antworten am härtesten bestraft.\n\n"
-   "In der Stichprobe von 100 Schüssen im Video multipliziert jeder zusätzliche Meter die Odds für ein Tor mit 0,83, und bei einem Schwellenwert von 50 % gelten Schüsse aus weniger als 11,2 Metern als Tore. Dieselbe Idee steckt hinter Expected Goals (xG) im Fußball und hinter dem Kredit-Scoring der Banken.\n\n"
-   "Die Schüsse sind für den Unterricht simuliert; jede Zahl ist berechnet und mit scikit-learn gegengeprüft.\n\n"
-   "#MachineLearning #DataScience #LogistischeRegression #Klassifikation #KünstlicheIntelligenz"),
+ "linkedin.post": ("Wer von weit genug draußen schießt, trifft laut diesem Modell mit einer Wahrscheinlichkeit von unter null. Das sollten wir reparieren. ⚽\n\nShots at goal and logistic regression, in German."),
 }
 RU = {
  "lesson.title": "Логистическая регрессия", "lesson.titleHighlight": "Логистическая", "category": "Обучение с учителем",
@@ -152,11 +142,6 @@ RU = {
  "s9.c15": {"say": "На этой идее построены ожидаемые голы в футболе, а банки оценивают с её помощью заявки на кредит, потому что её веса легко объяснить.", "emphasis": ["легко объяснить"]},
  "s10.c16": {"say": "Итак: внутри прямая, снаружи сигмоида, обучение по логарифмической функции потерь и порог для решения.", "caption": "Итак: внутри прямая, снаружи сигмоида, обучение по log loss и порог для решения.", "emphasis": ["порог для решения"]},
  "s10.c17": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("От прямой к вероятности.\n\n"
-   "Предсказывать исход «да/нет», например станет ли удар по воротам голом, с помощью прямой не получается: достаточно далеко она предсказывает шанс ниже нуля.\n\n"
-   "Логистическая регрессия оставляет прямую внутри (взвешенную сумму признаков) и пропускает её через S-образную кривую, сигмоиду, так что каждый прогноз — это вероятность от 0 до 1. Обучают её, минимизируя логарифмическую функцию потерь (log loss), которая сильнее всего штрафует уверенные неверные ответы.\n\n"
-   "На выборке из 100 ударов в видео каждый лишний метр умножает шансы забить на 0,83, а при пороге 50 % удары с расстояния меньше 11,2 метра считаются голами. Та же идея лежит в основе ожидаемых голов (xG) в футболе и кредитного скоринга в банках.\n\n"
-   "Удары смоделированы для обучения; каждое число рассчитано и сверено со scikit-learn.\n\n"
-   "#MachineLearning #DataScience #ЛогистическаяРегрессия #МашинноеОбучение #Классификация"),
+ "linkedin.post": ("Если бить по воротам издалека, эта модель оценит шанс забить ниже нуля. Сурово. Вот как это исправить. ⚽\n\nLogistic regression, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

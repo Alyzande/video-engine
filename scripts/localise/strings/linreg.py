@@ -49,11 +49,7 @@ FR = {
  "s10.c19": {"say": "En résumé : ajustez la droite qui minimise les erreurs au carré, lisez la pente, vérifiez le R carré.",
              "caption": "En résumé : ajustez la droite qui minimise les erreurs au carré, lisez la pente, vérifiez le R².", "emphasis": ["erreurs au carré"]},
  "s10.c20": {"say": "Abonnez-vous pour plus de machine learning, visualisé.", "emphasis": ["visualisé"]},
- "linkedin.post": ("La régression linéaire, visualisée.\n\n"
-   "L'idée est simple : tracer la droite qui suit le mieux les données. « Le mieux » a un sens précis : élever chaque erreur au carré, les additionner, et choisir la droite au plus petit total. Ce sont les moindres carrés.\n\n"
-   "Dans cet exemple, 40 appartements : chaque mètre carré en plus ajoute environ 15 € de loyer par mois, et la surface explique 87 % de la variation. Chaque chiffre de la vidéo vient d'un vrai ajustement, vérifié avec scikit-learn.\n\n"
-   "Trois pièges à surveiller : les valeurs aberrantes qui tirent la droite, les relations courbes, et les prédictions loin de vos données.\n\n"
-   "#MachineLearning #DataScience #RegressionLineaire #Statistiques #Formation"),
+ "linkedin.post": ("Combien coûte un mètre carré de plus ? Une simple droite suffit pour le dire.\n\nLinear regression, now in French."),
 }
 DE = {
  "lesson.title": "Lineare Regression", "lesson.titleHighlight": "Regression", "category": "Überwachtes Lernen",
@@ -103,11 +99,7 @@ DE = {
  "s10.c19": {"say": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R-Quadrat.",
              "caption": "Zusammengefasst: Passe die Gerade mit den kleinsten quadrierten Fehlern an, lies die Steigung ab, prüfe R².", "emphasis": ["quadrierten Fehlern"]},
  "s10.c20": {"say": "Folge mir für mehr Machine Learning, visualisiert.", "emphasis": ["visualisiert"]},
- "linkedin.post": ("Lineare Regression, visualisiert.\n\n"
-   "Die Idee ist einfach: Zeichne die Gerade, die den Daten am besten folgt. „Am besten“ heißt hier etwas Genaues: Jeden Fehler quadrieren, alle aufaddieren und die Gerade mit der kleinsten Summe wählen. Das ist die Methode der kleinsten Quadrate.\n\n"
-   "In diesem Beispiel mit 40 Wohnungen kostet jeder zusätzliche Quadratmeter etwa 15 € Miete im Monat, und die Fläche erklärt 87 % der Streuung. Jede Zahl im Video stammt aus einer echten Anpassung, gegengeprüft mit scikit-learn.\n\n"
-   "Drei Dinge, auf die du achten solltest: Ausreißer, die die Gerade wegziehen, gekrümmte Zusammenhänge und Vorhersagen weit außerhalb deiner Daten.\n\n"
-   "#MachineLearning #DataScience #LineareRegression #Statistik #Weiterbildung"),
+ "linkedin.post": ("Wie viel mehr Miete kostet ein zusätzlicher Quadratmeter? Eine gerade Linie verrät es.\n\nLinear regression, now in German."),
 }
 RU = {
  "lesson.title": "Линейная регрессия", "lesson.titleHighlight": "регрессия", "category": "Обучение с учителем",
@@ -157,10 +149,6 @@ RU = {
  "s10.c19": {"say": "Итак: подберите прямую с наименьшей суммой квадратов ошибок, прочитайте наклон, проверьте эр квадрат.",
              "caption": "Итак: подберите прямую с наименьшей суммой квадратов ошибок, прочитайте наклон, проверьте R².", "emphasis": ["квадратов ошибок"]},
  "s10.c20": {"say": "Подписывайтесь, чтобы увидеть машинное обучение наглядно.", "emphasis": ["наглядно"]},
- "linkedin.post": ("Линейная регрессия наглядно.\n\n"
-   "Идея проста: провести прямую, которая лучше всего следует за данными. «Лучше всего» здесь имеет точный смысл: возвести каждую ошибку в квадрат, сложить и выбрать прямую с наименьшей суммой. Это метод наименьших квадратов.\n\n"
-   "В примере 40 квартир: каждый лишний квадратный метр добавляет к аренде около 1484 ₽ в месяц, а площадь объясняет 87 % разброса. Каждое число в видео взято из настоящей подгонки и сверено со scikit-learn.\n\n"
-   "Три ловушки: выбросы, которые перетягивают прямую, криволинейные зависимости и прогнозы далеко за пределами данных.\n\n"
-   "#MachineLearning #DataScience #LinearRegression #МашинноеОбучение #Статистика"),
+ "linkedin.post": ("Сколько стоит ещё один квадратный метр? Прямая линия подскажет.\n\nLinear regression, now in Russian."),
 }
 for lang, S in (("fr", FR), ("de", DE), ("ru", RU)): write(L, lang, S)

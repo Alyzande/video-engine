@@ -181,7 +181,7 @@
    "visualisé"
   ]
  },
- "linkedin.post": "Pourquoi votre modèle a eu 99 % et a échoué.\n\nUn score de test n'a de sens que si le modèle n'a jamais vu les données de test. Il y a fuite de données quand une information du jeu de test, ou du futur, se glisse dans l'entraînement : le score paraît bien meilleur que la réalité.\n\nTrois fuites à surveiller :\n• Prétraitement : mettre à l'échelle ou combler les trous avec des statistiques calculées sur toutes les données. Ajustez ces étapes sur l'entraînement seulement.\n• Temps : un découpage aléatoire laisse le modèle apprendre du futur. Découpez par date.\n• Variables qui fuient : une colonne qui n'existe qu'à cause du résultat, comme la date de clôture d'un compte quand on prédit qui va partir.\n\nRéglez sur un jeu de validation, et ne touchez au jeu de test qu'une fois, à la fin.\n\n#MachineLearning #DataScience #FuiteDeDonnees #MLOps #Formation",
+ "linkedin.post": "99 % au test ? Ne sabrez pas le champagne tout de suite. Vérifiez d'abord que votre modèle n'avait pas déjà vu le sujet de l'examen.\n\nData leakage, now in French.",
  "card.test.big": "99 %",
  "card.prod.big": "61 %",
  "cur.prefix": "",

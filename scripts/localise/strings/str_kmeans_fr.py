@@ -32,13 +32,7 @@ S = {
  "s11.i3": "Déplacez chaque centroïde vers la moyenne de ses points",
  "s11.i4": "Répétez jusqu'à ce qu'aucun point ne change de cluster",
  "s11.i5": "Mettez à l'échelle d'abord ; le coude n'est qu'un repère",
- "linkedin.post": ("Le clustering K-means, visualisé étape par étape.\n\n"
-   "L'algorithme alterne deux étapes simples :\n"
-   "1. Affecter chaque point au centroïde le plus proche\n"
-   "2. Déplacer chaque centroïde vers la moyenne de ses points\n\n"
-   "Il recommence jusqu'à ce qu'aucun point ne change de cluster. Chaque chiffre de cette vidéo vient d'une vraie exécution de l'algorithme.\n\n"
-   "Deux choses à retenir : mettez vos variables à l'échelle d'abord, et prenez la méthode du coude comme un repère, pas comme une règle.\n\n"
-   "#MachineLearning #DataScience #Clustering #KMeans #IntelligenceArtificielle #Formation"),
+ "linkedin.post": ("Soixante points, aucune étiquette, et pourtant l'algorithme finit par trouver les groupes. Voici comment.\n\nK-means again, this time in French."),
  "sf.intro.caption": "Un algorithme peut-il trouver des groupes que personne n'a étiquetés ?", "sf.intro.emphasis": ["groupes"],
  "sf.assign.label": "Affecter", "sf.assign.title": "Le plus proche l'emporte", "sf.assign.highlight": "plus proche",
  "sf.assign.caption": "Chaque point rejoint le centroïde dont il est le plus proche.", "sf.assign.emphasis": ["le plus proche"],
