@@ -2,6 +2,8 @@
 
 **This is the only list to go by.** Posts go out on Tuesdays and Thursdays at 4pm, in the order below. The text to paste is under each one.
 
+Calendar: [schedule.ics](schedule.ics) has a Saturday 10am reminder for each week, listing that week's posts with language, files and text. After changing this list, run `python3 scripts/schedule_ics.py` to update it.
+
 Last updated: 23 December 2026
 
 | | |
