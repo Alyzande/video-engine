@@ -4,14 +4,14 @@
 
 Calendar: [schedule.ics](schedule.ics) has a Saturday 10am reminder for each week, listing that week's posts with language, files and text. After changing this list, run `python3 scripts/schedule_ics.py` to update it.
 
-Last updated: 29 December 2026
+Last updated: 30 December 2026
 
 | | |
 |---|---|
-| Already published | 3 |
-| Scheduled on LinkedIn | 3 |
-| To check | 2 |
-| Still to schedule | 103 |
+| Already published | 4 |
+| Scheduled on LinkedIn | 11 |
+| To check | 0 |
+| Still to schedule | 96 |
 
 ## Already published
 
@@ -20,17 +20,11 @@ Last updated: 29 December 2026
 | 13 December | 1 | [K-means](1/en) | English |
 | 17 December | 2 | [Linear regression](2/en) | English |
 | 18 December | 3 | [Gradient descent](3/en) | English |
+| 24 December | 45 | [Vectors, dot products and distance](45/en) | English |
 
 ## Scheduled on LinkedIn
 
-Nothing to do. LinkedIn will post these by itself.
-
-### Post 1 · Thursday 24 December · Vectors, dot products and distance
-
-**✅ Scheduled on LinkedIn for 4pm**  
-English, video 45. [Files](45/en)
-
-> For anyone hiding from their relatives with a book: here's how a computer decides what you should read next.
+Everything up to Thursday 28 January is scheduled. Nothing to do: LinkedIn will post these by itself.
 
 ### Post 2 · Tuesday 5 January · Attention and transformers
 
@@ -41,22 +35,9 @@ English, video 27. [Files](27/en)
 >
 > You know what "it" is. A computer has to work it out. Here's how.
 
-### Post 6 · Thursday 14 January · K-means
-
-**✅ Scheduled on LinkedIn for 4pm**  
-French, video 1. [Files](1/fr)
-
-> Soixante points, aucune étiquette, et pourtant l'algorithme finit par trouver les groupes. Voici comment.
->
-> K-means again, this time in French.
-
-## To check
-
-These were marked as done, but LinkedIn's scheduled list doesn't show them.
-
 ### Post 3 · Thursday 7 January · First computer
 
-**❓ Not in LinkedIn's scheduled list. Check whether it has already gone out**  
+**✅ Scheduled on LinkedIn for 4pm**  
 English, no video, add an old photo if you have one. [Files](../other-posts/2027-01-07-first-computer)
 
 > In 2000, the future was translucent plastic and came with the internet.
@@ -69,38 +50,41 @@ English, no video, add an old photo if you have one. [Files](../other-posts/2027
 
 ### Post 4 · Tuesday 12 January · UK GDPR and data protection for ML
 
-**❓ Not in LinkedIn's scheduled list. Check whether it has already gone out**  
+**✅ Scheduled on LinkedIn for 4pm**  
 English, video 56. [Files](56/en)
 
 > Just because you have the data doesn't mean you should use it. Two and a half minutes on GDPR, and I promise it's prettier than the training you're picturing.
 >
 > (General guidance, not legal advice.)
 
-## Still to schedule
-
-Work down from the top.
-
-## January 2027
-
 ### Post 5 · Wednesday 13 January · K-means
 
-**👀 Watch the video first, then schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 German, video 1. [Files](1/de)
 
 > 60 Punkte und keine Beschriftung. Findet der Algorithmus die Gruppen trotzdem?
 >
 > K-means, now in German.
 
+### Post 6 · Thursday 14 January · K-means
+
+**✅ Scheduled on LinkedIn for 4pm**  
+French, video 1. [Files](1/fr)
+
+> Soixante points, aucune étiquette, et pourtant l'algorithme finit par trouver les groupes. Voici comment.
+>
+> K-means again, this time in French.
+
 ### Post 7 · Tuesday 19 January · Confidence intervals
 
-**▶️ Ready to schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 English, video 42. [Files](42/en)
 
 > Ask 40 theatregoers what they spent on the night and you'll get an average. Ask another 40 and you'll get a different one. So how much should you trust the first?
 
 ### Post 8 · Wednesday 20 January · Linear regression
 
-**👀 Watch the video first, then schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 French, video 2. [Files](2/fr)
 
 > Combien coûte un mètre carré de plus ? Une simple droite suffit pour le dire.
@@ -109,7 +93,7 @@ French, video 2. [Files](2/fr)
 
 ### Post 9 · Thursday 21 January · Russian "everything"
 
-**▶️ Ready to schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 English, no video, use the keyboard picture. [Files](../other-posts/2027-01-21-russian-everything)
 
 > The Russian for "everything" is всё. The Russian for "everyone" is все.
@@ -120,14 +104,14 @@ English, no video, use the keyboard picture. [Files](../other-posts/2027-01-21-r
 
 ### Post 10 · Tuesday 26 January · Matrices as transformations
 
-**▶️ Ready to schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 English, video 50. [Files](50/en)
 
 > Sadly, no Keanu. This matrix is still quite cool, though.
 
 ### Post 11 · Wednesday 27 January · Linear regression
 
-**👀 Watch the video first, then schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 German, video 2. [Files](2/de)
 
 > Wie viel mehr Miete kostet ein zusätzlicher Quadratmeter? Eine gerade Linie verrät es.
@@ -136,12 +120,20 @@ German, video 2. [Files](2/de)
 
 ### Post 12 · Thursday 28 January · Gradient descent
 
-**👀 Watch the video first, then schedule**  
+**✅ Scheduled on LinkedIn for 4pm**  
 French, video 3. [Files](3/fr)
 
 > Comment trouver le point le plus bas ? En descendant, un pas après l'autre.
 >
 > Gradient descent, now in French.
+
+## To check
+
+Nothing to check.
+
+## Still to schedule
+
+Work down from the top.
 
 ## February 2027
 
@@ -224,6 +216,7 @@ Russian, video 2. [Files](2/ru)
 > Сколько стоит ещё один квадратный метр? Прямая линия подскажет.
 >
 > Linear regression, now in Russian.
+
 
 ## March 2027
 
@@ -309,6 +302,7 @@ English, video 4. [Files](4/en)
 
 > 99% accurate. Catches no fraud whatsoever. This is why accuracy on its own isn't much to brag about.
 
+
 ## April 2027
 
 ### Post 33 · Thursday 1 April · Fine-tuning vs prompting
@@ -377,6 +371,7 @@ English, video 23. [Files](23/en)
 English, video 38. [Files](38/en)
 
 > A £14 taxi isn't suspicious. A £14 taxi at 3am on a Sunday, claimed by someone who never travels for work, deserves a polite question.
+
 
 ## May 2027
 
@@ -448,6 +443,7 @@ English, video 40. [Files](40/en)
 English, video 59. [Files](59/en)
 
 > No sales on Friday could mean nobody wanted the coat. It could also mean you sold out on Thursday. Your spreadsheet can't tell the difference. 🧥
+
 
 ## June 2027
 
@@ -571,6 +567,7 @@ German, video 15. [Files](15/de)
 >
 > Gradient boosting (and DIY), in German.
 
+
 ## July 2027
 
 ### Post 65 · Thursday 1 July · Train/test splits and data leakage
@@ -684,6 +681,7 @@ French, video 10. [Files](10/fr)
 >
 > Overfitting and ice cream, in French.
 
+
 ## August 2027
 
 ### Post 78 · Tuesday 3 August · Convolutional networks (CNNs)
@@ -791,6 +789,7 @@ English, video 39. [Files](39/en)
 
 > Day three: the new version is a triumph. Day six: it's a disaster. This is why you don't peek.
 
+
 ## September 2027
 
 ### Post 91 · Thursday 2 September · Principal component analysis
@@ -887,6 +886,7 @@ English, video 52. [Files](52/en)
 
 > Even hospital clinics have a family tree. This algorithm draws it one pair at a time.
 
+
 ## October 2027
 
 ### Post 103 · Tuesday 5 October · Principal component analysis
@@ -933,6 +933,7 @@ Russian, video 7. [Files](7/ru)
 > Рост и размах рук говорят почти одно и то же. Нужны ли вам оба столбца? Вот как сжать большую таблицу данных и не потерять главное.
 >
 > PCA, now in Russian.
+
 
 ## November 2027
 

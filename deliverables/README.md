@@ -2,7 +2,7 @@
 
 **What to post and when: [SCHEDULE.md](SCHEDULE.md)**
 
-Finished files ready to post, one numbered folder per video (1–3 already posted), with a subfolder per language:
+Finished files ready to post, one numbered folder per video (1–3 and 45 already posted; see [SCHEDULE.md](SCHEDULE.md) for dates), with a subfolder per language:
 
 - `<video-name>-<lang>.mp4`: the video (1080×1920, 30 fps, Google voice, captions burned in)
 - `<video-name>-<lang>-thumbnail.png`: optional cover image
@@ -12,13 +12,13 @@ Finished files ready to post, one numbered folder per video (1–3 already poste
 Only approved finals live here; drafts are shared in the chat and can be re-rendered from the source at any time.
 On a phone: open the file on GitHub, then "View raw" or the download button.
 
-**Progress:** English 60 of 60 made (1–3 posted, 27, 42, 44, 45, 50 and 56 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–16 made (1f/g/r to 16f/g/r, awaiting review); next: videos 17–19. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
+**Progress:** English 60 of 60 made (1–3 and 45 posted, 27, 56, 42 and 50 scheduled on LinkedIn, 44 approved, 4–26, 28–41, 43, 46–49, 51–55 and 57–60 awaiting review) · French, German and Russian: videos 1–16 made (1f, 1g, 2f, 2g and 3f scheduled on LinkedIn, the rest awaiting review); next: videos 17–19. Full plan: [docs/CURRICULUM.md](../docs/CURRICULUM.md).
 
 | # | Video | English | FR | DE | RU |
 |---|---|---|---|---|---|
-| 1 | K-means | ✅ [1/en](1/en) (posted) | 🟡 [1/fr](1/fr) (awaiting review) | 🟡 [1/de](1/de) (awaiting review) | 🟡 [1/ru](1/ru) (awaiting review) |
-| 2 | Linear regression | ✅ [2/en](2/en) (posted) | 🟡 [2/fr](2/fr) (awaiting review) | 🟡 [2/de](2/de) (awaiting review) | 🟡 [2/ru](2/ru) (awaiting review) |
-| 3 | Gradient descent | ✅ [3/en](3/en) (posted) | 🟡 [3/fr](3/fr) (awaiting review) | 🟡 [3/de](3/de) (awaiting review) | 🟡 [3/ru](3/ru) (awaiting review) |
+| 1 | K-means | ✅ [1/en](1/en) (posted) | ✅ [1/fr](1/fr) (scheduled 14 January) | ✅ [1/de](1/de) (scheduled 13 January) | 🟡 [1/ru](1/ru) (awaiting review) |
+| 2 | Linear regression | ✅ [2/en](2/en) (posted) | ✅ [2/fr](2/fr) (scheduled 20 January) | ✅ [2/de](2/de) (scheduled 27 January) | 🟡 [2/ru](2/ru) (awaiting review) |
+| 3 | Gradient descent | ✅ [3/en](3/en) (posted) | ✅ [3/fr](3/fr) (scheduled 28 January) | 🟡 [3/de](3/de) (awaiting review) | 🟡 [3/ru](3/ru) (awaiting review) |
 | 4 | Precision and recall | 🟡 [4/en](4/en) (awaiting review) | 🟡 [4/fr](4/fr) (awaiting review) | 🟡 [4/de](4/de) (awaiting review) | 🟡 [4/ru](4/ru) (awaiting review) |
 | 5 | Decision trees | 🟡 [5/en](5/en) (awaiting review) | 🟡 [5/fr](5/fr) (awaiting review) | 🟡 [5/de](5/de) (awaiting review) | 🟡 [5/ru](5/ru) (awaiting review) |
 | 6 | Train/test splits and data leakage | 🟡 [6/en](6/en) (awaiting review) | 🟡 [6/fr](6/fr) (awaiting review) | 🟡 [6/de](6/de) (awaiting review) | 🟡 [6/ru](6/ru) (awaiting review) |
@@ -42,7 +42,7 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 24 | ROC curves and AUC | 🟡 [24/en](24/en) (awaiting review) | | | |
 | 25 | Convolutional networks (CNNs) | 🟡 [25/en](25/en) (awaiting review) | | | |
 | 26 | Imbalanced classes | 🟡 [26/en](26/en) (awaiting review) | | | |
-| 27 | Attention and transformers | ✅ [27/en](27/en) (approved) | | | |
+| 27 | Attention and transformers | ✅ [27/en](27/en) (scheduled 5 January) | | | |
 | 28 | Correlation vs causation | 🟡 [28/en](28/en) (awaiting review) | | | |
 | 29 | Regularisation | 🟡 [29/en](29/en) (awaiting review) | | | |
 | 30 | Hypothesis tests and p-values | 🟡 [30/en](30/en) (awaiting review) | | | |
@@ -57,21 +57,21 @@ On a phone: open the file on GitHub, then "View raw" or the download button.
 | 39 | A/B testing models | 🟡 [39/en](39/en) (awaiting review) | | | |
 | 40 | Bias and fairness | 🟡 [40/en](40/en) (awaiting review) | | | |
 | 41 | Outliers | 🟡 [41/en](41/en) (awaiting review) | | | |
-| 42 | Confidence intervals | ✅ [42/en](42/en) (approved) | | | |
+| 42 | Confidence intervals | ✅ [42/en](42/en) (scheduled 19 January) | | | |
 | 43 | Explainability: feature importance | 🟡 [43/en](43/en) (awaiting review) | | | |
 | 44 | Loss functions | ✅ [44/en](44/en) (approved) | | | |
-| 45 | Vectors, dot products and distance | ✅ [45/en](45/en) (approved) | | | |
+| 45 | Vectors, dot products and distance | ✅ [45/en](45/en) (posted 24 December) | | | |
 | 46 | Probability and Bayes' theorem | 🟡 [46/en](46/en) (awaiting review) | | | |
 | 47 | Mean, median and spread | 🟡 [47/en](47/en) (awaiting review) | | | |
 | 48 | Sampling and the central limit theorem | 🟡 [48/en](48/en) (awaiting review) | | | |
 | 49 | Feature engineering | 🟡 [49/en](49/en) (awaiting review) | | | |
-| 50 | Matrices as transformations | ✅ [50/en](50/en) (approved) | | | |
+| 50 | Matrices as transformations | ✅ [50/en](50/en) (scheduled 26 January) | | | |
 | 51 | Gradients, the intuition | 🟡 [51/en](51/en) (awaiting review) | | | |
 | 52 | Hierarchical clustering | 🟡 [52/en](52/en) (awaiting review) | | | |
 | 53 | Fine-tuning vs prompting | 🟡 [53/en](53/en) (awaiting review) | | | |
 | 54 | ML pipelines and experiment tracking | 🟡 [54/en](54/en) (awaiting review) | | | |
 | 55 | Deploying models: batch vs real-time | 🟡 [55/en](55/en) (awaiting review) | | | |
-| 56 | UK GDPR and data protection for ML | ✅ [56/en](56/en) (approved) | | | |
+| 56 | UK GDPR and data protection for ML | ✅ [56/en](56/en) (scheduled 12 January) | | | |
 | 57 | Banking: card fraud detection | 🟡 [57/en](57/en) (awaiting review) | | | |
 | 58 | Wholesale: which customers are about to stop ordering | 🟡 [58/en](58/en) (awaiting review) | | | |
 | 59 | Fashion retail: store demand forecasting | 🟡 [59/en](59/en) (awaiting review) | | | |

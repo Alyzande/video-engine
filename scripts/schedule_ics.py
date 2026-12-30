@@ -8,7 +8,7 @@ before, so there is one event per week, on the Saturday before (10:00 to 11:00, 
 week's posts with their language, status, files and the text to paste. Posts already scheduled on
 LinkedIn are left out; a week with nothing left to do gets no event.
 
-It also checks that every video has a date: every English video (1–3 are already published) and lists
+It also checks that every video has a date (or is in the published table): every English video, and lists
 the French, German and Russian videos made so far that the schedule doesn't include yet.
 """
 from __future__ import annotations
@@ -148,7 +148,11 @@ def check(posts: list[dict]) -> list[str]:
     """Every English video has a date (1–3 are published); list translations made but not yet scheduled."""
     problems = []
     dated = {(p["lang"], p["video"]) for p in posts if p["video"]}
-    missing_en = [v for v in range(4, 61) if ("English", v) not in dated]
+    # posts already published are listed in a table, not as post blocks
+    src = open(SCHEDULE, encoding="utf-8").read()
+    pub = src.split("## Already published", 1)[1].split("\n## ", 1)[0]
+    dated |= {(lang, int(n)) for n, lang in re.findall(r"^\| [^|]+ \| (\d+) \| .+? \| (\w+) \|$", pub, re.M)}
+    missing_en = [v for v in range(1, 61) if ("English", v) not in dated]
     if missing_en:
         problems.append(f"English videos with no date: {missing_en}")
     made_dir = os.path.join(ROOT, "deliverables")
